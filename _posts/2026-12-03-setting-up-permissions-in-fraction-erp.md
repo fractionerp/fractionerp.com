@@ -32,6 +32,13 @@ Review all three settings together to check that each person has the access and 
 2. Open the user accounts area.
 3. Open the permissions area to review module and page access, roles, and approval limits.
 
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252272582"
+    title="Fraction ERP permissions overview"
+    loading="lazy" allow="autoplay; fullscreen; picture-in-picture"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## Make it part of your setup
 
 Set permissions as part of configuring Fraction ERP. Start by deciding who needs access to each area and where approval limits should apply. Then use the permissions screen to apply those choices and review them as people’s responsibilities change.
