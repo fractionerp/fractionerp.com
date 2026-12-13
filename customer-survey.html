@@ -5,21 +5,65 @@ description: Tell us how Fraction ERP is working for you and what we could impro
 permalink: /customer-survey/
 noindex: true
 sitemap: false
-survey_url: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=mrl07zthY0KanyItpePLUwb_nPl8_SdFlLEfN_ZO7P9UQkRYU0YzOFhPMksyUlJTWVlKS1ZDRVJSOS4u"
 ---
 <div class="container pt-4">
   <div class="row justify-content-center">
-    <div class="col-lg-10">
-      <h1 class="visually-hidden">{{ page.title }}</h1>
-      <p class="mb-3">
-        <a href="{{ page.survey_url | escape }}" target="_blank" rel="noopener">Open the survey in a new tab</a>
-      </p>
-      <iframe
-        title="{{ page.title | escape }}"
-        src="{{ page.survey_url | escape }}&amp;embed=true"
-        height="1600"
-        style="display: block; width: 100%; border: 0;"
-      ></iframe>
+    <div class="col-lg-8">
+      <h1 class="mb-4">{{ page.title }}</h1>
+
+      <form class="fraction-hubspot-form" method="post" action="https://formsubmit.co/giles@fractionerp.com">
+        <input type="hidden" name="_subject" value="Fraction ERP Customer Survey response">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_url" value="{{ page.url | absolute_url }}">
+
+        <p>Fields marked with * are required.</p>
+        <fieldset class="fraction-form-field fraction-form-fieldset" aria-describedby="survey-rating-scale">
+          <legend>How satisfied are you with Fraction ERP? *</legend>
+          <div class="fraction-form-options gap-2">
+            {% for rating in (1..5) %}
+              <label>
+                <input type="radio" name="Satisfaction rating" value="{{ rating }} out of 5" required>
+                {{ rating }} <span aria-hidden="true">★</span><span class="visually-hidden">{% if rating == 1 %}star{% else %}stars{% endif %}</span>
+              </label>
+            {% endfor %}
+          </div>
+          <small id="survey-rating-scale">1 star is very dissatisfied. 5 stars is very satisfied.</small>
+        </fieldset>
+
+        <fieldset class="fraction-form-field fraction-form-fieldset">
+          <legend>How fully are you using the Fraction ERP features available to you? *</legend>
+          <div class="fraction-form-options">
+            {% assign usage_options = 'Fully|Partly|Hardly at all|Not sure' | split: '|' %}
+            {% for option in usage_options %}
+              <label><input type="radio" name="Feature usage" value="{{ option | escape }}" required>{{ option | escape }}</label>
+            {% endfor %}
+          </div>
+        </fieldset>
+
+        <div class="fraction-form-field">
+          <label for="survey-friction">What still takes too much time or effort when using Fraction ERP?</label>
+          <small id="survey-friction-example" class="mb-2">For example, a task or process you think has too many steps.</small>
+          <textarea id="survey-friction" name="Tasks that take too much time or effort" aria-describedby="survey-friction-example" maxlength="4000"></textarea>
+        </div>
+
+        <div class="fraction-form-field">
+          <label for="survey-improvement">What’s the one thing you’d most like us to improve in Fraction ERP?</label>
+          <textarea id="survey-improvement" name="Most wanted improvement" maxlength="4000"></textarea>
+        </div>
+
+        <fieldset class="fraction-form-field fraction-form-fieldset">
+          <legend>Would you benefit from some help getting more out of Fraction ERP?</legend>
+          <div class="fraction-form-options">
+            {% assign help_options = 'Yes, please|Maybe|No, thank you' | split: '|' %}
+            {% for option in help_options %}
+              <label><input type="radio" name="Would benefit from help" value="{{ option | escape }}">{{ option | escape }}</label>
+            {% endfor %}
+          </div>
+        </fieldset>
+
+        <p class="fraction-form-privacy">Your answers are submitted through FormSubmit. See our <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>.</p>
+        <button type="submit" class="fraction-form-submit">Submit</button>
+      </form>
     </div>
   </div>
 </div>
