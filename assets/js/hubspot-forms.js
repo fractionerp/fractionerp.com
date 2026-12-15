@@ -128,8 +128,10 @@
       pageUri: window.location.href,
       pageName: document.title
     };
-    var hutk = getCookie("hubspotutk");
-    if (hutk) context.hutk = hutk;
+    if (!form.hasAttribute("data-hubspot-omit-tracking-cookie")) {
+      var hutk = getCookie("hubspotutk");
+      if (hutk) context.hutk = hutk;
+    }
 
     var response = await fetch(endpoint, {
       method: "POST",
