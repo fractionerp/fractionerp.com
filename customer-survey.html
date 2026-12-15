@@ -51,7 +51,7 @@ sitemap: false
           <textarea id="survey-improvement" name="Most wanted improvement" maxlength="4000"></textarea>
         </div>
 
-        <fieldset class="fraction-form-field fraction-form-fieldset">
+        <fieldset id="survey-help-question" class="fraction-form-field fraction-form-fieldset">
           <legend>Would you benefit from some help getting more out of Fraction ERP?</legend>
           <div class="fraction-form-options">
             {% assign help_options = 'Yes, please|Maybe|No, thank you' | split: '|' %}
@@ -61,9 +61,34 @@ sitemap: false
           </div>
         </fieldset>
 
+        <div id="survey-email-field" class="fraction-form-field" hidden>
+          <label for="survey-email">Email address <span class="fraction-form-optional">(optional)</span></label>
+          <input id="survey-email" type="email" name="email" autocomplete="email" maxlength="254" aria-describedby="survey-email-hint" disabled>
+          <small id="survey-email-hint">Leave your email so we can get in touch about helping you with Fraction ERP.</small>
+        </div>
+
         <p class="fraction-form-privacy">Your answers are submitted through FormSubmit. See our <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>.</p>
         <button type="submit" class="fraction-form-submit">Submit</button>
       </form>
     </div>
   </div>
 </div>
+
+<script>
+  (() => {
+    const helpQuestion = document.getElementById('survey-help-question');
+    const emailField = document.getElementById('survey-email-field');
+    const emailInput = document.getElementById('survey-email');
+
+    function updateFollowUpEmail() {
+      const selectedAnswer = helpQuestion.querySelector('input:checked');
+      const wantsHelp = selectedAnswer?.value === 'Yes, please';
+      emailField.hidden = !wantsHelp;
+      emailInput.disabled = !wantsHelp;
+    }
+
+    helpQuestion.addEventListener('change', updateFollowUpEmail);
+    window.addEventListener('pageshow', updateFollowUpEmail);
+    updateFollowUpEmail();
+  })();
+</script>
