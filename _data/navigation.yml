@@ -136,6 +136,8 @@ footer_company:
     url: /privacy/
   - title: Terms
     url: /terms/
+  - title: Support Policy
+    url: /support-policy/
 
 footer_seo:
   - title: Replace Excel
