@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Fraction | {{ page.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}">
-  <script defer src="{{ '/assets/concepts/site.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script defer src="{{ '/assets/concepts/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body class="{% if page.challenger %}challenge{% else %}quiet{% endif %}{% if page.hybrid %} hybrid{% endif %}">
   <div class="compare" role="group" aria-label="Compare homepage concepts">
