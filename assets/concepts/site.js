@@ -36,12 +36,22 @@ document.addEventListener('keydown', event => {
 const move = document.querySelector('#move');
 move?.addEventListener('click', () => {
   const board = move.closest('.board');
-  const moved = board.classList.toggle('moved');
-  board.querySelector('.rush').hidden = !moved;
-  board.querySelector('[role=status]').textContent = moved
-    ? 'Flanges at 10:00 · Baseplate at 13:00 · Inspection at 15:00'
-    : 'Baseplate on the lathe at 10:00 · Inspection at 12:00';
-  move.textContent = moved ? 'Reset schedule' : 'Fit in rush order';
+  const status = board.querySelector('[role=status]');
+  if (board.dataset.state === 'conflict') {
+    board.dataset.state = 'resolved';
+    status.textContent = 'Conflict resolved · Baseplate inspection now starts at 14:00.';
+    move.textContent = 'Reset schedule';
+  } else if (board.dataset.state === 'resolved') {
+    delete board.dataset.state;
+    board.querySelector('.rush').hidden = true;
+    status.textContent = 'Baseplate on the lathe at 10:00 · Inspection at 12:00';
+    move.textContent = 'Fit in rush order';
+  } else {
+    board.dataset.state = 'conflict';
+    board.querySelector('.rush').hidden = false;
+    status.textContent = 'Conflict detected · Inspection starts at 12:00, before machining finishes at 14:00.';
+    move.textContent = 'Move operation';
+  }
 });
 
 const stages = document.querySelectorAll('.stages button');
