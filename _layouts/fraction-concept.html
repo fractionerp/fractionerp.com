@@ -21,10 +21,11 @@
       <a class="brand" href="{{ page.url | relative_url }}"><span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>Fraction</a>
       <button id="menu" aria-controls="links" aria-expanded="false">Menu</button>
       <div id="links">
-        <a href="#product">Product</a>
         {% if page.hybrid %}
+          {% include concept-product-menu.html %}
           <a href="#customers">Customers</a>
         {% else %}
+          <a href="#product">Product</a>
           <a href="{{ '/industries/' | relative_url }}">Industries</a>
           <a href="#factory">Our factory</a>
         {% endif %}

@@ -1,13 +1,27 @@
 const menu = document.querySelector('#menu');
 const links = document.querySelector('#links');
+const productMenu = links.querySelector('.product-menu');
 function setMenu(open) {
+  if (!open && productMenu) productMenu.open = false;
   links.classList.toggle('open', open);
   menu.setAttribute('aria-expanded', String(open));
 }
 menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
-links.addEventListener('click', () => setMenu(false));
+links.addEventListener('click', event => {
+  if (event.target.closest('a')) setMenu(false);
+});
+function closeOutside(event) {
+  if (!links.contains(event.target) && event.target !== menu) setMenu(false);
+  else if (productMenu && !productMenu.contains(event.target)) productMenu.open = false;
+}
+document.addEventListener('click', closeOutside);
+document.addEventListener('focusin', closeOutside);
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && links.classList.contains('open')) {
+  if (event.key !== 'Escape') return;
+  if (productMenu?.open) {
+    productMenu.open = false;
+    productMenu.querySelector('summary').focus();
+  } else if (links.classList.contains('open')) {
     setMenu(false);
     menu.focus();
   }
