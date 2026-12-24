@@ -20,7 +20,16 @@
     <nav class="wrap">
       <a class="brand" href="{{ page.url | relative_url }}"><span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>Fraction</a>
       <button id="menu" aria-controls="links" aria-expanded="false">Menu</button>
-      <div id="links"><a href="#product">Product</a><a href="{{ '/industries/' | relative_url }}">Industries</a><a href="#factory">Our factory</a><a href="{{ '/pricing/' | relative_url }}">Pricing</a></div>
+      <div id="links">
+        <a href="#product">Product</a>
+        {% if page.hybrid %}
+          <a href="#customers">Customers</a>
+        {% else %}
+          <a href="{{ '/industries/' | relative_url }}">Industries</a>
+          <a href="#factory">Our factory</a>
+        {% endif %}
+        <a href="{{ '/pricing/' | relative_url }}">Pricing</a>
+      </div>
       <div class="nav-actions">
         {% if page.hybrid %}<a class="login" href="{{ site.app_url }}">Log in</a>{% endif %}
         <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
@@ -83,7 +92,25 @@
       {% endfor %}
     </section>
     {% if page.hybrid %}{% include concept-questions.html %}{% endif %}
-    <section id="factory" class="split wrap">
+    {% if page.hybrid %}
+    <section id="customers" class="customer-proof wrap">
+      <div class="split">
+        <img src="{{ '/assets/img/cambridge-rapid-factory.webp' | relative_url }}" alt="Cambridge Rapid’s sheet metal manufacturing facility" loading="lazy">
+        <div>
+          <small>Cambridge Rapid · Sheet metal fabrication</small>
+          <h2>“You can tell Fraction has been written by people who have actually run an engineering business”</h2>
+          <p>Esther Cornell, Managing Director</p>
+          <a class="more" href="{{ '/case-studies/cambridge-rapid/' | relative_url }}">Read Cambridge Rapid’s story ↗</a>
+        </div>
+      </div>
+      <div class="customer-links">
+        <a class="more" href="{{ '/case-studies/' | relative_url }}">All customer stories ↗</a>
+        <a class="more" href="{{ '/industries/' | relative_url }}">Explore by industry ↗</a>
+      </div>
+      <p class="product-note">One of Fraction’s owners also runs <a href="{{ '/case-studies/oiltech/' | relative_url }}">Oiltech Bearings</a>, where the team puts the software to work every day.</p>
+    </section>
+    {% else %}
+    <section id="factory" class="customer-proof split wrap">
       <img src="{{ '/assets/img/oiltech-bearing-ndt.jpg' | relative_url }}" alt="An engineer inspecting a bearing at Oiltech" loading="lazy">
       <div>
         <small>Oiltech Bearings</small>
@@ -92,6 +119,7 @@
         <a class="more" href="{{ '/case-studies/oiltech/' | relative_url }}">Inside the factory ↗</a>
       </div>
     </section>
+    {% endif %}
     {% if page.hybrid %}
       <div class="scenario">
         {% include concept-schedule.html %}
