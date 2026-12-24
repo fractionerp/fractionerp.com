@@ -23,11 +23,12 @@
 .auto-head,.week-days,.week-row{display:flex;align-items:center}
 .auto-head{justify-content:space-between;margin-bottom:26px;gap:12px}
 .auto-head strong{font-size:clamp(18px,1.6vw,22px);letter-spacing:-.04em}
-#auto-run,#agree-overtime{background:#d98a52;color:var(--ink);font-weight:600}
-#auto-run:hover,#agree-overtime:hover{background:var(--copper)}
+#auto-run{background:#d98a52;color:var(--ink);font-weight:600}
+#auto-run:hover{background:var(--copper)}
 #auto-run:disabled{cursor:wait}
+#auto-run{white-space:normal;flex-shrink:0;max-width:100%}
 #outcome>strong{color:#176550}
-.auto-head:has(+ #week .week-track span) #auto-run{background:var(--ink);color:white}
+#auto-run[data-action="reset"]{background:var(--ink);color:white}
 .week-days{font:13px Mono,monospace;color:#50627a;padding-bottom:12px}
 .week-days span:not(:first-child){flex:1;text-align:center}
 .week-days span:first-child,.week-row strong{width:17%}
@@ -41,9 +42,13 @@
   .week-track>span{transition:left .7s ease,width .7s ease;animation:place-order .32s ease-out var(--delay) backwards}
   @keyframes place-order{from{opacity:0;transform:translateY(-5px)}}
 }
-#outcome{border-top:1px solid var(--line);padding-top:20px;color:#465369}
+.schedule-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:140px;padding:12px 16px;margin-top:16px;border-radius:8px;color:#465369}
+.schedule-actions:has(.late-orders){background:#fff1e8}
+@media(max-width:820px){
+  .schedule-actions{flex-direction:column;align-items:stretch;min-height:0}
+}
 .week-row .week-track>span.recovered{background:#d6f1e7;color:#125541;box-shadow:inset 0 0 0 1px #389574}
-.late-orders{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff1e8;color:#842a0b;padding:12px 16px;border-radius:8px;margin-top:12px;font-size:14px}
+.late-orders{color:#842a0b;margin-top:4px;font-size:14px}
 .late-orders strong{display:block;margin-bottom:5px;font-size:16px}
 .auto-modes{margin-top:var(--section-gap,56px)}
 .mode-list{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;text-align:left;margin:36px 0}
@@ -68,9 +73,7 @@
   .scheduling .scenario{padding-block:48px}
 }
 
-#week{position:relative}
+#week{position:relative;border-bottom:1px solid var(--line)}
 .dependency-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:#506b8b;stroke-width:1.5;stroke-linejoin:round;fill:none}
-#agree-overtime{white-space:normal}
-#agree-overtime[hidden]{display:none}
 @container(max-width:850px){.week-track>span span{display:none}}
 @container(max-width:245px){.week-track>span{font-size:8px}}

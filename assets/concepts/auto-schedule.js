@@ -9,7 +9,6 @@ const queues = [
 const tracks = document.querySelectorAll('.week-track');
 const days = Array.from(document.querySelectorAll('.week-days span'), el => el.textContent).slice(1);
 const run = document.getElementById('auto-run');
-const overtime = document.getElementById('agree-overtime');
 const outcome = document.getElementById('outcome');
 const initialStatus = outcome.textContent;
 const week = document.getElementById('week');
@@ -86,7 +85,6 @@ new ResizeObserver(drawLinks).observe(week);
 
 async function play(extend) {
   run.disabled = true;
-  overtime.hidden = true;
   run.textContent = extend ? 'Updating…' : 'Scheduling…';
   outcome.textContent = extend ? 'Adding overtime…' : 'Finding available capacity…';
   const affected = [...orders.values()].filter(job => job.late);
@@ -101,39 +99,37 @@ async function play(extend) {
   if (late.length) {
     const warning = document.createElement('div');
     warning.className = 'late-orders';
-    const details = document.createElement('div');
     const heading = document.createElement('strong');
     heading.textContent = late.length + ' of ' + orders.size + ' orders will ship late.';
-    details.append(heading);
+    warning.append(heading);
     for (const {block} of late) {
       block.classList.add('late');
       const detail = document.createElement('div');
       detail.textContent = block.title;
-      details.append(detail);
+      warning.append(detail);
     }
-    details.append('Add four hours to two shifts on each affected machine.');
-    warning.append(details, overtime);
+    warning.append('Add four hours to two shifts on each affected machine.');
     outcome.append(warning);
-    overtime.hidden = false;
+    run.dataset.action = 'overtime';
+    run.textContent = 'Great, overtime agreed!';
   } else {
     affected.forEach(job => job.block.classList.add('recovered'));
     const result = document.createElement('div');
     result.textContent = 'Overtime confirmed. Brackets ready Wednesday, rollers ready Thursday.';
     outcome.append(result);
+    run.dataset.action = 'reset';
+    run.textContent = 'Reset schedule';
   }
-  run.textContent = 'Reset schedule';
   run.disabled = false;
-  if (extend) run.focus({preventScroll: true});
 }
 
-overtime.addEventListener('click', () => play(true));
 run.addEventListener('click', () => {
-  if (!orders.size) return play(false);
+  if (run.dataset.action !== 'reset') return play(run.dataset.action === 'overtime');
+  delete run.dataset.action;
   tracks.forEach(track => track.replaceChildren());
   operations.length = 0;
   orders.clear();
   drawLinks();
-  overtime.hidden = true;
   outcome.textContent = initialStatus;
   run.textContent = 'Auto-schedule';
 });

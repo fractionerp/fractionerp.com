@@ -6,7 +6,6 @@
   <div class="board">
     <div class="auto-head">
       <strong>Production schedule</strong>
-      <button class="pill" id="auto-run" type="button" aria-controls="week outcome">Auto-schedule</button>
     </div>
     <div id="week">
       <div class="week-days" aria-hidden="true">
@@ -21,8 +20,10 @@
       {% endfor %}
       <svg aria-hidden="true" class="dependency-lines"><path id="dependencies"/></svg>
     </div>
-    <div id="outcome" role="status" aria-atomic="true">15 orders waiting to be scheduled</div>
-    <button id="agree-overtime" class="pill" type="button" hidden>Great, overtime agreed!</button>
+    <div class="schedule-actions">
+      <div id="outcome" role="status" aria-atomic="true">15 orders waiting to be scheduled</div>
+      <button class="pill" id="auto-run" type="button" aria-controls="week outcome">Auto-schedule</button>
+    </div>
   </div>
   <div class="auto-modes">
     <h2>How much of the plan can change?</h2>
