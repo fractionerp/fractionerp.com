@@ -4,7 +4,7 @@
   screen: V3-Scheduling
   alt: Production schedule showing work booked against machines
   link: Explore scheduling
-  url: /production-scheduling-software/
+  url: /concepts/three/production-scheduling/
 
 - question: Have we got enough material?
   example: We need 24 blanks. There are 18 in stock and six due tomorrow.
@@ -28,7 +28,7 @@
   screen: V3-Workcentre-Capacity
   alt: Capacity by work centre in Fraction
   link: Explore capacity planning
-  url: /production-scheduling-software/
+  url: /concepts/three/production-scheduling/
 
 - question: Did we actually make money on that job?
   example: Yes, but two extra hours of setup cut the margin from 18% to 12%.

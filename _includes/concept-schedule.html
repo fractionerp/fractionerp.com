@@ -22,5 +22,9 @@
     <div class="line inspection-row"><strong>Inspection</strong><span class="job" style="--start:2;--length:1.75">Shafts</span><span class="job baseplate inspection" style="--start:4;--length:2.5">Baseplate</span></div>
     <div class="bar result"><span role="status">Baseplate on the lathe at 10:00 · Inspection at 12:00</span><button class="pill" id="move" type="button">Fit in rush order</button></div>
   </div>
-  <a class="more" href="{{ '/production-scheduling-software/' | relative_url }}">Explore production scheduling ↗</a>
+  {% unless page.scheduling_preview %}
+  {% assign scheduling_url = '/production-scheduling-software/' %}
+  {% if page.hybrid %}{% assign scheduling_url = '/concepts/three/production-scheduling/' %}{% endif %}
+  <a class="more" href="{{ scheduling_url | relative_url }}">Explore production scheduling ↗</a>
+  {% endunless %}
 </section>

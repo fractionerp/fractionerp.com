@@ -11,7 +11,7 @@
       <div>
         <h3>Planning</h3>
         <a href="{{ '/mrp-software/' | relative_url }}">Material planning (MRP)</a>
-        <a href="{{ '/production-scheduling-software/' | relative_url }}">Production scheduling</a>
+        <a href="{{ '/concepts/three/production-scheduling/' | relative_url }}">Production scheduling</a>
         <a href="{{ '/purchasing-inventory-software/' | relative_url }}">Stock &amp; purchasing</a>
       </div>
       <div>
@@ -28,7 +28,7 @@
       </div>
     </div>
     <div class="nav-shortcuts">
-      <a href="#order">Follow a job ↓</a>
+      <a href="{% if page.concept_home %}{{ page.concept_home | relative_url }}{% endif %}#order">Follow a job ↓</a>
       <a href="{{ '/features/' | relative_url }}">All features →</a>
     </div>
   </div>
