@@ -1,8 +1,13 @@
 const menu = document.querySelector('#menu');
 const links = document.querySelector('#links');
-const productMenu = links.querySelector('.product-menu');
+const dropdowns = links.querySelectorAll('.nav-dropdown');
+function closeDropdownsExcept(target) {
+  for (const dropdown of dropdowns) {
+    if (!dropdown.contains(target)) dropdown.open = false;
+  }
+}
 function setMenu(open) {
-  if (!open && productMenu) productMenu.open = false;
+  if (!open) closeDropdownsExcept(null);
   links.classList.toggle('open', open);
   menu.setAttribute('aria-expanded', String(open));
 }
@@ -12,15 +17,16 @@ links.addEventListener('click', event => {
 });
 function closeOutside(event) {
   if (!links.contains(event.target) && event.target !== menu) setMenu(false);
-  else if (productMenu && !productMenu.contains(event.target)) productMenu.open = false;
+  else if (event.type === 'click' || !menu.offsetWidth) closeDropdownsExcept(event.target);
 }
 document.addEventListener('click', closeOutside);
 document.addEventListener('focusin', closeOutside);
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
-  if (productMenu?.open) {
-    productMenu.open = false;
-    productMenu.querySelector('summary').focus();
+  const dropdown = links.querySelector('.nav-dropdown[open]');
+  if (dropdown) {
+    dropdown.open = false;
+    dropdown.querySelector('summary').focus();
   } else if (links.classList.contains('open')) {
     setMenu(false);
     menu.focus();

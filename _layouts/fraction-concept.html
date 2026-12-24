@@ -23,7 +23,7 @@
       <div id="links">
         {% if page.hybrid %}
           {% include concept-product-menu.html %}
-          <a href="#customers">Customers</a>
+          {% include concept-customers-menu.html %}
         {% else %}
           <a href="#product">Product</a>
           <a href="{{ '/industries/' | relative_url }}">Industries</a>
