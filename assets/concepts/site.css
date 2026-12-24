@@ -244,3 +244,23 @@ footer{padding:clamp(80px,10vw,145px) 0}
   .product-columns{grid-template-columns:1fr}
   .product-columns h3{margin-bottom:4px}
 }
+@media(min-width:821px){
+  .hybrid{--section-gap:clamp(64px,6vw,96px)}
+  .hybrid nav{height:72px}
+  .hybrid .intro{padding-block:clamp(36px,3.5vw,56px) 174px}
+  .hybrid h1{font-size:clamp(2.5rem,3.7vw,3.25rem)}
+  .hybrid h2{font-size:clamp(1.875rem,2.5vw,2.125rem)}
+  .hybrid p{font-size:1rem}
+  .hybrid .intro p{max-width:500px;margin-top:16px}
+  .hybrid .actions{margin-top:24px}
+  .hybrid #order{margin-top:-130px;padding:26px 32px}
+  .hybrid .progress{margin:38px 0 24px}
+  .hybrid #questions,.hybrid #product{padding-top:var(--section-gap)}
+  .hybrid #customers,.hybrid .scenario,.hybrid #setup,.hybrid footer{padding-block:var(--section-gap)}
+  .hybrid #questions h2,.hybrid .lead,.hybrid .scenario-intro{margin-bottom:32px}
+  .hybrid #links a,.product-menu summary,.hybrid .login,.hybrid nav .pill{font-size:.875rem}
+  .product-panel{max-width:980px;margin-inline:auto;padding:24px 3% 8px}
+  .product-columns h3{font-size:.75rem;margin-bottom:8px}
+  .product-panel a{padding-block:8px}
+  .product-shortcuts{margin-top:16px;padding-top:8px}
+}
