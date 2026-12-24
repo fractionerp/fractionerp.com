@@ -192,3 +192,17 @@ footer{padding:clamp(80px,10vw,145px) 0}
   .questions button[aria-expanded=true]:after{content:'−'}
   .answer{padding:8px 0 28px}
 }
+
+.nav-actions{display:flex;align-items:center;gap:clamp(12px,2vw,28px);white-space:nowrap}
+.nav-actions .login{padding-block:12px;font-size:15px}
+@media(max-width:420px){
+  .hybrid nav .pill{font-size:13px;padding:10px 12px}
+  .nav-actions .login{font-size:14px}
+  .hybrid .brand{font-size:20px}
+}
+@media(max-width:355px){
+  .hybrid nav .pill{padding-inline:8px}
+  .hybrid .brand{font-size:18px;gap:4px}
+  .hybrid #menu{margin-right:9px}
+  .nav-actions{gap:9px}
+}
