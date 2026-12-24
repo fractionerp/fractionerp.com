@@ -4,7 +4,6 @@ title: Production scheduling
 permalink: /concepts/three/production-scheduling/
 concept_home: /concepts/three/
 hybrid: true
-scheduling_preview: true
 sitemap: false
 views:
   - label: Schedule
@@ -30,6 +29,7 @@ views:
   <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/concepts/scheduling.css' | relative_url }}">
   <script defer src="{{ '/assets/concepts/site.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/concepts/auto-schedule.js' | relative_url }}"></script>
 </head>
 <body class="quiet hybrid scheduling">
   <header class="dark">
@@ -38,7 +38,7 @@ views:
       <h1>Production scheduling</h1>
       <p>Can we get this job out by Friday? Check machine time, operator availability and work already booked before you promise a date.</p>
       <div class="actions">
-        <a class="pill" href="#schedule">Try a rush order ↓</a>
+        <a class="pill" href="#schedule">Try auto-scheduling ↓</a>
         <a href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
       </div>
     </div>
@@ -61,7 +61,7 @@ views:
       {% endfor %}
     </section>
     <div class="scenario">
-      {% include concept-schedule.html %}
+      {% include concept-auto-schedule.html %}
     </div>
     <section class="wrap planning">
       <h2>From the due date to the shop floor.</h2>
