@@ -174,7 +174,7 @@ strong{font-weight:500}
 .cost .more{margin-top:24px;white-space:normal}
 @media(max-width:820px){
   .cost{border-left:0;border-top:1px solid #cdd8e5;padding:30px 0 0}
-  .scenario-intro img{width:205px}
+  .scenario-intro img{width:min(100%,320px)}
 }
 
 /* Concept 3 keeps the product prominent at wide viewport sizes. */
