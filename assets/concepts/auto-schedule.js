@@ -111,7 +111,7 @@ async function play(extend) {
     warning.append('Add four hours to two shifts on each affected machine.');
     outcome.append(warning);
     run.dataset.action = 'overtime';
-    run.textContent = 'Great, overtime agreed!';
+    run.textContent = 'Great News! Overtime agreed.';
   } else {
     affected.forEach(job => job.block.classList.add('recovered'));
     const result = document.createElement('div');
