@@ -13,9 +13,9 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const board = document.querySelector('.board');
 const move = document.querySelector('#move');
 move?.addEventListener('click', () => {
+  const board = move.closest('.board');
   const moved = board.classList.toggle('moved');
   board.querySelector('.rush').hidden = !moved;
   board.querySelector('[role=status]').textContent = moved
@@ -47,6 +47,6 @@ advance?.addEventListener('click', () => {
   const next = (current + 1) % steps.length;
   milestones[current].removeAttribute('aria-current');
   milestones[next].setAttribute('aria-current', 'step');
-  board.querySelector('[role=status]').textContent = steps[next][0];
+  advance.closest('.board').querySelector('[role=status]').textContent = steps[next][0];
   advance.textContent = steps[next][1] + ' →';
 });

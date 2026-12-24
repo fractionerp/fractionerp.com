@@ -1,9 +1,19 @@
 <section id="schedule" class="wrap">
+  {% if page.hybrid %}
+  <div class="scenario-intro split">
+    <div>
+      <h2>It’s 9:03.<br>Change of plan.</h2>
+      <p>A rush order for 24 flanges just landed. The lathe’s booked until noon. Can you move the spacers to this afternoon?</p>
+    </div>
+    <img src="{{ '/assets/concepts/flange.svg' | relative_url }}" loading="lazy" alt="Technical drawing of the six-hole drive flange">
+  </div>
+  {% else %}
   <div class="lead">
     <small>01 / Scheduling</small>
     <h2>Make room for 24 flanges.</h2>
     <p>The lathe is booked until noon. Move the spacer job to this afternoon and see where the rush order fits.</p>
   </div>
+  {% endif %}
   <div class="board">
     <div class="bar"><strong>Production schedule</strong><small>Illustrative example</small></div>
     <div class="axis"><span>Work centre</span><span>08:00</span><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span></div>
