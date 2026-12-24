@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}">
   <script defer src="{{ '/assets/concepts/site.js' | relative_url }}"></script>
 </head>
-<body class="{% if page.challenger %}challenge{% else %}quiet{% endif %}">
+<body class="{% if page.challenger %}challenge{% else %}quiet{% endif %}{% if page.hybrid %} hybrid{% endif %}">
   <div class="compare" role="group" aria-label="Compare homepage concepts">
     {% assign concepts = 'quiet,challenger,three' | split: ',' %}
     {% for concept in concepts %}
