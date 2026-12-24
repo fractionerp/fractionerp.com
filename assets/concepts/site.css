@@ -39,9 +39,6 @@ p{font-size:clamp(17px,1.52vw,22px);line-height:1.45;letter-spacing:-.015em;max-
 .quiet .intro p,.closing p,.quiet .lead p{margin-inline:auto}
 .quiet .actions,.closing .actions{justify-content:center}
 .quiet #order{margin-top:-170px;max-width:1030px}
-.workflow-note{text-align:center;margin-top:12px}
-.workflow-note a{display:inline-block;padding:6px 0;color:#50627a;font-size:.875rem;font-weight:400}
-.workflow-note a:hover,.workflow-note a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .split{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:7%}
 .challenge .intro{padding:6vw 0 8vw;grid-template-columns:1.1fr 1fr;gap:3%}
 .challenge h1{font-size:clamp(50px,6vw,86px);font-weight:500;margin-top:24px}
@@ -373,9 +370,8 @@ strong{font-weight:500}
 
 .workflow-stages{max-width:980px}
 .workflow-stages button{width:auto;flex:1 0 auto;padding-inline:8px}
-.workflow-copy{text-align:center;margin-top:26px}
+.workflow-copy{text-align:center;margin-top:18px}
 .workflow-copy h3{margin:0;font-size:clamp(1.25rem,2vw,1.5rem);font-weight:500;letter-spacing:-.03em}
-.workflow-copy p{max-width:540px;margin:10px auto 16px}
 .workflow-copy.accounting{padding:clamp(28px,6vw,80px) 16px;background:white;border-radius:12px;border:1px solid var(--line)}
 .accounting-logos{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,40px);margin:32px auto}
 .accounting-logos img{width:auto;max-width:28%;height:34px;object-fit:contain;box-shadow:none;border:0;border-radius:0;cursor:default}

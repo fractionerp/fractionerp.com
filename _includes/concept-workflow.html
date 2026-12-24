@@ -12,19 +12,15 @@
       </a>
     {% endif %}
     <div class="workflow-copy{% if stage.logos %} accounting{% endif %}">
-      <h3>{{ stage.title }}</h3>
-      <p>{{ stage.detail }}</p>
       {% if stage.logos %}
+        <h3>{{ stage.title }}</h3>
         <div class="accounting-logos">
           {% for logo in stage.logos %}
             <img src="{{ '/assets/img/' | append: logo.image | relative_url }}" alt="{{ logo.name }}">
           {% endfor %}
         </div>
       {% endif %}
-      <a class="more" href="{{ stage.url | relative_url }}">{{ stage.link }} ↗</a>
+      <a class="more" href="{{ stage.url | relative_url }}">{{ stage.link }} <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 {% endfor %}
-<div class="workflow-note">
-  <a href="{{ '/erp-manufacturing-workflow/' | relative_url }}">Download the manufacturing workflow <span aria-hidden="true">↗</span></a>
-</div>
