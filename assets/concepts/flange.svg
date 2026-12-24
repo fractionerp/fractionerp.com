@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 460" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#1b2a40"/></pattern>
+    <radialGradient id="steel"><stop stop-color="#17243a"/><stop offset="1" stop-color="#101c30"/></radialGradient>
+    <g id="hole"><circle r="18" fill="#0b1220"/><circle r="22"/><path d="M-28 0H28M0-28V28" stroke="#617694" stroke-width=".8"/></g>
+    <g id="tick"><path d="M0-178v-11M15.5-177.3l.6-6M31-175l1-6M46-172l1.5-6M61-167l2-6M75-161l2.5-6"/></g>
+    <g id="quarter"><use href="#tick"/><use href="#tick" transform="rotate(30)"/><use href="#tick" transform="rotate(60)"/></g>
+  </defs>
+  <rect x="28" y="12" width="484" height="432" fill="url(#grid)"/>
+  <g transform="translate(255 227)" stroke="#afc7df">
+    <g stroke="#64809e"><use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/></g>
+    <circle r="165" fill="url(#steel)" stroke-width="1.6"/>
+    <circle r="159"/><circle r="150" stroke="#45607c"/>
+    <circle r="119" stroke-dasharray="9 4 2 4" stroke="#617694"/>
+    <circle r="83"/><circle r="78"/><circle r="64" stroke="#48647e"/>
+    <path d="M-11-49v-10h22v10a50 50 0 1 1-22 0Z" fill="#0b1220" stroke-width="1.6"/>
+    <path d="M-207 0H207M0-208V208" stroke="#6c829c" stroke-dasharray="18 4 2 4"/>
+    <use href="#hole" x="119"/><use href="#hole" x="-119"/>
+    <use href="#hole" x="-59.5" y="-103"/><use href="#hole" x="-59.5" y="103"/>
+    <use href="#hole" x="59.5" y="103"/><use href="#hole" x="59.5" y="-103" stroke="#e6a477"/>
+    <path d="M74-118l63-63h105" stroke="#e6a477"/>
+    <path d="M-114 119l-63 63h-63" stroke="#8c9eb4"/>
+  </g>
+  <g font-family="monospace" font-size="13"><text x="400" y="36" fill="#e6a477">6 × Ø12</text><text x="17" y="399" fill="#afc7df">Ø110</text></g>
+</svg>

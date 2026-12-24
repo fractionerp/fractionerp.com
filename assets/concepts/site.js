@@ -1,0 +1,52 @@
+const menu = document.querySelector('#menu');
+const links = document.querySelector('#links');
+function setMenu(open) {
+  links.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+}
+menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+links.addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && links.classList.contains('open')) {
+    setMenu(false);
+    menu.focus();
+  }
+});
+
+const board = document.querySelector('.board');
+const move = document.querySelector('#move');
+move?.addEventListener('click', () => {
+  const moved = board.classList.toggle('moved');
+  board.querySelector('.rush').hidden = !moved;
+  board.querySelector('[role=status]').textContent = moved
+    ? 'Flanges at 10:00 · Spacers moved to 13:00'
+    : '10:00–12:00 · Spacers on the lathe';
+  move.textContent = moved ? 'Reset schedule' : 'Fit in rush order';
+});
+
+const stages = document.querySelectorAll('.stages button');
+for (const stage of stages) {
+  stage.addEventListener('click', () => {
+    for (const button of stages) {
+      button.setAttribute('aria-pressed', String(button === stage));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = button !== stage;
+    }
+  });
+}
+
+const advance = document.querySelector('#advance');
+const steps = [
+  ['The customer has a quote for 24 drive flanges.', 'Plan job'],
+  ['The CNC lathe is booked for 10:00.', 'Start machining'],
+  ['Machining has started on the CNC lathe.', 'Dispatch order'],
+  ['All 24 flanges have shipped. The order is ready to invoice.', 'Replay from quote']
+];
+const milestones = [...document.querySelectorAll('.progress li')];
+advance?.addEventListener('click', () => {
+  const current = milestones.findIndex(item => item.hasAttribute('aria-current'));
+  const next = (current + 1) % steps.length;
+  milestones[current].removeAttribute('aria-current');
+  milestones[next].setAttribute('aria-current', 'step');
+  board.querySelector('[role=status]').textContent = steps[next][0];
+  advance.textContent = steps[next][1] + ' →';
+});

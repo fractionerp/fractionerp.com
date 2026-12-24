@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Fraction | {{ page.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}">
+  <script defer src="{{ '/assets/concepts/site.js' | relative_url }}"></script>
+</head>
+<body class="{% if page.challenger %}challenge{% else %}quiet{% endif %}">
+  <a class="switch" href="{% if page.challenger %}{{ '/concepts/quiet/' | relative_url }}{% else %}{{ '/concepts/challenger/' | relative_url }}{% endif %}">Compare　/　{% if page.challenger %}Quiet confidence{% else %}Ambitious challenger{% endif %}　→</a>
+  <header class="dark">
+    <nav class="wrap">
+      <a class="brand" href="{{ page.url | relative_url }}"><span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>Fraction</a>
+      <button id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+      <div id="links"><a href="#product">Product</a><a href="{{ '/industries/' | relative_url }}">Industries</a><a href="#factory">Our factory</a><a href="{{ '/pricing/' | relative_url }}">Pricing</a></div>
+      <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
+    </nav>
+    {{ content }}
+  </header>
+  <main>
+    {% if page.challenger %}
+      {% include concept-schedule.html %}
+    {% else %}
+      <section id="order" class="wrap board" aria-label="Example order">
+        <div class="bar"><strong>Drive flange · 24 units</strong><small>Example　/　WO–1042</small></div>
+        <ol class="progress">
+          <li>Quoted</li><li>Planned</li><li aria-current="step">In production</li><li>Dispatched</li>
+        </ol>
+        <div class="bar result">
+          <span role="status">Machining has started on the CNC lathe.</span>
+          <button id="advance" class="pill">Dispatch order →</button>
+        </div>
+      </section>
+    {% endif %}
+    <section id="product" class="wrap">
+      <div class="lead">
+        {% if page.challenger %}<small>02 / Inside Fraction</small><h2>That was one job.<br>Here’s the rest of the factory.</h2>
+        {% else %}<h2>Simple by default.<br>Powerful when needed.</h2>{% endif %}
+        <p>From quoting to dispatch, explore the screens your team uses at each step.</p>
+      </div>
+      {% assign stages = 'Quote|Quote-V3|Build a quote from the parts and operations the job needs.|sales-order-management-software|sales orders,Plan|V3-Scheduling|Check machine capacity and move work between available slots.|production-scheduling-software|scheduling,Make|V3-Works-Order-detail|Open the works order to check parts and operations on the shop floor.|works-orders|works orders,Dispatch|V3-Shipments|Check which orders are ready to ship and create a delivery note.|shipping|shipping' | split: ',' %}
+      <div class="stages" role="group" aria-label="Job stages">
+        {% for stage in stages %}{% assign fields = stage | split: '|' %}
+        <button aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="stage-{{ forloop.index }}">{{ fields[0] }}</button>
+        {% endfor %}
+      </div>
+      {% for stage in stages %}{% assign fields = stage | split: '|' %}
+      <div class="screen" id="stage-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
+        <a href="{{ '/assets/img/' | append: fields[1] | append: '.webp' | relative_url }}" aria-label="Open full-size {{ fields[0] }} screenshot">
+          <img src="{{ '/assets/img/' | append: fields[1] | append: '.webp' | relative_url }}" alt="Fraction {{ fields[0] }} screen">
+        </a>
+        <div class="bar"><p>{{ fields[2] }}</p><a class="more" href="{{ '/' | append: fields[3] | append: '/' | relative_url }}">Explore {{ fields[4] }} ↗</a></div>
+      </div>
+      {% endfor %}
+    </section>
+    <section id="factory" class="split wrap">
+      <img src="{{ '/assets/img/oiltech-bearing-ndt.jpg' | relative_url }}" alt="An engineer inspecting a bearing at Oiltech" loading="lazy">
+      <div>
+        <small>Oiltech Bearings</small>
+        {% if page.challenger %}<h2>Our toughest critics work on our shop floor.</h2>{% else %}<h2>We run a manufacturing business too.</h2>{% endif %}
+        <p>Our product manager also runs Oiltech Bearings. The team uses Fraction every day to buy materials, plan production and ship precision parts.</p>
+        <a class="more" href="{{ '/case-studies/oiltech/' | relative_url }}">Inside the factory ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <h2>{% if page.challenger %}Bring us a tricky job.{% else %}See your workflow in Fraction.{% endif %}</h2>
+      <p>Walk us through a typical order. We’ll show you how to run it in Fraction.</p>
+      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a></div>
+    </div>
+  </footer>
+</body>
+</html>

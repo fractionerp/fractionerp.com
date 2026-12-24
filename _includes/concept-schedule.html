@@ -1,0 +1,16 @@
+<section id="schedule" class="wrap">
+  <div class="lead">
+    <small>01 / Scheduling</small>
+    <h2>Make room for 24 flanges.</h2>
+    <p>The lathe is booked until noon. Move the spacer job to this afternoon and see where the rush order fits.</p>
+  </div>
+  <div class="board">
+    <div class="bar"><strong>Production schedule</strong><small>Illustrative example</small></div>
+    <div class="axis"><span>Work centre</span><span>08:00</span><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span></div>
+    <div class="line"><strong>CNC lathe</strong><span class="job" style="--start:0;--length:2">Shafts</span><span class="job spacer" style="--start:2;--length:2">Spacers</span><span class="job rush" style="--start:2;--length:2" hidden>Flanges</span></div>
+    <div class="line"><strong>Mill</strong><span class="job" style="--start:1;--length:3">Base plates</span><span class="job" style="--start:5;--length:3">Housings</span></div>
+    <div class="line"><strong>Inspection</strong><span class="job" style="--start:2;--length:1.75">Shafts</span><span class="job" style="--start:4;--length:2.5">Base plates</span></div>
+    <div class="bar result"><span role="status">10:00–12:00 · Spacers on the lathe</span><button class="pill" id="move" type="button">Fit in rush order</button></div>
+  </div>
+  <a class="more" href="{{ '/production-scheduling-software/' | relative_url }}">Explore production scheduling ↗</a>
+</section>
