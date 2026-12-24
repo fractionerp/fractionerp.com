@@ -272,7 +272,9 @@ footer{padding:clamp(80px,10vw,145px) 0}
   .customers-menu .nav-columns{grid-template-columns:1.35fr 1fr}
 }
 @media(min-width:821px){
-  .customers-menu .nav-panel{max-width:620px}
+  .customers-menu .nav-panel,.resources-menu .nav-panel{max-width:620px}
+  .resources-menu .nav-panel{padding-bottom:20px}
+  .resources-menu .nav-columns{column-gap:40px}
 }
 @media(max-width:420px){
   .customers-menu .nav-shortcuts{flex-direction:column}
@@ -281,7 +283,4 @@ footer{padding:clamp(80px,10vw,145px) 0}
 .assembly-links .more{white-space:normal}
 @media(min-width:541px){
   .resources-menu .nav-columns{grid-template-columns:1fr 1fr}
-}
-@media(min-width:821px){
-  .resources-menu .nav-panel{max-width:530px;padding-bottom:20px;left:auto;right:12%}
 }
