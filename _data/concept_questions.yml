@@ -1,0 +1,55 @@
+- question: Can we deliver by Friday?
+  example: Yes. Inspection finishes on Thursday, in time for overnight delivery.
+  detail: Check the last operation on the schedule, then allow time for inspection and transport before promising a date.
+  screen: V3-Scheduling
+  alt: Production schedule showing work booked against machines
+  link: Explore scheduling
+  url: /production-scheduling-software/
+
+- question: Have we got enough material?
+  example: We need 24 blanks. There are 18 in stock and six due tomorrow.
+  detail: Compare what the job needs with available stock and incoming orders. Check when the balance is due.
+  screen: V3-MRP-screen
+  alt: Material requirements planning in Fraction
+  link: Explore material planning
+  url: /mrp-software/
+
+- question: What’s holding up this order?
+  example: Turning is complete. The parts are waiting for milling.
+  detail: Follow the operations on the works order to see where the job stopped and what needs to happen next.
+  screen: V3-production-tracking
+  alt: Works order tracking with production progress
+  link: Explore works orders
+  url: /works-orders/
+
+- question: Which machines are available?
+  example: The first lathe is full. The second has two hours free.
+  detail: Compare the work booked against each machine with its available hours before moving a job.
+  screen: V3-Workcentre-Capacity
+  alt: Capacity by work centre in Fraction
+  link: Explore capacity planning
+  url: /production-scheduling-software/
+
+- question: Did we actually make money on that job?
+  example: Yes, but two extra hours of setup cut the margin from 18% to 12%.
+  detail: Compare the price you quoted with the time and materials the job actually used to see where the margin went.
+  screen: V3-BOM-job-costing
+  alt: Job costing in Fraction
+  link: Explore job costing
+  url: /erp-for-engineering/
+
+- question: Where did that batch go?
+  example: One batch went into three jobs. Two have already shipped.
+  detail: Trace the supplier lot through stock movements and works orders to find which customers received the parts.
+  screen: V3-manage-stock
+  alt: Stock transactions in Fraction
+  link: Explore batch traceability
+  url: /traceability/
+
+- question: What’s due out today?
+  example: Three orders are due. Two are packed and one is waiting for inspection.
+  detail: Check delivery dates against the orders ready to ship, then prepare the delivery notes.
+  screen: V3-Shipments
+  alt: Shipment records in Fraction
+  link: Explore dispatch
+  url: /shipping/

@@ -50,3 +50,27 @@ advance?.addEventListener('click', () => {
   advance.closest('.board').querySelector('[role=status]').textContent = steps[next][0];
   advance.textContent = steps[next][1] + ' →';
 });
+
+const questions = document.querySelectorAll('.questions button');
+const stackedQuestions = window.matchMedia('(max-width: 820px)');
+if (questions.length) {
+  stackedQuestions.addEventListener('change', () => {
+    if (!stackedQuestions.matches && !document.querySelector('.questions [aria-expanded=true]')) {
+      questions[0].click();
+    }
+  });
+}
+for (const question of questions) {
+  question.addEventListener('click', () => {
+    const stacked = stackedQuestions.matches;
+    const collapse = stacked && question.getAttribute('aria-expanded') === 'true';
+    for (const button of questions) {
+      const open = button === question && !collapse;
+      button.setAttribute('aria-expanded', String(open));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+    }
+    if (stacked && question.getBoundingClientRect().top < 0) {
+      question.scrollIntoView({block: 'start'});
+    }
+  });
+}

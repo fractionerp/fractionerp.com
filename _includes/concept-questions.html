@@ -1,0 +1,22 @@
+<section id="questions" class="wrap" aria-labelledby="questions-title">
+  <h2 id="questions-title">Questions you ask every day.</h2>
+  <div class="questions">
+    {% for item in site.data.concept_questions %}
+      {% assign image = '/assets/img/' | append: item.screen | append: '.webp' | relative_url %}
+      <button type="button" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}"
+              id="question-{{ forloop.index }}" aria-controls="answer-{{ forloop.index }}">
+        {{ item.question }}
+      </button>
+      <div class="answer" id="answer-{{ forloop.index }}" aria-labelledby="question-{{ forloop.index }}"
+           role="region" {% unless forloop.first %}hidden{% endunless %}>
+        <small>Example</small>
+        <h3>{{ item.example }}</h3>
+        <p>{{ item.detail }}</p>
+        <a href="{{ image }}" aria-label="View full-size screenshot of {{ item.alt | downcase }}">
+          <img loading="lazy" src="{{ image }}" alt="{{ item.alt }}">
+        </a>
+        <a class="more" href="{{ item.url | relative_url }}">{{ item.link }} ↗</a>
+      </div>
+    {% endfor %}
+  </div>
+</section>
