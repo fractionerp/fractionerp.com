@@ -94,3 +94,20 @@ for (const question of questions) {
     }
   });
 }
+
+const preferences = document.querySelector('#preferences');
+if (preferences) {
+  document.querySelector('#cookie-settings').addEventListener('click', () => {
+    const choice = document.cookie.match(/(?:^|; )cookie_consent=(accepted|rejected)/)?.[1];
+    document.querySelector('#cookie-choice').textContent = choice === 'accepted'
+      ? 'Analytics are currently allowed.' : 'Analytics are currently off.';
+    preferences.returnValue = '';
+    preferences.showModal();
+  });
+  preferences.addEventListener('close', () => {
+    const choice = preferences.returnValue;
+    if (choice === 'accepted' || choice === 'rejected') {
+      document.cookie = 'cookie_consent=' + choice + '; Max-Age=31536000; Path=/; SameSite=Lax';
+    }
+  });
+}

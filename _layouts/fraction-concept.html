@@ -141,7 +141,7 @@
       </section>
     {% endif %}
   </main>
-  <footer class="dark">
+  <div class="dark closing">
     <div class="wrap">
       <h2>{% if page.challenger or page.hybrid %}Bring us a tricky job.{% else %}See your workflow in Fraction.{% endif %}</h2>
       {% if page.hybrid %}
@@ -151,6 +151,7 @@
       {% endif %}
       <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a></div>
     </div>
-  </footer>
+  </div>
+  {% if page.hybrid %}{% include concept-footer.html %}{% endif %}
 </body>
 </html>

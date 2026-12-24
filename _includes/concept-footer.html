@@ -1,0 +1,71 @@
+<footer id="footer" class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <a class="brand" href="{{ page.url | relative_url }}"><span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>Fraction</a>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
+        <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
+        <a class="currency-link" href="{{ '/pricing/' | relative_url }}#pricing">
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+            <circle cx="10" cy="10" r="9"/><ellipse cx="10" cy="10" rx="4" ry="9"/><path d="M1 10h18"/>
+          </svg>
+          Choose pricing currency ↗
+        </a>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <a href="{{ '/features/' | relative_url }}">All features</a>
+        <a href="{{ '/bill-of-materials-software/' | relative_url }}">Bills of materials</a>
+        <a href="{{ '/mrp-software/' | relative_url }}">Material planning</a>
+        <a href="{{ '/production-scheduling-software/' | relative_url }}">Scheduling</a>
+        <a href="{{ '/shopfloor-data-capture-software/' | relative_url }}">Shop floor</a>
+        <a href="{{ '/integrations/' | relative_url }}">Integrations</a>
+        <a href="{{ '/pricing/' | relative_url }}">Pricing</a>
+      </div>
+      <div>
+        <h3>Customers</h3>
+        <a href="{{ '/case-studies/' | relative_url }}">Customer stories</a>
+        <a href="{{ '/erp-for-engineering/' | relative_url }}">Precision engineering</a>
+        <a href="{{ '/erp-for-fabrication/' | relative_url }}">Fabrication</a>
+        <a href="{{ '/erp-for-injection-moulding/' | relative_url }}">Injection moulding</a>
+        <a href="{{ '/concepts/three/electronics/' | relative_url }}">Electronics assembly</a>
+      </div>
+      <div>
+        <h3>Resources</h3>
+        <a href="{{ '/erp-demo-video/' | relative_url }}">Demo video</a>
+        <a href="{{ '/erp-manufacturing-workflow/' | relative_url }}">Manufacturing workflow</a>
+        <a href="{{ '/erp-implementation-guide/' | relative_url }}">Implementation guide</a>
+        <a href="{{ '/erp-assessment/' | relative_url }}">ERP assessment</a>
+        <a href="{{ '/compare-erp/' | relative_url }}">ERP comparisons</a>
+        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="{{ '/about/' | relative_url }}">About Fraction</a>
+        <a href="{{ '/contact/' | relative_url }}">Contact</a>
+        <a href="{{ site.support_url }}">Support centre</a>
+        <a href="{{ '/support-policy/' | relative_url }}">Support policy</a>
+        <a href="{{ site.linkedin }}">LinkedIn</a>
+        <a href="{{ site.app_url }}">Log in</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© {{ site.time | date: '%Y' }} Fraction ERP Ltd · Company No. 13107708</span>
+      <a href="{{ '/privacy/' | relative_url }}">Privacy policy</a>
+      <a href="{{ '/terms/' | relative_url }}">Terms of service</a>
+      <a href="{{ '/privacy/' | relative_url }}#2-cookies-policy">Cookie policy</a>
+      <button id="cookie-settings" aria-haspopup="dialog">Cookie settings</button>
+    </div>
+  </div>
+  <dialog id="preferences" aria-labelledby="cookie-title">
+    <form method="dialog">
+      <h3 id="cookie-title">Cookie settings</h3>
+      <p>Essential cookies keep the website working. Optional analytics help us understand how people use it.</p>
+      <p id="cookie-choice"></p>
+      <button class="pill" value="rejected">Necessary only</button>
+      <button class="pill" value="accepted">Allow analytics</button>
+      <button value="cancel">Cancel</button>
+    </form>
+  </dialog>
+</footer>
