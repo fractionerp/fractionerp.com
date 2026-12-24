@@ -41,6 +41,12 @@ async function finishScheduleMove(job) {
   move.disabled = false;
 }
 
+function showScheduleAlert(status, heading, message) {
+  const title = document.createElement('strong');
+  title.textContent = heading;
+  status.replaceChildren(title, message);
+}
+
 move?.addEventListener('click', async () => {
   const board = move.closest('.board');
   const status = board.querySelector('[role=status]');
@@ -48,10 +54,10 @@ move?.addEventListener('click', async () => {
     board.dataset.state = 'resolving';
     status.textContent = 'Moving inspection to 14:00…';
     await finishScheduleMove(board.querySelector('.inspection'));
-    board.dataset.state = 'resolved';
-    status.textContent = 'Conflict resolved · Baseplate inspection now starts at 14:00.';
+    board.dataset.state = 'overtime';
+    showScheduleAlert(status, 'Overtime required', 'The inspectors’ shift ends at 16:00. Baseplate inspection finishes at 16:30, so they’ll need 30 minutes of overtime.');
     move.textContent = 'Reset schedule';
-  } else if (board.dataset.state === 'resolved') {
+  } else if (board.dataset.state === 'overtime') {
     delete board.dataset.state;
     board.querySelector('.rush').hidden = true;
     status.textContent = 'Baseplate on the lathe at 10:00 · Inspection at 12:00';
@@ -62,9 +68,7 @@ move?.addEventListener('click', async () => {
     status.textContent = 'Moving baseplate machining to 12:00–14:00…';
     await finishScheduleMove(board.querySelector('.baseplate:not(.inspection)'));
     board.dataset.state = 'conflict';
-    const title = document.createElement('strong');
-    title.textContent = 'Conflict detected';
-    status.replaceChildren(title, 'Inspection starts at 12:00. The baseplate won’t be ready until 14:00.');
+    showScheduleAlert(status, 'Conflict detected', 'Inspection starts at 12:00. The baseplate won’t be ready until 14:00.');
     move.textContent = 'Move operation';
   }
 });
