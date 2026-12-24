@@ -87,7 +87,7 @@
 .schedule-actions:has([data-action="reset"]){justify-content:flex-end;min-height:0}
 .schedule-actions:has([data-action="reset"]) #outcome{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(prefers-reduced-motion:no-preference){
-  .delivery-swipe{animation:send-delivery 1.8s cubic-bezier(.45,0,.4,1) both}
+  .delivery-swipe{animation:send-delivery 2s cubic-bezier(.45,0,.4,1) both}
   @keyframes send-delivery{
     from{transform:translateX(-100%)}
     to{transform:translateX(110px)}
