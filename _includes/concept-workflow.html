@@ -1,0 +1,30 @@
+<div class="stages workflow-stages" role="group" aria-label="Explore the manufacturing workflow">
+  {% for stage in site.data.concept_workflow %}
+    <button type="button" aria-pressed="{{ forloop.first }}" aria-controls="stage-{{ forloop.index }}">{{ stage.label }}</button>
+  {% endfor %}
+</div>
+{% for stage in site.data.concept_workflow %}
+  <div class="screen workflow-screen" id="stage-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
+    {% if stage.image %}
+      {% assign screenshot = '/assets/img/' | append: stage.image | append: '.webp' | relative_url %}
+      <a href="{{ screenshot }}" aria-label="Open full-size {{ stage.label }} screenshot">
+        <img src="{{ screenshot }}" alt="{{ stage.alt }}">
+      </a>
+    {% endif %}
+    <div class="workflow-copy{% if stage.logos %} accounting{% endif %}">
+      <h3>{{ stage.title }}</h3>
+      <p>{{ stage.detail }}</p>
+      {% if stage.logos %}
+        <div class="accounting-logos">
+          {% for logo in stage.logos %}
+            <img src="{{ '/assets/img/' | append: logo.image | relative_url }}" alt="{{ logo.name }}">
+          {% endfor %}
+        </div>
+      {% endif %}
+      <a class="more" href="{{ stage.url | relative_url }}">{{ stage.link }} ↗</a>
+    </div>
+  </div>
+{% endfor %}
+<div class="workflow-note">
+  <a href="{{ '/erp-manufacturing-workflow/' | relative_url }}">Download the manufacturing workflow <span aria-hidden="true">↗</span></a>
+</div>

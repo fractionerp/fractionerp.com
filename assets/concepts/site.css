@@ -347,3 +347,22 @@ strong{font-weight:500}
 @media(min-width:521px) and (max-width:1050px){
   .footer-contact .currency-picker{margin-right:48px}
 }
+
+.workflow-stages{max-width:980px}
+.workflow-stages button{width:auto;flex:1 0 auto;padding-inline:8px}
+.workflow-copy{text-align:center;margin-top:26px}
+.workflow-copy h3{margin:0;font-size:clamp(1.25rem,2vw,1.5rem);font-weight:500;letter-spacing:-.03em}
+.workflow-copy p{max-width:540px;margin:10px auto 16px}
+.workflow-copy.accounting{padding:clamp(28px,6vw,80px) 16px;background:white;border-radius:12px;border:1px solid var(--line)}
+.accounting-logos{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,40px);margin:32px auto}
+.accounting-logos img{width:auto;max-width:28%;height:34px;object-fit:contain;box-shadow:none;border:0;border-radius:0;cursor:default}
+@media(max-width:900px){
+  .workflow-stages{flex-wrap:wrap;row-gap:6px;border:0;max-width:610px}
+  .workflow-stages button{flex:1 0 25%;padding:12px 2px;font-size:14px;border-bottom-color:#cdd8e5}
+  .workflow-stages [aria-pressed=true]{border-bottom-color:#3489db}
+}
+@media(max-width:480px){
+  .workflow-stages button{flex-basis:33.33%}
+  .workflow-stages button:nth-child(n+4){flex-basis:25%;font-size:13px}
+  .workflow-copy .more{white-space:normal}
+}

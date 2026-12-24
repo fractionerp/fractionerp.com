@@ -1,0 +1,51 @@
+- label: Sales
+  title: From enquiry to sales order.
+  detail: Prepare a quotation and turn it into a sales order when the customer gives you the go-ahead.
+  image: Quote-V3
+  alt: Sales order in Fraction showing customer details and order lines
+  link: Explore sales orders
+  url: /sales-order-management-software/
+- label: Engineering
+  title: Cost the job before you quote.
+  detail: Build the bill of materials, set out the operations and calculate the cost of making each part.
+  image: V3-BOM-main-screen
+  alt: Bill of materials showing parts and manufacturing operations
+  link: Explore bills of materials
+  url: /bill-of-materials-software/
+- label: Works Orders
+  title: Plan the work.
+  detail: Raise a works order for a customer or make to stock. Schedule each operation against available capacity.
+  image: V3-Works-Order-detail
+  alt: Works order with the parts and operations needed for production
+  link: Explore works orders
+  url: /works-orders/
+- label: Purchasing
+  title: Buy what you need.
+  detail: Check material requirements against stock and incoming orders. Raise purchase orders for any shortfall.
+  image: V3-Purchase-Order
+  alt: Purchase order with supplier details and line items
+  link: Explore MRP and purchasing
+  url: /purchasing/
+- label: Production
+  title: Follow the job on the shop floor.
+  detail: Track progress through each operation, record inspections and flag anything that needs attention.
+  image: V3-production-tracking
+  alt: Production tracking across works orders
+  link: Explore shop floor data capture
+  url: /shopfloor-data-capture-software/
+- label: Delivery
+  title: Ship the order and raise the invoice.
+  detail: Prepare delivery notes and invoice the customer for the items you’ve dispatched.
+  image: V3-Shipments
+  alt: Sales orders and shipment records in Fraction
+  link: Explore shipping
+  url: /shipping/
+- label: Accounts
+  title: Keep the accounting software you know.
+  detail: Send invoices from Fraction to Xero, Sage or QuickBooks Online without typing them in again.
+  link: Explore accounting integrations
+  url: /accounting-integrations/
+  logos:
+    - {name: Xero, image: integrate-xero.png}
+    - {name: Sage, image: integrate-sage.png}
+    - {name: QuickBooks Online, image: integrate-qb.png}

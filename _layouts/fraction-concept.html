@@ -62,36 +62,35 @@
           {% endif %}
         </div>
       </section>
-      {% if page.hybrid %}
-        <div class="wrap workflow-note">
-          <a href="{{ '/erp-manufacturing-workflow/' | relative_url }}">Download the manufacturing workflow <span aria-hidden="true">↗</span></a>
-        </div>
-      {% endif %}
     {% endif %}
     <section id="product" class="wrap">
       <div class="lead">
         {% if page.challenger %}<small>02 / Inside Fraction</small><h2>That was one job.<br>Here’s the rest of the factory.</h2>
         {% else %}<h2>Simple by default.<br>Powerful when needed.</h2>{% endif %}
         {% if page.hybrid %}
-        <p>Start with the order. When you need the detail, check machine capacity, parts and operations.</p>
+        <p>From the first enquiry to your accounts, explore how each part of the business works together.</p>
         {% else %}
         <p>From quoting to dispatch, explore the screens your team uses at each step.</p>
         {% endif %}
       </div>
-      {% assign stages = 'Quote|Quote-V3|Build a quote from the parts and operations the job needs.|sales-order-management-software|sales orders,Plan|V3-Scheduling|Check machine capacity and move work between available slots.|production-scheduling-software|scheduling,Make|V3-Works-Order-detail|Open the works order to check parts and operations on the shop floor.|works-orders|works orders,Dispatch|V3-Shipments|Check which orders are ready to ship and create a delivery note.|shipping|shipping' | split: ',' %}
-      <div class="stages" role="group" aria-label="Job stages">
+      {% if page.hybrid %}
+        {% include concept-workflow.html %}
+      {% else %}
+        {% assign stages = 'Quote|Quote-V3|Build a quote from the parts and operations the job needs.|sales-order-management-software|sales orders,Plan|V3-Scheduling|Check machine capacity and move work between available slots.|production-scheduling-software|scheduling,Make|V3-Works-Order-detail|Open the works order to check parts and operations on the shop floor.|works-orders|works orders,Dispatch|V3-Shipments|Check which orders are ready to ship and create a delivery note.|shipping|shipping' | split: ',' %}
+        <div class="stages" role="group" aria-label="Job stages">
+          {% for stage in stages %}{% assign fields = stage | split: '|' %}
+          <button aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="stage-{{ forloop.index }}">{{ fields[0] }}</button>
+          {% endfor %}
+        </div>
         {% for stage in stages %}{% assign fields = stage | split: '|' %}
-        <button aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="stage-{{ forloop.index }}">{{ fields[0] }}</button>
+        <div class="screen" id="stage-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
+          <a href="{{ '/assets/img/' | append: fields[1] | append: '.webp' | relative_url }}" aria-label="Open full-size {{ fields[0] }} screenshot">
+            <img src="{{ '/assets/img/' | append: fields[1] | append: '.webp' | relative_url }}" alt="Fraction {{ fields[0] }} screen">
+          </a>
+          <div class="bar"><p>{{ fields[2] }}</p><a class="more" href="{{ '/' | append: fields[3] | append: '/' | relative_url }}">Explore {{ fields[4] }} ↗</a></div>
+        </div>
         {% endfor %}
-      </div>
-      {% for stage in stages %}{% assign fields = stage | split: '|' %}
-      <div class="screen" id="stage-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
-        <a href="{{ '/assets/img/' | append: fields[1] | append: '.webp' | relative_url }}" aria-label="Open full-size {{ fields[0] }} screenshot">
-          <img src="{{ '/assets/img/' | append: fields[1] | append: '.webp' | relative_url }}" alt="Fraction {{ fields[0] }} screen">
-        </a>
-        <div class="bar"><p>{{ fields[2] }}</p><a class="more" href="{{ '/' | append: fields[3] | append: '/' | relative_url }}">Explore {{ fields[4] }} ↗</a></div>
-      </div>
-      {% endfor %}
+      {% endif %}
     </section>
     {% if page.hybrid %}{% include concept-questions.html %}{% endif %}
     {% if page.hybrid %}
