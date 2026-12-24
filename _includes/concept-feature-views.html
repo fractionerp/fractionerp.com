@@ -1,0 +1,16 @@
+    <section class="wrap views" aria-label="{{ page.title }} in Fraction">
+      <div class="stages" role="group" aria-label="Choose a product view">
+        {% for view in page.views %}
+        <button type="button" aria-pressed="{{ forloop.first }}" aria-controls="view-{{ forloop.index }}">{{ view.label }}</button>
+        {% endfor %}
+      </div>
+      {% for view in page.views %}
+      {% assign screenshot = '/assets/img/' | append: view.image | append: '.webp' | relative_url %}
+      <div class="screen" id="view-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
+        <a href="{{ screenshot }}" aria-label="Open full-size {{ view.label | downcase }} screenshot">
+          <img src="{{ screenshot }}" alt="{{ view.alt }}">
+        </a>
+        <p>{{ view.caption }}</p>
+      </div>
+      {% endfor %}
+    </section>

@@ -1,0 +1,44 @@
+<section id="costing" class="wrap" aria-labelledby="bom-heading">
+  <div class="auto-intro">
+    <h2 id="bom-heading">What would you charge for 24?</h2>
+    <p>Start with the drawing. Build the cost, then set your price.</p>
+  </div>
+  <form class="board" id="bom-demo">
+    <div class="bom-heading">
+      <strong>Drive flange · 24 units</strong>
+      <small>DF–1042 / Rev A</small>
+    </div>
+    <div id="build">
+      <img src="{{ '/assets/concepts/flange.svg' | relative_url }}" alt="Drive flange with six drilled holes and an 8 mm keyway">
+      <div class="bom-items">
+        <div data-group="parts"><span>Steel blank <small>24 × £12.00</small></span><b>—</b></div>
+        <div data-group="parts"><span>Parallel key <small>24 × £0.50</small></span><b>—</b></div>
+        <div data-group="operations"><span>Machine setup <small>Once per batch</small></span><b>—</b></div>
+        <div data-group="operations"><span>Turn and bore <small>24 × £6.00</small></span><b>—</b></div>
+        <div data-group="operations"><span>Drill and keyway <small>24 × £3.00</small></span><b>—</b></div>
+      </div>
+    </div>
+    <div id="prices" hidden>
+      <label for="margin">Gross margin <output id="percentage" for="margin"></output></label>
+      <input id="margin" type="range" min="10" max="75" value="50">
+      <table aria-label="Drive flange quantity prices">
+        <thead><tr><th>Qty</th><th>Setup</th><th>Cycle</th><th>Parts</th><th>Total</th><th>Unit cost</th><th>Suggested</th><th>Price list</th></tr></thead>
+        <tbody>
+          {% assign quantities = '1,12,24,48' | split: ',' %}
+          {% for qty in quantities %}
+          <tr data-qty="{{ qty }}">
+            <th scope="row">{{ qty }}</th>
+            <td></td><td></td><td></td><td></td><td></td><td></td>
+            <td>{% if qty == '24' %}<input id="selling" type="number" inputmode="decimal" step="0.01" min="0.01" max="99999.99" aria-label="Selling price per flange for 24 units in pounds" placeholder="£" disabled>{% else %}—{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="bom-total"><span>Batch cost <strong id="batch"></strong></span><span>Unit cost <strong id="unit"></strong></span></div>
+    <div class="bom-action">
+      <div role="status" id="bom-status"></div>
+      <button type="submit" class="pill" id="bom-next">Add parts</button>
+    </div>
+  </form>
+</section>

@@ -11,7 +11,7 @@
   image: V3-BOM-main-screen
   alt: Bill of materials showing parts and manufacturing operations
   link: Explore bills of materials
-  url: /bill-of-materials-software/
+  url: /concepts/three/bills-of-materials/
 - label: Works Orders
   example: Sales order confirmed. We schedule 24 flanges on the CNC lathe under WO–1042.
   action: Check materials

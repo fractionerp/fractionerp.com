@@ -56,8 +56,12 @@ move?.addEventListener('click', async () => {
     await finishScheduleMove(board.querySelector('.inspection'));
     board.dataset.state = 'overtime';
     showScheduleAlert(status, 'Overtime required', 'The inspectors’ shift ends at 16:00. Baseplate inspection finishes at 16:30, so they’ll need 30 minutes of overtime.');
-    move.textContent = 'Reset schedule';
+    move.textContent = 'Overtime agreed';
   } else if (board.dataset.state === 'overtime') {
+    board.dataset.state = 'approved';
+    showScheduleAlert(status, 'Rush order scheduled', 'The inspectors have agreed to 30 minutes of overtime. Baseplate inspection finishes at 16:30.');
+    move.textContent = 'Reset schedule';
+  } else if (board.dataset.state === 'approved') {
     delete board.dataset.state;
     board.querySelector('.rush').hidden = true;
     status.textContent = 'Baseplate on the lathe at 10:00 · Inspection at 12:00';

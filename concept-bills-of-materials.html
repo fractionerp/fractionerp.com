@@ -1,0 +1,82 @@
+---
+layout: null
+title: Bills of materials
+permalink: /concepts/three/bills-of-materials/
+concept_home: /concepts/three/
+hybrid: true
+sitemap: false
+views:
+  - label: BOM
+    image: V3-BOM-main-screen
+    alt: Parts and operations on a bill of materials in Fraction
+    caption: See the parts and operations that go into a finished product.
+  - label: Costing
+    image: V3-BOM-job-costing
+    alt: Job costing for a bill of materials
+    caption: Check how much each part and operation adds to the cost.
+  - label: Templates
+    image: V3-BOM-Templates
+    alt: Bill of materials templates in Fraction
+    caption: Start a similar job from a template and change what’s different.
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Fraction | {{ page.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/concepts/scheduling.css' | relative_url }}">
+  <script defer src="{{ '/assets/concepts/site.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/concepts/bom.css' | relative_url }}">
+  <script defer src="{{ '/assets/concepts/bom.js' | relative_url }}"></script>
+</head>
+<body class="quiet hybrid scheduling">
+  <header class="dark">
+    {% include concept-nav.html %}
+    <div class="wrap intro">
+      <h1>Bills of materials</h1>
+      <p>Build a part from its materials and operations. See what it costs to make one, ten or a hundred before you quote.</p>
+      <div class="actions">
+        <a class="pill" href="#costing">Cost a job ↓</a>
+        <a href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    {% include concept-feature-views.html %}
+    <div class="scenario">
+      {% include concept-bom.html %}
+    </div>
+    <section class="wrap planning">
+      <h2>One BOM, from quote to production.</h2>
+      <div class="planning-steps">
+        <div>
+          <h3>Quote the right quantity</h3>
+          <p>Use the price you saved for the customer’s order quantity.</p>
+          <a class="more" href="{{ '/sales-order-management-software/' | relative_url }}">Sales orders ↗</a>
+        </div>
+        <div>
+          <h3>Check the parts</h3>
+          <p>Compare what the job needs with stock and incoming orders.</p>
+          <a class="more" href="{{ '/mrp-software/' | relative_url }}">Material planning ↗</a>
+        </div>
+        <div>
+          <h3>Plan the work</h3>
+          <p>Use setup and cycle times to find space on the machines.</p>
+          <a class="more" href="{{ '/concepts/three/production-scheduling/' | relative_url }}">Production scheduling ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="dark closing">
+    <div class="wrap">
+      <h2>Bring us a drawing.</h2>
+      <p>We’ll cost one of your parts together in Fraction.</p>
+      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a></div>
+    </div>
+  </div>
+  {% include concept-footer.html %}
+</body>
+</html>
