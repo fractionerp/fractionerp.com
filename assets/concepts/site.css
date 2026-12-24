@@ -72,6 +72,8 @@ strong{font-weight:500}
 .board[data-state="conflict"] .inspection{background:#fff1e5;color:#853d13;box-shadow:inset 0 0 0 1px #d98a52}
 .board[data-state="conflict"] [role=status]{color:#853d13}
 #schedule .result{gap:16px}
+.board:not([data-state="resolved"]) #move{background:#d98a52;color:var(--ink);font-weight:600}
+.board:not([data-state="resolved"]) #move:hover{background:var(--copper)}
 .result{border-top:1px solid var(--line);padding-top:24px;color:#43526a}
 .result button{font-size:14px;padding:12px 19px}
 .more{color:var(--blue);display:inline-block;white-space:nowrap}
