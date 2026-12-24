@@ -39,8 +39,8 @@ move?.addEventListener('click', () => {
   const moved = board.classList.toggle('moved');
   board.querySelector('.rush').hidden = !moved;
   board.querySelector('[role=status]').textContent = moved
-    ? 'Flanges at 10:00 · Spacers moved to 13:00'
-    : '10:00–12:00 · Spacers on the lathe';
+    ? 'Flanges at 10:00 · Baseplate at 13:00 · Inspection at 15:00'
+    : 'Baseplate on the lathe at 10:00 · Inspection at 12:00';
   move.textContent = moved ? 'Reset schedule' : 'Fit in rush order';
 });
 

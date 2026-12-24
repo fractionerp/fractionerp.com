@@ -67,7 +67,7 @@ strong{font-weight:500}
 .line:nth-child(4) .job{background:#e5eaf2;color:#304158}
 .rush{background:#17243a;color:white}
 .rush:before{content:'';display:inline-block;width:7px;height:7px;background:var(--copper);border-radius:50%;margin-right:7px}
-.board.moved .spacer{left:60%}
+.board.moved .baseplate{left:calc(20% + (var(--start) + 3)*8%)}
 .result{border-top:1px solid var(--line);padding-top:24px;color:#43526a}
 .result button{font-size:14px;padding:12px 19px}
 .more{color:var(--blue);display:inline-block;white-space:nowrap}
@@ -86,7 +86,8 @@ strong{font-weight:500}
 .closing{padding:clamp(80px,10vw,145px) 0}
 @media(prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
-  .spacer{transition:left .45s}
+  .baseplate{transition:left .45s}
+  .board.moved .inspection{transition-delay:.18s}
   .screen,.rush{animation:appear .38s both}
   .rush{animation-delay:.25s}
   @keyframes appear{from{opacity:0}to{opacity:1}}
@@ -387,5 +388,6 @@ strong{font-weight:500}
   .hybrid .progress li:nth-child(3):before{display:none}
 }
 @media(max-width:365px){
+  .line .baseplate{font-size:9px;letter-spacing:-.04em}
   .hybrid .progress button{font-size:.75rem}
 }
