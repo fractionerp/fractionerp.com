@@ -30,6 +30,7 @@
           <a href="#factory">Our factory</a>
         {% endif %}
         <a href="{{ '/pricing/' | relative_url }}">Pricing</a>
+        {% if page.hybrid %}{% include concept-resources-menu.html %}{% endif %}
       </div>
       <div class="nav-actions">
         {% if page.hybrid %}<a class="login" href="{{ site.app_url }}">Log in</a>{% endif %}
