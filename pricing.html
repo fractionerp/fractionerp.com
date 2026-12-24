@@ -29,11 +29,9 @@ image: /assets/img/V3-production-tracking.webp
     <!-- Currency Selector -->
     <div class="text-center mb-4">
       <div style="display: inline-flex; flex-wrap: wrap; justify-content: center; max-width: 100%; background: #fff; border-radius: 50px; padding: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); border: 1px solid #e0e0e0;">
-        <button class="currency-btn active" data-currency="GBP" data-symbol="£" data-rate="1" style="border: none; background: #37517e; color: #fff; padding: 8px 20px; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 14px; cursor: pointer; transition: all 0.3s;">GBP</button>
-        <button class="currency-btn" data-currency="EUR" data-symbol="€" data-rate="1.146" style="border: none; background: transparent; color: #555; padding: 8px 20px; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 14px; cursor: pointer; transition: all 0.3s;">EUR</button>
-        <button class="currency-btn" data-currency="USD" data-symbol="$" data-rate="1.320" style="border: none; background: transparent; color: #555; padding: 8px 20px; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 14px; cursor: pointer; transition: all 0.3s;">USD</button>
-        <button class="currency-btn" data-currency="AUD" data-symbol="A$" data-rate="1.915" style="border: none; background: transparent; color: #555; padding: 8px 20px; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 14px; cursor: pointer; transition: all 0.3s;">AUD</button>
-        <button class="currency-btn" data-currency="NZD" data-symbol="NZ$" data-rate="2.319" style="border: none; background: transparent; color: #555; padding: 8px 20px; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 14px; cursor: pointer; transition: all 0.3s;">NZD</button>
+        {% for currency in site.data.currencies %}
+        <button type="button" class="currency-btn{% if forloop.first %} active{% endif %}" data-currency="{{ currency.code }}" data-symbol="{{ currency.symbol }}" data-rate="{{ currency.rate }}" aria-pressed="{{ forloop.first }}">{{ currency.code }}</button>
+        {% endfor %}
       </div>
     </div>
 
@@ -151,29 +149,11 @@ image: /assets/img/V3-production-tracking.webp
       UK Sales Subject to VAT &nbsp;|&nbsp; Minimum two standard users
     </div>
 
-    <script>
-    document.querySelectorAll('.currency-btn').forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        var rate = parseFloat(this.dataset.rate);
-        var symbol = this.dataset.symbol;
-        document.querySelectorAll('.currency-btn').forEach(function(b) {
-          b.style.background = 'transparent';
-          b.style.color = '#555';
-          b.classList.remove('active');
-        });
-        this.style.background = '#37517e';
-        this.style.color = '#fff';
-        this.classList.add('active');
-        document.querySelectorAll('.plan-price').forEach(function(el) {
-          var base = parseFloat(el.dataset.basePrice);
-          el.textContent = Math.ceil(base * rate);
-        });
-        document.querySelectorAll('.plan-currency').forEach(function(el) {
-          el.textContent = symbol;
-        });
-      });
-    });
-    </script>
+    <style>
+      .currency-btn { border: none; background: transparent; color: #555; padding: 8px 20px; border-radius: 50px; font: 600 14px 'Jost', sans-serif; cursor: pointer; transition: all .3s; }
+      .currency-btn.active { background: #37517e; color: white; }
+    </style>
+    <script defer src="{{ '/assets/js/display-currency.js' | relative_url }}"></script>
 
   </div>
 </section>

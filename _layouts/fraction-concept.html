@@ -134,7 +134,7 @@
         </div>
         <div class="cost">
           <small>{{ core.name }} plan</small>
-          <p><strong>{{ core.currency }}{{ core.price }}</strong> per user per month</p>
+          <p><strong><span class="plan-currency">{{ core.currency }}</span><span class="plan-price" data-base-price="{{ core.price }}">{{ core.price }}</span></strong> per user per month</p>
           <p>Minimum two standard users. UK prices exclude VAT.</p>
           <a class="more" href="{{ '/pricing/' | relative_url }}">See plans, training and setup costs ↗</a>
         </div>

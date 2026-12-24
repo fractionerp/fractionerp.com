@@ -1,0 +1,5 @@
+- {code: GBP, name: United Kingdom, symbol: '£', rate: 1}
+- {code: EUR, name: Eurozone, symbol: '€', rate: 1.146}
+- {code: USD, name: United States, symbol: '$', rate: 1.320}
+- {code: AUD, name: Australia, symbol: 'A$', rate: 1.915}
+- {code: NZD, name: New Zealand, symbol: 'NZ$', rate: 2.319}

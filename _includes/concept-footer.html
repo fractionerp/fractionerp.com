@@ -6,12 +6,21 @@
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
         <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
-        <a class="currency-link" href="{{ '/pricing/' | relative_url }}#pricing">
-          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
-            <circle cx="10" cy="10" r="9"/><ellipse cx="10" cy="10" rx="4" ry="9"/><path d="M1 10h18"/>
-          </svg>
-          Choose pricing currency ↗
-        </a>
+        <details class="currency-picker">
+          <summary>
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <circle cx="10" cy="10" r="9"/><ellipse cx="10" cy="10" rx="4" ry="9"/><path d="M1 10h18"/>
+            </svg>
+            <span>United Kingdom · GBP</span>
+          </summary>
+          <div class="currency-options">
+            <strong>Display prices in</strong>
+            {% for currency in site.data.currencies %}
+            <button type="button" data-currency="{{ currency.code }}" data-rate="{{ currency.rate }}" data-symbol="{{ currency.symbol }}" aria-pressed="{{ forloop.first }}">{{ currency.name }} · {{ currency.code }}</button>
+            {% endfor %}
+          </div>
+        </details>
+        <script defer src="{{ '/assets/js/display-currency.js' | relative_url }}"></script>
       </div>
       <div>
         <h3>Product</h3>
