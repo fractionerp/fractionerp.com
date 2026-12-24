@@ -222,20 +222,31 @@ footer{padding:clamp(80px,10vw,145px) 0}
   transform:translateY(-2px) rotate(45deg);
 }
 .nav-dropdown[open] summary:after{transform:translateY(2px) rotate(225deg)}
-.nav-dropdown summary:hover,.nav-dropdown[open] summary{color:#a7d6ff}
+.hybrid #links{color:#cbd5e4}
+.hybrid #links>a:hover,.nav-dropdown summary:hover,.nav-dropdown[open] summary{color:white}
+.nav-dropdown summary:after{opacity:.7}
+@media(min-width:821px){
+  .hybrid #links{gap:clamp(22px,3vw,44px)}
+  .hybrid #links>a,.nav-dropdown summary{position:relative;padding-block:14px}
+  .nav-dropdown[open] summary:before{
+    content:'';position:absolute;inset:auto 0 0;height:2px;background:#3489db;
+  }
+}
 .nav-panel{
   position:absolute;z-index:3;top:calc(100% - 6px);left:0;right:0;
-  padding:32px 4% 12px;background:#17243a;border:1px solid #293a54;
-  border-radius:14px;box-shadow:0 22px 50px #050c1866;
+  padding:32px 4% 12px;background:var(--paper);color:var(--ink);border:1px solid var(--line);
+  border-radius:12px;box-shadow:0 16px 42px #050c1833;
   max-height:calc(100dvh - 135px);overflow:auto;
 }
 .nav-columns{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.nav-columns h3{margin:0 0 12px;color:#b6c6df;font:13px Mono,monospace}
+.nav-columns h3{margin:0 0 12px;color:#50627a;font:500 15px Albert,sans-serif;letter-spacing:-.015em}
 .nav-panel a{display:block;padding:10px 0;font-weight:400}
-.nav-shortcuts{display:flex;justify-content:space-between;border-top:1px solid #34445d;margin-top:22px;padding-top:10px}
-.nav-shortcuts a{color:#b4d9ff}
+.nav-shortcuts{display:flex;justify-content:space-between;border-top:1px solid #cdd8e5;margin-top:22px;padding-top:10px}
+.nav-shortcuts a{color:var(--blue)}
+.nav-panel a:hover,.nav-panel a:focus-visible{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:820px){
-  .hybrid #links.open{grid-template-columns:1fr;max-height:calc(100dvh - 120px);overflow:auto}
+  .hybrid #links.open{background:var(--paper);color:var(--ink);grid-template-columns:1fr;max-height:calc(100dvh - 120px);overflow:auto}
+  .hybrid #links>a:hover,.nav-dropdown summary:hover,.nav-dropdown[open] summary{color:var(--blue)}
   .nav-dropdown summary{justify-content:space-between}
   .nav-panel{position:static;padding:24px 0 0;border:none;box-shadow:none;max-height:none;overflow:visible}
   .nav-columns{grid-template-columns:repeat(2,1fr)}
@@ -260,13 +271,13 @@ footer{padding:clamp(80px,10vw,145px) 0}
   .hybrid #questions h2,.hybrid .lead,.hybrid .scenario-intro{margin-bottom:32px}
   .hybrid #links a,.nav-dropdown summary,.hybrid .login,.hybrid nav .pill{font-size:.875rem}
   .nav-panel{max-width:980px;margin-inline:auto;padding:24px 3% 8px}
-  .nav-columns h3{font-size:.75rem;margin-bottom:8px}
+  .nav-columns h3{font-size:.875rem;margin-bottom:8px}
   .nav-panel a{padding-block:8px}
   .nav-shortcuts{margin-top:16px;padding-top:8px}
 }
 
 .customers-menu .nav-columns a span{
-  display:block;margin-top:4px;color:#b6c6df;font-size:.8125rem;line-height:1.35;
+  display:block;margin-top:4px;color:#50627a;font-size:.8125rem;line-height:1.35;
 }
 @media(min-width:541px){
   .customers-menu .nav-columns{grid-template-columns:1.35fr 1fr}
