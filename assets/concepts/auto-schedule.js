@@ -85,6 +85,7 @@ new ResizeObserver(drawLinks).observe(week);
 
 async function play(extend) {
   run.disabled = true;
+  run.removeAttribute('aria-describedby');
   run.textContent = extend ? 'Updating…' : 'Scheduling…';
   outcome.textContent = extend ? 'Adding overtime…' : 'Finding available capacity…';
   const affected = [...orders.values()].filter(job => job.late);
@@ -108,9 +109,9 @@ async function play(extend) {
       detail.textContent = block.title;
       warning.append(detail);
     }
-    warning.append('Add four hours to two shifts on each affected machine.');
     outcome.append(warning);
     run.dataset.action = 'overtime';
+    run.setAttribute('aria-describedby', 'overtime-plan');
     run.textContent = 'Great News! Overtime agreed.';
   } else {
     affected.forEach(job => job.block.classList.add('recovered'));
@@ -152,12 +153,15 @@ function showDeliveryReport() {
 async function simulateDeliveryEmail() {
   run.disabled = true;
   run.dataset.action = 'sending';
-  const source = outcome.querySelector('.delivery-source');
-  source.textContent = 'Sending delivery schedule from Works Orders…';
-  const envelope = run.querySelector('svg');
-  run.replaceChildren(envelope, 'Sending…');
-  await Promise.allSettled(envelope.getAnimations().map(animation => animation.finished));
-  source.textContent = 'Demo email sent to Northfield Engineering.';
+  const swipe = document.createElement('div');
+  swipe.className = 'delivery-swipe';
+  swipe.setAttribute('aria-hidden', 'true');
+  swipe.append(run.querySelector('svg'));
+  run.textContent = 'Sending…';
+  run.parentElement.append(swipe);
+  await Promise.allSettled(swipe.getAnimations().map(animation => animation.finished));
+  swipe.remove();
+  outcome.textContent = 'Demo email sent to Northfield Engineering.';
   run.dataset.action = 'reset';
   run.textContent = 'Reset schedule';
   run.disabled = false;
