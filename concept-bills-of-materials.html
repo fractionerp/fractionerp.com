@@ -29,8 +29,8 @@ views:
   <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/concepts/scheduling.css' | relative_url }}">
   <script defer src="{{ '/assets/concepts/site.js' | relative_url }}"></script>
-  <link rel="stylesheet" href="{{ '/assets/concepts/bom.css' | relative_url }}">
-  <script defer src="{{ '/assets/concepts/bom.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/concepts/bom.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script defer src="{{ '/assets/concepts/bom.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body class="quiet hybrid scheduling">
   <header class="dark">
