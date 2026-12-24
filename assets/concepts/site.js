@@ -55,21 +55,38 @@ for (const stage of stages) {
 }
 
 const advance = document.querySelector('#advance');
-const steps = [
-  ['The customer has a quote for 24 drive flanges.', 'Plan job'],
-  ['The CNC lathe is booked for 10:00.', 'Start machining'],
-  ['Machining has started on the CNC lathe.', 'Dispatch order'],
-  ['All 24 flanges have shipped. The order is ready to invoice.', 'Replay from quote']
-];
-const milestones = [...document.querySelectorAll('.progress li')];
-advance?.addEventListener('click', () => {
-  const current = milestones.findIndex(item => item.hasAttribute('aria-current'));
-  const next = (current + 1) % steps.length;
-  milestones[current].removeAttribute('aria-current');
-  milestones[next].setAttribute('aria-current', 'step');
-  advance.closest('.board').querySelector('[role=status]').textContent = steps[next][0];
-  advance.textContent = steps[next][1] + ' →';
-});
+const jobSteps = [...document.querySelectorAll('#order .progress button')];
+if (jobSteps.length) {
+  const detail = document.querySelector('#job-detail');
+  function selectStep(index) {
+    const step = jobSteps[index];
+    document.querySelector('#order [aria-current]').removeAttribute('aria-current');
+    step.parentElement.setAttribute('aria-current', 'step');
+    detail.querySelector('[role=status]').textContent = step.dataset.example;
+    detail.querySelector('a').textContent = 'Explore ' + step.textContent + ' ↓';
+    advance.textContent = step.dataset.action + ' →';
+  }
+  const currentStep = () => jobSteps.findIndex(step => step.parentElement.hasAttribute('aria-current'));
+  jobSteps.forEach((step, index) => step.addEventListener('click', () => selectStep(index)));
+  advance.addEventListener('click', () => selectStep((currentStep() + 1) % jobSteps.length));
+  detail.querySelector('a').addEventListener('click', () => stages[currentStep()].click());
+} else if (advance) {
+  const steps = [
+    ['The customer has a quote for 24 drive flanges.', 'Plan job'],
+    ['The CNC lathe is booked for 10:00.', 'Start machining'],
+    ['Machining has started on the CNC lathe.', 'Dispatch order'],
+    ['All 24 flanges have shipped. The order is ready to invoice.', 'Replay from quote']
+  ];
+  const milestones = [...document.querySelectorAll('.progress li')];
+  advance.addEventListener('click', () => {
+    const current = milestones.findIndex(item => item.hasAttribute('aria-current'));
+    const next = (current + 1) % steps.length;
+    milestones[current].removeAttribute('aria-current');
+    milestones[next].setAttribute('aria-current', 'step');
+    advance.closest('.board').querySelector('[role=status]').textContent = steps[next][0];
+    advance.textContent = steps[next][1] + ' →';
+  });
+}
 
 const questions = document.querySelectorAll('.questions button');
 const stackedQuestions = window.matchMedia('(max-width: 820px)');

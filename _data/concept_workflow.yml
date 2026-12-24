@@ -1,4 +1,6 @@
 - label: Sales
+  example: A customer asks for a quote for 24 drive flanges.
+  action: Cost the job
   title: From enquiry to sales order.
   detail: Prepare a quotation and turn it into a sales order when the customer gives you the go-ahead.
   image: Quote-V3
@@ -6,6 +8,8 @@
   link: Explore sales orders
   url: /sales-order-management-software/
 - label: Engineering
+  example: We cost the materials and machining time. The customer accepts the quote.
+  action: Raise works order
   title: Cost the job before you quote.
   detail: Build the bill of materials, set out the operations and calculate the cost of making each part.
   image: V3-BOM-main-screen
@@ -13,20 +17,26 @@
   link: Explore bills of materials
   url: /bill-of-materials-software/
 - label: Works Orders
+  example: Sales order confirmed. We schedule 24 flanges on the CNC lathe under WO–1042.
+  action: Check materials
   title: Plan the work.
   detail: Raise a works order for a customer or make to stock. Schedule each operation against available capacity.
   image: V3-Works-Order-detail
   alt: Works order with the parts and operations needed for production
   link: Explore works orders
   url: /works-orders/
-- label: Purchasing
-  title: Buy what you need.
-  detail: Check material requirements against stock and incoming orders. Raise purchase orders for any shortfall.
-  image: V3-Purchase-Order
-  alt: Purchase order with supplier details and line items
+- label: Materials
+  example: We have 18 blanks in stock. A purchase order covers the six we need.
+  action: Start production
+  title: Check stock before you buy.
+  detail: MRP checks what the job needs against inventory and incoming orders. Raise a purchase order for any shortfall.
+  image: V3-MRP-screen
+  alt: Material requirements planning in Fraction
   link: Explore MRP and purchasing
   url: /purchasing/
 - label: Production
+  example: All 24 blanks are in. The team machines the flanges and checks the finished parts.
+  action: Dispatch order
   title: Follow the job on the shop floor.
   detail: Track progress through each operation, record inspections and flag anything that needs attention.
   image: V3-production-tracking
@@ -34,6 +44,8 @@
   link: Explore shop floor data capture
   url: /shopfloor-data-capture-software/
 - label: Delivery
+  example: All 24 flanges have shipped. We raise the invoice from the delivery note.
+  action: Send to accounts
   title: Ship the order and raise the invoice.
   detail: Prepare delivery notes and invoice the customer for the items you’ve dispatched.
   image: V3-Shipments
@@ -41,6 +53,8 @@
   link: Explore shipping
   url: /shipping/
 - label: Accounts
+  example: The invoice is in the accounts system. No retyping required.
+  action: Replay job
   title: Keep the accounting software you know.
   detail: Send invoices from Fraction to Xero, Sage or QuickBooks Online without typing them in again.
   link: Explore accounting integrations

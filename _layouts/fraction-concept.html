@@ -47,15 +47,24 @@
         <div class="bar"><strong>Drive flange · 24 units</strong><small>Example　/　WO–1042</small></div>
         <ol class="progress">
           {% if page.hybrid %}
-          <li aria-current="step">Quoted</li><li>Planned</li><li>In production</li><li>Dispatched</li>
+          {% for stage in site.data.concept_workflow %}
+          <li {% if forloop.first %}aria-current="step"{% endif %}>
+            <button type="button" data-example="{{ stage.example | escape }}" data-action="{{ stage.action | escape }}"
+                    aria-controls="job-detail" aria-label="{{ forloop.index }}. {{ stage.label }}">{{ stage.label }}</button>
+          </li>
+          {% endfor %}
           {% else %}
           <li>Quoted</li><li>Planned</li><li aria-current="step">In production</li><li>Dispatched</li>
           {% endif %}
         </ol>
         <div class="bar result">
           {% if page.hybrid %}
-          <span role="status">The customer has a quote for 24 drive flanges.</span>
-          <button id="advance" class="pill">Plan job →</button>
+          {% assign first_stage = site.data.concept_workflow.first %}
+          <div id="job-detail">
+            <span role="status">{{ first_stage.example }}</span>
+            <a href="#product">Explore {{ first_stage.label }} ↓</a>
+          </div>
+          <button id="advance" class="pill">{{ first_stage.action }} →</button>
           {% else %}
           <span role="status">Machining has started on the CNC lathe.</span>
           <button id="advance" class="pill">Dispatch order →</button>
