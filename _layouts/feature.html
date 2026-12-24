@@ -1,157 +1,55 @@
 ---
-layout: default
+layout: brand
 ---
 {% assign feature = site.data.feature_pages[page.feature_key] %}
-{% if feature.hero_panel %}
-{% assign hero_image = false %}
-{% else %}
-{% assign hero_image = feature.hero_image | default: feature.screenshots[0].image %}
-{% endif %}
-
-<main id="main" class="feature-page">
-  <section class="feature-hero">
-    <div class="container">
-      <div class="feature-hero-grid">
-        <div class="feature-hero-copy" data-aos="fade-up">
-          <h1>{{ feature.h1 }}</h1>
-          <p>{{ feature.intro }}</p>
-          {% if feature.bullets %}
-          <ul class="feature-hero-list">
-            {% for item in feature.bullets %}
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>{{ item }}</span></li>
-            {% endfor %}
-          </ul>
-          {% endif %}
-          <div class="feature-hero-actions">
-            <a class="feature-primary-btn" href="{{ '/book-a-demo/' | relative_url }}">Book a Demo</a>
-            {% if feature.video %}
-            <a class="feature-secondary-btn" href="#feature-demo"><i class="bi bi-play-circle" aria-hidden="true"></i><span>Watch Demo</span></a>
-            {% else %}
-              {% if feature.secondary_url %}
-              <a class="feature-secondary-btn" href="{{ feature.secondary_url }}">{{ feature.secondary_label | default: "Learn More" }}</a>
-              {% else %}
-              <a class="feature-secondary-btn" href="{{ '/pricing/' | relative_url }}">View Pricing</a>
-              {% endif %}
-            {% endif %}
-          </div>
-        </div>
-
-        <div class="feature-hero-media" data-aos="fade-up" data-aos-delay="100">
-          {% if hero_image %}
-          <img src="{{ hero_image | relative_url }}" alt="{{ feature.hero_alt | default: feature.h1 }}" loading="eager">
-          {% else %}
-          <div class="feature-hero-panel">
-            <h2>{{ feature.panel_title | default: "What this helps you control" }}</h2>
-            <ul>
-              {% for item in feature.bullets %}
-              <li>{{ item }}</li>
-              {% endfor %}
-            </ul>
-          </div>
-          {% endif %}
-        </div>
+{% assign story = site.data.product_copy[page.feature_key] %}
+{% assign screens = story.screens | default: feature.screenshots %}
+<main id="main">
+  <div class="dark">
+    <div class="wrap intro">
+      <h1>{{ story.heading | default: feature.h1 }}</h1>
+      <p>{{ story.intro | default: feature.intro }}</p>
+      <div class="actions">
+        <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
+        {% if story.example %}<a href="#example">Follow the job ↓</a>
+        {% elsif feature.video %}<a href="#feature-demo">Watch the demo ↓</a>
+        {% elsif screens %}<a href="#screenshots">See the screens ↓</a>{% endif %}
       </div>
     </div>
-  </section>
-
-  {% if feature.metric_cards %}
-  <section{% if feature.metric_anchor %} id="{{ feature.metric_anchor }}"{% endif %} class="feature-metrics-section">
-    <div class="container">
-      <div class="feature-metrics-grid" data-aos="fade-up">
-        {% for card in feature.metric_cards %}
-        <article class="feature-metric-card">
-          <span>{{ card.label }}</span>
-          <strong>{{ card.value }}</strong>
-          <p>{{ card.text }}</p>
+  </div>
+  {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
+  {% if story.example %}
+    <section class="dark example" id="example">
+      <div class="wrap">
+        <h2>{{ story.example }}</h2>
+        <ol>{% for step in story.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+      </div>
+    </section>
+  {% endif %}
+  {% assign capabilities = story.sections | default: feature.sections %}
+  {% if capabilities %}
+    <section class="wrap capabilities" id="{{ feature.metric_anchor | default: 'details' }}">
+      {% for item in capabilities %}
+        <article {% if item.id %}id="{{ item.id }}"{% endif %}>
+          {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="{{ item.logo_alt | default: item.title }}" loading="lazy">{% endif %}
+          <h2>{{ item.title }}</h2><p>{{ item.text }}</p>
         </article>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
+      {% endfor %}
+    </section>
   {% endif %}
-
-  {% if feature.sections %}
-  <section class="feature-section">
-    <div class="container">
-      <div class="feature-section-heading" data-aos="fade-up">
-        <h2>{{ feature.sections_title | default: "What You Can Do" }}</h2>
-        {% unless feature.sections_intro == false %}
-        <p>{{ feature.sections_intro | default: "Practical tools for running manufacturing workflows without disconnected spreadsheets or duplicate data entry." }}</p>
-        {% endunless %}
-      </div>
-      <div class="feature-card-grid">
-        {% for section in feature.sections %}
-        <article class="feature-info-card" {% if section.id %}id="{{ section.id }}"{% endif %} data-aos="fade-up" data-aos-delay="{{ forloop.index | times: 60 }}">
-          {% if section.logo %}
-          <div class="feature-info-logo">
-            <img src="{{ section.logo | relative_url }}" alt="{{ section.logo_alt | default: section.title }}" loading="lazy">
-          </div>
-          {% endif %}
-          <h3>{{ section.title }}</h3>
-          <p>{{ section.text }}</p>
-        </article>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
+  {% assign video = story.video | default: feature.video.src %}
+  {% if video %}
+    <details class="wrap walkthrough" id="feature-demo">
+      <summary>Watch the demo · {{ story.heading | default: feature.h1 }}</summary>
+      <iframe loading="lazy" src="{{ video | escape }}" title="{{ feature.video.title | default: page.title | escape }}" allowfullscreen></iframe>
+    </details>
   {% endif %}
-
-  {% if feature.video %}
-  <section id="feature-demo" class="feature-demo-section">
-    <div class="container">
-      <div class="feature-demo-grid" data-aos="fade-up">
-        <div>
-          <h2>{{ feature.video_heading | default: "See the Workflow" }}</h2>
-          <p>{{ feature.video_text | default: "Watch a short walkthrough of how this workflow works in practice." }}</p>
-        </div>
-        <div class="feature-video-frame">
-          <iframe src="{{ feature.video.src }}" title="{{ feature.video.title | default: feature.h1 }}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-        </div>
-      </div>
+  {{ content }}
+  {% assign related = story.related | default: feature.related %}
+  {% if related %}
+    <div class="wrap related">
+      {% for link in related %}<a class="more" href="{{ link.url | relative_url }}">{{ link.title }} ↗</a>{% endfor %}
     </div>
-  </section>
   {% endif %}
-
-  {% if feature.screenshots %}
-  <section id="screenshots" class="feature-section feature-screenshots-section">
-    <div class="container">
-      <div class="feature-section-heading" data-aos="fade-up">
-        <h2>{{ feature.screenshots_title | default: "Screenshots" }}</h2>
-        <p>{{ feature.screenshots_intro | default: "A closer look at the screens your team will use day to day." }}</p>
-      </div>
-      <div class="feature-screenshot-grid">
-        {% for shot in feature.screenshots %}
-        <article class="feature-screenshot-card" data-aos="fade-up" data-aos-delay="{{ forloop.index | times: 60 }}">
-          <a href="{{ shot.image | relative_url }}" data-gallery="portfolioGallery" class="portfolio-lightbox">
-            <img src="{{ shot.image | relative_url }}" alt="{{ shot.alt | default: shot.title }}" loading="lazy">
-          </a>
-          <div>
-            <h3>{{ shot.title }}</h3>
-            <p>{{ shot.text }}</p>
-          </div>
-        </article>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
-  {% endif %}
-
-  {% include ai-assistant-promo.html %}
-
-  {% if feature.related %}
-  <section class="feature-related-section">
-    <div class="container">
-      <div class="feature-related">
-        <h2>{{ feature.related_title | default: "Related Manufacturing ERP Features" }}</h2>
-        <div class="feature-related-links">
-          {% for item in feature.related %}
-          <a href="{{ item.url | relative_url }}">{{ item.title }} <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-          {% endfor %}
-        </div>
-      </div>
-    </div>
-  </section>
-  {% endif %}
-
-  {% include cta.html title=feature.cta_title text=feature.cta_text image=feature.cta_image hide_strategy_call=feature.cta_hide_strategy_call %}
 </main>
+{% include brand-close.html title=story.cta text=story.invite %}

@@ -1,77 +1,35 @@
 ---
-layout: page
+layout: brand
 title: "Fraction ERP Demo Video | See It in Action"
 description: "Watch Fraction ERP connect sales, production, inventory, quality and dispatch in a practical manufacturing ERP demonstration."
 keywords: erp demo video, manufacturing erp demo, fraction erp demo, watch erp video
 image: /assets/img/erp-dashboard-hero.webp
 redirect_from:
   - /erp-demo-video.php
+form: true
 ---
-
-<section class="inner-page">
-  <section id="services" class="services">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title">
-        <h1>See Fraction ERP in Action: Demo Video</h1>
-      </div>
-
-
-      <div class="container text-center">
-
-        <div class="info">
-
-          <div class="address">
-            <p>
-              A full demo video of Fraction ERP! Walk through all modules and watch how to use Fraction ERP in your manufacturing business.</p>
-          </div>
-          <div class="container mt-3" id="erp-demo-video">
-        <div style="padding:50% 0 0 0;position:relative;"><iframe
-            src="https://player.vimeo.com/video/1051301140?=5b864a9d0b&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
-            frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen
-            style="position:absolute;top:0;left:0;width:100%;height:100%;"
-            title="Fraction ERP - Contracts Module"></iframe></div>
-        <script src="https://player.vimeo.com/api/player.js"></script>
-      </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="services" class="skills-bg">
-    <div class="container" data-aos="fade-up">
-
-      <div class="section-title">
-        <h2>Book an Online Demo</h2>
-      </div>
-
-      <div class="container col-10 col-md-6 col-lg-4 mb-4">
-
-        {% include forms/hubspot-content.html
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Watch Fraction at work.</h1>
+    <p>See how an order travels from the office to the shop floor.</p>
+  </div></div>
+<div class="wrap reading"><iframe src="https://player.vimeo.com/video/1051301140?=5b864a9d0b&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Fraction ERP walkthrough" allowfullscreen></iframe></div>
+<section class="wrap enquiry"><div><h2>Try it with your own job</h2><p>Tell us what you make and which part of the process you’d like to see in more detail.</p>
+</div>
+<div class="form-panel">{% include forms/hubspot-content.html
           form_type="demo"
           target="video-demo-request-form"
           form_id="072de23b-0398-4bb2-85b6-c88115fe276b"
           lead_source_detail="Full ERP Demo Video page"
           redirect_url="/success/"
-        %}
-      </div>
-  </section>
-
-  <section class="inner-page">
-    <section id="services" class="services">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Subscribe for Updates</h2>
-        </div>
-
-        <div class="container col-md-4 mt-5">
-          {% include forms/hubspot-content.html
+        %}</div></section>
+<details class="wrap walkthrough"><summary>Subscribe to updates</summary>
+{% include forms/hubspot-content.html
             form_type="newsletter"
             target="demo-video-newsletter-form"
             form_id="63ddf8b0-3b4f-49a7-8ed2-d457c2f07ace"
             lead_source_detail="Subscribed: ERP Demo Video updates"
             success_message="Thanks — you're subscribed to Fraction ERP updates."
             submit_text="Subscribe"
-          %}
-        </div>
-</section>
+          %}</details>
+</main>

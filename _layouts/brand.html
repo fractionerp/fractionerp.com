@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  {% include head.html brand=true %}
+  {% assign version = site.time | date: '%s' %}
+  {% assign sheets = 'site,scheduling,brand' | split: ',' %}
+  {% for sheet in sheets %}
+    <link rel="stylesheet" href="{{ '/assets/concepts/' | append: sheet | append: '.css' | relative_url }}?v={{ version }}">
+  {% endfor %}
+  <script defer src="{{ '/assets/concepts/site.js' | relative_url }}?v={{ version }}"></script>
+  {% if page.demo_script %}
+    {% if page.demo_script == 'bom' %}<link rel="stylesheet" href="{{ '/assets/concepts/bom.css' | relative_url }}?v={{ version }}">{% endif %}
+    <script defer src="{{ '/assets/concepts/' | append: page.demo_script | append: '.js' | relative_url }}?v={{ version }}"></script>
+  {% endif %}
+  {% if page.form or page.form_id %}
+    <link rel="stylesheet" href="{{ '/assets/css/forms.min.css' | relative_url }}">
+    <script defer src="{{ '/assets/js/hubspot-forms.min.js' | relative_url }}"></script>
+  {% endif %}
+</head>
+<body class="quiet hybrid scheduling">
+  {% assign branded = true %}
+  <a class="skip-brand" href="#main">Skip to main content</a>
+  <header class="dark">
+    {% include concept-nav.html %}
+  </header>
+  {{ content }}
+  {% include concept-footer.html %}
+  {% include brand-consent.html %}
+</body>
+</html>

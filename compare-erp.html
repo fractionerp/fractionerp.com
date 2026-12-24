@@ -1,312 +1,40 @@
 ---
-layout: page
+layout: brand
 title: "Compare ERP Systems for Manufacturing | Fraction ERP"
 description: "Compare Fraction ERP with Statii, MRPeasy, EMAX and Fitfactory. Review manufacturing features, pricing models and what to test in a software demo."
 keywords: compare manufacturing ERP, ERP comparison, Statii alternative, MRPeasy alternative, EMAX alternative, Fitfactory alternative, best manufacturing ERP, ERP for manufacturers
 last_modified_at: 2026-10-23
 image: /assets/img/V3-production-tracking.webp
 ---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Compare manufacturing ERP systems</h1>
+    <p>Take the same job to every demo. Ask each supplier to cost it, schedule it and deal with a late delivery.</p>
+  </div></div>
 
-<section class="inner-page" style="background: #37517e;">
-  <section id="pricing" class="pricing" style="background: #37517e; padding: 30px 0 40px;">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title" style="padding-bottom: 15px;">
-        <h1 style="color: #fff; font-size: 32px;">Compare ERP Systems</h1>
-        <h3 style="color: rgba(255,255,255,0.95); font-size: 22px; font-weight: 500; margin-bottom: 20px;">Find the Right Alternative for Your Manufacturing Business</h3>
-        <p style="font-size: 17px; color: rgba(255,255,255,0.8); max-width: 750px; margin: 0 auto 15px;">
-          Choosing an ERP system is a big decision — especially for manufacturing businesses where your software directly impacts production, delivery, and profitability. This page helps you compare Fraction ERP with other popular systems.
-        </p>
-        <div style="background: rgba(71,178,228,0.15); border-radius: 10px; padding: 16px 24px; max-width: 600px; margin: 20px auto 0; border: 1px solid rgba(71,178,228,0.3);">
-          <p style="font-size: 15px; color: rgba(255,255,255,0.9); margin: 0;">Switching ERP? We'll help you migrate your data.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-</section>
-
-<!-- ======= Why Compare ======= -->
-<section id="why-compare" class="skills" style="padding-top: 40px;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>Why Compare ERP Systems?</h2>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-lg-8">
-        <p style="font-size: 17px; color: #555; margin-bottom: 15px;">Not all ERP systems are built the same. Common reasons businesses look for alternatives include:</p>
-        <ul style="font-size: 17px; color: #555; list-style: none; padding: 0; margin-bottom: 20px;">
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> Systems becoming too complex to manage</li>
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> Limited flexibility for real-world workflows</li>
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> Poor user adoption across teams</li>
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> Lack of support during onboarding and growth</li>
-        </ul>
-        <p style="font-size: 17px; color: #37517e; font-weight: 600;">Fraction ERP solves these challenges by focusing on simplicity, usability, and real-world manufacturing needs.</p>
-      </div>
-    </div>
+  <div class="wrap directory" id="comparisons">
+    <section><h2>Switching ERP</h2>
+      {% assign options = 'Statii,MRPeasy,E-Max,Fitfactory' | split: ',' %}
+      {% for option in options %}<a href="{{ option | downcase | remove: '-' | prepend: '/' | append: '-alternative/' | relative_url }}">Fraction vs {{ option }} ↗</a>{% endfor %}
+    </section>
+    <section><h2>Moving from Excel</h2>
+      <a href="{{ '/spreadsheet-assessment/' | relative_url }}">Check spreadsheet readiness ↗</a>
+      <a href="{{ '/mrp-in-excel/' | relative_url }}">MRP in Excel ↗</a>
+      <a href="{{ '/replace-excel-manufacturing/' | relative_url }}">Switching to ERP ↗</a>
+    </section>
+    <section><h2>Making a shortlist</h2>
+      <a href="{{ '/best-manufacturing-erp-uk/' | relative_url }}">UK manufacturing ERP guide ↗</a>
+      <a href="{{ '/mrp-vs-erp/' | relative_url }}">MRP or ERP? ↗</a>
+      <a data-assessment-cta="compare_erp" href="{{ '/erp-assessment/' | relative_url }}">Do we need ERP? ↗</a>
+    </section>
   </div>
-</section>
-
-<!-- ======= Comparison Cards ======= -->
-<section id="comparisons" class="skills" style="background: #f8f9fa;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>ERP Comparisons</h2>
-    </div>
-
-    <div class="row g-4 justify-content-center">
-
-      <!-- Statii -->
-      <div class="col-lg-4 col-md-6" data-aos="fade-up">
-        <div style="background: #fff; border-radius: 12px; padding: 32px 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 18px;">
-            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(71,178,228,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-              <i class="bi bi-arrow-left-right" style="font-size: 24px; color: #47b2e4;" aria-hidden="true"></i>
-            </div>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 20px;">Fraction ERP vs Statii</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 15px;">Compare published manufacturing workflows and the subscription cost for your office and shop-floor teams.</p>
-          <ul style="font-size: 14px; color: #555; padding-left: 18px; margin-bottom: 20px;">
-            <li>Scheduling, stock and quality records</li>
-            <li>Main-user and SFDC licensing</li>
-            <li>Worked subscription-cost example</li>
-            <li>Questions to test in both demos</li>
-          </ul>
-          <a class="feature-primary-btn" href="{{ '/statii-alternative/' | relative_url }}">Read Statii Comparison <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </div>
-
-      <!-- MRPeasy -->
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <div style="background: #fff; border-radius: 12px; padding: 32px 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 40px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='none';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.08)'">
-          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 18px;">
-            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(232,77,138,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-              <i class="bi bi-arrow-left-right" style="font-size: 24px; color: #e84d8a;"></i>
-            </div>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 20px;">Fraction ERP vs MRPeasy</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 15px;">A side-by-side comparison of two popular ERP systems for small manufacturers.</p>
-          <ul style="font-size: 14px; color: #555; list-style: none; padding: 0; margin-bottom: 20px;">
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Ease of use</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Implementation approach</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Production planning capabilities</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Support and onboarding</li>
-          </ul>
-          <a href="{{ '/mrpeasy-alternative/' | relative_url }}" style="display: inline-block; padding: 10px 28px; background: #47b2e4; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none;"
-             onmouseover="this.style.background='#3a9fd1'"
-             onmouseout="this.style.background='#47b2e4'">Read Full Comparison <i class="bi bi-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <!-- EMAX -->
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <div style="background: #fff; border-radius: 12px; padding: 32px 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 40px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='none';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.08)'">
-          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 18px;">
-            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(240,160,48,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-              <i class="bi bi-arrow-left-right" style="font-size: 24px; color: #f0a030;"></i>
-            </div>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 20px;">Fraction ERP vs EMAX</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 15px;">A comparison between a modern cloud ERP and a more traditional system.</p>
-          <ul style="font-size: 14px; color: #555; list-style: none; padding: 0; margin-bottom: 20px;">
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Deployment (cloud vs traditional)</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Implementation time</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Usability and training</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Long-term maintenance</li>
-          </ul>
-          <a href="{{ '/emax-alternative/' | relative_url }}" style="display: inline-block; padding: 10px 28px; background: #47b2e4; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none;"
-             onmouseover="this.style.background='#3a9fd1'"
-             onmouseout="this.style.background='#47b2e4'">Read Full Comparison <i class="bi bi-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <!-- Fitfactory -->
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <div style="background: #fff; border-radius: 12px; padding: 32px 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 40px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='none';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.08)'">
-          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 18px;">
-            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(71,178,228,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-              <i class="bi bi-arrow-left-right" style="font-size: 24px; color: #47b2e4;"></i>
-            </div>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 20px;">Fraction ERP vs Fitfactory</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 15px;">A sourced comparison of Fraction ERP with Tricorn MRP and Fitfactory's modular MES offering.</p>
-          <ul style="font-size: 14px; color: #555; list-style: none; padding: 0; margin-bottom: 20px;">
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Connected ERP vs modular portfolio</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Cloud and on-premise options</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Scheduling, SFDC and machine data</li>
-            <li style="padding: 3px 0;"><i class="bi bi-check2" style="color: #47b2e4; margin-right: 8px;"></i> Evidence-led buying questions</li>
-          </ul>
-          <a href="{{ '/fitfactory-alternative/' | relative_url }}" style="display: inline-block; padding: 10px 28px; background: #47b2e4; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none;"
-             onmouseover="this.style.background='#3a9fd1'"
-             onmouseout="this.style.background='#47b2e4'">Read Full Comparison <i class="bi bi-arrow-right"></i></a>
-        </div>
-      </div>
-
-    </div>
+  <div class="wrap reading" id="how-to-choose">
+    <h2>What happens when the plan changes?</h2>
+    <p>Ask to see an urgent job fitted into a full day. Which other orders move? Can the team still inspect everything before the shift ends?</p>
+    <p><a href="{{ '/' | relative_url }}#schedule">Try that scenario in Fraction →</a></p>
+    <h2>What does the first year cost?</h2>
+    <p>Count office users and shop floor operators separately. Ask what the subscription covers, then add training, migration and any extra consultancy.</p>
+    <p><a href="{{ '/pricing/' | relative_url }}">Calculate your monthly cost →</a></p>
   </div>
-</section>
-
-<!-- ======= What Makes Fraction Different ======= -->
-<section id="different" class="skills">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>What Makes Fraction ERP Different?</h2>
-      <p style="font-size: 17px; color: #555; max-width: 700px; margin: 0 auto;">Built specifically for manufacturing businesses that want powerful tools without unnecessary complexity.</p>
-    </div>
-
-    <div class="row g-4 justify-content-center">
-
-      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <div style="text-align: center; padding: 20px;">
-          <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, #47b2e4, #37517e); display: flex; align-items: center; justify-content: center; margin: 0 auto 18px;">
-            <i class="bi bi-gear-wide-connected" style="font-size: 30px; color: #fff;"></i>
-          </div>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 17px; margin-bottom: 10px;">Real Manufacturing Workflows</h3>
-          <p style="font-size: 14px; color: #555; margin: 0;">Quote to delivery in one system</p>
-        </div>
-      </div>
-
-      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <div style="text-align: center; padding: 20px;">
-          <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, #47b2e4, #37517e); display: flex; align-items: center; justify-content: center; margin: 0 auto 18px;">
-            <i class="bi bi-hand-index" style="font-size: 30px; color: #fff;"></i>
-          </div>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 17px; margin-bottom: 10px;">Simple to Use</h3>
-          <p style="font-size: 14px; color: #555; margin: 0;">Minimal training, fast onboarding</p>
-        </div>
-      </div>
-
-      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <div style="text-align: center; padding: 20px;">
-          <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, #47b2e4, #37517e); display: flex; align-items: center; justify-content: center; margin: 0 auto 18px;">
-            <i class="bi bi-cloud-check" style="font-size: 30px; color: #fff;"></i>
-          </div>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 17px; margin-bottom: 10px;">Cloud-Based</h3>
-          <p style="font-size: 14px; color: #555; margin: 0;">No installation, automatic updates</p>
-        </div>
-      </div>
-
-      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-        <div style="text-align: center; padding: 20px;">
-          <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, #47b2e4, #37517e); display: flex; align-items: center; justify-content: center; margin: 0 auto 18px;">
-            <i class="bi bi-headset" style="font-size: 30px; color: #fff;"></i>
-          </div>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 17px; margin-bottom: 10px;">Support That Helps</h3>
-          <p style="font-size: 14px; color: #555; margin: 0;">Direct access, not ticket systems</p>
-        </div>
-      </div>
-
-      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="500">
-        <div style="text-align: center; padding: 20px;">
-          <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, #47b2e4, #37517e); display: flex; align-items: center; justify-content: center; margin: 0 auto 18px;">
-            <i class="bi bi-list-ol" style="font-size: 30px; color: #fff;"></i>
-          </div>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 17px; margin-bottom: 10px;">Built-in <a href="{{ '/sop-software/' | relative_url }}" style="color: inherit;">SOP Software</a></h3>
-          <p style="font-size: 14px; color: #555; margin: 0;">Documented procedures, training sign-off, ISO 9001 ready</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ======= How to Choose ======= -->
-<section id="how-to-choose" class="skills" style="background: #f8f9fa;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>How to Choose the Right ERP System</h2>
-    </div>
-    <div class="row g-4 justify-content-center">
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-            <span style="background: #47b2e4; color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 14px; flex-shrink: 0;">1</span>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 18px;">Ease of Use</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin: 0;">Will your team actually use the system day to day?</p>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-            <span style="background: #47b2e4; color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 14px; flex-shrink: 0;">2</span>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 18px;">Implementation Time</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin: 0;">How long will it take to get up and running?</p>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-            <span style="background: #47b2e4; color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 14px; flex-shrink: 0;">3</span>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 18px;">Fit for Your Workflow</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin: 0;">Does it match how your business operates?</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ======= Best UK Guide ======= -->
-<section id="uk-guide" class="skills">
-  <div class="container" data-aos="fade-up">
-    <div class="row justify-content-center">
-      <div class="col-lg-8 text-center">
-        <div style="background: #f8f9fa; border-radius: 12px; padding: 32px; border: 1px solid #c0c8d4;">
-          <i class="bi bi-trophy" style="font-size: 36px; color: #47b2e4; display: block; margin-bottom: 15px;"></i>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 22px; margin-bottom: 12px;">Best Manufacturing ERP in the UK</h3>
-          <p style="font-size: 16px; color: #555; margin-bottom: 20px;">A comprehensive guide comparing leading UK manufacturing ERP systems.</p>
-          <a href="{{ '/best-manufacturing-erp-uk/' | relative_url }}" style="display: inline-block; padding: 10px 28px; background: #47b2e4; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none;"
-             onmouseover="this.style.background='#3a9fd1'"
-             onmouseout="this.style.background='#47b2e4'">Read the Full Guide <i class="bi bi-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= Case Study Callout ======= -->
-<section style="padding: 50px 0; background: #f8f9fa; border-top: 1px solid #e0e0e0;">
-  <div class="container" data-aos="fade-up">
-    <div class="row align-items-center">
-      <div class="col-lg-2 col-md-3 text-center mb-3 mb-md-0">
-        <img src="{{ '/assets/img/oiltech-logo.png' | relative_url }}" alt="Oiltech Bearings" style="max-width: 120px; width: 100%; height: auto;" loading="lazy">
-      </div>
-      <div class="col-lg-7 col-md-6">
-        <p style="font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #47b2e4; font-weight: 600; margin-bottom: 6px;">Fraction in daily manufacturing use</p>
-        <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 20px; margin-bottom: 8px;">Precision engineering, oil &amp; gas clients, zero duplicate admin</h3>
-        <p style="font-size: 14px; color: #555; margin: 0;">See how the affiliated Oiltech Bearings business uses Fraction to run connected manufacturing operations from anywhere.</p>
-      </div>
-      <div class="col-lg-3 col-md-3 text-md-end text-center mt-3 mt-md-0">
-        <a href="{{ '/case-studies/oiltech/' | relative_url }}" style="display: inline-block; padding: 10px 24px; background: #37517e; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none;">Read Case Study &rarr;</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-{% include assessment-cta.html
-  title="Before choosing an ERP, check whether you need a change."
-  text="Your best next step could be a new system, improvements to your existing setup or more preparation. Take the assessment before building your shortlist."
-  placement="compare_erp"
-%}
-
-<!-- ======= CTA ======= -->
-<section id="cta" class="cta" style="background: linear-gradient(rgba(40, 58, 90, 0.85), rgba(40, 58, 90, 0.85)), url('{{ '/assets/img/V3-production-tracking.webp' | relative_url }}') center/cover no-repeat;">
-  <div class="container" data-aos="zoom-in">
-    <div class="row">
-      <div class="col-lg-8 text-center text-lg-start">
-        <h3>See How Fraction ERP Compares</h3>
-        <p>The best way to evaluate an ERP system is to see it in action with your own data and workflows.</p>
-      </div>
-      <div class="col-lg-4 cta-btn-container text-center d-flex flex-column align-items-center justify-content-center gap-2">
-        <a class="cta-btn align-middle" href="{{ '/book-a-demo/' | relative_url }}">Book a Demo</a>
-        <a href="{{ '/contact/' | relative_url }}" style="color: rgba(255,255,255,0.85); font-size: 14px; text-decoration: underline;">Speak to an ERP Specialist</a>
-        <a href="{{ '/lp/erp-strategy-call/' | relative_url }}" style="color: rgba(255,255,255,0.7); font-size: 13px; text-decoration: none; margin-top: 4px;">Not sure where to start? <span style="text-decoration: underline;">Book a free strategy call</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-<style>.inner-page { padding-bottom: 0 !important; margin-bottom: 0 !important; }</style>
+</main>
+{% include brand-close.html %}

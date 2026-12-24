@@ -1,8 +1,8 @@
-<footer id="footer" class="site-footer">
+<footer id="brand-footer" class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-contact">
-        <a class="brand" href="{{ page.concept_home | default: page.url | relative_url }}"><span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>Fraction</a>
+        <a class="brand" href="{{ page.concept_home | default: '/' | relative_url }}"><span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>Fraction</a>
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
         <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
@@ -25,9 +25,9 @@
       <div>
         <h3>Product</h3>
         <a href="{{ '/features/' | relative_url }}">All features</a>
-        <a href="{{ '/concepts/three/bills-of-materials/' | relative_url }}">Bills of materials</a>
+        <a href="{{ '/bill-of-materials-software/' | relative_url }}">Bills of materials</a>
         <a href="{{ '/mrp-software/' | relative_url }}">Material planning</a>
-        <a href="{{ '/concepts/three/production-scheduling/' | relative_url }}">Scheduling</a>
+        <a href="{{ '/production-scheduling-software/' | relative_url }}">Scheduling</a>
         <a href="{{ '/shopfloor-data-capture-software/' | relative_url }}">Shop floor</a>
         <a href="{{ '/integrations/' | relative_url }}">Integrations</a>
         <a href="{{ '/pricing/' | relative_url }}">Pricing</a>
@@ -38,7 +38,7 @@
         <a href="{{ '/erp-for-engineering/' | relative_url }}">Precision engineering</a>
         <a href="{{ '/erp-for-fabrication/' | relative_url }}">Fabrication</a>
         <a href="{{ '/erp-for-injection-moulding/' | relative_url }}">Injection moulding</a>
-        <a href="{{ '/concepts/three/electronics/' | relative_url }}">Electronics assembly</a>
+        <a href="{{ '/erp-for-electronics/' | relative_url }}">Electronics assembly</a>
       </div>
       <div>
         <h3>Resources</h3>
@@ -53,7 +53,7 @@
         <h3>Company</h3>
         <a href="{{ '/about/' | relative_url }}">About Fraction</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
-        <a href="{{ '/concepts/three/security-and-hosting/' | relative_url }}">Security and hosting</a>
+        <a href="{{ '/security-and-hosting/' | relative_url }}">Security and hosting</a>
         <a href="{{ '/support-policy/' | relative_url }}">Support policy</a>
         <a href="{{ site.linkedin }}">LinkedIn</a>
         <a href="{{ site.app_url }}">Log in</a>

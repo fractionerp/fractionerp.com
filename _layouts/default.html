@@ -2,14 +2,19 @@
 <html lang="en-GB">
 <head>
   {% include head.html %}
+  <link rel="stylesheet" href="{{ '/assets/concepts/frame.css' | relative_url }}?v={{ css_version }}">
+  <script defer src="{{ '/assets/concepts/site.js' | relative_url }}?v={{ css_version }}"></script>
 </head>
 <body>
   <a class="skip-link visually-hidden-focusable" href="#main">Skip to main content</a>
-  {% include header.html %}
+  {% assign branded = true %}
+  <div class="brand-frame">
+    <header id="header" class="dark hybrid">{% include concept-nav.html %}</header>
+  </div>
 
   {{ content }}
 
-  {% include footer.html %}
+  <div class="brand-frame"><div class="hybrid">{% include concept-footer.html %}</div></div>
   {% unless page.hide_cookie_consent %}
     {% include cookie-consent.html %}
   {% endunless %}

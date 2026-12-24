@@ -225,7 +225,7 @@
   /**
    * Initiate  glightbox 
    */
-  const glightbox = GLightbox({
+  window.GLightbox?.({
     selector: '.glightbox'
   });
 
@@ -233,7 +233,7 @@
    * Skills animation
    */
   let skilsContent = select('.skills-content');
-  if (skilsContent) {
+  if (skilsContent && window.Waypoint) {
     new Waypoint({
       element: skilsContent,
       offset: '80%',
@@ -251,7 +251,7 @@
    */
   window.addEventListener('load', () => {
     let portfolioContainer = select('.portfolio-container');
-    if (portfolioContainer) {
+    if (portfolioContainer && window.Isotope) {
       let portfolioIsotope = new Isotope(portfolioContainer, {
         itemSelector: '.portfolio-item'
       });
@@ -269,7 +269,7 @@
           filter: this.getAttribute('data-filter')
         });
         portfolioIsotope.on('arrangeComplete', function () {
-          AOS.refresh()
+          window.AOS?.refresh()
         });
       }, true);
     }
@@ -279,14 +279,14 @@
   /**
    * Initiate portfolio lightbox 
    */
-  const portfolioLightbox = GLightbox({
+  window.GLightbox?.({
     selector: '.portfolio-lightbox'
   });
 
   /**
    * Portfolio details slider
    */
-  new Swiper('.portfolio-details-slider', {
+  if (window.Swiper) new Swiper('.portfolio-details-slider', {
     speed: 400,
     loop: true,
     autoplay: {
@@ -304,7 +304,7 @@
    * Animation on scroll
    */
   window.addEventListener('load', () => {
-  AOS.init({
+  window.AOS?.init({
       duration: 250,
       easing: "ease-out",
       once: true,

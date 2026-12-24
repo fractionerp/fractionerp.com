@@ -1,3 +1,4 @@
+(() => {
 const menu = document.querySelector('#menu');
 const links = document.querySelector('#links');
 const dropdowns = links.querySelectorAll('.nav-dropdown');
@@ -158,6 +159,8 @@ if (preferences) {
     const choice = preferences.returnValue;
     if (choice === 'accepted' || choice === 'rejected') {
       document.cookie = 'cookie_consent=' + choice + '; Max-Age=31536000; Path=/; SameSite=Lax';
+      if (document.getElementById('cookie-consent')) window.location.reload();
     }
   });
 }
+})();

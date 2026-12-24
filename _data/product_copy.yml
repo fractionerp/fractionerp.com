@@ -1,0 +1,371 @@
+crm:
+  heading: Manufacturing CRM
+  intro: Who spoke to the customer last? See the enquiry, the conversation and the next call alongside their orders.
+  example: A customer calls for an update.
+  steps:
+  - Open the customer record.
+  - Check the last conversation and current orders.
+  - Assign a follow-up to the person who can answer.
+contracts:
+  heading: Quotes and sales orders
+  intro: Price the job, email the quote and turn approval into an order your production team can use.
+  example: A quote for 24 drive flanges.
+  steps:
+  - Choose the flange and enter 24 units.
+  - Update the unit price. “BOM Price” shows where the figure came from.
+  - Email the quotation. When the customer agrees, turn it into a sales order.
+  cta: What does your next quote look like?
+  invite: Bring a part number and a quantity. We’ll show you how to cost the job and send a quote.
+parts-and-inventory:
+  heading: Parts and inventory
+  intro: Check how many you have, where they are and which batch they came from.
+  example: Where did the last batch go?
+  steps:
+  - Look up the part number.
+  - Check the balance at each location.
+  - Follow the stock movements back to the job.
+works-orders:
+  heading: Works orders
+  intro: Give the shop floor the parts, operations and instructions for each job. See what’s finished and what’s waiting.
+  example: The order is in. What happens next?
+  steps:
+  - Raise a works order for 24 flanges.
+  - Check the drawing and routing before release.
+  - Follow the batch through turning, drilling and inspection.
+shop-floor-data-capture:
+  heading: Shop floor data capture
+  intro: Start an operation, record good parts and flag a problem at the machine. The office sees the update straight away.
+  example: What’s happening on the lathe?
+  steps:
+  - Open the next job at the machine.
+  - Start turning and record the quantity completed.
+  - Check progress from the production office.
+purchasing:
+  heading: Purchasing
+  intro: See what’s missing for the next job, order it and check it in when it arrives.
+  example: Six blanks, two suppliers.
+  steps:
+  - Request prices for the missing material.
+  - Choose a supplier and issue the purchase order.
+  - Match the delivery to the order when it arrives.
+sop-software:
+  heading: Standard operating procedures
+  intro: Give the operator the current instructions for the job and keep a record of who’s read them.
+health-safety-software:
+  heading: Health and safety
+  intro: Keep safety procedures, risk assessments and training records together.
+risk-assessment-software:
+  heading: Risk assessments
+  intro: Record the hazard, the controls and who needs to review them.
+visitor-kiosk:
+  heading: Visitor sign-in
+  intro: Let visitors sign in, print a badge and see who’s still on site.
+non-conformance-reports:
+  heading: Non-conformance reports
+  intro: Trace a defect back to the job and follow the corrective action through to closure.
+calibration-log:
+  heading: Calibration records
+  intro: Check which gauges are due for calibration and find their certificates.
+inspection-data:
+  heading: Inspection records
+  intro: Put the checks on the job. Record the results at the bench.
+  example: Checking the bore on a drive flange.
+  steps:
+  - Set the inspection requirement on the BOM.
+  - Measure the bore and record the result on the shop floor.
+  - Review the inspection record against the works order.
+traceability:
+  heading: Batch and serial traceability
+  intro: Start with a batch number. Find the jobs that used it and the customers who received the parts.
+  example: A supplier calls about a suspect batch.
+  steps:
+  - Find the material receipt.
+  - Trace the batch through production.
+  - Identify the shipments that need a follow-up.
+shipping:
+  heading: Dispatch
+  intro: See what’s ready, ship the right quantities and produce the delivery note.
+  example: The customer needs ten today.
+  steps:
+  - Check the finished quantity.
+  - Dispatch ten and print the delivery note.
+  - Keep the remaining fourteen on the order.
+customer-returns:
+  heading: Customer returns
+  intro: Find the original shipment, record what came back and decide what happens next.
+training-log:
+  heading: Training records
+  intro: Check who’s trained for the job and when their training needs to be renewed.
+invoicing:
+  heading: Invoicing
+  intro: Raise an invoice from the goods you dispatched and pass it to accounts.
+  example: Ten shipped. Fourteen still to make.
+  steps:
+  - Start with the delivery note.
+  - Invoice the ten flanges already shipped.
+  - Send the invoice to accounts.
+erp-task-management:
+  heading: Task management
+  intro: Give each action an owner and a due date, then pick up where you left off at the next production meeting.
+user-management:
+  heading: User permissions
+  intro: Choose which records each person can see and what they can change.
+integrations:
+  heading: ERP integrations
+  intro: Connect production to accounts, online orders and the tools you already use.
+accounting-integrations:
+  heading: Accounting integrations
+  intro: Keep your accounting software. Send invoices across from Fraction without typing them twice.
+manufacturing-integrations:
+  heading: Manufacturing integrations
+  intro: Connect the tools you use to design, plan and make parts.
+ecommerce-integrations:
+  heading: Ecommerce integrations
+  intro: Explore how online orders can feed into stock and production.
+api-integrations:
+  heading: API integrations
+  intro: Connect Fraction to the systems your team has built.
+dashboard:
+  heading: Manufacturing dashboard
+  intro: See late jobs, stock shortages and outstanding orders before the morning meeting.
+erp-key-performance-indicators:
+  heading: Manufacturing KPIs
+  intro: Track how production and delivery performance change over time.
+reports:
+  heading: Manufacturing reports
+  intro: Check where time went on a job, what shipped and what’s still on order.
+mrp:
+  heading: Material requirements planning (MRP)
+  intro: Can we start on Monday? Check the parts on hand and the orders due in against what production needs.
+  example: 24 flanges. Only 18 blanks.
+  steps:
+  - The works order calls for 24 steel blanks.
+  - Check stock and open purchases. Six blanks are missing.
+  - Raise a purchase order for the shortfall.
+  screens:
+  - title: Requirements
+    image: V3-MRP-screen
+  - title: Stock
+    image: V3-stock-alert
+  - title: Purchasing
+    image: V3-Purchase-Order
+  related:
+  - title: Bills of materials
+    url: /bill-of-materials-software/
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: MRP vs ERP
+    url: /mrp-vs-erp/
+  - title: What is MRP?
+    url: /what-is-mrp/
+  - title: Scheduling
+    url: /production-scheduling-software/
+  sections:
+  - title: Where does demand come from?
+    text: Sales orders tell you what to make. The bill of materials breaks each order down into the parts you’ll need.
+  - title: What should we buy?
+    text: Check requirements against available stock and outstanding purchases before ordering the difference.
+stock:
+  heading: Stock and purchasing
+  intro: See the shortfall, raise a purchase order and receive the parts into stock.
+  example: A delivery arrives in two batches.
+  steps:
+  - Order six blanks for the job.
+  - Book four into stock today.
+  - Keep the remaining two open until the supplier delivers.
+  screens:
+  - title: Stock alerts
+    image: V3-stock-alert
+  - title: Order
+    image: V3-Purchase-Order
+  - title: Receipt
+    image: V3-manage-stock
+  related:
+  - title: Inventory
+    url: /parts-and-inventory/
+  - title: Purchasing
+    url: /purchasing/
+  - title: Bar stock
+    url: /bar-stock-management-software/
+  sections:
+  - title: Check before you order
+    text: Look for stock at other locations and check outstanding deliveries before raising a new purchase order.
+  - title: Book in a part delivery
+    text: Record what arrived and keep the balance visible for the next delivery.
+quality:
+  heading: Quality management
+  intro: Record an inspection against the job. If a part fails, follow it from the first report to corrective action.
+  example: A bore measures outside tolerance.
+  steps:
+  - Record the measurement against the operation.
+  - Raise a non-conformance against the works order.
+  - Assign the corrective action and check the result.
+  screens:
+  - title: Report
+    image: Quality raise via WO
+  - title: Register
+    image: Quality NCR register
+  - title: Actions
+    image: Quality NCR and CA
+  related:
+  - title: Inspections
+    url: /inspection-data/
+  - title: Non-conformance reports
+    url: /non-conformance-reports/
+  - title: Calibration
+    url: /calibration-log/
+  - title: Traceability
+    url: /traceability/
+  video: https://player.vimeo.com/video/519885794?h=4c606db551&badge=0&autopause=0&player_id=0&app_id=58479/embed
+  sections:
+  - title: Keep inspection with the job
+    text: Set out the checks on the BOM. Operators can record results against the works order during production.
+  - title: Follow the evidence
+    text: Look up non-conformance reports, corrective actions and calibration records when you need to explain what happened.
+mobile:
+  heading: Mobile ERP
+  intro: Look up stock, record progress and open work instructions on iOS or Android.
+  screens:
+  - title: Inventory
+    image: mobile-erp-inventory
+  - title: Shop floor
+    image: mobile-erp-sfdc
+  - title: Procedures
+    image: mobile-erp-sop
+  related:
+  - title: Permissions
+    url: /user-management/
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+engineering:
+  heading: ERP for precision engineering
+  intro: Cost a drawing, schedule the machines and keep inspection results with the job.
+  example: A tight tolerance on a repeat job.
+  steps:
+  - Check the BOM and previous costing.
+  - Plan the turning and milling operations.
+  - Record the final inspection against the job.
+  screens:
+  - title: Works order
+    image: V3-Works-Order-detail
+  - title: Costing
+    image: V3-BOM-job-costing
+  - title: Progress
+    image: V3-production-tracking
+  related:
+  - title: Trinity Precision Engineering
+    url: /case-studies/trinity-precision-engineering/
+  - title: Oiltech Bearings
+    url: /case-studies/oiltech/
+  - title: Works orders
+    url: /works-orders/
+  sections:
+  - title: Quoting repeat work
+    text: Start from a previous bill of materials. Review setup time, cycle time and bought-in parts before you set a price.
+  - title: Tracing a finished part
+    text: Use batch and serial records to link the part you shipped to its production history.
+fabrication:
+  heading: ERP for fabricators
+  intro: Follow a batch from sheet stock through cutting, folding and dispatch.
+  example: A batch of folded guards.
+  steps:
+  - Check sheet stock against demand.
+  - Schedule the laser before the press brake.
+  - Record completed quantities at each work centre.
+  screens:
+  - title: Materials
+    image: V3-MRP-screen
+  - title: Schedule
+    image: V3-Scheduling
+  - title: Shop floor
+    image: V3-SFDC
+  related:
+  - title: Cambridge Rapid
+    url: /case-studies/cambridge-rapid/
+  - title: Scheduling
+    url: /production-scheduling-software/
+  - title: Material planning
+    url: /mrp-software/
+  sections:
+  - title: Where will the job wait?
+    text: Check capacity at each stage. A clear laser schedule doesn’t help if the press brake is already booked.
+  - title: Keep instructions at the bench
+    text: Give operators the current process and safety documents alongside their work.
+moulding:
+  heading: ERP for injection moulding
+  intro: Plan material around scrap, check tool availability and follow the run by cavity and cycle.
+  example: A repeat run with a four-cavity tool.
+  steps:
+  - Check the material content and scrap allowance.
+  - Plan the run around the tool and cycle time.
+  - Compare actual output with the quantity ordered.
+  screens:
+  - title: Materials
+    image: V3-MRP-screen
+  - title: Capacity
+    image: V3-Workcentre-Capacity
+  - title: Costing
+    image: V3-BOM-job-costing
+  related:
+  - title: Moulding Edition
+    url: /pricing/
+  - title: Bills of materials
+    url: /bill-of-materials-software/
+  - title: Shop floor
+    url: /shopfloor-data-capture-software/
+  sections:
+  - title: Plan by tool and cavity
+    text: Account for multi-cavity and family moulds when you plan a run. Include expected scrap in the amount of material
+      you order.
+  - title: From machine to packing
+    text: Track cycles and output, then prepare the packaging and labels for dispatch. Moulding Edition also supports InTouch
+      monitoring.
+bar-stock:
+  heading: Bar stock management
+  intro: You have enough steel in total. Is any one bar long enough for the cut?
+  example: Two 600 mm cuts from a 1,350 mm bar.
+  steps:
+  - Select the shortest suitable piece, checking usable offcuts first.
+  - Allow 3 mm for each saw cut. The job consumes 1,206 mm.
+  - Keep the remaining 144 mm against the original bar and heat number.
+  sections:
+  - title: Receive each bar
+    text: Record its length, location and receipt reference. Bars from the same heat keep individual identities.
+  - title: Allocate whole cuts
+    text: Fraction checks each piece against the cut length on the BOM, including the saw kerf. Release an untouched allocation
+      if the plan changes.
+  - title: Deal with the remnant
+    text: Reuse the offcut, record it as scrap or transfer it into a sales order.
+  - title: Count what’s on the rack
+    text: Compare physical pieces and remaining lengths with the stock record.
+  related:
+  - title: Inventory
+    url: /parts-and-inventory/
+  - title: Traceability
+    url: /traceability/
+  - title: Bills of materials
+    url: /bill-of-materials-software/
+attendance:
+  heading: Time and attendance
+  intro: Who’s available for the next shift? Clocking, leave and absence feed into the production schedule.
+  example: An operator takes Friday afternoon off.
+  steps:
+  - Request a half-day of leave.
+  - Review who else is away before approving it.
+  - Check the revised capacity on Friday’s production schedule.
+  sections:
+  - title: Clock in at the factory
+    text: Use a shared kiosk or let staff clock in from a mobile device with location limits.
+  - title: Close the last job
+    text: Require operators to close active shop floor logs before clocking out.
+  - title: Review absence
+    text: See sickness patterns and Bradford Factor scores alongside leave and shift records.
+  - title: Add it to your plan
+    text: Time and Attendance is an optional add-on for any plan at £3 per user per month before VAT.
+  related:
+  - title: Production scheduling
+    url: /production-scheduling-software/
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  - title: User permissions
+    url: /user-management/

@@ -1,14 +1,19 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
+  {% if page.url == "/" %}
+  {% include head.html brand=true %}
+  {% else %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Fraction | {{ page.title }}</title>
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script defer src="{{ '/assets/concepts/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body class="{% if page.challenger %}challenge{% else %}quiet{% endif %}{% if page.hybrid %} hybrid{% endif %}">
+  {% unless page.url == "/" %}
   <div class="compare" role="group" aria-label="Compare homepage concepts">
     {% assign concepts = 'quiet,challenger,three' | split: ',' %}
     {% for concept in concepts %}
@@ -16,11 +21,13 @@
       <a class="switch" href="{{ path | relative_url }}" {% if page.url == path %}aria-current="page"{% endif %}>Concept {{ forloop.index }}</a>
     {% endfor %}
   </div>
+  {% endunless %}
+  <a class="skip-brand" href="#main">Skip to main content</a>
   <header class="dark">
     {% include concept-nav.html %}
     {{ content }}
   </header>
-  <main>
+  <main id="main">
     {% if page.challenger %}
       {% include concept-schedule.html %}
     {% else %}
@@ -142,5 +149,6 @@
     </div>
   </div>
   {% if page.hybrid %}{% include concept-footer.html %}{% endif %}
+  {% if page.url == "/" %}{% include brand-consent.html %}{% endif %}
 </body>
 </html>

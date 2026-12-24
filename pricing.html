@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: brand
 last_modified_at: 2026-12-18
 title: "Manufacturing ERP Pricing | Fraction ERP"
 description: "Compare Fraction ERP plans for manufacturers. Every plan includes an AI assistant with 100 free messages per month per customer."
@@ -8,261 +8,60 @@ redirect_from:
   - /cloud-erp-software/pricing/
 image: /assets/img/V3-production-tracking.webp
 ---
-
-<section class="inner-page" style="background: #37517e;">
-  <section id="pricing-hero" class="pricing" style="background: #37517e; padding: 30px 0 40px;">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title" style="padding-bottom: 15px;">
-        <h1 style="color: #fff; font-size: 32px;">Simple, Scalable Pricing for Modern Manufacturers</h1>
-        <p style="font-size: 17px; color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto;">
-          Start with a complete ERP system, then expand your control, performance, and industry capability as you grow.
-        </p>
-      </div>
-    </div>
-  </section>
-</section>
-
-<!-- ======= Pricing Cards ======= -->
-<section id="pricing" style="padding: 40px 0 50px; background: #f8f9fa;">
-  <div class="container" data-aos="fade-up">
-
-    <!-- Currency Selector -->
-    <div class="text-center mb-4">
-      <div style="display: inline-flex; flex-wrap: wrap; justify-content: center; max-width: 100%; background: #fff; border-radius: 50px; padding: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); border: 1px solid #e0e0e0;">
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>What will Fraction cost?</h1>
+    <p>Count the people who plan and manage the work. Shop floor data capture users are free.</p>
+  </div></div>
+  <section class="wrap rates" id="pricing" aria-label="Monthly subscription calculator">
+    <div class="price-controls">
+      <label>Standard users <input id="seats" type="number" min="2" step="1" value="2"></label>
+      <div role="group" aria-label="Display currency">
         {% for currency in site.data.currencies %}
-        <button type="button" class="currency-btn{% if forloop.first %} active{% endif %}" data-currency="{{ currency.code }}" data-symbol="{{ currency.symbol }}" data-rate="{{ currency.rate }}" aria-pressed="{{ forloop.first }}">{{ currency.code }}</button>
+        <button type="button" class="currency-btn" data-currency="{{ currency.code }}" data-rate="{{ currency.rate }}" data-symbol="{{ currency.symbol }}">{{ currency.code }}</button>
         {% endfor %}
       </div>
     </div>
-
-    <div class="row g-4 justify-content-center align-items-stretch">
-
+    <div class="plan-grid">
       {% for plan in site.data.pricing.plans %}
-      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="{{ forloop.index | times: 100 }}">
-        <div style="background: #fff; border-radius: 16px; padding: 0; height: 100%; border: {% if plan.popular %}2px solid #47b2e4{% elsif plan.industry %}1px solid #c0c8d4{% else %}1px solid #c0c8d4{% endif %}; box-shadow: {% if plan.popular %}0 12px 40px rgba(71,178,228,0.2){% else %}0 4px 15px rgba(0,0,0,0.06){% endif %}; position: relative; display: flex; flex-direction: column; overflow: hidden;">
-
-          <!-- Top Banner -->
-          {% if plan.popular %}
-          <div style="background: #47b2e4; color: #fff; text-align: center; padding: 8px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 1px;">Most Popular</div>
-          {% elsif plan.industry %}
-          <div style="background: #f8f9fa; color: #37517e; text-align: center; padding: 8px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; border-bottom: 1px solid #e0e0e0;">Industry Solution</div>
-          {% else %}
-          <div style="padding: 8px; font-size: 13px;">&nbsp;</div>
-          {% endif %}
-
-          <!-- Compact top section -->
-          <div style="padding: 24px 24px 20px; min-height: 180px; display: flex; flex-direction: column;">
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 700; color: #37517e; font-size: 24px; margin-bottom: 4px;">{{ plan.name }}</h3>
-
-            {% if plan.tagline %}
-            <p style="font-size: 13px; color: #47b2e4; font-weight: 500; margin-bottom: 12px;">{{ plan.tagline }}</p>
-            {% endif %}
-
-            {% if plan.price == 'custom' %}
-            <div style="margin-bottom: 12px;">
-              <span style="font-family: 'Jost', sans-serif; font-size: 24px; font-weight: 700; color: #37517e;">Custom pricing</span>
-            </div>
-            {% else %}
-            <div style="margin-bottom: 12px;">
-              <span class="plan-currency" style="font-family: 'Jost', sans-serif; font-size: 16px; color: #888; vertical-align: top;">{{ plan.currency }}</span>
-              <span class="plan-price" data-base-price="{{ plan.price }}" style="font-family: 'Jost', sans-serif; font-size: 42px; font-weight: 700; color: #37517e; line-height: 1;">{{ plan.price }}</span>
-              <span style="font-size: 14px; color: #888;">{{ plan.period }}</span>
-            </div>
-            {% endif %}
-
-          </div>
-
-          <!-- Features section -->
-          <div style="padding: 0 24px 28px; flex-grow: 1; display: flex; flex-direction: column; border-top: 1px solid #f0f0f0;">
-          <ul style="list-style: none; padding: 0; margin: 16px 0 20px; flex-grow: 1;">
-            {% if plan.inherits_label %}
-            <li style="padding: 0 0 8px; font-size: 13px; color: #37517e; font-weight: 600; line-height: 1.4;">
-              {{ plan.inherits_label }}
-            </li>
-            {% endif %}
-            {% for feature in plan.features %}
-            {% assign feature_parts = feature | split: "|" %}
-            {% assign feature_name = feature_parts[0] %}
-            {% assign feature_url = site.data.pricing.feature_links[feature_name] %}
-            <li style="padding: 5px 0; font-size: 14px; color: {% if feature_parts[1] == '*' %}#6b7280{% else %}#444{% endif %}; display: flex; align-items: flex-start; gap: 8px;">
-              <i class="bi {% if feature_parts[1] == '*' %}bi-clock{% else %}bi-check-circle-fill{% endif %}" aria-hidden="true" style="color: {% if feature_parts[1] == '*' %}#6b7280{% else %}#4caf50{% endif %}; flex-shrink: 0; margin-top: 2px;"></i>
-              <span>{% if feature_url %}<a class="pricing-feature-link" href="{{ feature_url | relative_url }}" style="color: #277ea9; text-decoration: none;">{{ feature_parts[0] }}</a>{% else %}{{ feature_parts[0] }}{% endif %}{% if feature_parts[1] %}{% if feature_parts[1] == "*" %}<a href="#pricing-coming-soon" aria-label="Coming soon" style="color: inherit; text-decoration: none;"><sup>*</sup></a>{% else %} ({{ feature_parts[1] }}){% endif %}{% endif %}</span>
-            </li>
+      <article>
+        <h2>{{ plan.name }}</h2>
+        {% if plan.industry %}
+          <p>For tooling, cavities and cycle tracking.</p>
+          <a class="more" href="{{ '/contact/' | relative_url }}">Request a price ↗</a>
+        {% else %}
+          <p><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span> per user</p>
+          <output for="seats" aria-label="{{ plan.name }} monthly total">£{{ plan.price | times: 2 }} / month</output>
+        {% endif %}
+        <details>
+          <summary>Included features</summary>
+          <p>{{ plan.inherits_label }}</p>
+          <ul>
+            {% for item in plan.features %}
+              {% assign destination = site.data.pricing.feature_links[item] %}
+              <li>{% if destination %}<a href="{{ destination | relative_url }}">{{ item | escape }}</a>{% else %}{{ item | escape }}{% endif %}</li>
             {% endfor %}
           </ul>
-
-          {% if plan.positioning %}
-          <p style="font-size: 13px; color: #888; margin-bottom: 20px; padding-top: 15px; border-top: 1px solid #e8e8e8; line-height: 1.5;">{{ plan.positioning }}</p>
-          {% endif %}
-
-          <!-- CTA -->
-          {% if plan.industry %}
-          <div style="margin-top: auto;">
-            <a href="{{ '/book-a-demo/' | relative_url }}" style="display: block; text-align: center; padding: 12px; background: #37517e; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 15px; text-decoration: none; transition: background 0.3s; margin-bottom: 8px;"
-               onmouseover="this.style.background='#2a4066'"
-               onmouseout="this.style.background='#37517e'">Book a Demo</a>
-          </div>
-          {% else %}
-          <div style="margin-top: auto;">
-            <a href="{{ '/book-a-demo/' | relative_url }}" style="display: block; text-align: center; padding: 12px; background: {% if plan.popular %}#47b2e4{% else %}#37517e{% endif %}; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 15px; text-decoration: none; transition: background 0.3s;"
-               onmouseover="this.style.background='{% if plan.popular %}#3a9fd1{% else %}#2a4066{% endif %}'"
-               onmouseout="this.style.background='{% if plan.popular %}#47b2e4{% else %}#37517e{% endif %}'">Get Started</a>
-          </div>
-          {% endif %}
-          </div><!-- end features section -->
-        </div><!-- end card -->
-      </div>
+        </details>
+      </article>
       {% endfor %}
-
     </div>
-
-    <!-- Optional Add-ons -->
-    <div class="row justify-content-center mt-4" data-aos="fade-up">
-      <div class="col-12">
-        <div style="padding: 26px 28px; border: 1px solid #b9dbea; border-radius: 16px; background: linear-gradient(135deg, #fff 0%, #f2faff 100%); box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
-          <div class="row g-4 align-items-center">
-            <div class="col-lg-3 col-md-6">
-              <span style="display: inline-block; margin-bottom: 8px; padding: 5px 10px; border-radius: 50px; background: #e5f5fc; color: #277ea9; font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;">Optional add-on</span>
-              <h3 style="margin: 0; color: #37517e; font-family: 'Jost', sans-serif; font-size: 23px; font-weight: 700;">Time &amp; Attendance</h3>
-              <p style="margin: 4px 0 0; color: #47b2e4; font-size: 14px; font-weight: 600;">Add to any Fraction ERP plan</p>
-            </div>
-            <div class="col-lg-5 col-md-6">
-              <p style="margin: 0; color: #555; font-size: 14px; line-height: 1.65;">All Time &amp; Attendance features are included, covering leave and absence, mobile and kiosk clocking, geofencing, shifts, overtime and live production availability.</p>
-            </div>
-            <div class="col-lg-2 col-md-6">
-              <div>
-                <span class="plan-currency" style="color: #888; font-family: 'Jost', sans-serif; font-size: 16px; vertical-align: top;">£</span>
-                <span class="plan-price" data-base-price="3" style="color: #37517e; font-family: 'Jost', sans-serif; font-size: 42px; font-weight: 700; line-height: 1;">3</span>
-                <span style="color: #888; font-size: 14px;">per user/month</span>
-              </div>
-            </div>
-            <div class="col-lg-2 col-md-6">
-              <a href="{{ '/time-and-attendance/' | relative_url }}" style="display: block; padding: 12px 18px; border-radius: 50px; background: #37517e; color: #fff; font-family: 'Jost', sans-serif; font-size: 14px; font-weight: 600; text-align: center; text-decoration: none; transition: background 0.3s;" onmouseover="this.style.background='#2a4066'" onmouseout="this.style.background='#37517e'">View Add-on</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Notes -->
-    <div class="text-center mt-4" style="font-size: 13px; color: #888;">
-      UK Sales Subject to VAT &nbsp;|&nbsp; Minimum two standard users
-    </div>
-
-    <style>
-      .currency-btn { border: none; background: transparent; color: #555; padding: 8px 20px; border-radius: 50px; font: 600 14px 'Jost', sans-serif; cursor: pointer; transition: all .3s; }
-      .currency-btn.active { background: #37517e; color: white; }
-    </style>
-    <script defer src="{{ '/assets/js/display-currency.js' | relative_url }}"></script>
-
-  </div>
-</section>
-
-<!-- ======= Subscription Includes ======= -->
-<section id="subscription" style="padding: 50px 0; background: #fff;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>What's Included with Every Plan</h2>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-lg-10">
-        <div class="row g-3">
-          <div class="col-md-6">
-            <div style="display: flex; align-items: flex-start; gap: 10px; padding: 10px 0;">
-              <i class="bi bi-check-circle-fill" style="color: #4caf50; font-size: 18px; flex-shrink: 0; margin-top: 2px;" aria-hidden="true"></i>
-              <span style="font-size: 15px; color: #444;"><a href="{{ site.data.ai_assistant.url | relative_url }}">AI assistant</a> — {{ site.data.ai_assistant.allowance }}</span>
-            </div>
-          </div>
-          {% for item in site.data.pricing.subscription_includes %}
-          <div class="col-md-6">
-            <div style="display: flex; align-items: flex-start; gap: 10px; padding: 10px 0;">
-              <i class="bi bi-check-circle-fill" style="color: #4caf50; font-size: 18px; flex-shrink: 0; margin-top: 2px;"></i>
-              <span style="font-size: 15px; color: #444;">{{ item }}</span>
-            </div>
-          </div>
-          {% endfor %}
-        </div>
-      </div>
-    </div>
-
-    <!-- Testimonial -->
-    <div class="row justify-content-center mt-4">
-      <div class="col-lg-8">
-        <div style="background: #f8f9fa; border-radius: 12px; padding: 28px; border-left: 4px solid #47b2e4;">
-          <i class="bi bi-quote" style="font-size: 28px; color: #47b2e4; display: block; margin-bottom: 10px;"></i>
-          <p style="font-size: 16px; color: #555; font-style: italic; margin-bottom: 14px;">"Fraction ERP has helped us to move away from our clunky spreadsheets into a more effective way of working. Data is now at our fingertips and is presented in a very clear and visual way."</p>
-          <p style="font-size: 14px; color: #37517e; font-weight: 600; margin: 0;">Remy Medway</p>
-          <p style="font-size: 13px; color: #888; margin: 0;">RMI Fabrications</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= Supporting Text ======= -->
-<section style="padding: 40px 0; background: #f8f9fa;">
-  <div class="container" data-aos="fade-up">
-    <div class="row justify-content-center">
-      <div class="col-lg-8 text-center">
-        <p style="font-size: 17px; color: #555; margin-bottom: 15px;">Not all manufacturing operations are the same.</p>
-        <p style="font-size: 17px; color: #37517e; font-weight: 600;">Fraction ERP scales from core business management to advanced operational control, with specialised solutions for industry-specific requirements.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= Support and Training ======= -->
-<section id="support-training" style="padding: 50px 0; background: #fff;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>Support and Training</h2>
-    </div>
-    <div class="row g-4 justify-content-center">
-      <div class="col-lg-4 col-md-6">
-        <div style="background: #f8f9fa; border-radius: 12px; padding: 28px; height: 100%;">
-          <i class="bi bi-headset" style="font-size: 28px; color: #47b2e4; display: block; margin-bottom: 12px;" aria-hidden="true"></i>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 18px; margin-bottom: 10px;">Unlimited Standard Support</h3>
-          <p style="font-size: 15px; color: #555; margin: 0;">Get help in the app or by email with settings, new features and suspected defects on every plan.</p>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-6">
-        <div style="background: #f8f9fa; border-radius: 12px; padding: 28px; height: 100%;">
-          <i class="bi bi-mortarboard" style="font-size: 28px; color: #4caf50; display: block; margin-bottom: 12px;" aria-hidden="true"></i>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 18px; margin-bottom: 10px;">Initial Online Training</h3>
-          <p style="font-size: 15px; color: #555; margin: 0;">Included once for each module, for the people you nominate, across several sessions if needed. Includes modules added by an upgrade.</p>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-6">
-        <div style="background: #f8f9fa; border-radius: 12px; padding: 28px; height: 100%;">
-          <i class="bi bi-building" style="font-size: 28px; color: #37517e; display: block; margin-bottom: 12px;" aria-hidden="true"></i>
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 18px; margin-bottom: 10px;">Optional Services</h3>
-          <p style="font-size: 15px; color: #555; margin: 0;">Repeat training, consultancy and customer-led requirements meetings cost &pound;75 for the first hour or part of it, then &pound;37.50 per additional half hour or part of it. UK on-site training and implementation support is &pound;600 per day plus travel. Scope and price are agreed in writing first.</p>
-        </div>
-      </div>
-    </div>
-    <p style="font-size: 13px; color: #555; text-align: center; margin: 20px auto 0; max-width: 760px;">
-      Charges are in GBP and exclude VAT where applicable. This applies to new subscriptions and new quotes from 1 January 2027 and to earlier customers from 1 February 2027. Previous arrangements continue until then, and agreed commitments will be honoured.
-      <a class="link-dark text-decoration-underline" href="{{ '/support-policy/' | relative_url }}">Read the Support Policy</a>.
-    </p>
-  </div>
-</section>
-
-<!-- ======= Bottom CTA ======= -->
-{% include data-import-summary.html title="Prepare your data for migration" %}
-
-<section id="cta" class="cta" style="background: linear-gradient(rgba(40, 58, 90, 0.85), rgba(40, 58, 90, 0.85)), url('{{ '/assets/img/V3-production-tracking.webp' | relative_url }}') center/cover no-repeat;">
-  <div class="container" data-aos="zoom-in">
-    <div class="row">
-      <div class="col-lg-8 text-center text-lg-start">
-        <h3>Not Sure Which Option Is Right for You?</h3>
-        <p>Our team can help you choose the right setup based on your production processes and growth plans.</p>
-      </div>
-      <div class="col-lg-4 cta-btn-container text-center d-flex flex-column align-items-center justify-content-center gap-2">
-        <a class="cta-btn align-middle" href="{{ '/book-a-demo/' | relative_url }}">Book a Demo</a>
-        <a href="{{ '/contact/' | relative_url }}" style="color: rgba(255,255,255,0.85); font-size: 14px; text-decoration: underline;">Contact Sales</a>
-        <a href="{{ '/erp-assessment/' | relative_url }}" data-assessment-cta="pricing" style="color: rgba(255,255,255,0.9); font-size: 13px; text-decoration: none; margin-top: 4px;">Still weighing up ERP? <span style="text-decoration: underline;">Take the free assessment</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-<style>.inner-page { padding-bottom: 0 !important; margin-bottom: 0 !important; }</style>
+    <div class="price-next"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/erp-assessment/' | relative_url }}" data-assessment-cta="pricing">Do we need ERP? ↗</a></div>
+    <p>Minimum two standard users. UK prices exclude VAT. Converted prices are estimates.</p>
+    <p>Optional <a href="{{ '/time-and-attendance/' | relative_url }}">Time &amp; Attendance</a> costs <span class="plan-currency">£</span><span class="plan-price" data-base-price="3">3</span> per user per month.</p>
+    <p><a href="{{ '/features/' | relative_url }}">Explore all features ↗</a></p>
+  </section>
+  <section id="subscription" class="wrap reading">
+    <h2>Every plan includes</h2>
+    <ul>
+      <li><a href="{{ site.data.ai_assistant.url | relative_url }}">AI assistant</a> · {{ site.data.ai_assistant.allowance }}</li>
+      {% for item in site.data.pricing.subscription_includes %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+    <h2 id="support-training">Support and training</h2>
+    <p>Ask us for help in the app or by email. Initial online training is included once for each module, including upgrades. We can split it across shorter sessions.</p>
+    <p>Repeat training, consultancy and customer-led requirements meetings cost &pound;75 for the first hour or part of it, then &pound;37.50 per additional half hour or part of it. UK on-site training and implementation support is &pound;600 per day plus travel. Scope and price are agreed in writing first.</p>
+    <p>Charges are in GBP and exclude VAT where applicable. This applies to new subscriptions and new quotes from 1 January 2027 and to earlier customers from 1 February 2027. Previous arrangements continue until then, and agreed commitments will be honoured. <a href="{{ '/support-policy/' | relative_url }}">Read the support policy</a>.</p>
+    <p><a href="{{ '/data-import/' | relative_url }}">Plan your data import ↗</a></p>
+  </section>
+</main>
+{% include brand-close.html title="Which plan fits your team?" text="Walk us through a typical order and we’ll show you which features you need." %}

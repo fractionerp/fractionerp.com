@@ -1,0 +1,28 @@
+---
+---
+/* Keep the legacy Bootstrap grid and article styles outside the shared navigation. */
+@font-face{font-family:Albert;src:url(fraction-albert-sans.woff2);font-weight:100 900;font-display:swap}
+:root{--ink:#0b1220;--paper:#f7f8fa;--line:#dde4ed;--blue:#235f99;--copper:#e6a477}
+.brand-frame{
+  {% include_relative site.css %}
+}
+.brand-frame{font:400 16px/1.5 Albert,sans-serif;background:var(--paper)}
+.brand-frame .brand img{max-width:none;width:auto}
+.brand-frame .site-footer h3{font-family:Albert,sans-serif}
+.brand-frame .nav-panel{line-height:1.5}
+.brand-frame #header{position:relative;inset:auto;padding:0;background:var(--ink)!important;z-index:997}
+.brand-frame nav .brand{color:white}
+.brand-frame .site-footer .brand{color:var(--ink)}
+.brand-frame summary{margin:0}
+.brand-frame #preferences{margin:auto}
+body,main :is(h1,h2,h3,h4,h5,p,li,a,summary,label,input,button,blockquote){font-family:Albert,sans-serif!important}
+main :is(h1,h2,h3){font-weight:500!important;letter-spacing:-.035em;text-transform:none!important}
+main h1{font-size:clamp(2rem,3.7vw,3.25rem)!important;line-height:1.14!important}
+main h2{font-size:clamp(1.5rem,2.4vw,2.125rem)!important}
+main .section-title h2:before,main .section-title h2:after{display:none}
+main [style*="background: #37517e"],main .feature-hero,main .cta{background:var(--ink)!important}
+main [style*="color: #37517e"]{color:var(--ink)!important}
+main [style*="background: #47b2e4"]{background:var(--blue)!important}
+main .breadcrumbs{margin-top:0;background:var(--paper)}
+body #main{margin-top:0;padding-top:0}
+main .blog-content{font-size:1.0625rem;line-height:1.75;color:#38485d}
