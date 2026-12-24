@@ -23,26 +23,27 @@
 .auto-head,.week-days,.week-row{display:flex;align-items:center}
 .auto-head{justify-content:space-between;margin-bottom:26px;gap:12px}
 .auto-head strong{font-size:clamp(18px,1.6vw,22px);letter-spacing:-.04em}
-#auto-run{background:#d98a52;color:var(--ink);font-weight:600}
-#auto-run:hover{background:var(--copper)}
+#auto-run,#agree-overtime{background:#d98a52;color:var(--ink);font-weight:600}
+#auto-run:hover,#agree-overtime:hover{background:var(--copper)}
 #auto-run:disabled{cursor:wait}
 #outcome>strong{color:#176550}
-.auto-head:has(+ #week .late) #auto-run{background:var(--ink);color:white}
+.auto-head:has(+ #week .week-track span) #auto-run{background:var(--ink);color:white}
 .week-days{font:13px Mono,monospace;color:#50627a;padding-bottom:12px}
 .week-days span:not(:first-child){flex:1;text-align:center}
 .week-days span:first-child,.week-row strong{width:17%}
 .week-row{border-top:1px solid var(--line)}
 .week-row strong{font-weight:500}
-.week-track{flex:1;display:grid;grid-template-columns:repeat(10,1fr);background:linear-gradient(to right,var(--line) 1px,transparent 1px) 0 0/20% 100%;padding-block:10px;height:62px}
-.week-track>span{display:flex;align-items:center;justify-content:center;white-space:pre;margin-inline:2px;background:#dceaf8;color:#194977;font-size:14px;font-weight:550;border-radius:6px;min-width:0}
+.week-track{container-type:inline-size;flex:1;position:relative;background:linear-gradient(to right,var(--line) 1px,transparent 1px) 0 0/20% 100%;padding-block:10px;height:62px}
+.week-track>span{position:absolute;inset-block:10px;display:flex;align-items:center;justify-content:center;white-space:pre;margin-inline:1.5px;background:#dceaf8;color:#194977;font-size:14px;font-weight:550;border-radius:6px;min-width:0}
 .week-row:nth-child(odd) .week-track>span{background:#e5eaf1;color:#35465d}
 .week-row .week-track>span.late{background:#ffdfcd;color:#842a0b;box-shadow:inset 0 0 0 1px #c84719}
 @media(prefers-reduced-motion:no-preference){
-  .week-track>span{animation:place-order .32s ease-out var(--delay) backwards}
+  .week-track>span{transition:left .7s ease,width .7s ease;animation:place-order .32s ease-out var(--delay) backwards}
   @keyframes place-order{from{opacity:0;transform:translateY(-5px)}}
 }
 #outcome{border-top:1px solid var(--line);padding-top:20px;color:#465369}
-.late-orders{background:#fff1e8;color:#842a0b;padding:12px 16px;border-radius:8px;margin-top:12px;font-size:14px}
+.week-row .week-track>span.recovered{background:#d6f1e7;color:#125541;box-shadow:inset 0 0 0 1px #389574}
+.late-orders{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff1e8;color:#842a0b;padding:12px 16px;border-radius:8px;margin-top:12px;font-size:14px}
 .late-orders strong{display:block;margin-bottom:5px;font-size:16px}
 .auto-modes{margin-top:var(--section-gap,56px)}
 .mode-list{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;text-align:left;margin:36px 0}
@@ -50,7 +51,7 @@
 .mode-list h3{margin:10px 0;font-weight:550}
 .mode-list p{color:#bdcada;margin:0;font-size:1rem}
 .auto-modes>p{max-width:none;border-top:1px solid #30405a;padding-top:22px;margin-bottom:0;font-size:.9375rem}
-@media(max-width:940px){
+@media(max-width:1100px){
   .week-track>span span{display:none}
 }
 @media(max-width:700px){
@@ -59,10 +60,17 @@
   .week-row strong{font-size:12px}
   .week-days span:first-child,.week-row strong{width:25%}
   .week-track{height:50px}
-  .week-track>span{margin-inline:1px}
+  .week-track>span{font-size:clamp(8px,2.4vw,11px)}
   .mode-list{grid-template-columns:1fr;gap:22px;margin:28px 0}
   .mode-list>div{padding-left:40px;position:relative}
   .mode-list svg{position:absolute;left:0}
   .mode-list h3{margin-top:0}
   .scheduling .scenario{padding-block:48px}
 }
+
+#week{position:relative}
+.dependency-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:#506b8b;stroke-width:1.5;stroke-linejoin:round;fill:none}
+#agree-overtime{white-space:normal}
+#agree-overtime[hidden]{display:none}
+@container(max-width:850px){.week-track>span span{display:none}}
+@container(max-width:245px){.week-track>span{font-size:8px}}

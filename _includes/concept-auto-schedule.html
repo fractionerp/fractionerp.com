@@ -19,8 +19,10 @@
         <div class="week-track" role="group" aria-label="{{ centre }}"></div>
       </div>
       {% endfor %}
+      <svg aria-hidden="true" class="dependency-lines"><path id="dependencies"/></svg>
     </div>
     <div id="outcome" role="status" aria-atomic="true">15 orders waiting to be scheduled</div>
+    <button id="agree-overtime" class="pill" type="button" hidden>Great, overtime agreed!</button>
   </div>
   <div class="auto-modes">
     <h2>How much of the plan can change?</h2>
