@@ -58,7 +58,7 @@ function schedule(extend) {
       block.style.width = 'calc(' + (100 * (finish - start) / days.length) + '% - 3px)';
       block.title = 'WO ' + id + ' · ' + part + ' · Due ' + due + ' · Finishes ' + days[Math.ceil(finish) - 1];
       block.setAttribute('aria-label', block.title);
-      const operation = {block, row, due, previous, finish, late: finish > days.indexOf(due) + 1};
+      const operation = {id, block, row, part, due, previous, finish, late: finish > days.indexOf(due) + 1};
       operations[index++] = operation;
       orders.set(id, operation);
     }
@@ -114,16 +114,58 @@ async function play(extend) {
     run.textContent = 'Great News! Overtime agreed.';
   } else {
     affected.forEach(job => job.block.classList.add('recovered'));
+    // The two recovered orders belong to the same customer in this demo.
+    const dates = affected.map(({id}) => orders.get(id))
+      .sort((a, b) => a.finish - b.finish)
+      .map(({part, finish}) => part + ' · ' + days[Math.ceil(finish) - 1]);
     const result = document.createElement('div');
-    result.textContent = 'Overtime confirmed. Brackets ready Wednesday, rollers ready Thursday.';
+    result.textContent = dates.join('  /  ');
     outcome.append(result);
-    run.dataset.action = 'reset';
-    run.textContent = 'Reset schedule';
+    run.dataset.action = 'report';
+    run.textContent = 'View delivery report';
   }
   run.disabled = false;
 }
 
+function showDeliveryReport() {
+  const title = document.createElement('strong');
+  title.textContent = 'Works Orders · Delivery schedule';
+  const customer = document.createElement('div');
+  customer.className = 'delivery-source';
+  customer.textContent = 'To Northfield Engineering · Demo customer';
+  const report = document.createElement('div');
+  report.className = 'delivery-report';
+  for (const id of [112, 104]) {
+    const {part, finish} = orders.get(id);
+    const line = document.createElement('div');
+    const date = document.createElement('strong');
+    date.textContent = days[Math.ceil(finish) - 1];
+    line.append('WO ' + id + ' · ' + part, date);
+    report.append(line);
+  }
+  outcome.replaceChildren(title, customer, report);
+  run.dataset.action = 'email';
+  run.replaceChildren(document.getElementById('delivery-email').content.cloneNode(true));
+}
+
+// Local animation only. No customer data or email service is involved.
+async function simulateDeliveryEmail() {
+  run.disabled = true;
+  run.dataset.action = 'sending';
+  const source = outcome.querySelector('.delivery-source');
+  source.textContent = 'Sending delivery schedule from Works Orders…';
+  const envelope = run.querySelector('svg');
+  run.replaceChildren(envelope, 'Sending…');
+  await Promise.allSettled(envelope.getAnimations().map(animation => animation.finished));
+  source.textContent = 'Demo email sent to Northfield Engineering.';
+  run.dataset.action = 'reset';
+  run.textContent = 'Reset schedule';
+  run.disabled = false;
+}
+
 run.addEventListener('click', () => {
+  if (run.dataset.action === 'report') return showDeliveryReport();
+  if (run.dataset.action === 'email') return simulateDeliveryEmail();
   if (run.dataset.action !== 'reset') return play(run.dataset.action === 'overtime');
   delete run.dataset.action;
   tracks.forEach(track => track.replaceChildren());
