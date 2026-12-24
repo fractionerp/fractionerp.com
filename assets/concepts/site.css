@@ -39,6 +39,9 @@ p{font-size:clamp(17px,1.52vw,22px);line-height:1.45;letter-spacing:-.015em;max-
 .quiet .intro p,footer p,.quiet .lead p{margin-inline:auto}
 .quiet .actions,footer .actions{justify-content:center}
 .quiet #order{margin-top:-170px;max-width:1030px}
+.workflow-note{text-align:center;margin-top:12px}
+.workflow-note a{display:inline-block;padding:6px 0;color:#50627a;font-size:.875rem;font-weight:400}
+.workflow-note a:hover,.workflow-note a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .split{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:7%}
 .challenge .intro{padding:6vw 0 8vw;grid-template-columns:1.1fr 1fr;gap:3%}
 .challenge h1{font-size:clamp(50px,6vw,86px);font-weight:500;margin-top:24px}
