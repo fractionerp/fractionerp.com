@@ -102,49 +102,28 @@ feature_links:
   AI Assistant: /ai-assistant/
   Sales Order Management: /sales-order-management-software/
   Bill of Materials: /bill-of-materials-software/
-  Parts: /parts-and-inventory/
   Works Orders: /works-orders/
   MRP Demand: /mrp-software/
   Purchasing: /purchasing-inventory-software/
   Non Conformance Reports: /non-conformance-reports/
   Shopfloor Data Capture: /shopfloor-data-capture-software/
-  Shipping: /shipping/
-  Invoicing: /invoicing/
   Accounts Integrations: /accounting-integrations/
-  Dashboard: /erp-dashboard/
-  Reports: /reports/
   Automatic Production Scheduling: /production-scheduling-software/#schedule
-  Drag and Drop Production Scheduling: /production-scheduling-software/
   MRP Demand + Forecast: /purchasing/
   Key Performance Indicators (KPIs): /erp-key-performance-indicators/
   Task Management: /erp-task-management/
-  NCR Analytics: /non-conformance-reports/
-  Production KPIs: /erp-key-performance-indicators/
   Calibration Log: /calibration-log/
   Serial Traceability: /traceability/
-  Batch Traceability: /traceability/
   SOPs: /sop-software/
-  Customer Returns: /customer-returns/
   Inspection Reports: /inspection-data/
   API Integration: /api-integrations/
   E-commerce Integration: /ecommerce-integrations/
   CRM: /crm/
   Training Log: /training-log/
-  Visitor Registration: /visitor-kiosk/
   Intelligence Centre: /ai-in-erp/
-  Sales Analytics: /manufacturing-sales-analytics/
   Risk Assessments: /risk-assessment-software/
-  COSHH Register: /health-safety-software/#coshh-register
   Bar Stock Management: /bar-stock-management-software/
-  Multi-stock Locations: /parts-and-inventory/#example
-  Price List Management: /bill-of-materials-software/#costing
-  RFQ's for purchasing: /purchasing/#example
   Mould & tool management: /erp-for-injection-moulding/#details
-  BOMs defined by material content: /erp-for-injection-moulding/#example
-  Demand calculated with scrap rates: /erp-for-injection-moulding/#details
-  Industry-specific packaging & labelling: /erp-for-injection-moulding/#details
-  Cavity and cycle tracking: /erp-for-injection-moulding/#details
-  Production run visibility: /erp-for-injection-moulding/#example
   InTouch monitoring integration: /manufacturing-integrations/
 
 subscription_includes:
