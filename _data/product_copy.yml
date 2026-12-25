@@ -198,7 +198,8 @@ parts-and-inventory:
   - title: VEND and on-demand replenishment
     id: replenishment
     items:
-    - Use VEND as a digital vending machine for consumables
+    - text: Use VEND as a digital vending machine for consumables
+      url: /consumable-management/#vend
     - Deduct the quantity from stock as soon as it’s issued
     - Scan a QR code to request more stock from the shop floor
     - text: Review requests on the dashboard before placing an order
@@ -426,7 +427,7 @@ purchasing:
     - text: Consolidate material requirements across manufacturing jobs in MRP
       url: /mrp-software/#purchasing
     - text: Review on-demand replenishment requests from the shop floor
-      url: /parts-and-inventory/#replenishment
+      url: /consumable-management/#replenishment
     - Turn selected requests into supplier RFQs or purchase orders
   - title: Suppliers and prices
     id: quotes
@@ -812,7 +813,7 @@ stock:
     id: consumables
     items:
     - text: Issue consumables with VEND, a digital vending machine
-      url: /parts-and-inventory/#replenishment
+      url: /consumable-management/
     - Scan a QR code to request a top-up
     - See replenishment requests on the dashboard
   - title: Stock control
@@ -1187,3 +1188,45 @@ production-scheduling:
     - Review why an order could not be scheduled
     - text: Email customers a delivery schedule from works orders
       url: /works-orders/#tracking
+
+consumables:
+  heading: Consumable management
+  intro: Keep track of drills, gloves and cutting inserts as they leave stores. When supplies run low, request more from the shop floor.
+  feature_list_title: Consumable management features
+  feature_list:
+  - title: VEND
+    id: vend
+    items:
+    - Choose which part categories are available in VEND
+    - Issue consumables in the part’s stock unit
+    - Record the stock movement as soon as the issue is confirmed
+  - title: On-demand replenishment
+    id: replenishment
+    items:
+    - Set parts up for on-demand requests
+    - Scan the QR label and enter the quantity needed
+    - Review a recent request on mobile before sending another
+  - title: Purchasing
+    id: purchasing
+    items:
+    - Review outstanding requests together on the dashboard
+    - text: Request a price from a supplier
+      url: /supplier-rfqs/
+    - text: Raise a purchase order for selected requests
+      url: /purchasing/#purchase-orders
+  - title: Back in stores
+    id: stores
+    items:
+    - Book in the quantity that arrives against the order
+    - Choose the receiving location and bin
+    - text: Scan bin labels during a stocktake
+      url: /parts-and-inventory/#movements
+  related:
+  - title: Parts and inventory
+    url: /parts-and-inventory/
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: Mobile ERP
+    url: /mobile-erp/
+  cta: What do you keep running out of?
+  invite: Pick a consumable you use every day. We’ll show you how to issue it, request more and follow the order through to delivery.

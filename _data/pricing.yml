@@ -81,6 +81,7 @@ plans:
       - Risk Assessments
       - COSHH Register
       - Bar Stock Management
+      - Consumables
 
   - name: Moulding Edition
     summary: Plan moulds, track cavities and monitor each run.
@@ -126,6 +127,7 @@ feature_links:
   Intelligence Centre: /ai-in-erp/
   Risk Assessments: /risk-assessment-software/
   Bar Stock Management: /bar-stock-management-software/
+  Consumables: /consumable-management/
   Mould & tool management: /erp-for-injection-moulding/#details
   InTouch integration: /manufacturing-integrations/
 

@@ -42,6 +42,8 @@ materials:
     url: /purchasing/
   - title: Supplier RFQs
     url: /supplier-rfqs/
+  - title: Consumable management
+    url: /consumable-management/
   - title: Bar stock and offcuts
     url: /bar-stock-management-software/
 

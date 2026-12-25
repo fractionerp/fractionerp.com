@@ -52,7 +52,7 @@ test('demo and guide forms keep submission and redirect targets', () => {
 test('product pages and feature directory link to existing pages and sections', () => {
   const menu = read('index.html').match(/<details class="nav-dropdown product-menu">([\s\S]*?)<\/details>/)[1];
   const routes = new Set(['features/', 'pricing/', 'customer-price-lists/',
-    'parts-and-inventory/', 'purchasing/', 'supplier-rfqs/']);
+    'parts-and-inventory/', 'purchasing/', 'supplier-rfqs/', 'consumable-management/']);
   for (const [, href] of menu.matchAll(/href="([^"]+)"/g)) {
     const target = new URL(href, base);
     const route = target.pathname.slice(base.pathname.length);
