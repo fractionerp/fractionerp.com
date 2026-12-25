@@ -76,27 +76,22 @@ contracts:
     - text: Manage customer price lists in bulk
       url: /sales-order-management-software/#price-lists
     - Set quantity breaks
-    - Schedule price changes in advance
-    - Set lot prices and minimum order quantities (MOQ)
+    - Quote by the lot
     - Quote in multiple currencies with automatic daily rate updates
   - title: Sales orders and payments
     id: sales-orders
     items:
-    - Convert accepted quotes to sales orders
+    - Set minimum order quantities and pack sizes for each part
     - Check for duplicate customer references
     - Copy an order for repeat work
     - text: Raise a proforma invoice for payment up front
       url: /invoicing/#proforma
-    - Select order lines or a percentage of the contract value
-  - title: Stock allocation and production
+  - title: Stock allocation
     id: stock-allocation
     items:
     - Allocate finished stock to a sales order line
     - Split allocations across stock locations
     - Reserve specific serial numbers
-    - Compare reserved and picked quantities
-    - text: Check material demand for parts to manufacture
-      url: /mrp-software/#example
   - title: Sales performance
     id: sales-performance
     items:
@@ -109,7 +104,7 @@ contracts:
   related:
   - title: Bill of materials
     url: /bill-of-materials-software/
-  - title: Material planning
+  - title: Material requirements planning (MRP)
     url: /mrp-software/
   - title: Works orders
     url: /works-orders/

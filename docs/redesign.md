@@ -22,6 +22,11 @@ The supplied six-month Search Console pages export contains 843 clicks in its li
 
 Blog URLs accounted for 101 clicks across 41 URLs with clicks. The export only lists 168 blog URLs. Review missing or low-click articles for current accuracy, useful links and referral or conversion value before consolidating. Keep release history dated. Review overlapping comparisons and MRP guides in groups. Record a relevant replacement before redirecting any page.
 
+## Feature pages to revisit
+
+- Inventory management should cover picking, location and bin codes, and how to compare reserved and picked quantities.
+- Plan a dedicated customer price lists page covering bulk updates, quantity breaks and scheduled price changes. Sales Orders currently hosts the price list section linked from Pricing.
+
 ## Demonstration queue
 
 The homepage, scheduling and BOM have working local simulations. Other examples live in `_data/product_copy.yml`. The static sequences serve as useful content until each simulation replaces the example section. Keep one primary action at a time and allow reset after the result.
