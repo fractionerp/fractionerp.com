@@ -1243,13 +1243,14 @@ attendance:
   - title: Shift exceptions
     id: exceptions
     items:
-    - Set limits for late starts and early finishes
+    - Set separate thresholds in minutes for late starts and early finishes
     - Find missing clock-ins and clock-outs
     - Correct a shift and see who changed it and when
   - title: Overtime rules and rates
     id: overtime
     items:
-    - Set how many hours count as standard time each week
+    - Set separate overtime thresholds in minutes for early starts and late finishes
+    - Set the weekly overtime threshold in hours
     - Choose which days each overtime rate applies to, such as time and a half on Saturdays
     - Approve extra hours manually or automatically
     - Account for unpaid breaks and time worked to make up a late start
