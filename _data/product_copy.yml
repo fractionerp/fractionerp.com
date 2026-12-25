@@ -485,13 +485,42 @@ calibration-log:
   heading: Calibration records
   intro: Check which gauges are due for calibration and find their certificates.
 inspection-data:
-  heading: Inspection records
-  intro: Put the checks on the job. Record the results at the bench.
-  example: Checking the bore on a drive flange.
-  steps:
-  - Set the inspection requirement on the BOM.
-  - Measure the bore and record the result on the shop floor.
-  - Review the inspection record against the works order.
+  heading: Inspection data
+  intro: Set the checks for each operation. Operators record measurements, observations and photos at the machine. Fraction brings them together in one works order report.
+  feature_list_title: Inspection data features
+  feature_list:
+  - title: Inspection routines
+    id: routines
+    items:
+    - Create reusable routines for parts and processes
+    - text: Attach a routine to a BOM operation
+      url: /bill-of-materials-software/#instructions
+    - Tailor checks to a specific operation
+    - Choose checks per part, per batch or at a sampling interval
+  - title: Measurements and evidence
+    id: results
+    items:
+    - Set dimensional tolerances and threshold values
+    - Configure text fields, dropdowns and photo requirements
+    - text: Record results in SFDC on desktop or mobile
+      url: /shopfloor-data-capture-software/#inspection
+    - Save a partial inspection and return to finish it
+  - title: Failed checks
+    id: rejection
+    items:
+    - Identify measurements outside tolerance
+    - text: Record scrap and raise a replacement works order
+      url: /works-orders/#scrap
+    - text: Raise an NCR against the job for investigation
+      url: /non-conformance-reports/
+  - title: Works order reports
+    id: reports
+    items:
+    - Review results and photos by operation
+    - Print the inspection report from the works order
+    - Keep the original job requirements when a template changes
+  cta: What do you check before a part leaves the shop?
+  invite: Bring a drawing and we’ll show you how to build the inspection routine in Fraction.
 traceability:
   heading: Batch and serial traceability
   intro: A supplier calls about a suspect batch. Find the jobs that used it and the customers who received the finished parts.
