@@ -198,6 +198,7 @@ works-orders:
     - Change material allocations by location, batch or serial number
     - List finished part serial numbers on the route card
     - Record partial completions as parts come off the machine
+    - Backflush inventory as you record finished parts, deducting the materials used from stock
     - Book finished parts into a stock location and bin
     - Release unused materials when closing a job short
   cta: What changes once a job is on the shop floor?
