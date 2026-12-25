@@ -135,7 +135,6 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .support-columns dt span{color:#315477;font-variant-numeric:tabular-nums}
 .support-columns dd{margin:6px 0 0;color:#465369;font-size:.9375rem;line-height:1.55}
 .pricing-support .support-approval{max-width:none;border-top:1px solid var(--line);padding-top:24px;color:var(--ink);font-size:1rem}
-.pricing-support .support-terms{margin:10px auto 0;max-width:660px;font-size:.875rem;line-height:1.55}
 .pricing-support .actions{margin-top:22px;gap:12px 26px;flex-wrap:wrap;color:var(--blue)}
 .pricing-support a:hover{text-decoration:underline}
 @media(max-width:720px){.support-columns{grid-template-columns:1fr;gap:28px;margin-top:28px}}
