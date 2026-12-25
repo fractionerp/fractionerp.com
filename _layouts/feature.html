@@ -7,7 +7,10 @@ layout: brand
 {% assign heading = story.heading | default: feature.h1 %}
 {% assign intro = story.intro | default: feature.intro %}
 {% assign target = nil %}
-{% if story.example %}
+{% if page.example_action %}
+  {% assign target = 'example' %}
+  {% assign action = page.example_action %}
+{% elsif story.example %}
   {% assign target = 'example' %}
   {% assign action = story.action | default: 'Follow the job' %}
 {% elsif story.feature_list %}
@@ -32,6 +35,7 @@ layout: brand
       <p class="wrap feature-flow-summary">{{ story.workflow_summary }}</p>
     {% endif %}
   {% endif %}
+  {% if page.content_before_screens %}{{ content }}{% endif %}
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
   {% if page.content_after_screens %}{{ content }}{% endif %}
   {% if story.examples %}
@@ -79,7 +83,7 @@ layout: brand
       <iframe loading="lazy" src="{{ video | escape }}" title="{{ feature.video.title | default: page.title | escape }}" allowfullscreen></iframe>
     </details>
   {% endif %}
-  {% unless page.content_after_screens %}{{ content }}{% endunless %}
+  {% unless page.content_before_screens or page.content_after_screens %}{{ content }}{% endunless %}
   {% assign related = story.related | default: feature.related %}
   {% if related %}
     <div class="wrap related">
