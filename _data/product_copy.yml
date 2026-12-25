@@ -1236,7 +1236,7 @@ attendance:
     - Set each employee’s leave allowance and configure your own leave types
     - Check remaining days and request full or half days from a phone
     - Receive email notifications about leave requests
-    - Check team cover before approving leave
+    - Set absence limits by team or job function and flag overlapping requests
   - title: Shift exceptions
     id: exceptions
     items:

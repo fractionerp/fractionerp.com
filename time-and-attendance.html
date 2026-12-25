@@ -13,8 +13,8 @@ feature_key: attendance
   <div>
     <small>Leave and production scheduling</small>
     <h2 id="availability-heading">Friday afternoon off? The schedule already knows.</h2>
-    <p>Alex requests half a day on the phone. Check who else is away and approve the request. Fraction updates Alex’s availability on the production schedule automatically.</p>
-    <p>The planner can see that Alex is available for the morning shift only. There’s no second calendar to update.</p>
+    <p>Alex requests Friday afternoon off by phone. Approve the request and Fraction updates the production schedule automatically.</p>
+    <p>Set a limit on how many people from the same team or job function can be off on the same day. If only one inspector can be away, Fraction flags a second request before you approve it.</p>
     <p><a class="more" href="{{ '/production-scheduling-software/' | relative_url }}">Explore production scheduling{% include link-arrow.html %}</a></p>
   </div>
   <div class="price-sample">
@@ -90,7 +90,7 @@ feature_key: attendance
     const approved = capacity.classList.toggle('approved');
     capacity.querySelector('[data-afternoon]').textContent = approved ? 'Annual leave' : 'Available';
     capacity.querySelector('[role=status]').textContent = approved
-      ? '4 hours available · Schedule updated'
+      ? '4 hours available · Schedule updated. If another inspector requests Friday off, Fraction flags the clash.'
       : '8 hours available · Half-day request pending';
     approval.textContent = approved ? 'Reset example' : 'Approve leave';
   });
