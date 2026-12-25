@@ -1,4 +1,5 @@
 ---
+last_modified_at: 2026-12-25
 layout: brand
 title: "Production Scheduling Software | Fraction ERP"
 description: "Take control of your production schedule — connecting orders, capacity, and materials in one system. Deliver on time, every time."
@@ -38,25 +39,26 @@ demo_script: auto-schedule
         <div>
           <h3>Work forwards or backwards</h3>
           <p>Schedule from the first available slot to find a finish date. Already agreed a delivery date? Work backwards to see when to start.</p>
-          <a class="more" href="{{ '/works-orders/' | relative_url }}">Works orders ↗</a>
+          <a class="more" href="{{ '/works-orders/' | relative_url }}">Works orders{% include link-arrow.html %}</a>
         </div>
         <div>
           <h3>Check what’s available</h3>
           <p>Let Fraction place operations into free slots for machines and operators. Check material requirements against stock and incoming orders.</p>
-          <a class="more" href="{{ '/mrp-software/' | relative_url }}">Material planning ↗</a>
+          <a class="more" href="{{ '/mrp-software/' | relative_url }}">Material planning{% include link-arrow.html %}</a>
         </div>
         <div>
           <h3>Give each team a work list</h3>
           <p>Each work centre gets its jobs in sequence. As operators record progress, you can see where the plan is slipping.</p>
-          <a class="more" href="{{ '/shopfloor-data-capture-software/' | relative_url }}">Shop floor data capture ↗</a>
+          <a class="more" href="{{ '/shopfloor-data-capture-software/' | relative_url }}">Shop floor data capture{% include link-arrow.html %}</a>
         </div>
       </div>
     </section>
+    {% include product-feature-list.html story=site.data.product_copy.production-scheduling %}
   </main>
   <div class="dark closing">
     <div class="wrap">
       <h2>Bring us a tricky job.</h2>
       <p>Tell us which machines it needs and when it’s due. We’ll schedule it together in Fraction.</p>
-      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a></div>
+      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing{% include link-arrow.html %}</a></div>
     </div>
   </div>

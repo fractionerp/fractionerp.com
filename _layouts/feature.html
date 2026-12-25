@@ -35,7 +35,7 @@ layout: brand
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
   {% if page.content_after_screens %}{{ content }}{% endif %}
   {% if story.examples %}
-    <section class="feature-examples" aria-label="Practical examples">
+    <section{% unless story.example or page.demo_script %} id="example"{% endunless %} class="feature-examples" aria-label="Practical examples">
       <div class="wrap">
         {% for example in story.examples %}
           <article>
@@ -61,28 +61,7 @@ layout: brand
   {% endif %}
   {% assign capabilities = story.sections | default: feature.sections %}
   {% if story.feature_list %}
-    <section class="wrap feature-list" id="details" aria-labelledby="feature-list-title">
-      <h2 id="feature-list-title">{{ story.feature_list_title }}</h2>
-      <div class="feature-groups">
-        {% for group in story.feature_list %}
-          <section id="{{ group.id }}">
-            <h3>{{ group.title }}</h3>
-            <ul>
-              {% for item in group.items %}
-                <li>
-                  {% if item.url %}
-                    <a href="{{ item.url | relative_url }}">{{ item.text | escape }}{% include link-arrow.html %}</a>
-                  {% else %}
-                    {{ item | escape }}
-                  {% endif %}
-                </li>
-              {% endfor %}
-            </ul>
-          </section>
-        {% endfor %}
-      </div>
-      <p>Features vary by plan. <a href="{{ '/pricing/' | relative_url }}#pricing">Compare plans{% include link-arrow.html %}</a></p>
-    </section>
+    {% include product-feature-list.html story=story %}
   {% elsif capabilities %}
     <section class="wrap capabilities" id="{{ feature.metric_anchor | default: 'details' }}">
       {% for item in capabilities %}

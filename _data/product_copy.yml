@@ -1,11 +1,55 @@
 crm:
   heading: Manufacturing CRM
-  intro: Who spoke to the customer last? See the enquiry, the conversation and the next call alongside their orders.
-  example: A customer calls for an update.
-  steps:
-  - Open the customer record.
-  - Check the last conversation and current orders.
-  - Assign a follow-up to the person who can answer.
+  intro: Who spoke to the customer last? See the conversation, the open quote and who’s following up, all on the customer record.
+  examples:
+  - title: A drawing arrives
+    from: Enquiry
+    to: Rev B
+    text: Attach the revised drawing to the enquiry. The estimator can check the new dimensions before updating the price.
+  - title: “Call me on Friday”
+    from: Phone call
+    to: Task
+    text: Log what the buyer said and give the follow-up to a colleague with a due date. Friday comes round surprisingly quickly.
+  - title: A repeat order
+    from: Their reference
+    to: Your part
+    text: Look up the customer’s part number and check the previous order before quoting the next batch.
+  feature_list_title: Manufacturing CRM features
+  feature_list:
+  - title: Customers and contacts
+    id: customers
+    items:
+    - Keep purchasing and engineering contacts with the company record
+    - Store multiple delivery addresses for each customer
+    - Match customer part numbers to your own
+    - Import customer delivery addresses and credit limits
+  - title: Conversation history
+    id: activity
+    items:
+    - Log calls, meetings, emails and notes
+    - Record the contact and date for each conversation
+    - Filter the activity history by event type
+    - Review tasks alongside customer conversations
+  - title: Enquiries and follow-ups
+    id: follow-ups
+    items:
+    - text: Create a follow-up task from the customer record
+      url: /erp-task-management/
+    - Assign a named owner and a due date
+    - Keep drawings and files with the enquiry
+    - text: Follow a quote through to a sales order
+      url: /sales-order-management-software/
+  - title: Commercial details
+    id: sales
+    items:
+    - text: Set agreed prices for individual customers
+      url: /customer-price-lists/
+    - Check order history and customer references
+    - Review quote activity by owner
+    - text: Compare sales by customer and account manager
+      url: /manufacturing-sales-analytics/
+  cta: What happens after the first call?
+  invite: Follow a customer enquiry from a drawing in your inbox to a confirmed order.
 contracts:
   heading: Quotes and sales orders
   intro: Keep the drawings, prices and customer conversations together from the first enquiry to the confirmed order.
@@ -74,7 +118,7 @@ contracts:
     - text: Use selling prices from the bill of materials
       url: /bill-of-materials-software/#costing
     - text: Manage customer price lists in bulk
-      url: /sales-order-management-software/#price-lists
+      url: /customer-price-lists/
     - Set quantity breaks
     - Quote by the lot
     - Quote in multiple currencies with automatic daily rate updates
@@ -112,12 +156,56 @@ contracts:
   invite: Tell us what you make. We’ll show you how a similar job goes from enquiry to production in Fraction.
 parts-and-inventory:
   heading: Parts and inventory
-  intro: Check how many you have, where they are and which batch they came from.
-  example: Where did the last batch go?
-  steps:
-  - Look up the part number.
-  - Check the balance at each location.
-  - Follow the stock movements back to the job.
+  intro: You have 100 in stock. How many can you promise? Check reservations, locations and incoming orders before committing to a date.
+  examples:
+  - title: Check free stock
+    from: 100 on hand
+    to: 35 free
+    text: Two jobs have already reserved 65 blanks. You can offer 35 without taking material from either job.
+  - title: Pick from two bins
+    from: 18 + 6
+    to: 24 picked
+    text: Pick 18 flanges from bin A3 and six from B2. Compare the picked quantities with the reservation before dispatch.
+  - title: Count on the shelf
+    from: 35 expected
+    to: 34 counted
+    text: Check the stock movements for that bin. If a part really is missing, record the adjustment against the right location.
+  feature_list_title: Inventory management features
+  feature_list:
+  - title: Part records
+    id: parts
+    items:
+    - Keep drawings and files with the part revision
+    - Set minimum order quantities and pack sizes
+    - Record customer and supplier part numbers
+    - text: Manage sales prices and quantity breaks
+      url: /customer-price-lists/
+  - title: Locations and picking
+    id: picking
+    items:
+    - Give each stock location and bin its own code
+    - Print QR labels for locations and bins
+    - Split reservations and picks across bins
+    - Check reserved quantities against picked quantities
+  - title: Stock movements
+    id: movements
+    items:
+    - Receive goods into a default bin or choose another
+    - Transfer stock between locations
+    - Review transaction notes when investigating a discrepancy
+    - Count stock on mobile or print a count sheet
+  - title: Replenishment and traceability
+    id: replenishment
+    items:
+    - Review stock alerts and orders already due
+    - text: Plan purchases or stock works orders in MRP
+      url: /mrp-software/#forecast
+    - text: Check batch expiry dates and allocate oldest receipts first
+      url: /traceability/#fifo-stock-management
+    - text: Track lengths and reusable offcuts
+      url: /bar-stock-management-software/
+  cta: Where’s the rest of that batch?
+  invite: Follow a part from the goods-in bin to a reservation, a pick and a shipment.
 works-orders:
   heading: Works orders
   intro: Make to order or replenish stock. Give the shop floor the drawings, materials and instructions for each job, then follow progress operation by operation.
@@ -291,12 +379,61 @@ shop-floor-data-capture:
   invite: Follow a job from the operator’s screen to the production office in a live demo.
 purchasing:
   heading: Purchasing
-  intro: See what’s missing for the next job, order it and check it in when it arrives.
-  example: Six blanks, two suppliers.
-  steps:
-  - Request prices for the missing material.
-  - Choose a supplier and issue the purchase order.
-  - Match the delivery to the order when it arrives.
+  intro: Turn material demand into supplier quotes and purchase orders. See what’s been approved, what’s due and what’s still missing.
+  examples:
+  - title: Buy together
+    from: 4 jobs
+    to: 1 order line
+    text: Combine the same grade of steel across four jobs before asking for a price. Keep lines separate when the delivery dates differ.
+  - title: Check the spend
+    from: £2,000 limit
+    to: £2,400 order
+    text: The order exceeds the buyer’s approval limit. Get approval from someone with the right spending authority before sending it.
+  - title: A short delivery
+    from: 50 ordered
+    to: 8 outstanding
+    text: Receive 42 against the purchase order. The buyer can chase the missing eight while production gets started with the first delivery.
+  feature_list_title: Purchasing features
+  feature_list:
+  - title: Suppliers and prices
+    id: suppliers
+    items:
+    - Store supplier contacts and their part numbers
+    - Set supplier preferences for each part
+    - text: Request quotes by supplier category
+      url: /supplier-rfqs/
+    - Compare quoted prices and delivery dates
+  - title: Purchase orders
+    id: purchase-orders
+    items:
+    - text: Raise orders directly from MRP demand
+      url: /mrp-software/#purchasing
+    - Order from the part record or copy a previous order
+    - Edit multiple order lines together
+    - Review the exchange rate on a foreign currency order
+  - title: Approvals and issue
+    id: approvals
+    items:
+    - Set purchase approval permissions and spending limits
+    - Check order values before approval
+    - Email the approved purchase order and copy colleagues
+  - title: Goods received
+    id: receiving
+    items:
+    - Record part deliveries and supplier delivery references
+    - text: Book goods into a location or bin
+      url: /parts-and-inventory/#movements
+    - Record cast, batch or serial details where required
+    - Track the balance still due on each line
+  related:
+  - title: Supplier RFQs
+    url: /supplier-rfqs/
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: Material planning
+    url: /mrp-software/
+  cta: What’s holding up production?
+  invite: Follow a shortage through supplier quotes, purchase approval and delivery.
 sop-software:
   heading: Standard operating procedures
   intro: Give the operator the current instructions for the job and keep a record of who’s read them.
@@ -325,20 +462,99 @@ inspection-data:
   - Review the inspection record against the works order.
 traceability:
   heading: Batch and serial traceability
-  intro: Start with a batch number. Find the jobs that used it and the customers who received the parts.
-  example: A supplier calls about a suspect batch.
-  steps:
-  - Find the material receipt.
-  - Trace the batch through production.
-  - Identify the shipments that need a follow-up.
+  intro: A supplier calls about a suspect batch. Find the jobs that used it and the customers who received the finished parts.
+  examples:
+  - title: Start with the receipt
+    from: Batch B42
+    to: 60 blanks
+    text: Look up the supplier’s batch and check the original receipt. How many blanks are still on the shelf?
+  - title: Follow the material
+    from: 40 used
+    to: 2 jobs
+    text: Twenty blanks remain in stores. Check the two works orders that used the other 40 and identify the finished batches.
+  - title: Check the deliveries
+    from: 2 batches
+    to: 3 shipments
+    text: One batch left in two deliveries. Check all three delivery notes to identify the customers and quantities affected.
+  feature_list_title: Traceability features
+  feature_list:
+  - title: Batch and lot records
+    id: batches
+    items:
+    - Record the supplier’s batch or cast number at goods receipt
+    - Check the location and quantity held for each batch
+    - Record which batches production consumes
+    - Assign batch numbers to finished goods
+  - title: Serial numbers
+    id: serials
+    items:
+    - Issue serial numbers manually or in sequence
+    - Reserve serial numbers before production is complete
+    - Print issued numbers on the route card
+    - Select the serial numbers leaving on each shipment
+  - title: FIFO stock management
+    id: fifo-stock-management
+    items:
+    - Allocate the earliest receipts first across batches
+    - Review suggested quantities before saving
+    - Use FIFO for MRP, works order completion and dispatch
+  - title: Batch expiry dates
+    id: batch-expiry-dates
+    items:
+    - Set an expiry date for each batch at receipt
+    - Compare received and expiry dates when allocating stock
+    - Review expiry before picking. FIFO can include expired stock.
+  cta: Could you trace a shipment back to the batch?
+  invite: Start with a delivery note and work back through production to the supplier’s receipt.
 shipping:
   heading: Dispatch
-  intro: See what’s ready, ship the right quantities and produce the delivery note.
-  example: The customer needs ten today.
-  steps:
-  - Check the finished quantity.
-  - Dispatch ten and print the delivery note.
-  - Keep the remaining fourteen on the order.
+  intro: Ship what’s ready today. Keep the balance on the order and produce delivery notes, labels and certificates for the parts that actually leave.
+  examples:
+  - title: A part delivery
+    from: 24 ordered
+    to: 10 ready
+    text: Dispatch ten flanges against the sales order. The remaining 14 stay open for the next delivery.
+  - title: Two bins, one line
+    from: 6 + 4
+    to: 10 packed
+    text: Take six from the main stores and four from the packing area. Both picks count towards the same shipment line.
+  - title: Paperwork to match
+    from: 10 shipped
+    to: 10 invoiced
+    text: Produce the certificate for ten flanges. With automatic invoicing enabled, the same ten appear on a draft invoice.
+  feature_list_title: Dispatch features
+  feature_list:
+  - title: Preparing a shipment
+    id: shipments
+    items:
+    - Check ordered and previously shipped quantities
+    - Select only the lines leaving today
+    - Split an order across several deliveries
+    - Ship repeated part numbers as separate order lines
+  - title: Picking and traceability
+    id: picking
+    items:
+    - Take a single line from several locations and bins
+    - Select the batches or serial numbers being dispatched
+    - text: Use FIFO to suggest the oldest receipts first
+      url: /traceability/#fifo-stock-management
+  - title: Delivery documents
+    id: documents
+    items:
+    - Print delivery notes and box labels
+    - Create certificates of conformance from shipped lines
+    - Print or email the certificate
+    - Send shipment notifications to customers
+  - title: After dispatch
+    id: after-dispatch
+    items:
+    - text: Raise draft invoices automatically from shipments
+      url: /invoicing/#shipments
+    - Check the delivery note from the invoice register
+    - text: Record returns against the original shipment
+      url: /customer-returns/
+  cta: Does every order leave in one box?
+  invite: See how Fraction handles split deliveries, their paperwork and the remaining balance.
 customer-returns:
   heading: Customer returns
   intro: Find the original shipment, record what came back and decide what happens next.
@@ -347,12 +563,54 @@ training-log:
   intro: Check who’s trained for the job and when their training needs to be renewed.
 invoicing:
   heading: Invoicing
-  intro: Request a deposit before work starts or invoice the goods you’ve dispatched.
-  example: Ten shipped. Fourteen still to make.
-  steps:
-  - Start with the delivery note.
-  - Invoice the ten flanges already shipped.
-  - Send the invoice to accounts.
+  intro: Ask for a deposit before work starts, invoice each delivery as it leaves or raise a standalone invoice for a service.
+  examples:
+  - title: Before production
+    from: £10,000 order
+    to: £3,000 deposit
+    text: Request 30% up front on a proforma invoice. The customer can see what to pay before you buy the material.
+  - title: On dispatch
+    from: 24 ordered
+    to: 10 invoiced
+    text: Only ten flanges left today. Create the invoice from the shipment and leave the other 14 for the next delivery.
+  - title: A separate charge
+    from: Design work
+    to: £250 invoice
+    text: Invoice a design service directly. There’s no need to create a shipment or move stock.
+  feature_list_title: Invoicing features
+  feature_list:
+  - title: Proforma invoices
+    id: proforma
+    items:
+    - text: Raise a proforma directly from the sales order
+      url: /sales-order-management-software/#sales-orders
+    - Request payment for specific order lines
+    - Request a percentage of the contract value
+  - title: Shipment invoices
+    id: shipments
+    items:
+    - text: Invoice the quantities on a delivery note
+      url: /shipping/
+    - Automatically create a draft invoice on dispatch if enabled
+    - Check the currency, exchange rate and payment terms
+    - Open the linked shipment from the invoice register
+  - title: Sending invoices
+    id: sending
+    items:
+    - Use each customer’s saved billing address and invoice email
+    - Preview a PDF before sending
+    - Email multiple invoices in one go
+    - Review failed or skipped emails before retrying
+  - title: Accounts and credits
+    id: accounts
+    items:
+    - text: Connect to Xero, QuickBooks or Sage
+      url: /accounting-integrations/
+    - Raise credit notes against individual invoice lines
+    - Export invoice lines to Excel or PDF
+    - Include standalone invoices in sales reports
+  cta: How do you bill for a part delivery?
+  invite: Follow an order from deposit to delivery note and see what reaches accounts.
 erp-task-management:
   heading: Task management
   intro: Give each action an owner and a due date, then pick up where you left off at the next production meeting.
@@ -446,7 +704,8 @@ mrp:
     items:
     - Raise a purchase order (PO) or request for quotation (RFQ) from MRP
     - Keep lines separate or combine demand for the same part
-    - Choose a category such as steel or fasteners to select all eligible suppliers automatically
+    - text: Invite suppliers by category, such as steel or fasteners
+      url: /supplier-rfqs/#suppliers
     - Open linked RFQs and purchase orders from MRP
     - See what’s on order, received, part allocated or fully allocated
   related:
@@ -454,6 +713,8 @@ mrp:
     url: /bill-of-materials-software/
   - title: Stock and purchasing
     url: /purchasing-inventory-software/
+  - title: Production planning
+    url: /production-planning-software/
   - title: MRP vs ERP
     url: /mrp-vs-erp/
   - title: What is MRP?
@@ -462,61 +723,141 @@ mrp:
     url: /production-scheduling-software/
 stock:
   heading: Stock and purchasing
-  intro: See the shortfall, raise a purchase order and receive the parts into stock.
-  example: A delivery arrives in two batches.
-  steps:
-  - Order six blanks for the job.
-  - Book four into stock today.
-  - Keep the remaining two open until the supplier delivers.
+  intro: See what’s on the shelf, what’s reserved and what’s still on order. Buy the shortfall and book each delivery into stock as it arrives.
   screens:
   - title: Stock alerts
     image: V3-stock-alert
-  - title: Order
+    caption: Check low stock against upcoming demand before placing another order.
+  - title: Purchase order
     image: V3-Purchase-Order
-  - title: Receipt
-    image: V3-manage-stock
-  related:
+    caption: Confirm the supplier, price and delivery date for the missing parts.
   - title: Inventory
+    image: V3-manage-stock
+    caption: Check the stock balance and where the parts are held.
+  examples:
+  - title: Six blanks on order
+    from: Ordered
+    to: 6 due
+    text: Monday’s job needs six more steel blanks. The purchase order tells you what’s coming. Stock on hand stays the same.
+  - title: Four arrive today
+    from: 4 received
+    to: 2 due
+    text: Book four into the stores bin against the purchase order. The other two stay on order, visible to the buyer.
+  - title: The balance arrives
+    from: 6 received
+    to: 0 due
+    text: Receive the last two against the same order. Check that all six are allocated to the job before releasing it.
+  feature_list_title: From purchase order to inventory
+  feature_list:
+  - title: Check the shortfall
+    id: requirements
+    items:
+    - Check stock across locations and bins
+    - See how much is already reserved for other jobs
+    - text: Compare incoming orders with material demand by date
+      url: /mrp-software/#forecast
+  - title: Place the order
+    id: orders
+    items:
+    - text: Ask several suppliers to quote for the same parts
+      url: /supplier-rfqs/
+    - Combine demand for the same part across jobs
+    - text: Review prices and approvals before emailing the purchase order
+      url: /purchasing/
+  - title: Receive a delivery
+    id: receipts
+    items:
+    - Record the quantity delivered against each order line
+    - Choose the receiving location and bin
+    - text: Record supplier batches and serial numbers at receipt
+      url: /traceability/
+  - title: Make stock available
+    id: allocation
+    items:
+    - Allocate eligible goods to outstanding demand on receipt
+    - Select the right batches for traceable materials
+    - text: Move, pick and count stock by location
+      url: /parts-and-inventory/
+  related:
+  - title: Inventory management
     url: /parts-and-inventory/
   - title: Purchasing
     url: /purchasing/
-  - title: Bar stock
+  - title: Bar stock and offcuts
     url: /bar-stock-management-software/
-  sections:
-  - title: Check before you order
-    text: Look for stock at other locations and check outstanding deliveries before raising a new purchase order.
-  - title: Book in a part delivery
-    text: Record what arrived and keep the balance visible for the next delivery.
+  cta: What’s still on order?
+  invite: See how a part delivery changes the stock balance and what production can use.
 quality:
-  heading: Quality management
-  intro: Record an inspection against the job. If a part fails, follow it from the first report to corrective action.
-  example: A bore measures outside tolerance.
-  steps:
-  - Record the measurement against the operation.
-  - Raise a non-conformance against the works order.
-  - Assign the corrective action and check the result.
+  heading: Quality and inspection
+  intro: Put the checks on the job. Operators record results at the machine, and the quality team can follow a failed check through to corrective action.
   screens:
-  - title: Report
+  - title: Report a problem
     image: Quality raise via WO
-  - title: Register
+    caption: Raise a non-conformance report from the works order while the details are fresh.
+  - title: NCR register
     image: Quality NCR register
-  - title: Actions
+    caption: Find outstanding reports and check who’s investigating each one.
+  - title: Corrective actions
     image: Quality NCR and CA
+    caption: Give each action an owner and a target date. Review the evidence before closing the report.
+  examples:
+  - title: Before turning
+    from: Gauge 17
+    to: Check due
+    text: The route card flags an expired calibration. Check the gauge record and choose a suitable replacement before starting the job.
+  - title: At inspection
+    from: 34.00 ± 0.05 mm
+    to: 34.08 mm
+    text: The bore is oversize. Record the measurement against the operation and raise a non-conformance report from the works order.
+  - title: Before the next batch
+    from: Worn tool
+    to: New check
+    text: The investigation finds a worn insert. Assign someone to review the tool change interval and check the next run.
+  feature_list_title: Quality management features
+  feature_list:
+  - title: Inspection routines
+    id: inspections
+    items:
+    - text: Define reusable checks for BOM operations
+      url: /inspection-data/
+    - Set the inspection frequency for each operation
+    - Record results on desktop or mobile
+    - Produce an inspection report for the works order
+  - title: Gauges and calibration
+    id: calibration
+    items:
+    - text: Maintain gauge records and calibration dates
+      url: /calibration-log/
+    - Link gauges to the bill of materials
+    - Show gauge IDs and calibration status on route cards
+    - Flag failed checks and expired calibrations
+  - title: Non-conformance and corrective action
+    id: ncr
+    items:
+    - text: Link an NCR to the affected job, material or supplier
+      url: /non-conformance-reports/
+    - Record the immediate action and investigate the cause
+    - Assign corrective actions with owners and target dates
+    - Review progress before closing the report
+  - title: Customer and supplier records
+    id: records
+    items:
+    - text: Trace material batches to affected shipments
+      url: /traceability/
+    - text: Issue certificates of conformance for shipped quantities
+      url: /shipping/#documents
+    - text: Link a customer return to its original shipment
+      url: /customer-returns/
+  video: https://player.vimeo.com/video/519885794?h=4c606db551&badge=0&autopause=0&player_id=0&app_id=58479
   related:
-  - title: Inspections
+  - title: Inspection data
     url: /inspection-data/
-  - title: Non-conformance reports
-    url: /non-conformance-reports/
   - title: Calibration
     url: /calibration-log/
-  - title: Traceability
-    url: /traceability/
-  video: https://player.vimeo.com/video/519885794?h=4c606db551&badge=0&autopause=0&player_id=0&app_id=58479/embed
-  sections:
-  - title: Keep inspection with the job
-    text: Set out the checks on the BOM. Operators can record results against the works order during production.
-  - title: Follow the evidence
-    text: Look up non-conformance reports, corrective actions and calibration records when you need to explain what happened.
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  cta: What would you need to show an auditor?
+  invite: Pick a part. We’ll follow its inspection records, gauges and corrective actions together.
 mobile:
   heading: Mobile ERP
   intro: Look up stock, record progress and open work instructions on iOS or Android.
@@ -664,3 +1005,206 @@ attendance:
     url: /shopfloor-data-capture-software/
   - title: User permissions
     url: /user-management/
+
+production-planning:
+  heading: Production planning
+  intro: What do we need to make next week? Bring customer orders and stock jobs together, then check whether the people, machines and materials are available.
+  screens:
+  - title: Machine capacity
+    image: V3-Workcentre-Capacity
+    alt: Available and booked hours by work centre
+    caption: Check where the work is building up before adding another job.
+  - title: Operator capacity
+    image: user-capacity
+    alt: Operator capacity in Fraction ERP
+    caption: A free machine is only half the answer. Check who can run it.
+  - title: Material demand
+    image: V3-MRP-screen
+    alt: Component demand for production orders
+    caption: Check what’s in stock and what’s due before releasing the work.
+  examples:
+  - title: Monday’s review
+    from: 80 sold
+    to: 100 to make
+    text: Customers need 80 housings. Add a stock run of 20 and review the combined workload for the week.
+  - title: Who can run the mill?
+    from: 40 hours free
+    to: 32 staffed hours
+    text: The mill is free all week, but the operator is off on Friday. Check who else can run it before promising a delivery date.
+  - title: Are the castings here?
+    from: 100 needed
+    to: 12 short
+    text: There are 88 castings in stores. Check the supplier’s delivery date for the last 12 before scheduling the final batch.
+  feature_list_title: Production planning features
+  feature_list:
+  - title: Master production schedule
+    id: mps
+    items:
+    - Review sales and stock work by category
+    - Switch between daily, weekly and monthly periods
+    - Compare quantities or sales value
+    - Open the works orders behind a total
+    - Print a summary or a detailed plan for the production meeting
+  - title: Capacity planning
+    id: capacity
+    items:
+    - Check work centre and operator capacity separately
+    - Review daily and weekly workloads
+    - Account for shifts, breaks and existing bookings
+    - Check operator availability against approved leave
+  - title: Material requirements
+    id: materials
+    items:
+    - text: Check existing stock and purchase orders in MRP
+      url: /mrp-software/
+    - Review expected delivery dates against production needs
+    - text: Raise a stock works order for manufactured parts
+      url: /works-orders/#planning
+  - title: From plan to schedule
+    id: scheduling
+    items:
+    - text: Schedule operations in routing order
+      url: /production-scheduling-software/#schedule
+    - Check which orders can finish on time
+    - text: Follow actual progress from the shop floor
+      url: /shopfloor-data-capture-software/#tracking
+  cta: What would next week look like?
+  invite: Bring a typical order mix. We’ll show you how to check the load and schedule the work.
+supplier-rfqs:
+  heading: Supplier requests for quotation
+  intro: Ask suppliers to quote for the same parts, compare prices and delivery dates, then turn the winning RFQ into a purchase order.
+  feature_list_title: Supplier RFQ features
+  feature_list:
+  - title: Parts and quantities
+    id: demand
+    items:
+    - text: Raise RFQs from MRP or Sales Order Demand
+      url: /mrp-software/#purchasing
+    - Combine demand for the same part or keep order lines separate
+    - Check the lot size when requesting a price
+  - title: Supplier selection
+    id: suppliers
+    items:
+    - Select a category such as steel to include every eligible supplier
+    - Remove individual suppliers before creating the drafts
+    - Check the suggested preferred supplier
+    - Pick the right contact at each company
+    - Invite another supplier to an existing group
+  - title: Responses
+    id: responses
+    items:
+    - Email a separate request to each supplier
+    - Keep competing responses under a shared RFQ number
+    - Record prices and due dates by line
+  - title: Purchase approval
+    id: conversion
+    items:
+    - Convert the selected RFQ to a draft purchase order
+    - Close competing requests in the group on conversion
+    - text: Review spending limits and approve the order
+      url: /purchasing/#approvals
+  video: https://player.vimeo.com/video/1110700280
+  cta: How many suppliers would you ask?
+  invite: See how to request prices for a real set of parts and turn one reply into an order.
+customer-price-lists:
+  heading: Customer price lists
+  intro: Agree prices by customer, currency and quantity. Prepare the next price change without altering the quotes you’ve already sent.
+  feature_list_title: Price list features
+  feature_list:
+  - title: Customers and quantities
+    id: agreements
+    items:
+    - Set a standard price list or select specific customers
+    - Set minimum quantities for each price break
+    - Price bought-in and manufactured parts by unit or lot
+    - Create a customer PDF without internal BOM references
+  - title: Dates and revisions
+    id: dates
+    items:
+    - Copy an agreement and choose a future start date
+    - See a warning when a selected price has expired
+    - Archive a list to take it out of future price lookups
+  - title: Currencies
+    id: currencies
+    items:
+    - Hold agreed prices in several currencies on one list
+    - Check the exchange rate date before applying conversions
+    - Change the base price without overwriting agreed foreign prices
+  - title: Excel updates
+    id: bulk
+    items:
+    - Export all active lists in one workbook
+    - Change prices, quantity breaks and dates for existing parts
+    - Check the workbook for errors before saving any updates
+  related:
+  - title: Quotes and sales orders
+    url: /sales-order-management-software/
+  - title: BOM costing
+    url: /bill-of-materials-software/#costing
+  video: https://player.vimeo.com/video/1197457310
+  cta: How many prices change each year?
+  invite: See how to update a customer agreement and check the price on a new quote.
+bom:
+  feature_list_title: Bill of materials features
+  feature_list:
+  - title: Parts and subassemblies
+    id: structure
+    items:
+    - Build multi-level BOMs from parts and subassemblies
+    - Review child BOM approvals before releasing the parent
+    - Copy a template and change the parts for a new job
+    - text: Generate material demand for production
+      url: /mrp-software/#demand
+  - title: Costing and selling prices
+    id: prices
+    items:
+    - Separate setup hours from run time per part
+    - Spread setup costs across the batch
+    - Apply a target margin and confirm your selling price
+    - text: Compare BOM prices with customer quantity breaks
+      url: /customer-price-lists/
+  - title: Tooling and jigs
+    id: tooling
+    items:
+    - Link tools, fixtures and moulds to operations
+    - Show the required tools on the route card
+    - text: Factor tool cavities into run time on the Moulding plan
+      url: /erp-for-injection-moulding/#details
+  - title: Shop floor instructions
+    id: instructions
+    items:
+    - Link drawings and instructions to the job
+    - text: Define inspection routines and required gauges
+      url: /quality/#inspections
+    - Review changes requested by operators
+production-scheduling:
+  feature_list_title: Production scheduling features
+  feature_list:
+  - title: Machine and operator availability
+    id: resources
+    items:
+    - text: Review machine loads and staffing in the production plan
+      url: /production-planning-software/#capacity
+    - Match machines with approved operators
+    - Allow for breaks, working hours and approved leave
+    - Reserve operator time for setup on unattended runs
+  - title: Operation sequences
+    id: dependencies
+    items:
+    - Schedule operations in routing order
+    - Check dependencies between child and parent works orders
+    - Preview a split operation before applying the changes
+  - title: Protecting the plan
+    id: changes
+    items:
+    - Pin operations that must stay in place
+    - Keep started and paused operations in place during auto-scheduling
+    - Protect bookings before a chosen date with Refine
+    - Review the proposal before saving changes
+  - title: Delivery dates
+    id: delivery
+    items:
+    - Identify orders due to finish late
+    - Review why an order could not be scheduled
+    - text: Email customers a delivery schedule from works orders
+      url: /works-orders/#tracking

@@ -22,18 +22,31 @@ The supplied six-month Search Console pages export contains 843 clicks in its li
 
 Blog URLs accounted for 101 clicks across 41 URLs with clicks. The export only lists 168 blog URLs. Review missing or low-click articles for current accuracy, useful links and referral or conversion value before consolidating. Keep release history dated. Review overlapping comparisons and MRP guides in groups. Record a relevant replacement before redirecting any page.
 
-## Feature pages to revisit
+## Product page decisions
 
-- Inventory management should cover picking, location and bin codes, and how to compare reserved and picked quantities.
-- Plan a dedicated customer price lists page covering bulk updates, quantity breaks and scheduled price changes. Sales Orders currently hosts the price list section linked from Pricing.
+The Product menu keeps twelve destinations. The feature directory and related links provide the next level of detail. Use a short worked example for a decision a visitor can understand at a glance. Keep the existing interactive examples for the homepage, BOM costing, MRP and scheduling.
 
-## Demonstration queue
+The Search Console export covers 23 June to 22 December 2026. The counts below sum rows containing each phrase in the supplied query export, ignoring case. Groups can overlap. The separate page export cannot identify which URL ranked for a specific query. Impressions measure visibility, not demo requests.
 
-The homepage, scheduling and BOM have working local simulations. Other examples live in `_data/product_copy.yml`. The static sequences serve as useful content until each simulation replaces the example section. Keep one primary action at a time and allow reset after the result.
+| Query phrase | Impressions | Clicks | Decision |
+| --- | ---: | ---: | --- |
+| purchase order | 11,967 | 0 | Keep the combined stock and purchasing page for the impact of receipts on inventory. Use Purchasing for orders and approval limits, Inventory for bins, picking and stock counts. |
+| production planning | 3,545 | 2 | Give planning its own page for the master production schedule, capacity and materials. Keep operation placement and rescheduling on Scheduling. |
+| scheduling | 15,443 | 3 | Retain the scheduling URL and demo. Link to the production plan and operator capacity. |
+| bill of materials | 19,593 | 0 | Keep BOM structure, costing, tooling and price breaks together. The existing BOM page had 25,686 impressions and nine clicks across queries. |
+| shop floor data collection | 2,787 | 0 | Use collection and capture on the same SFDC page. They describe the same operator workflow. |
+| job costing | 185 | 0 | Keep estimating on BOMs and actuals on SFDC and Works Orders. Revisit a dedicated page with a worked estimate versus actual report. |
+
+The combined purchasing and inventory query alone had 9,654 impressions at average position 15.38. The strongest single dedicated planning query, “production planning software”, had 1,281 impressions at position 29.37. Check query and page together in Search Console after indexing, alongside demo requests from those pages.
+
+Supplier RFQs and Customer Price Lists have independent workflows and supporting product tutorials. Neither phrase appeared in the supplied top queries. Their pages serve buyers checking product fit. Keep tooling and cavity calculations with BOMs and Moulding for now. Consider a separate tooling page if there is evidence of demand for managing tools beyond job setup.
+
+## Ideas for future demonstrations
+
+Keep the simple Sales Orders workflow as a read-through. The following ideas are options for later review if the interaction would explain something the screenshots cannot.
 
 | Page | Proposed interaction |
 | --- | --- |
-| Sales orders | Select DF–1042, enter 24 units, update from the BOM price list, preview the quote, simulate email. Show “BOM Price” beside the sourced number. |
 | Works orders | Confirm quantity, inspect the route, release the job, check the operation list. |
 | MRP and purchasing | Compare 24 required with 18 available, check incoming orders, order six, receive a partial delivery. |
 | Shop floor | Find the next operation, start the job, record output, see the office progress screen change. |

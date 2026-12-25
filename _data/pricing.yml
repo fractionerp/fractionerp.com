@@ -54,7 +54,7 @@ plans:
       - Calibration Log
       - Serial Traceability
       - Batch Traceability
-      - RFQ's for purchasing
+      - Supplier RFQs
       - Whiteboard
 
   - name: Pro
@@ -102,16 +102,18 @@ feature_links:
   AI Assistant: /ai-assistant/
   Sales Order Management: /sales-order-management-software/
   Proforma Invoicing: /invoicing/#proforma
-  Price List Management: /sales-order-management-software/#price-lists
+  Price List Management: /customer-price-lists/
   Bill of Materials: /bill-of-materials-software/
   Works Orders: /works-orders/
   MRP Demand: /mrp-software/
-  Purchasing: /purchasing-inventory-software/
+  Purchasing: /purchasing/
+  Master Production Schedule: /production-planning-software/#mps
+  Supplier RFQs: /supplier-rfqs/
   Non Conformance Reports: /non-conformance-reports/
   Shopfloor Data Capture: /shopfloor-data-capture-software/
   Accounts Integrations: /accounting-integrations/
   Auto-scheduling: /production-scheduling-software/#schedule
-  MRP Demand + Forecast: /purchasing/
+  MRP Demand + Forecast: /mrp-software/#forecast
   Key Performance Indicators: /erp-key-performance-indicators/
   Task Management: /erp-task-management/
   Calibration Log: /calibration-log/

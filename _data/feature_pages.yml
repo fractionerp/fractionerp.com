@@ -337,8 +337,8 @@ purchasing:
       records.
   screenshots:
   - image: "/assets/img/V3-MRP-screen.webp"
-    title: MRP forecast
-    text: Review consolidated requirements per part.
+    title: Material demand
+    text: Check how much each job needs before combining requirements.
   - image: "/assets/img/V3-Purchase-Order.webp"
     title: Purchase orders
     text: Create and approve supplier orders.

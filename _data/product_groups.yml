@@ -13,7 +13,7 @@ planning:
     - title: Bills of materials
       url: /bill-of-materials-software/
     - title: MRP demand planning
-      url: /purchasing/
+      url: /mrp-software/
     - title: Works orders
       url: /works-orders/
     - title: Dashboard

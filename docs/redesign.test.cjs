@@ -48,3 +48,29 @@ test('demo and guide forms keep submission and redirect targets', () => {
     assert.match(html, /hubspot-forms.min.js/);
   }
 });
+
+test('product pages and feature directory link to existing pages and sections', () => {
+  const menu = read('index.html').match(/<details class="nav-dropdown product-menu">([\s\S]*?)<\/details>/)[1];
+  const routes = new Set(['features/', 'pricing/', 'customer-price-lists/', 'production-planning-software/',
+    'parts-and-inventory/', 'purchasing/', 'supplier-rfqs/']);
+  for (const [, href] of menu.matchAll(/href="([^"]+)"/g)) {
+    const target = new URL(href, base);
+    const route = target.pathname.slice(base.pathname.length);
+    if (route) routes.add(route);
+  }
+  for (const route of routes) {
+    const html = read(route + 'index.html');
+    assert.equal(html.match(/<h1\b/g)?.length, 1, route);
+    const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+    if (!['features/', 'pricing/'].includes(route)) {
+      assert.match(main, /id="feature-list-title">[^<]+</, route);
+    }
+    for (const [, href] of main.matchAll(/href="([^"]+)"/g)) {
+      const target = new URL(href, new URL(route, base));
+      if (target.origin !== base.origin || !target.pathname.endsWith('/')) continue;
+      assert.ok(target.pathname.startsWith(base.pathname), route + ' → ' + href);
+      const page = read(target.pathname.slice(base.pathname.length) + 'index.html');
+      if (target.hash) assert.ok(page.includes('id="' + target.hash.slice(1) + '"'), route + ' → ' + href);
+    }
+  }
+});

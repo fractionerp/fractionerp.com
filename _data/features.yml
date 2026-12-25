@@ -8,12 +8,14 @@ sales_order_processing:
     url: /sales-order-management-software/
     icon: fa-regular fa-file
     description: Manage enquiries, quotes and sales orders from the same customer record.
-  - title: Parts and Inventory
-    url: /parts-and-inventory/
-    icon: fa-solid fa-gears
-    description: Manage parts, stock levels and traceability with FIFO stock rotation and batch expiry dates.
+  - title: Customer price lists
+    url: /customer-price-lists/
 
 production:
+  - title: Production planning
+    url: /production-planning-software/
+  - title: Material requirements planning
+    url: /mrp-software/
   - title: Bill of Materials
     url: /bill-of-materials-software/
     icon: fa fa-1x fa-list
@@ -30,12 +32,24 @@ production:
     url: /shopfloor-data-capture-software/
     icon: fa fa-regular fa-clock
     description: Real time data collection from production to track all processes and orders.
-  - title: MRP & Purchasing
+
+materials:
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: Parts and Inventory
+    url: /parts-and-inventory/
+    icon: fa-solid fa-gears
+    description: Manage parts, stock levels and traceability with FIFO stock rotation and batch expiry dates.
+  - title: Purchase orders
     url: /purchasing/
-    icon: fa fa-1x fa-cart-shopping
-    description: Use MRP demand to create purchase requirements, approvals and supplier orders.
+  - title: Supplier RFQs
+    url: /supplier-rfqs/
+  - title: Bar stock and offcuts
+    url: /bar-stock-management-software/
 
 quality_management:
+  - title: Quality and inspection
+    url: /quality/
   - title: Standard Operating Procedures
     url: /sop-software/
     icon: fa fa-1x fa-list-ol

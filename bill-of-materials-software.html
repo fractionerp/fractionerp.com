@@ -1,4 +1,5 @@
 ---
+last_modified_at: 2026-12-25
 layout: brand
 title: "BOM Software for Manufacturing | Fraction ERP"
 description: "Build, manage, and control multi-level BOMs with full visibility across engineering, purchasing, and production — all in one system."
@@ -39,25 +40,26 @@ demo_script: bom
         <div>
           <h3>Quote the right quantity</h3>
           <p>Use the price you saved for the customer’s order quantity.</p>
-          <a class="more" href="{{ '/sales-order-management-software/' | relative_url }}">Sales orders ↗</a>
+          <a class="more" href="{{ '/sales-order-management-software/' | relative_url }}">Sales orders{% include link-arrow.html %}</a>
         </div>
         <div>
           <h3>Check the parts</h3>
           <p>Compare what the job needs with stock and incoming orders.</p>
-          <a class="more" href="{{ '/mrp-software/' | relative_url }}">Material planning ↗</a>
+          <a class="more" href="{{ '/mrp-software/' | relative_url }}">Material planning{% include link-arrow.html %}</a>
         </div>
         <div>
           <h3>Plan the work</h3>
           <p>Use setup and cycle times to find space on the machines.</p>
-          <a class="more" href="{{ '/production-scheduling-software/' | relative_url }}">Production scheduling ↗</a>
+          <a class="more" href="{{ '/production-scheduling-software/' | relative_url }}">Production scheduling{% include link-arrow.html %}</a>
         </div>
       </div>
     </section>
+    {% include product-feature-list.html story=site.data.product_copy.bom %}
   </main>
   <div class="dark closing">
     <div class="wrap">
       <h2>Bring us a drawing.</h2>
       <p>We’ll cost one of your parts together in Fraction.</p>
-      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a></div>
+      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing{% include link-arrow.html %}</a></div>
     </div>
   </div>
