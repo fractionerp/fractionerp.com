@@ -41,25 +41,24 @@
 .currency-btn{font:500 15px Albert,sans-serif;border:1px solid var(--line);border-radius:24px;padding:10px 14px}
 .currency-btn.active{background:var(--ink);color:white}
 .plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px;align-items:stretch}
-.plan-grid article{padding:24px;border:1px solid var(--line);border-radius:14px;background:white}
+.plan-grid article{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;padding:0 24px 24px;border:1px solid var(--line);border-radius:14px;background:white}
+.plan-heading{margin:0 -24px;padding:24px 24px 22px;border-radius:13px 13px 0 0;display:flex;flex-direction:column}
 .hybrid .plan-grid h2{font-size:1.45rem;font-weight:500}
 .plan-art{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
 .plan-drawing{width:74px;color:#315477;--face:#f4f8fc;--edge:#c9dbed}
 .plan-art small{color:#f3b589;font-size:12px}
-.plan-grid .plan-summary{font-size:.9375rem;line-height:1.45;min-height:4.35em}
+.plan-grid .plan-summary{flex:1;font-size:.9375rem;line-height:1.45;min-height:4.35em}
 .plan-grid .unit-price,.plan-grid .more{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:14px 0 0;min-height:46px;font-size:.875rem}
 .plan-grid .more{align-items:center;font-size:1rem}
 .plan-grid .unit-price strong{letter-spacing:-.045em;font-size:2.25rem}
-.plan-grid article.featured-plan{background:var(--ink);color:white;border-color:var(--ink)}
+.featured-plan .plan-heading{background:var(--ink);color:white}
 .featured-plan .plan-drawing{color:#b4d2ec;--edge:#345070;--face:#192d46}
-.featured-plan .plan-features{border-color:#30435c}
-.plan-grid .featured-plan :is(strong,.plan-features p){color:white}
-.plan-grid .featured-plan :is(p,li){color:#c7d4e4}
-.featured-plan .plan-features a:is(:hover,:focus-visible){color:white}
+.plan-grid .featured-plan .plan-heading strong{color:white}
+.plan-grid .featured-plan .plan-heading p{color:#c7d4e4}
 @media(max-width:1100px){.plan-grid .plan-summary{min-height:2.9em}}
 @media(max-width:590px){.plan-grid .plan-summary{min-height:auto}}
 .plan-grid strong,.addon-price strong{display:block;color:var(--ink);font-size:2rem;font-weight:500;line-height:1.25}
-.plan-features{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+.plan-features{border-top:1px solid var(--line);padding-top:16px}
 .plan-grid li,.plan-features p{font-size:.875rem}
 .plan-features li{color:#465369}
 .plan-features a{color:inherit;font:inherit;text-decoration:underline dotted #9eacbd;text-underline-offset:4px}

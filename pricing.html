@@ -22,17 +22,19 @@ image: /assets/img/V3-production-tracking.webp
     <div class="plan-grid">
       {% for plan in site.data.pricing.plans %}
       <article{% if plan.popular %} class="featured-plan"{% endif %}>
-        <div class="plan-art">
-          {% include plan-drawing.html count=forloop.index %}
-          {% if plan.popular %}<small>Most popular</small>{% endif %}
+        <div class="plan-heading">
+          <div class="plan-art">
+            {% include plan-drawing.html plan=plan.name %}
+            {% if plan.popular %}<small>Most popular</small>{% endif %}
+          </div>
+          <h2>{{ plan.name }}</h2>
+          <p class="plan-summary">{{ plan.summary }}</p>
+          {% if plan.industry %}
+            <a class="more" href="{{ '/contact/' | relative_url }}">Request a price ↗</a>
+          {% else %}
+            <p class="unit-price"><strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span></strong> per user per month</p>
+          {% endif %}
         </div>
-        <h2>{{ plan.name }}</h2>
-        <p class="plan-summary">{{ plan.summary }}</p>
-        {% if plan.industry %}
-          <a class="more" href="{{ '/contact/' | relative_url }}">Request a price ↗</a>
-        {% else %}
-          <p class="unit-price"><strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span></strong> per user per month</p>
-        {% endif %}
         <div class="plan-features">
           <p>{{ plan.inherits_label }}</p>
           <ul>

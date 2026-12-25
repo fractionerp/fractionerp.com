@@ -1,20 +1,45 @@
-<svg class="plan-drawing" viewBox="0 0 100 90" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
-  <path d="M50 0v90M1 43h98" stroke-dasharray="3 4" opacity=".35"/>
-  {% for layer in (1..include.count) %}
-    {% assign offset = forloop.index0 | times: -14 | plus: 56 %}
-    <g transform="translate(50 {{ offset }})">
-      <path d="M-39 0v8L0 29 39 8V0" fill="var(--edge)"/>
-      <path d="M0 21v8"/>
-      <path d="M0-21 39 0 0 21-39 0Z" fill="var(--face)"/>
-      {% if include.count == 4 %}
-        <path d="M-15 0 0-8 15 0 0 8Z" fill="var(--edge)"/>
-      {% else %}
-        <ellipse rx="13" ry="7" fill="var(--edge)"/>
-      {% endif %}
-      <g fill="currentColor" stroke="none">
-        <ellipse cx="-25" rx="2.5" ry="1.5"/><ellipse cx="25" rx="2.5" ry="1.5"/>
-        <ellipse cy="-14" rx="2.5" ry="1.5"/><ellipse cy="14" rx="2.5" ry="1.5"/>
+<svg class="plan-drawing" viewBox="0 0 100 90" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+  {% if include.plan == 'Moulding Edition' %}
+    {% for half in (1..2) %}
+      <g transform="translate(50 {% if half == 1 %}54{% else %}23{% endif %})">
+        <path d="M-41 0v12L0 30l41-18V0" fill="var(--edge)"/>
+        <path d="M0 18v12"/>
+        <path d="M-41 0 0-18 41 0 0 18Z" fill="var(--face)"/>
+        <path d="M-17 0 0-8 17 0 0 8Z" fill="var(--edge)"/>
+        <path d="M-11 0 0-5 11 0 0 5Z" fill="#df9056" stroke="none"/>
+        {% for x in (-1..1) %}
+          {% unless x == 0 %}
+            <g transform="translate({{ x | times: 28 }} 0)">
+              {% if half == 1 %}
+                <path d="M-3-15V0a3 1.6 0 0 0 6 0v-15" fill="var(--edge)"/>
+              {% endif %}
+              <ellipse rx="3" ry="1.6" fill="currentColor"/>
+            </g>
+          {% endunless %}
+        {% endfor %}
       </g>
+    {% endfor %}
+  {% else %}
+    <g transform="translate(50 {% if include.plan == 'Core' %}38{% elsif include.plan == 'Advanced' %}47{% else %}54{% endif %})">
+      <path d="M-40 0v13a40 17 0 0 0 80 0V0" fill="var(--edge)"/>
+      <ellipse rx="40" ry="17" fill="var(--face)"/>
+      {% for angle in (0..7) %}
+        <circle transform="scale(1 .425) rotate({{ angle | times: 45 }})" cx="31" r="3.6" fill="currentColor" stroke="none"/>
+      {% endfor %}
+      {% unless include.plan == 'Advanced' %}
+        <ellipse rx="16" ry="7" fill="var(--edge)"/>
+      {% endunless %}
+      {% if include.plan == 'Pro' %}
+        <path d="M-19-24V0M19-24V0" stroke-dasharray="3 3" opacity=".65"/>
+      {% endif %}
+      {% unless include.plan == 'Core' %}
+        <g transform="translate(0 {% if include.plan == 'Pro' %}-22{% else %}0{% endif %})">
+          <path d="M-20-17V0a20 9 0 0 0 40 0v-17" fill="var(--edge)"/>
+          <ellipse cy="-17" rx="20" ry="9" fill="var(--face)"/>
+          <ellipse cy="-17" rx="10" ry="4.5" fill="var(--edge)"/>
+          <path d="M-20-6a20 9 0 0 0 40 0" stroke="#df9056" stroke-width="3"/>
+        </g>
+      {% endunless %}
     </g>
-  {% endfor %}
+  {% endif %}
 </svg>
