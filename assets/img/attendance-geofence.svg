@@ -25,5 +25,5 @@
   <rect x="289" y="126" width="69" height="27" rx="5" fill="#0b1628"/>
   <path d="M0 300H540V350H0Z" fill="#0b1628"/>
   <g font-family="monospace" font-size="16"><text x="324" y="145" text-anchor="middle" fill="#ffb479">100 m</text>
-    <text x="21" y="331" fill="#bed3ee">54.9783° N · 1.6178° W</text><text x="519" y="331" text-anchor="end" fill="#bed3ee">Example site</text></g>
+    <text x="21" y="331" fill="#bed3ee">54.9783° N · 1.6178° W</text><text x="519" y="331" text-anchor="end" fill="#bed3ee">Fraction ERP</text></g>
 </svg>
