@@ -10,7 +10,7 @@ quoting:
 planning:
   title: Explore planning and scheduling
   links:
-    - title: Bills of materials
+    - title: Bill of materials
       url: /bill-of-materials-software/
     - title: MRP demand planning
       url: /mrp-software/

@@ -17,7 +17,7 @@ production:
   - title: Material requirements planning
     url: /mrp-software/
     search: MRP materials demand forecasting
-  - title: Bill of Materials
+  - title: Bill of materials
     url: /bill-of-materials-software/
     search: BOM BOMs costing
     icon: fa fa-1x fa-list
@@ -208,7 +208,7 @@ workflow_stages:
       - MRP & Purchasing
       - Production Scheduling
     links:
-      - title: Bill of Materials
+      - title: Bill of materials
         url: /bill-of-materials-software/
       - title: MRP & Purchasing
         url: /purchasing/

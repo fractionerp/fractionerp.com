@@ -135,7 +135,7 @@ parts-and-inventory:
     url: "/purchasing/"
   - title: Traceability
     url: "/traceability/"
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   cta_title: Keep Parts and Stock Records Accurate
   cta_text: Manage part records, stock levels and traceability without separate stock
@@ -217,7 +217,7 @@ works-orders:
     title: Edit routing
     text: Adjust operations and instructions.
   related:
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
@@ -718,7 +718,7 @@ inspection-data:
     title: Production quality record
     text: Keep captured checks connected to the work order.
   related:
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
@@ -1199,7 +1199,7 @@ ecommerce-integrations:
     url: "/sales-order-management-software/"
   - title: Inventory & Purchasing
     url: "/purchasing-inventory-software/"
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   cta_title: Connect Your Webstore to ERP
   cta_text: Talk to us about ecommerce orders, spare parts, custom parts and the ERP

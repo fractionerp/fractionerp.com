@@ -970,7 +970,7 @@ mrp:
     - Open linked RFQs and purchase orders from MRP
     - See what’s on order, received, part allocated or fully allocated
   related:
-  - title: Bills of materials
+  - title: Bill of materials
     url: /bill-of-materials-software/
   - title: Stock and purchasing
     url: /purchasing-inventory-software/
@@ -1220,7 +1220,7 @@ moulding:
   related:
   - title: Moulding Edition
     url: /pricing/
-  - title: Bills of materials
+  - title: Bill of materials
     url: /bill-of-materials-software/
   - title: Shop floor
     url: /shopfloor-data-capture-software/
@@ -1254,7 +1254,7 @@ bar-stock:
     url: /parts-and-inventory/
   - title: Traceability
     url: /traceability/
-  - title: Bills of materials
+  - title: Bill of materials
     url: /bill-of-materials-software/
 attendance:
   heading: Time & Attendance
