@@ -3,19 +3,6 @@
   const picker = document.querySelector('.currency-picker');
   const choices = [...document.querySelectorAll('.currency-picker [data-currency], .currency-btn[data-currency]')];
 
-  const seats = document.getElementById('seats');
-  function updateTotals() {
-    if (!seats) return;
-    for (const plan of document.querySelectorAll('.plan-grid output')) {
-      const rate = Number(plan.parentElement.querySelector('.plan-price').textContent);
-      const symbol = plan.parentElement.querySelector('.plan-currency').textContent;
-      plan.textContent = seats.value && seats.validity.valid
-        ? symbol + (rate * seats.valueAsNumber).toLocaleString('en-GB') + ' / month'
-        : 'Enter at least 2 users';
-    }
-  }
-  seats?.addEventListener('input', updateTotals);
-
   function display(code) {
     const selected = choices.find(button => button.dataset.currency === code) || choices[0];
     const { currency, rate, symbol } = selected.dataset;
@@ -33,7 +20,6 @@
     for (const label of document.querySelectorAll('.plan-currency')) {
       label.textContent = symbol;
     }
-    updateTotals();
   }
 
   function restore() {

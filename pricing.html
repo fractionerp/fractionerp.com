@@ -11,16 +11,13 @@ image: /assets/img/V3-production-tracking.webp
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>What will Fraction cost?</h1>
-    <p>Count the people who plan and manage the work. Shop floor data capture users are free.</p>
+    <p>Pay per standard user. Shop floor data capture users are free.</p>
   </div></div>
-  <section class="wrap rates" id="pricing" aria-label="Monthly subscription calculator">
-    <div class="price-controls">
-      <label>Standard users <input id="seats" type="number" min="2" step="1" value="2"></label>
-      <div role="group" aria-label="Display currency">
+  <section class="wrap rates" id="pricing" aria-label="Monthly subscription plans">
+    <div class="price-controls" role="group" aria-label="Display currency">
         {% for currency in site.data.currencies %}
         <button type="button" class="currency-btn" data-currency="{{ currency.code }}" data-rate="{{ currency.rate }}" data-symbol="{{ currency.symbol }}">{{ currency.code }}</button>
         {% endfor %}
-      </div>
     </div>
     <div class="plan-grid">
       {% for plan in site.data.pricing.plans %}
@@ -30,11 +27,9 @@ image: /assets/img/V3-production-tracking.webp
           <p>For tooling, cavities and cycle tracking.</p>
           <a class="more" href="{{ '/contact/' | relative_url }}">Request a price ↗</a>
         {% else %}
-          <p><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span> per user</p>
-          <output for="seats" aria-label="{{ plan.name }} monthly total">£{{ plan.price | times: 2 }} / month</output>
+          <p><strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span></strong> per user per month</p>
         {% endif %}
-        <details>
-          <summary>Included features</summary>
+        <div class="plan-features">
           <p>{{ plan.inherits_label }}</p>
           <ul>
             {% for item in plan.features %}
@@ -42,7 +37,7 @@ image: /assets/img/V3-production-tracking.webp
               <li>{% if destination %}<a href="{{ destination | relative_url }}">{{ item | escape }}</a>{% else %}{{ item | escape }}{% endif %}</li>
             {% endfor %}
           </ul>
-        </details>
+        </div>
       </article>
       {% endfor %}
     </div>

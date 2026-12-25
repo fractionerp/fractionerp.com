@@ -9,7 +9,7 @@ The development branch is `redesign/product-led`. The development homepage uses 
 | Home | Order walkthrough, workflow screens, questions, customer evidence, rush order, pricing | Understand the manufacturing workflow and try a real decision |
 | Product | Sales, planning, production, delivery, feature directory | See product screens, follow a job, explore a connected feature |
 | Customers | Cambridge Rapid, Trinity Precision Engineering, Oiltech Bearings, four industry routes | Find a business with comparable work |
-| Pricing | Standard user calculator, currencies, included features, training and support | Estimate monthly costs and check what is included |
+| Pricing | Monthly prices per user, currencies, visible feature lists, training and support | Compare plans and check what is included |
 | Resources | Video, manufacturing workflow, implementation guide, assessment, comparison hub, searchable blog | Evaluate the product without arranging a meeting first |
 | Log in and Book a demo | Application and existing HubSpot demo form | Sign in or request a walkthrough |
 | Footer | Product, customers, resources, company, regional pricing, policies | Find secondary links without extending the main navigation |
