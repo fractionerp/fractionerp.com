@@ -891,12 +891,15 @@ training-log:
     id: evidence
     items:
     - Open a session from an employee’s training history
+    - text: Review NCRs assigned to the employee
+      url: /non-conformance-reports/
     - Attach photos, certificates and other supporting files
     - Export a PDF training record for an audit
   - title: Skills Matrix
     id: skills-matrix
     items:
-    - See which operators are approved for each operation
+    - Approve individual operators for specific operations
+    - Check which operators can cover each operation
     - Export the matrix to Excel and import changes in bulk
     - Manage operator approvals separately from training outcomes
   related:

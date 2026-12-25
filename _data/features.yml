@@ -143,7 +143,7 @@ people:
     search: holidays holiday requests annual leave time off team cover absence calendar Bradford Factor SSP
   - title: Training records
     url: /training-log/
-    search: training log skills matrix competence employee history
+    search: training log skills matrix competence employee history records approved operators operations
     icon: fa fa-1x fa-clipboard-user
     description: Record completed training, individual outcomes and supporting evidence.
   - title: Time & Attendance
