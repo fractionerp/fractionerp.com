@@ -2,60 +2,45 @@
 layout: brand
 feature_key: api-integrations
 title: ERP API & Data Integrations | Fraction ERP
-description: Use the Fraction ERP API with Power BI, Zapier, Excel, Python and custom workflows to support reporting, automation and connected manufacturing data.
+description: Use the Fraction ERP API with AI tools, Power BI, Zapier, Excel, Python and custom workflows to support reporting, automation and connected manufacturing data.
 keywords: ERP API, manufacturing API, ERP data integration, Power BI ERP integration, Zapier ERP integration, Excel ERP integration, Python ERP integration
 image: /assets/img/integration.png
 ---
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>Fraction ERP API</h1>
-    <p>Give your own software access to parts, orders and production data. Choose what each connection can read or change.</p>
+    <p>Use the REST API to bring Fraction data into the tools your team already uses. Here are six ways to put it to work.</p>
   </div></div>
-  <section class="wrap sales-prices api-example" id="example" aria-labelledby="portal-title">
-    <div>
-      <small>Customer portal · Example</small>
-      <h2 id="portal-title">Can I order another 24 flanges?</h2>
-      <p>Your customer checks stock and places a repeat order in your portal. The portal creates the sales order in Fraction using the existing customer and part records.</p>
-      <p>When the parts leave, the portal can show the shipment details. Nobody has to retype the order.</p>
-    </div>
-    <div class="api-requests">
-      <small>REST API · V2</small>
-      <ol>
-        <li>Check stock<code><b>GET</b> /api/v2/parts/{id}/stock</code></li>
-        <li>Create the sales order<code><b>POST</b> /api/v2/contracts</code></li>
-        <li>Look up shipments<code><b>GET</b> /api/v2/shipments</code></li>
-      </ol>
-    </div>
-  </section>
-  <section class="wrap api-uses" aria-labelledby="api-uses-heading">
-    <h2 id="api-uses-heading">What could you build?</h2>
-    <div class="capabilities">
-      <article id="power-bi">
-        <h3>Power BI</h3>
-        <p>Compare order intake, shipments and invoiced sales in a report that also includes figures from your other systems.</p>
-      </article>
-      <article id="zapier">
-        <h3>Zapier</h3>
-        <p>Set up an API request to create an enquiry in Fraction when an existing customer submits a request for a known part.</p>
-      </article>
-      <article id="excel-python">
-        <h3>Excel and Python</h3>
-        <p>Use a Python script to bring stock levels into a planning workbook. Refresh the figures before the morning meeting.</p>
-      </article>
-      <article id="planning">
-        <h3>Production scheduling</h3>
-        <p>Connect your own planning tool. Preview how each operation would move before publishing the revised schedule to Fraction.</p>
-      </article>
-    </div>
+  <section class="wrap capabilities api-uses" id="example" aria-label="Ways to use the API">
+    <article id="ai-tools">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3c1 6 2 8 8 9-6 1-7 3-8 9-1-6-2-8-8-9 6-1 7-3 8-9Z"/><path d="M19 2v6m-3-3h6m-3 12v4m-2-2h4"/></svg>AI tools</h2>
+      <p>Give an AI tool read-only access to selected order data. Ask it to summarise overdue jobs by customer for the morning meeting.</p>
+    </article>
+    <article id="power-bi">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="13" width="6" height="8" rx="1"/><path d="M9 21V9a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v12H9Zm6 0V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1Z"/></svg>Power BI</h2>
+      <p>Plot orders received, goods dispatched and sales invoiced side by side. See where the gap is growing from month to month.</p>
+    </article>
+    <article id="zapier">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7Z"/></svg>Zapier</h2>
+      <p>Set up a daily check for overdue purchase orders and send your buyer a list of suppliers to chase.</p>
+    </article>
+    <article id="excel-python">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M3 9h18M3 14.5h18M9 9v11m6-11v11"/></svg>Excel</h2>
+      <p>Refresh stock figures in your planning workbook before the weekly buying meeting. Keep the formulas your team already relies on.</p>
+    </article>
+    <article id="python">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Python</h2>
+      <p>Run a script that compares supplier price changes with the components in your bills of materials. Flag the parts that need a fresh costing.</p>
+    </article>
+    <article id="planning">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M7 6h7M11 11h10M7 16h10" /><path d="M7 5v2h7V5Zm4 5v2h10v-2Zm-4 5v2h10v-2Z"/></svg>Production planning</h2>
+      <p>Connect your own planning tool. Preview how each operation would move before publishing the revised schedule to Fraction.</p>
+    </article>
   </section>
   <section class="wrap api-access" id="access">
-    <h2>Getting started</h2>
-    <p>API access is included with Pro and Moulding Edition. Create a token for your company and select the permissions it needs. Write access is optional.</p>
-    <p>Sign in to Fraction to explore the endpoints or try a read-only request.</p>
-    <div class="actions">
-      <a class="more" href="{{ site.app_url }}/api-docs">API documentation{% include link-arrow.html %}</a>
-      <a class="more" href="{{ site.app_url }}/api-playground">API playground{% include link-arrow.html %}</a>
-    </div>
+    <h2>API access</h2>
+    <p>Available on Pro and Moulding Edition. Choose what each connection can read or change.</p>
+    <p>You’ll find the API documentation and playground inside Fraction once you sign in.</p>
   </section>
   <div class="wrap related">
     <a class="more" href="{{ '/integrations/' | relative_url }}">All integrations{% include link-arrow.html %}</a>
