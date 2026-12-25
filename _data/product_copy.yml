@@ -8,7 +8,20 @@ crm:
   - Assign a follow-up to the person who can answer.
 contracts:
   heading: Quotes and sales orders
-  intro: Track an enquiry, send a quote and turn it into a sales order. Allocate finished stock or plan what you need to make.
+  intro: Keep the drawings, prices and customer conversations together from the first enquiry to the confirmed order.
+  workflow:
+  - title: Log the enquiry
+    text: Attach files and create the parts.
+  - title: Build the BOM
+    text: Cost the materials and operations.
+  - title: Update the price
+    text: Pull the BOM price into the enquiry.
+  - title: Email the quote
+    text: Sending the email turns the enquiry into a quote.
+  - title: Customer orders
+    text: Add their order reference to the quote.
+  - title: Confirm the order
+    text: Create the sales order and email the acknowledgement.
   screens:
   - label: Contracts
     image: Contracts-V3
@@ -59,7 +72,9 @@ contracts:
     items:
     - text: Use selling prices from the bill of materials
       url: /bill-of-materials-software/#costing
-    - Set customer price lists and quantity breaks
+    - text: Manage customer price lists in bulk
+      url: /sales-order-management-software/#price-lists
+    - Set quantity breaks
     - Schedule price changes in advance
     - Set lot prices and minimum order quantities (MOQ)
     - Quote in multiple currencies with automatic daily rate updates

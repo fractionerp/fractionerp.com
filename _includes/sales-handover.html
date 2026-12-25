@@ -1,0 +1,41 @@
+<div class="wrap sales-handover" hidden>
+  <div>
+    <strong>24 drive flanges · £48 each</strong>
+    <span>DF-1042 · Drawing Rev A · £1,152 total</span>
+  </div>
+  <div role="status" aria-atomic="true">
+    <strong>Enquiry · Ready to quote</strong>
+    <span>Price from the BOM. The drawing is already on file.</span>
+  </div>
+  <button type="button" class="pill">Email quote</button>
+</div>
+<script>
+(() => {
+  const panel = document.currentScript.previousElementSibling;
+  const button = panel.querySelector('button');
+  const status = panel.querySelector('[role="status"]');
+  const steps = panel.previousElementSibling.children;
+  const states = [
+    [status.firstElementChild.textContent, status.lastElementChild.textContent, button.textContent, 3],
+    ['Quote emailed · Order received', 'The customer accepts the quote and sends PO 4821.', 'Create sales order', 4],
+    ['Sales order · PO 4821', 'The parts, price and drawing carried over from the quote.', 'Email acknowledgement', 5],
+    ['Order acknowledgement emailed', 'The customer has confirmation of all 24 flanges against PO 4821.', 'Start again', -1]
+  ];
+  let index = 0;
+  function showState() {
+    const [title, detail, action, current] = states[index];
+    status.firstElementChild.textContent = title;
+    status.lastElementChild.textContent = detail;
+    button.textContent = action;
+    panel.classList.toggle('complete', current === -1);
+    for (const step of steps) step.removeAttribute('aria-current');
+    if (current >= 0) steps[current].setAttribute('aria-current', 'step');
+  }
+  button.addEventListener('click', () => {
+    index = (index + 1) % states.length;
+    showState();
+  });
+  showState();
+  panel.hidden = false;
+})();
+</script>

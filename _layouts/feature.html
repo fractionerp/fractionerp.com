@@ -19,7 +19,19 @@ layout: brand
 {% endif %}
 <main id="main">
   {% include feature-intro.html heading=heading intro=intro target=target action=action %}
+  {% if story.workflow %}
+    <ol class="wrap feature-flow" aria-label="From enquiry to sales order">
+      {% for stage in story.workflow %}
+        <li>
+          <strong>{{ stage.title }}</strong>
+          <span>{{ stage.text }}</span>
+        </li>
+      {% endfor %}
+    </ol>
+    {% if page.feature_key == "contracts" %}{% include sales-handover.html %}{% endif %}
+  {% endif %}
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
+  {% if page.content_after_screens %}{{ content }}{% endif %}
   {% if story.examples %}
     <section class="feature-examples" aria-label="Practical examples">
       <div class="wrap">
@@ -86,7 +98,7 @@ layout: brand
       <iframe loading="lazy" src="{{ video | escape }}" title="{{ feature.video.title | default: page.title | escape }}" allowfullscreen></iframe>
     </details>
   {% endif %}
-  {{ content }}
+  {% unless page.content_after_screens %}{{ content }}{% endunless %}
   {% assign related = story.related | default: feature.related %}
   {% if related %}
     <div class="wrap related">
