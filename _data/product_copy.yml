@@ -1397,22 +1397,42 @@ moulding:
       monitoring.
 bar-stock:
   heading: Bar stock management
-  intro: You have enough steel in total. Is any one bar long enough for the cut?
-  example: Two 600 mm cuts from a 1,350 mm bar.
-  steps:
-  - Select the shortest suitable piece, checking usable offcuts first.
-  - Allow 3 mm for each saw cut. The job consumes 1,206 mm.
-  - Keep the remaining 144 mm against the original bar and heat number.
-  sections:
-  - title: Receive each bar
-    text: Record its length, location and receipt reference. Bars from the same heat keep individual identities.
-  - title: Allocate whole cuts
-    text: Fraction checks each piece against the cut length on the BOM, including the saw kerf. Release an untouched allocation
-      if the plan changes.
-  - title: Deal with the remnant
-    text: Reuse the offcut, record it as scrap or transfer it into a sales order.
-  - title: Count what’s on the rack
-    text: Compare physical pieces and remaining lengths with the stock record.
+  intro: You have enough steel in total. Is any one bar long enough for the cut? Fraction checks each length and uses suitable offcuts first.
+  feature_list_title: Bar and linear stock features
+  feature_list:
+  - title: Purchasing and goods in
+    id: receipts
+    items:
+    - Order bars and tubes by piece and length
+    - Price per bar or per unit of length
+    - Record the actual length of each piece received
+    - text: Trace each bar to its purchase order, heat or batch
+      url: /traceability/
+  - title: Cutting and allocation
+    id: cutting
+    items:
+    - text: Set the finished cut length on the bill of materials
+      url: /bill-of-materials-software/
+    - Set a default saw kerf and override it for individual jobs
+    - Allocate whole cuts, starting with the shortest suitable offcut
+    - Show the cut length on works orders and route cards
+  - title: Offcuts and scrap
+    id: offcuts
+    items:
+    - Set a minimum length for offcuts to keep
+    - Review shorter pieces marked Scrap Pending before writing them off
+    - Select multiple offcuts to sell or scrap together
+    - text: Create a sales order line for each offcut sold
+      url: /sales-order-management-software/
+  - title: Stock counts
+    id: counts
+    items:
+    - Find each piece by bar reference, location and remaining length
+    - Add existing stock as a set of equal lengths
+    - text: Measure individual pieces during a stock count
+      url: /parts-and-inventory/#cycle-counts
+  cta: What’s on your rack?
+  invite: Bring a typical cut length. We’ll show you which pieces Fraction would use and what would be left.
   related:
   - title: Inventory
     url: /parts-and-inventory/

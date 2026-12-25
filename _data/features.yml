@@ -57,6 +57,7 @@ materials:
     search: VEND replenishment
   - title: Bar stock and offcuts
     url: /bar-stock-management-software/
+    search: linear stock tube lengths saw kerf cutting remnants scrap
 
 quality_management:
   - title: Quality and inspection
