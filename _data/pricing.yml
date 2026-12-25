@@ -141,7 +141,11 @@ subscription_includes:
 
 faqs:
   - question: Do we need a paid account for everyone?
-    answer: No. If five people manage orders, purchasing and scheduling, and ten operators only use shop floor data capture, you pay for five standard users. The minimum is two standard users.
+    answer: No. If five people manage orders, purchasing and scheduling, and ten operators only use shop floor data capture, you pay for five standard users.
+  - question: Can I set up Fraction before inviting the team?
+    answer: Yes. Start with your own account, try a familiar job, configure Fraction and import your data. When you’re ready to go live, invite colleagues as they need access. The minimum charge is for two standard users.
+  - question: What happens to our bill if we add or remove users?
+    answer: You can add or remove users at any time. If you pay monthly, we calculate the charge or credit for each standard user based on the days left in your billing month. The two-user minimum still applies.
   - question: Do we need Time & Attendance to track time on jobs?
     answer: No. Operators can log time against jobs with free shop floor data capture. Add Time & Attendance if you also want to track shifts, leave and overtime.
   - question: Can we start with Core and upgrade later?
