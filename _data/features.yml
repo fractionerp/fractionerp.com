@@ -128,6 +128,7 @@ business:
     description: Raise invoices from shipment data and push them to your accounting software.
   - title: Task Management
     url: /erp-task-management/
+    search: reminders follow-up overdue actions production meetings
     icon: fa fa-1x fa-square-check
     description: Assign production, quality and admin actions with owners and due dates.
   - title: User Management

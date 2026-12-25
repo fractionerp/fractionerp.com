@@ -917,11 +917,11 @@ erp-task-management:
     title: Task list
     text: Manage team actions in one view.
   - image: "/assets/img/blog/7c44e86fd17faa6a48d8e0175aeeaa24/CreateNewTasks.jpg"
-    title: Daily meeting
-    text: Capture actions from production reviews.
+    title: New task
+    text: Assign an action during the production meeting.
   - image: "/assets/img/blog/7c44e86fd17faa6a48d8e0175aeeaa24/DashboardTasks.jpg"
-    title: Task visibility
-    text: See what needs attention.
+    title: Dashboard
+    text: Check outstanding tasks on your dashboard.
   related:
   - title: Dashboards
     url: "/erp-dashboard/"

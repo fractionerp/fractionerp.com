@@ -1049,7 +1049,33 @@ invoicing:
   invite: Follow an order from deposit to delivery note and see what reaches accounts.
 erp-task-management:
   heading: Task management
-  intro: Give each action an owner and a due date, then pick up where you left off at the next production meeting.
+  intro: Give each action an owner and a due date. Follow up a quote, chase a supplier or check what’s still open from yesterday’s production meeting.
+  feature_list_title: Task management features
+  feature_list:
+  - title: Assign the action
+    id: assign
+    items:
+    - text: Turn a Whiteboard issue into a task
+      url: /erp-dashboard/#whiteboard
+    - text: Set a reminder to follow up a quote
+      url: /sales-order-management-software/
+    - Add a category, reference and due date
+    - Reassign a task when a colleague takes over
+  - title: Check what’s due
+    id: review
+    items:
+    - See your own tasks or the team’s open list
+    - Filter by category or show overdue tasks
+    - Check assigned tasks on your phone
+  - title: Record the outcome
+    id: completion
+    items:
+    - Add notes and attach supporting files
+    - See who completed the task and when
+    - Opt in to email notifications for new assignments and completed tasks
+  video: https://player.vimeo.com/video/1195276055
+  cta: What’s on the agenda at your next production meeting?
+  invite: We’ll show you how to assign a task and check the outcome in Fraction.
 user-management:
   heading: User permissions
   intro: Choose which records each person can see and what they can change.
