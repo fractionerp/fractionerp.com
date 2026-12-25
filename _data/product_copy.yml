@@ -205,12 +205,70 @@ works-orders:
   invite: Tell us about a recent job. We’ll show you how to handle the same changes in Fraction.
 shop-floor-data-capture:
   heading: Shop floor data capture
-  intro: Start an operation, record good parts and flag a problem at the machine. The office sees the update straight away.
-  example: What’s happening on the lathe?
-  steps:
-  - Open the next job at the machine.
-  - Start turning and record the quantity completed.
-  - Check progress from the production office.
+  intro: Operators record time and progress at the machine. The office sees it live. Every plan includes unlimited shop floor data capture (SFDC) users at no extra cost.
+  screens:
+  - label: Start a job
+    image: V3-SFDC
+    alt: Shop floor data capture screen for starting an operation
+    caption: Choose the operation and start recording time against the works order.
+  - label: Active jobs
+    image: V3-SFDC-list
+    alt: Active shop floor sessions in Fraction ERP
+    caption: See who’s working on each job without interrupting the operator.
+  - label: Progress
+    image: V3-production-tracking
+    alt: Production tracking screen showing progress across works orders
+    caption: Compare progress on each operation with the production plan.
+  examples:
+  - title: The lathe is free early
+    from: "10:00 planned"
+    to: "09:30 start"
+    text: Start turning half an hour early. With automatic scheduling on, Fraction updates the start time and recalculates the schedule in the background.
+  - title: One last check
+    from: Bore diameter
+    to: 34.02 mm
+    text: Record the measurement at the machine. The operator can only complete the operation once all required inspection results are in.
+  - title: Did we allow enough time?
+    from: 60 min planned
+    to: 75 min actual
+    text: Drilling took 15 minutes longer than expected. Check the recorded time and job cost before quoting the next batch.
+  feature_list_title: Shop floor data capture features
+  feature_list:
+  - title: Finding the next job
+    id: jobs
+    items:
+    - Open the Production Board on desktop or mobile
+    - See today’s assigned operations on mobile, with ready jobs first
+    - Filter by work centre, operator or operation on desktop
+    - Sort jobs by scheduled start time
+  - title: At the machine
+    id: operations
+    items:
+    - Choose the machine when starting an unassigned operation
+    - Start and stop time against individual operations
+    - Record quantities completed as work progresses
+    - Log non-productive time separately
+    - Change the machine for one session without changing the planned route
+  - title: Instructions and inspection
+    id: inspection
+    items:
+    - Check materials and tooling for the works order
+    - text: Read standard operating procedures on a phone or tablet
+      url: /sop-software/
+    - text: Record inspection results against the operation
+      url: /inspection-data/
+    - Require inspection results before an operator can finish the operation
+  - title: Production tracking
+    id: tracking
+    items:
+    - See active operators and jobs on the Production Board
+    - Compare planned and actual operation times
+    - text: Track works order costs using recorded time
+      url: /works-orders/#tracking
+    - text: Update the production schedule when work starts early
+      url: /production-scheduling-software/
+  cta: What’s happening on the shop floor?
+  invite: Follow a job from the operator’s screen to the production office in a live demo.
 purchasing:
   heading: Purchasing
   intro: See what’s missing for the next job, order it and check it in when it arrives.
