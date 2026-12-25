@@ -101,7 +101,7 @@
   </fieldset>
 
   <div class="fraction-form-field">
-    <label for="{{ form_target }}-message">What would you like to see or discuss? <span class="fraction-form-optional">(optional)</span></label>
+    <label for="{{ form_target }}-message">{{ include.message_label | default: 'What would you like to see or discuss?' | escape }} <span class="fraction-form-optional">(optional)</span></label>
     <textarea id="{{ form_target }}-message" name="message" rows="3"></textarea>
   </div>
   {% endif %}
