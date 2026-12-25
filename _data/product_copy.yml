@@ -655,20 +655,30 @@ traceability:
   invite: We’ll follow a supplier batch through production to the customers who received the finished parts.
 shipping:
   heading: Dispatch
-  intro: Ship what’s ready today. Keep the balance on the order and produce delivery notes, labels and certificates for the parts that actually leave.
+  intro: Ship what’s ready. Fraction uses the same shipment details for box labels, customer emails and automatic invoicing. Your dashboard KPIs update as you dispatch.
+  screens:
+  - label: Shipments due
+    image: V3-Shipments
+    caption: See which orders are due to leave.
+  - label: Create shipment
+    image: V3-Create-Shipments
+    caption: Choose the lines and quantities leaving today. The balance stays on the sales order.
+  - label: Email notification
+    image: V3-Email-Shipments
+    caption: Fraction fills in the customer’s order reference, part numbers, quantities, courier and tracking number. You can attach the delivery note too.
   examples:
-  - title: A part delivery
+  - title: Before the courier arrives
+    from: 10 flanges
+    to: 2 boxes
+    text: Use the mobile app to photograph the flanges and how they’re packed. If a box goes missing or arrives damaged, you have a record of what left your factory.
+  - title: Let the customer know
     from: 24 ordered
-    to: 10 ready
-    text: Dispatch ten flanges against the sales order. The remaining 14 stay open for the next delivery.
-  - title: Two bins, one line
-    from: 6 + 4
-    to: 10 packed
-    text: Take six from the main stores and four from the packing area. Both picks count towards the same shipment line.
-  - title: Paperwork to match
+    to: 10 dispatched
+    text: Email the customer directly from the shipment. They can see exactly what’s on the way and track it with the courier.
+  - title: Invoice what left
     from: 10 shipped
     to: 10 invoiced
-    text: Produce the certificate for ten flanges. With automatic invoicing enabled, the same ten appear on a draft invoice.
+    text: With automatic invoicing enabled, Fraction drafts an invoice for ten flanges. The other 14 stay on the order.
   feature_list_title: Dispatch features
   feature_list:
   - title: Preparing a shipment
@@ -676,7 +686,6 @@ shipping:
     items:
     - Check ordered and previously shipped quantities
     - Select only the lines leaving today
-    - Split an order across several deliveries
     - Ship repeated part numbers as separate order lines
   - title: Picking and traceability
     id: picking
@@ -685,19 +694,32 @@ shipping:
     - Select the batches or serial numbers being dispatched
     - text: Use FIFO to suggest the oldest receipts first
       url: /traceability/#fifo-stock-management
-  - title: Delivery documents
+  - title: Packing and paperwork
     id: documents
     items:
-    - Print delivery notes and box labels
+    - Add photos of parts and packaging to the shipment from the mobile app
+    - Print delivery notes and numbered box labels with tracking details
     - Create certificates of conformance from shipped lines
     - Print or email the certificate
-    - Send shipment notifications to customers
+  - title: Customer notifications
+    id: notifications
+    items:
+    - Record the courier and tracking number on the shipment
+    - Email shipped quantities by part number and customer order reference
+    - Include tracking details and an optional delivery note attachment
   - title: After dispatch
     id: after-dispatch
     items:
     - text: Raise draft invoices automatically from shipments
       url: /invoicing/#shipments
+    - text: See dashboard KPIs update live as goods leave
+      url: /erp-dashboard/
     - Check the delivery note from the invoice register
+  - title: Split deliveries and returns
+    id: split-deliveries
+    items:
+    - Split an order across several deliveries
+    - Keep outstanding quantities open for the next delivery
     - text: Record returns against the original shipment
       url: /customer-returns/
   cta: Does every order leave in one box?
