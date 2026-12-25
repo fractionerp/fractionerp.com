@@ -1077,8 +1077,43 @@ erp-task-management:
   cta: What’s on the agenda at your next production meeting?
   invite: We’ll show you how to assign a task and check the outcome in Fraction.
 user-management:
-  heading: User permissions
-  intro: Choose which records each person can see and what they can change.
+  heading: User management
+  intro: Choose which pages each person can open and what they can change. Every plan includes unlimited shop floor data capture (SFDC) users at no extra cost.
+  feature_list_title: User management features
+  feature_list:
+  - title: Accounts and access
+    id: accounts
+    items:
+    - Give standard users access to a whole menu or individual pages
+    - text: Set up SFDC accounts for operators to log work at the machine
+      url: /shopfloor-data-capture-software/
+    - Review inactive accounts and last sign-in dates
+  - title: Roles and approvals
+    id: roles
+    items:
+    - Assign more than one role to the same person
+    - text: Choose who can record training and upload evidence
+      url: /training-log/
+    - text: Set purchase order approval limits for each buyer
+      url: /purchasing/#approvals
+    - text: Choose who can correct batch numbers and review the change history
+      url: /traceability/
+  - title: Sign-in and security
+    id: security
+    items:
+    - text: Multi-factor authentication (MFA) is available on every plan
+      url: /security-and-hosting/
+    - Sign in with an authenticator app or a passkey
+    - Check recent activity on your account from desktop or mobile
+  related:
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  - title: Security and hosting
+    url: /security-and-hosting/
+  - title: Pricing
+    url: /pricing/
+  cta: Who needs access to what?
+  invite: We’ll show you how to set up accounts for your office and shop floor teams.
 integrations:
   heading: ERP integrations
   intro: Connect production to accounts, online orders and the tools you already use.

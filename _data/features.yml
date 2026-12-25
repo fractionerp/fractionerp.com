@@ -133,8 +133,9 @@ business:
     description: Assign production, quality and admin actions with owners and due dates.
   - title: User Management
     url: /user-management/
+    search: permissions roles access rights MFA passkeys SFDC spending limits
     icon: fa fa-1x fa-gauge
-    description: Set user roles, module permissions and approval access by team.
+    description: Choose who can open each page, edit records and approve purchases.
   - title: ERP Integrations
     url: /integrations/
     icon: fa fa-1x fa-gauge
