@@ -1,0 +1,20 @@
+<svg class="plan-drawing" viewBox="0 0 100 90" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+  <path d="M50 0v90M1 43h98" stroke-dasharray="3 4" opacity=".35"/>
+  {% for layer in (1..include.count) %}
+    {% assign offset = forloop.index0 | times: -14 | plus: 56 %}
+    <g transform="translate(50 {{ offset }})">
+      <path d="M-39 0v8L0 29 39 8V0" fill="var(--edge)"/>
+      <path d="M0 21v8"/>
+      <path d="M0-21 39 0 0 21-39 0Z" fill="var(--face)"/>
+      {% if include.count == 4 %}
+        <path d="M-15 0 0-8 15 0 0 8Z" fill="var(--edge)"/>
+      {% else %}
+        <ellipse rx="13" ry="7" fill="var(--edge)"/>
+      {% endif %}
+      <g fill="currentColor" stroke="none">
+        <ellipse cx="-25" rx="2.5" ry="1.5"/><ellipse cx="25" rx="2.5" ry="1.5"/>
+        <ellipse cy="-14" rx="2.5" ry="1.5"/><ellipse cy="14" rx="2.5" ry="1.5"/>
+      </g>
+    </g>
+  {% endfor %}
+</svg>

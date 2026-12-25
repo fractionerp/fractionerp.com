@@ -21,13 +21,17 @@ image: /assets/img/V3-production-tracking.webp
     </div>
     <div class="plan-grid">
       {% for plan in site.data.pricing.plans %}
-      <article>
+      <article{% if plan.popular %} class="featured-plan"{% endif %}>
+        <div class="plan-art">
+          {% include plan-drawing.html count=forloop.index %}
+          {% if plan.popular %}<small>Most popular</small>{% endif %}
+        </div>
         <h2>{{ plan.name }}</h2>
+        <p class="plan-summary">{{ plan.summary }}</p>
         {% if plan.industry %}
-          <p>For tooling, cavities and cycle tracking.</p>
           <a class="more" href="{{ '/contact/' | relative_url }}">Request a price ↗</a>
         {% else %}
-          <p><strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span></strong> per user per month</p>
+          <p class="unit-price"><strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span></strong> per user per month</p>
         {% endif %}
         <div class="plan-features">
           <p>{{ plan.inherits_label }}</p>
@@ -41,9 +45,20 @@ image: /assets/img/V3-production-tracking.webp
       </article>
       {% endfor %}
     </div>
+    <section class="attendance-addon" aria-labelledby="attendance-title">
+      <div>
+        <small>Optional with any plan</small>
+        <h2 id="attendance-title">Time &amp; Attendance</h2>
+        <p>Clock in by phone or kiosk, manage leave and overtime, and see who’s available on the production schedule.</p>
+        <a href="{{ '/time-and-attendance/' | relative_url }}">Explore Time &amp; Attendance ↗</a>
+      </div>
+      <div class="addon-price">
+        <strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="3">3</span></strong>
+        per user per month
+      </div>
+    </section>
     <div class="price-next"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/erp-assessment/' | relative_url }}" data-assessment-cta="pricing">Do we need ERP? ↗</a></div>
     <p>Minimum two standard users. UK prices exclude VAT. Converted prices are estimates.</p>
-    <p>Optional <a href="{{ '/time-and-attendance/' | relative_url }}">Time &amp; Attendance</a> costs <span class="plan-currency">£</span><span class="plan-price" data-base-price="3">3</span> per user per month.</p>
     <p><a href="{{ '/features/' | relative_url }}">Explore all features ↗</a></p>
   </section>
   <section id="subscription" class="wrap reading">

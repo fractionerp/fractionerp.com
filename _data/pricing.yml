@@ -1,5 +1,6 @@
 plans:
   - name: Core
+    summary: Quote, plan and track jobs through to dispatch.
     tagline: Run your business with a complete ERP system
     description: Everything you need to manage inventory, orders, and production in one place.
     price: 40
@@ -27,6 +28,7 @@ plans:
       - Drag and Drop Production Scheduling
 
   - name: Advanced
+    summary: Manage forecasts, subcontract work and traceability.
     tagline: Take control of planning, operations and quality
     description: Add production planning, scheduling, and real-time operational visibility.
     price: 55
@@ -56,6 +58,7 @@ plans:
       - Whiteboard
 
   - name: Pro
+    summary: Connect quality, training and sales with production.
     tagline: Drive performance and efficiency at scale with advanced tools
     description: Advanced tools to optimise performance, improve accuracy, and scale operations.
     price: 80
@@ -80,6 +83,7 @@ plans:
       - Bar Stock Management
 
   - name: Moulding Edition
+    summary: Plan moulds, track cavities and monitor each run.
     tagline: Built for plastic injection moulding manufacturers
     description: A specialised solution designed specifically for the needs of injection moulding operations.
     price: custom
@@ -100,7 +104,7 @@ feature_links:
   Bill of Materials: /bill-of-materials-software/
   Parts: /parts-and-inventory/
   Works Orders: /works-orders/
-  MRP Demand: /purchasing/
+  MRP Demand: /mrp-software/
   Purchasing: /purchasing-inventory-software/
   Non Conformance Reports: /non-conformance-reports/
   Shopfloor Data Capture: /shopfloor-data-capture-software/
@@ -109,7 +113,7 @@ feature_links:
   Accounts Integrations: /accounting-integrations/
   Dashboard: /erp-dashboard/
   Reports: /reports/
-  Automatic Production Scheduling: /production-scheduling-software/
+  Automatic Production Scheduling: /production-scheduling-software/#schedule
   Drag and Drop Production Scheduling: /production-scheduling-software/
   MRP Demand + Forecast: /purchasing/
   Key Performance Indicators (KPIs): /erp-key-performance-indicators/
@@ -132,7 +136,15 @@ feature_links:
   Risk Assessments: /risk-assessment-software/
   COSHH Register: /health-safety-software/#coshh-register
   Bar Stock Management: /bar-stock-management-software/
-  Mould & tool management: /erp-for-injection-moulding/
+  Multi-stock Locations: /parts-and-inventory/#example
+  Price List Management: /bill-of-materials-software/#costing
+  RFQ's for purchasing: /purchasing/#example
+  Mould & tool management: /erp-for-injection-moulding/#details
+  BOMs defined by material content: /erp-for-injection-moulding/#example
+  Demand calculated with scrap rates: /erp-for-injection-moulding/#details
+  Industry-specific packaging & labelling: /erp-for-injection-moulding/#details
+  Cavity and cycle tracking: /erp-for-injection-moulding/#details
+  Production run visibility: /erp-for-injection-moulding/#example
   InTouch monitoring integration: /manufacturing-integrations/
 
 subscription_includes:
