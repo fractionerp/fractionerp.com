@@ -938,7 +938,7 @@ invoicing:
     text: Raise invoices from despatch data.
   - image: "/assets/img/Invoice web accounts.webp"
     title: Cloud accounting
-    text: Reduce duplicate entry into accounts.
+    text: See which invoices are paid in full without leaving Fraction. The invoice list updates automatically from Xero.
   related:
   - title: Shipping
     url: "/shipping/"
