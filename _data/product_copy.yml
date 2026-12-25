@@ -120,12 +120,74 @@ parts-and-inventory:
   - Follow the stock movements back to the job.
 works-orders:
   heading: Works orders
-  intro: Give the shop floor the parts, operations and instructions for each job. See what’s finished and what’s waiting.
-  example: The order is in. What happens next?
-  steps:
-  - Raise a works order for 24 flanges.
-  - Check the drawing and routing before release.
-  - Follow the batch through turning, drilling and inspection.
+  intro: Make to order or replenish stock. Give the shop floor the drawings, materials and instructions for each job, then follow progress operation by operation.
+  screens:
+  - label: Works orders
+    image: V3-Works-Order-register
+    alt: Works order register with production quantities, dates and job status
+    caption: Find a job by customer or PO reference and check when production is due to finish.
+  - label: Job details
+    image: V3-Works-Order-detail
+    alt: Works order showing the part, quantities and production operations
+    caption: Check the parts and operations for this job before work starts.
+  - label: Routing
+    image: V3-Works-Order-edit-route
+    alt: Editing the routing for an individual works order
+    caption: Change an operation for this job without changing the bill of materials for future orders.
+  examples:
+  - title: Run them together
+    from: 3 orders
+    to: 1 setup
+    text: Three customers need the same flange. Group their sales lines into one works order and keep the link to each customer.
+  - title: Make them in batches
+    from: 500 parts
+    to: 5 batches
+    text: Replenish stock in batches of 100. Fraction creates a separate works order for each batch so you can schedule them independently.
+  - title: “Can we have six more?”
+    from: 24 in progress
+    to: 6 extra
+    text: Turning has already started. Raise a parallel works order for the extra six and track both jobs against the same sales order line.
+  feature_list_title: Works order features
+  feature_list:
+  - title: Planning and priorities
+    id: planning
+    items:
+    - text: Raise works orders from sales demand
+      url: /sales-order-management-software/#sales-orders
+    - text: Plan stock replenishment from the MRP forecast
+      url: /mrp-software/#forecast
+    - Give subassemblies their own deadlines
+    - Carry urgent sales priorities through to child works orders
+    - Compare scheduled finish, planned dispatch and customer due dates
+  - title: Materials and routing
+    id: routing
+    items:
+    - text: Start with the parts and operations on the bill of materials
+      url: /bill-of-materials-software/
+    - Adjust quantities and routing for individual jobs
+    - Review and change material allocations on the works order
+    - Select stock by location, batch or serial number
+    - text: Schedule operations across work centres
+      url: /production-scheduling-software/
+  - title: Route cards and drawings
+    id: route-cards
+    items:
+    - Use digital or printed route cards on the shop floor
+    - Open linked drawings when printing a route card
+    - Show tooling and gauge requirements for the job
+    - Flag expired calibration and failed gauge checks
+    - List serial numbers issued for the finished part
+  - title: Progress and completion
+    id: completion
+    items:
+    - text: Track progress by operation with shop floor data capture
+      url: /shopfloor-data-capture-software/
+    - Record finished quantities and scrap as work progresses
+    - Book finished parts into a stock location and bin
+    - Release unused materials when closing a job short
+    - Email customers a delivery schedule based on planned finish dates
+  cta: What changes once a job is on the shop floor?
+  invite: Tell us about a recent job. We’ll show you how to handle the same changes in Fraction.
 shop-floor-data-capture:
   heading: Shop floor data capture
   intro: Start an operation, record good parts and flag a problem at the machine. The office sees the update straight away.
