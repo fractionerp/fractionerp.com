@@ -454,3 +454,8 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .leave-calendar [data-stage="0"] tr>[data-fri],.leave-calendar [data-stage="0"] [role=status]{background:#ffeadb;color:#823612}
 .leave-calendar [data-stage="3"] [role=status]{background:#e2f5ee;color:#12654e}
 .leave-calendar [data-stage]:not([data-stage="3"]) .pill{background:#e49a60;color:var(--ink)}
+
+.sop-release label{display:flex;align-items:center;gap:10px;padding:14px 0;margin:6px 0;cursor:pointer;font-weight:500}
+.sop-release input{width:18px;height:18px;margin:0;accent-color:var(--blue)}
+.sop-release:has(:checked) tr>[data-result]:last-child{color:#823612;background:#ffeadb}
+.sop-release [role=status]{font-size:.9375rem}

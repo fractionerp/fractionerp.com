@@ -1,9 +1,46 @@
 ---
 layout: feature
 feature_key: sop-software
+content_after_screens: true
+last_modified_at: 2026-12-25
 title: Manufacturing SOP Software | Fraction ERP
-description: Build digital SOPs, manage revisions, assign training and prove ISO 9001
-  compliance inside Fraction ERP.
+description: Create digital work instructions, control revisions and choose when operators need retraining. Keep sign-off records for ISO 9001 audits.
 keywords: SOP software, standard operating procedure software, ISO 9001 SOP system,
   digital SOPs, manufacturing SOP software, work instructions software
 ---
+<section class="wrap sales-prices" id="example" aria-labelledby="revision-heading">
+  <div>
+    <small>Revision control</small>
+    <h2 id="revision-heading">Does everyone need to sign off again?</h2>
+    <p>You’ve added a second measurement to the bore inspection. Require retraining when you approve the revision and Fraction flags the new instructions for everyone trained on the previous version.</p>
+    <p>Just fixing a typo? Leave retraining off. The change still appears in the revision history.</p>
+  </div>
+  <div class="price-sample sop-release">
+    <strong>SOP-014 · Bore inspection</strong>
+    <p>Example · Revision 3 to 4</p>
+    <label><input type="checkbox" checked> Require retraining</label>
+    <table>
+      <thead><tr><th>Inspector</th><th>Last sign-off</th><th>After release</th></tr></thead>
+      <tbody>
+        {% for inspector in (1..2) %}
+          <tr><th scope="row">{% if inspector == 1 %}Alex{% else %}Sam{% endif %}</th><td>Rev 3</td><td data-result>Retraining required</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p role="status">Both inspectors need to read and sign off revision 4.</p>
+  </div>
+</section>
+<script type="module">
+  const example = document.querySelector('.sop-release');
+  const choice = example.querySelector('input');
+  function previewRelease() {
+    for (const cell of example.querySelectorAll('[data-result]')) {
+      cell.textContent = choice.checked ? 'Retraining required' : 'Trained';
+    }
+    example.querySelector('[role=status]').textContent = choice.checked
+      ? 'Both inspectors need to read and sign off revision 4.'
+      : 'Revision 4 is recorded. No new sign-off is required.';
+  }
+  choice.addEventListener('change', previewRelease);
+  previewRelease();
+</script>

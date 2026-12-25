@@ -472,7 +472,52 @@ purchasing:
   invite: Follow a shortage through supplier quotes, purchase approval and delivery.
 sop-software:
   heading: Standard operating procedures
-  intro: Give the operator the current instructions for the job and keep a record of who’s read them.
+  intro: Give operators the current instructions at the machine. When you release a revision, decide whether the team needs to sign off again.
+  screens:
+  - label: SOP manager
+    image: sop-manager
+    alt: Standard operating procedures in Fraction ERP
+    caption: Manage procedures, revisions and training in one place.
+  - label: On the shop floor
+    image: mobile-erp-sop
+    alt: Fraction SOPs on a mobile device
+    caption: Open a procedure on your phone while you work.
+  feature_list_title: SOP features
+  feature_list:
+  - title: Writing procedures
+    id: instructions
+    items:
+    - Break a procedure into steps
+    - Attach photos and documents to individual steps
+    - Organise procedures by department and category
+  - title: Revision history
+    id: revisions
+    items:
+    - Record what changed between releases
+    - See who approved each revision and when
+    - Open an earlier version for comparison
+  - title: Training and sign-off
+    id: training
+    items:
+    - Assign procedures to employees
+    - Require retraining when a change affects how the job is done
+    - See who still needs to sign off and which revision they last read
+  - title: At the machine
+    id: shop-floor
+    items:
+    - text: Open the SOP from an operation in mobile shop floor data capture
+      url: /shopfloor-data-capture-software/
+    - View photos and documents without leaving the procedure
+    - Return to the same operation when you’re done
+  related:
+  - title: Quality and inspection
+    url: /quality/
+  - title: Training records
+    url: /training-log/
+  - title: Inspection data
+    url: /inspection-data/
+  cta: How do you issue a revised procedure?
+  invite: We’ll show you what the operator sees and how to check who’s signed off.
 health-safety-software:
   heading: Health and safety
   intro: Keep safety procedures, risk assessments and training records together.
