@@ -984,6 +984,19 @@ quality:
     caption: Give each action an owner and a target date. Review the evidence before closing the report.
   feature_list_title: Quality management features
   feature_list:
+  - title: Standard operating procedures (SOPs)
+    id: sops
+    items:
+    - text: Create step-by-step procedures with photos and documents
+      url: /sop-software/
+    - Manage revisions and approvals
+    - Open the SOP from the operation in mobile SFDC
+  - title: SOP training and sign-off
+    id: sop-training
+    items:
+    - Assign procedures to people or roles
+    - See who’s signed off each procedure
+    - Check who still needs to review the instructions
   - title: Inspection routines
     id: inspections
     items:
