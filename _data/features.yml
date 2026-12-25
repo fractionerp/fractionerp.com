@@ -137,6 +137,9 @@ business:
     description: Connect Fraction ERP with accounting, reporting and manufacturing systems.
 
 people:
+  - title: Leave management
+    url: /leave-management/
+    search: holidays holiday requests annual leave time off team cover absence calendar Bradford Factor SSP
   - title: Training Log
     url: /training-log/
     search: training records

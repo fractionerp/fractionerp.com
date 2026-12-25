@@ -28,9 +28,6 @@ image: /assets/img/features-manufacturing-os-hero.png
         {% for feature in site.data.features[fields.first] %}
           <a data-search="{{ feature.search | escape }}" href="{{ feature.url | relative_url }}">{{ feature.title | replace: 'Contracts', 'Quotes and sales orders' | escape }}</a>
         {% endfor %}
-        {% if fields.first == 'people' %}
-          <a data-search="holidays holiday requests annual leave time off" href="{{ '/time-and-attendance/' | relative_url }}#leave">Leave management</a>
-        {% endif %}
       </section>
     {% endfor %}
     <section>

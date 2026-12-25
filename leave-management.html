@@ -1,0 +1,51 @@
+---
+layout: feature
+feature_key: leave-management
+content_after_screens: true
+title: Leave Management for Manufacturing Teams | Fraction ERP
+description: Check team cover, request leave from a phone and update production availability automatically when leave is approved.
+---
+<section class="wrap sales-prices leave-calendar" id="example" aria-labelledby="cover-title">
+  <div>
+    <small>Shared leave calendar</small>
+    <h2 id="cover-title">Can we both take Friday off?</h2>
+    <p>At least one inspector needs to be on site. Sam has Friday booked, so Alex can see the clash before sending a request.</p>
+    <p>Thursday works for both of them. Once Alex’s manager approves it, the planner can see that Sam is the only inspector available that day.</p>
+    <p><a class="more" href="{{ '/time-and-attendance/' | relative_url }}#availability">See how leave affects capacity{% include link-arrow.html %}</a></p>
+  </div>
+  <div class="price-sample" data-stage="0">
+    <strong>Inspection team</strong>
+    <table>
+      <caption>Example · One person off at a time</caption>
+      <thead><tr><th>Inspector</th><th>Thu 10</th><th>Fri 11</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Sam</th><td>On site</td><td class="away">Leave</td></tr>
+        <tr><th scope="row">Alex</th><td data-thu>On site</td><td data-fri>Clash</td></tr>
+      </tbody>
+    </table>
+    <div class="shift-result">
+      <p role="status">Friday would leave inspection without cover.</p>
+      <button class="pill" hidden>Choose Thursday</button>
+    </div>
+  </div>
+</section>
+<script type="module">
+  const calendar = document.querySelector('.leave-calendar .price-sample');
+  const button = calendar.querySelector('button');
+  const stages = [
+    ['On site', 'Clash', 'Friday would leave inspection without cover.', 'Choose Thursday'],
+    ['Selected', 'On site', 'Sam can cover Thursday. Alex needs one day of leave.', 'Request leave'],
+    ['Pending', 'On site', 'Manager review · One inspector available on Thursday.', 'Approve leave'],
+    ['Leave', 'On site', 'Schedule updated. Sam covers Thursday and Alex covers Friday.', 'Reset example']
+  ];
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const next = (Number(calendar.dataset.stage) + 1) % stages.length;
+    calendar.dataset.stage = next;
+    const [thu, fri, status, action] = stages[next];
+    calendar.querySelector('[data-thu]').textContent = thu;
+    calendar.querySelector('[data-fri]').textContent = fri;
+    calendar.querySelector('[role=status]').textContent = status;
+    button.textContent = action;
+  });
+</script>

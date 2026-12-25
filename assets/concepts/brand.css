@@ -446,3 +446,11 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .leave-capacity.approved [data-afternoon]{background:#ffeadb;color:#823612}
 .leave-capacity.approved [role=status]{background:#e2f5ee;color:#12654e}
 .leave-capacity:not(.approved) .pill{background:#e49a60;color:var(--ink)}
+
+.leave-calendar{border-top:0}
+.leave-calendar .price-sample tr>td{background:transparent;text-align:center;color:var(--ink);font-weight:400}
+.leave-calendar .price-sample thead th:not(:first-child){text-align:center;background:transparent;color:var(--ink)}
+.leave-calendar .price-sample tr>td.away,.leave-calendar [data-stage]:not([data-stage="0"]) tr>[data-thu]{background:#eaf1f9;color:#204270}
+.leave-calendar [data-stage="0"] tr>[data-fri],.leave-calendar [data-stage="0"] [role=status]{background:#ffeadb;color:#823612}
+.leave-calendar [data-stage="3"] [role=status]{background:#e2f5ee;color:#12654e}
+.leave-calendar [data-stage]:not([data-stage="3"]) .pill{background:#e49a60;color:var(--ink)}

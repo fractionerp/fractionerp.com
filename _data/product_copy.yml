@@ -1234,7 +1234,8 @@ attendance:
     id: leave
     items:
     - Set each employee’s leave allowance and configure your own leave types
-    - Check remaining days and request full or half days from a phone
+    - text: Check the shared leave calendar and request time off from a phone
+      url: /leave-management/
     - Receive email notifications about leave requests
     - Set absence limits by team or job function and flag overlapping requests
   - title: Shift exceptions
@@ -1447,3 +1448,43 @@ consumables:
     url: /mobile-erp/
   cta: What do you keep running out of?
   invite: Pick a consumable you use every day. We’ll show you how to issue it, request more and follow the order through to delivery.
+
+leave-management:
+  heading: Leave management
+  intro: See who’s away before you book time off. When a manager approves leave, Fraction updates the production schedule automatically.
+  feature_list_title: Leave management features
+  feature_list:
+  - title: On your phone
+    id: self-service
+    items:
+    - Check your allowance, days used and remaining balance
+    - See who else is off on the shared calendar
+    - Request a morning, afternoon or full days
+    - Follow a request or cancel it if plans change
+  - title: Team cover
+    id: cover
+    items:
+    - Group people by team or job function
+    - Set how many can be off on the same day
+    - Review clashes before approving or declining a request
+    - Keep people informed with email notifications
+  - title: Allowances and leave types
+    id: allowances
+    items:
+    - Set individual allowances and working days
+    - Keep company and national holidays separate from annual leave
+    - Create leave types and choose which are paid or use up allowance
+  - title: Absence reporting
+    id: absence
+    items:
+    - Choose which leave types count towards the Bradford Factor
+    - text: See automatic scores over a rolling 12 months
+      url: /time-and-attendance/#bradford
+    - Flag qualifying unpaid days for UK Statutory Sick Pay (SSP) reporting
+  related:
+  - title: Time & Attendance
+    url: /time-and-attendance/
+  - title: Production scheduling
+    url: /production-scheduling-software/
+  cta: Who needs to be on shift?
+  invite: Tell us how you cover key roles. We’ll show you how to set up leave rules for your team.
