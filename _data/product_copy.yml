@@ -235,24 +235,70 @@ reports:
   intro: Check where time went on a job, what shipped and what’s still on order.
 mrp:
   heading: Material requirements planning (MRP)
-  intro: Can we start on Monday? Check the parts on hand and the orders due in against what production needs.
-  example: What do we still need to buy?
+  intro: Check what’s missing for each job. Look ahead to see whether stock and incoming orders will cover sales demand.
+  example: Can we start on Monday?
   action: Try MRP
   cta: What holds up your jobs?
   invite: Tell us how you manage materials. We’ll show you how to spot a shortage before work starts.
   screens:
-  - title: Requirements
+  - title: MRP demand
     image: V3-MRP-screen
     alt: Material demand, available stock and purchase orders by works order
-    caption: Check which job needs each part and when it’s due.
+    caption: See which jobs need each part and what’s already on order.
   - title: Stock
     image: V3-stock-alert
     alt: Stock alerts in Fraction ERP
-    caption: See which parts need attention before you start production.
+    caption: Check which parts need attention before production starts.
   - title: Purchasing
     image: V3-Purchase-Order
     alt: Purchase order with supplier and part details
-    caption: Raise a purchase order for the quantity you still need.
+    caption: Raise a purchase order for the shortfall directly from MRP.
+  examples:
+  - title: Make to order
+    from: 3 sales orders
+    to: 1 works order
+    text: Three customers need the same flange. Group their order lines in Sales Order Demand and machine the whole batch in one setup.
+  - title: Forecast stock
+    from: 100 ordered
+    to: 20 short
+    text: You have 50 flanges in stock and a batch of 30 due before Friday. To ship 100 on Friday, you need to make 20 more.
+  - title: Buy in volume
+    from: 4 jobs
+    to: 1 enquiry
+    text: Four jobs each need 25 steel blanks. Ask suppliers to quote for 100 and check whether one delivery costs less.
+  feature_list_title: MRP features
+  feature_list:
+  - title: Make to order
+    id: demand
+    items:
+    - Review sales order lines by part, priority and due date
+    - text: Combine lines for the same part into a group works order
+      url: /works-orders/
+    - See which components each works order needs and when
+    - Check existing allocations before reserving stock
+  - title: Stock forecasting
+    id: forecast
+    items:
+    - Compare sales demand with stock and incoming orders by date
+    - Spot deliveries that arrive too late to cover demand
+    - Raise a works order to replenish manufactured parts
+    - Raise a purchase order for bought-in parts
+  - title: Stock allocation
+    id: allocation
+    items:
+    - Reserve all or part of the quantity a job needs
+    - Split allocations across locations and bins
+    - Select specific batches for traceable materials
+    - Release reserved stock when requirements change
+    - Automatically allocate eligible stock when goods arrive
+  - title: Purchasing and supplier quotes
+    id: purchasing
+    items:
+    - Raise a purchase order (PO) or request for quotation (RFQ) from MRP
+    - Keep lines separate or combine demand for the same part
+    - Choose a category such as steel or fasteners to select all eligible suppliers automatically
+    - Open linked RFQs and purchase orders from MRP
+    - See what’s on order, received, part allocated or fully allocated
   related:
   - title: Bills of materials
     url: /bill-of-materials-software/
@@ -264,11 +310,6 @@ mrp:
     url: /what-is-mrp/
   - title: Scheduling
     url: /production-scheduling-software/
-  sections:
-  - title: Where does demand come from?
-    text: Sales orders tell you what to make. The bill of materials breaks each order down into the parts you’ll need.
-  - title: What should we buy?
-    text: Check requirements against available stock and outstanding purchases before ordering the difference.
 stock:
   heading: Stock and purchasing
   intro: See the shortfall, raise a purchase order and receive the parts into stock.
