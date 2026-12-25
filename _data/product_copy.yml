@@ -1212,22 +1212,55 @@ bar-stock:
   - title: Bills of materials
     url: /bill-of-materials-software/
 attendance:
-  heading: Time and attendance
-  intro: Who’s available for the next shift? Clocking, leave and absence feed into the production schedule.
-  example: An operator takes Friday afternoon off.
-  steps:
-  - Request a half-day of leave.
-  - Review who else is away before approving it.
-  - Check the revised capacity on Friday’s production schedule.
-  sections:
-  - title: Clock in at the factory
-    text: Use a shared kiosk or let staff clock in from a mobile device with location limits.
-  - title: Close the last job
-    text: Require operators to close active shop floor logs before clocking out.
-  - title: Review absence
-    text: See sickness patterns and Bradford Factor scores alongside leave and shift records.
-  - title: Add it to your plan
-    text: Time and Attendance is an optional add-on for any plan at £3 per user per month before VAT.
+  heading: Time & Attendance
+  intro: Clock in on a phone, desktop or shared tablet. Check hours against the shift plan, approve overtime and export the figures for payroll.
+  feature_list_title: Time and attendance features
+  feature_list:
+  - title: Clocking in and out
+    id: clocking
+    items:
+    - Use a four-digit PIN on a shared tablet
+    - Take a photo at clock-in and clock-out if required
+    - Limit mobile clocking to a set radius around each site
+    - Let employees check their hours on their phone
+  - title: Shop floor data capture
+    id: shop-floor
+    items:
+    - text: Track time on jobs separately from attendance
+      url: /shopfloor-data-capture-software/
+    - Catch open setup, production and non-productive time logs at clock-out
+    - Allow unattended machine runs to continue after the operator leaves
+  - title: Leave and absence
+    id: leave
+    items:
+    - Set each employee’s leave allowance and configure your own leave types
+    - Check remaining days and request full or half days from a phone
+    - Receive email notifications about leave requests
+    - Check team cover before approving leave
+    - text: Reflect approved leave in production capacity
+      url: /production-scheduling-software/
+    - Review sickness patterns and Bradford Factor scores
+  - title: Shift exceptions
+    id: exceptions
+    items:
+    - Set limits for late starts and early finishes
+    - Find missing clock-ins and clock-outs
+    - Correct a shift and see who changed it and when
+  - title: Overtime
+    id: overtime
+    items:
+    - Set overtime thresholds and rates by day
+    - Approve extra hours manually or automatically
+    - Account for unpaid breaks and time worked to make up a late start
+  - title: Payroll exports
+    id: payroll
+    items:
+    - Set weekly, fortnightly, four-weekly or monthly pay periods
+    - Review standard hours, overtime and estimated wage costs
+    - Identify unresolved clockings before exporting payroll
+    - Flag qualifying unpaid days for UK Statutory Sick Pay (SSP) reporting
+  cta: How do you check hours before payday?
+  invite: We’ll walk through a shift, an overtime request and the payroll export.
   related:
   - title: Production scheduling
     url: /production-scheduling-software/

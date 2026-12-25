@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 350" fill="none">
+  <title>Example factory geofence with a 100 metre radius</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#24374f"/></pattern>
+    <pattern id="roof" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 0V9" stroke="#49617d"/></pattern>
+  </defs>
+  <rect width="540" height="350" fill="#0b1628"/>
+  <rect width="540" height="350" fill="url(#grid)"/>
+  <g transform="rotate(-16 270 175)">
+    <path d="M-40 248H580M375 -60V248M80 248V-60" stroke="#24374e" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M-40 248H580M375 -60V235M80 235V-60" stroke="#587089" stroke-dasharray="9 9"/>
+    <g fill="#20354d" stroke="#506782">
+      <path d="M-20 23H44V92H-20ZM-20 109H44V208H-20ZM119 36H175V78H119ZM411 49H584V152H411ZM412 165H525V207H412ZM85 291H227V420H85ZM254 291H394V420H254Z"/>
+      <path d="M119 107H177V205H119ZM197 59H334V185H293V208H197Z" fill="url(#roof)"/>
+    </g>
+    <path d="M105 20H350V222H105ZM402 33H570V222H402Z" stroke="#445a75" stroke-dasharray="4 4"/>
+  </g>
+  <circle cx="263" cy="160" r="118" fill="#338de9" fill-opacity=".16" stroke="#72b4ff" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="263" cy="160" r="95" stroke="#72b4ff" stroke-opacity=".35"/>
+  <path d="M263 30V47M263 273V290M133 160H150M376 160H393" stroke="#c4ddfb" stroke-width="2"/>
+  <path d="M263 160H381m0-7v14" stroke="#ffb479" stroke-width="2"/>
+  <circle cx="263" cy="160" r="5" fill="#ffb479"/>
+  <path d="M263 151Q243 130 243 118a20 20 0 1 1 40 0Q283 130 263 151" fill="#f3a567" stroke="#0b1628" stroke-width="2"/>
+  <circle cx="263" cy="118" r="7" fill="#0b1628"/>
+  <rect x="289" y="126" width="69" height="27" rx="5" fill="#0b1628"/>
+  <path d="M0 300H540V350H0Z" fill="#0b1628"/>
+  <g font-family="monospace" font-size="16"><text x="324" y="145" text-anchor="middle" fill="#ffb479">100 m</text>
+    <text x="21" y="331" fill="#bed3ee">54.9783° N · 1.6178° W</text><text x="519" y="331" text-anchor="end" fill="#bed3ee">Example site</text></g>
+</svg>

@@ -5,6 +5,61 @@ title: Time & Attendance Software for Manufacturers | Fraction ERP
 description: Manage clock-in/out, leave, absence and Bradford Factor scoring in one app, fully integrated with production scheduling for manufacturers.
 keywords: time and attendance software manufacturing, employee leave management software, clock in clock out app, Bradford Factor tracking, workforce scheduling integration
 image: /assets/img/production-manager-saving-time.webp
-last_modified_at: 2026-08-25
+last_modified_at: 2026-12-25
+content_after_screens: true
 feature_key: attendance
 ---
+<section class="wrap sales-prices clock-options" aria-label="Clocking options">
+  <img src="{{ '/assets/img/attendance-geofence.svg' | relative_url }}" width="540" height="350" alt="Example geofence with a 100 metre radius around a factory at 54.9783° N, 1.6178° W">
+  <div>
+    <h2>Clock in on site.</h2>
+    <p>Set a location and radius for each factory. Choose who needs a GPS check when they clock in or out on their phone.</p>
+    <h3>Prefer a shared kiosk?</h3>
+    <p>Put a tablet by the entrance. Each employee clocks in and out with a four-digit PIN. You can also take a photo at the point of clocking.</p>
+  </div>
+</section>
+<section class="wrap sales-prices" id="example" aria-labelledby="shift-heading">
+  <div>
+    <small>End of shift · 16:00</small>
+    <h2 id="shift-heading">The shift ends. The machine keeps running.</h2>
+    <p>The mill can finish its run unattended. But the operator still has a timer running on the inspection bench.</p>
+    <p>Try clocking out. Fraction checks for open jobs so the inspection doesn’t pick up a night’s worth of labour.</p>
+  </div>
+  <div class="price-sample shift-example" data-step="0">
+    <strong>Time clock</strong>
+    <table>
+      <caption>Example shift · 08:00–16:00</caption>
+      <tbody>
+        <tr><th scope="row">CNC mill</th><td>Running unattended</td></tr>
+        <tr><th scope="row">Inspection</th><td data-log>Timer running</td></tr>
+      </tbody>
+    </table>
+    <div class="shift-result">
+      <p role="status">Clocked in at 08:00.</p>
+      <button class="pill" hidden>Clock out</button>
+    </div>
+  </div>
+</section>
+<div class="wrap attendance-guides">
+  <a class="phone-preview" href="https://vimeo.com/1222097571">▶ Watch the attendance walkthrough</a>
+  <a class="phone-preview" href="https://vimeo.com/1222112355">▶ Watch GPS clocking setup</a>
+  <a class="more" href="{{ '/pricing/' | relative_url }}#attendance">Optional with any plan · See pricing{% include link-arrow.html %}</a>
+</div>
+<script type="module">
+  const shift = document.querySelector('.shift-example');
+  const advance = shift.querySelector('button');
+  const steps = [
+    ['Clocked in at 08:00.', 'Clock out'],
+    ['Stop the inspection timer before clocking out.', 'Stop inspection timer'],
+    ['Inspection time recorded. You can clock out now.', 'Clock out'],
+    ['Clocked out at 16:00. The mill is still running.', 'Reset example']
+  ];
+  advance.hidden = false;
+  advance.addEventListener('click', () => {
+    const next = (Number(shift.dataset.step) + 1) % steps.length;
+    shift.dataset.step = next;
+    shift.querySelector('[data-log]').textContent = next < 2 ? 'Timer running' : 'Timer stopped';
+    shift.querySelector('[role=status]').textContent = steps[next][0];
+    advance.textContent = steps[next][1];
+  });
+</script>
