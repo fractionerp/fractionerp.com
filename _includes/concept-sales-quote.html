@@ -13,16 +13,29 @@
         <img src="{{ '/assets/concepts/flange.svg' | relative_url }}" alt="" loading="lazy">
         <div>Drive flange<small>DF–1042 / Rev A</small></div>
       </div>
-      <table class="quote-breaks" hidden aria-label="BOM price breaks and estimated lead times">
-        <thead><tr><th>Quantity</th><th>Unit price</th><th>Lead time</th></tr></thead>
-        <tbody></tbody>
-      </table>
       <dl>
         <div><dt>Quantity</dt><dd data-units>24</dd></div>
         <div><dt>Unit price</dt><dd data-price>—</dd></div>
         <div><dt>Lead time</dt><dd data-lead>—</dd></div>
         <div><dt>Total</dt><dd data-total>—</dd></div>
       </dl>
+    </div>
+    <details class="quote-options" hidden>
+      <summary>View price breaks</summary>
+    <table class="quote-breaks" aria-label="BOM price breaks and estimated lead times">
+      <caption>Optional quantities · BOM prices</caption>
+      <thead><tr><th>Quantity</th><th>Unit price</th><th>Working days</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    </details>
+    <div class="quote-outbox" hidden>
+      <div class="quote-paper">
+        <svg width="32" height="38" viewBox="0 0 32 38" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M3 1h16l10 10v26H3Z M19 1v10h10M9 18h14M9 23h14M9 28h8"/>
+        </svg>
+        <div><strong>Q-1042.pdf</strong><small>Quotation · 24 drive flanges</small></div>
+        <b data-pdf-total></b>
+      </div>
     </div>
     <div class="quote-action">
       <div>
@@ -32,7 +45,7 @@
         </div>
         <a href="{{ '/mrp-software/' | relative_url }}#example" hidden>Check materials in MRP{% include link-arrow.html %}</a>
       </div>
-      <button type="button" class="pill">View price breaks</button>
+      <button type="button" class="pill">Refresh price</button>
     </div>
   </div>
 </section>
