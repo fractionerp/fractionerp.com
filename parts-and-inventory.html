@@ -8,3 +8,24 @@ last_modified_at: 2026-12-25
 keywords: inventory management software manufacturing, parts inventory, stock control,
   goods received, FIFO stock management, batch expiry dates, manufacturing ERP inventory
 ---
+<section class="wrap sales-prices" id="cycle-counts" aria-labelledby="count-title">
+  <div>
+    <small>Inventory Board · Cycle counts</small>
+    <h2 id="count-title">What should we count today?</h2>
+    <p>Spread stocktaking across the year. Fraction prioritises parts by value, stock movements, past adjustments, negative balances and time since the last count.</p>
+    <p>Set a priority and a maximum interval for each category. Once a count is due, it goes on the list even if the daily target is full.</p>
+    <p><a class="more" href="{{ '/erp-dashboard/' | relative_url }}#inventory-board">Explore the Inventory Board{% include link-arrow.html %}</a></p>
+  </div>
+  <div class="price-sample">
+    <strong>Today’s cycle counts</strong>
+    <table>
+      <caption>Example · Stores</caption>
+      <thead><tr><th>Part</th><th>Reason to count</th></tr></thead>
+      <tbody>
+        <tr><th>Retaining rings</th><td>90-day limit reached</td></tr>
+        <tr><th>Spindle bearings</th><td>High stock value</td></tr>
+        <tr><th>Steel blanks</th><td>Repeated adjustments</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>

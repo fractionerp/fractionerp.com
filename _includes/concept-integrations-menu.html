@@ -1,0 +1,28 @@
+<details class="nav-dropdown integrations-menu">
+  <summary>Integrations</summary>
+  <div class="nav-panel">
+    <div class="nav-columns">
+      <div>
+        <h3>Accounting</h3>
+        {% for service in site.data.accounting %}
+          <a href="{{ '/accounting-integrations/' | relative_url }}#{{ service.id }}">{{ service.name }}</a>
+        {% endfor %}
+        <a href="{{ '/accounting-integrations/' | relative_url }}#lightyear">Lightyear</a>
+      </div>
+      <div>
+        <h3>Manufacturing</h3>
+        <a href="{{ '/manufacturing-integrations/' | relative_url }}">Intouch Monitoring</a>
+        <h3>Ecommerce</h3>
+        <a href="{{ '/ecommerce-integrations/' | relative_url }}">Bluepark</a>
+      </div>
+      <div>
+        <h3>API &amp; data</h3>
+        <a href="{{ '/api-integrations/' | relative_url }}">REST API</a>
+        <a href="{{ '/api-integrations/' | relative_url }}#power-bi">Power BI</a>
+        <a href="{{ '/api-integrations/' | relative_url }}#zapier">Zapier</a>
+        <a href="{{ '/api-integrations/' | relative_url }}#excel-python">Excel &amp; Python</a>
+      </div>
+    </div>
+    <div class="nav-shortcuts"><a href="{{ '/integrations/' | relative_url }}">All integrations →</a></div>
+  </div>
+</details>

@@ -194,7 +194,9 @@ parts-and-inventory:
     - Move stock between locations and bins
     - Transfer unallocated stock between compatible part numbers
     - Scan a part, bin or location QR code during a mobile stocktake
-    - Review cycle counts due today or print a count sheet
+    - text: Prioritise daily cycle counts and set a maximum interval by category
+      url: /parts-and-inventory/#cycle-counts
+    - Print a count sheet
   - title: VEND and on-demand replenishment
     id: replenishment
     items:
@@ -815,8 +817,40 @@ api-integrations:
   heading: API integrations
   intro: Connect Fraction to the systems your team has built.
 dashboard:
-  heading: Manufacturing dashboard
-  intro: See late jobs, stock shortages and outstanding orders before the morning meeting.
+  heading: Dashboard and boards
+  intro: Start the day with late jobs, stock shortages and outstanding orders. Open a dashboard tile to see the records behind it.
+  feature_list_title: A board for each team
+  feature_list:
+  - title: Production Board
+    id: production-board
+    items:
+    - text: Start a job in shop floor data capture
+      url: /shopfloor-data-capture-software/
+    - See who’s working on the shop floor
+    - Check which SOPs still need sign-off
+  - title: Inventory Board
+    id: inventory-board
+    items:
+    - Review inventory health and overdue counts
+    - text: See which parts to count today and why
+      url: /parts-and-inventory/#cycle-counts
+    - Scan a bin label to find counts at that location
+  - title: Sales Board
+    id: sales-board
+    items:
+    - text: Compare quotes, orders and invoiced sales
+      url: /manufacturing-sales-analytics/
+    - Compare periods by customer, sector or account manager
+    - Filter by country or region
+  - title: Whiteboard
+    id: whiteboard
+    items:
+    - Post a photo and a short note from the shop floor
+    - Group issues by person or section
+    - text: Turn an issue into a task for follow-up
+      url: /erp-task-management/
+  cta: What’s on the agenda this morning?
+  invite: See how to follow a dashboard alert back to the order, part or job that needs attention.
 erp-key-performance-indicators:
   heading: Manufacturing KPIs
   intro: Track how production and delivery performance change over time.
@@ -969,6 +1003,8 @@ stock:
   - title: Stock control
     id: stock-control
     items:
+    - text: Prioritise cycle counts on the Inventory Board
+      url: /parts-and-inventory/#cycle-counts
     - Scan location or bin labels to take stock
     - Transfer stock between locations
     - text: Check inventory value by part and category

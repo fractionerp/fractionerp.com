@@ -444,3 +444,10 @@ strong{font-weight:500}
 #cookie-accept{background:var(--ink);color:white}
 .skip-brand{position:absolute;left:8px;top:8px;z-index:10;padding:10px 16px;background:white;color:var(--ink);border-radius:8px}
 .skip-brand:not(:focus){transform:translateY(-150%)}
+@media(min-width:821px) and (max-width:1000px){
+  .hybrid nav.wrap{width:94%;--nav-space:clamp(12px,calc(5vw - 29px),21px)}
+  .hybrid nav .brand{font-size:22px;gap:6px}
+  .hybrid nav .brand span,.hybrid nav .brand img{height:22px}
+  .hybrid nav .brand span{width:22px}
+  .hybrid nav .pill{padding-inline:14px}
+}

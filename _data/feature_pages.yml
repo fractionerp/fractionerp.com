@@ -1050,8 +1050,7 @@ integrations:
       do not have to be re-keyed. <a href="https://fractionerp.com/accounting-integrations/">View accounting integrations</a>.
   - id: manufacturing
     title: Manufacturing integrations
-    text: Connect operational systems such as Intouch Monitoring and Siemens Opcenter
-      where shop floor or machine data needs to support ERP decisions. <a href="https://fractionerp.com/manufacturing-integrations/">View manufacturing integrations</a>.
+    text: Connect Intouch Monitoring to Fraction to see production data alongside works orders. <a href="https://fractionerp.com/manufacturing-integrations/">View manufacturing integrations</a>.
   - id: ecommerce
     title: Ecommerce integrations
     text: Bring webstore orders into Fraction ERP for engineering and manufacturing
@@ -1151,9 +1150,6 @@ manufacturing-integrations:
   - title: Intouch Monitoring
     text: Use Intouch Monitoring integration where production or monitoring data needs
       to support works order visibility and operational decisions in Fraction ERP.
-  - title: Siemens Opcenter
-    text: Fraction ERP can support work order integration workflows with Siemens Opcenter
-      where scheduled jobs need to move between systems.
   - title: Shop floor and machine data
     text: Bring useful operational signals back into the ERP context instead of leaving
       them isolated in a separate production system.
@@ -1221,12 +1217,15 @@ api-integrations:
     or a custom workflow that goes beyond a standard connector.
   sections:
   - title: Power BI reporting
+    id: power-bi
     text: Use ERP data in Power BI where management reporting, operational dashboards
       or analysis needs to sit outside the ERP interface.
   - title: Zapier automation
+    id: zapier
     text: Use Zapier for simpler workflow automation where a lightweight connection
       between business tools is enough.
   - title: Excel and Python
+    id: excel-python
     text: Export, analyse or automate ERP data using familiar tools where your team
       has an existing reporting or scripting workflow.
   - title: REST API access

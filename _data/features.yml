@@ -45,6 +45,9 @@ materials:
     search: stock bins picking
     icon: fa-solid fa-gears
     description: Manage parts, stock levels and traceability with FIFO stock rotation and batch expiry dates.
+  - title: Cycle counts
+    url: /parts-and-inventory/#cycle-counts
+    search: perpetual inventory stock takes stocktakes priority counting inventory health
   - title: Purchase orders
     url: /purchasing/
   - title: Supplier RFQs
@@ -158,6 +161,15 @@ company_performance:
     url: /erp-dashboard/
     icon: fa fa-1x fa-gauge
     description: See business exceptions including late deliveries and shipments. Monitor processes in real time.
+  - title: Production Board
+    url: /erp-dashboard/#production-board
+  - title: Inventory Board
+    url: /erp-dashboard/#inventory-board
+  - title: Sales Board
+    url: /erp-dashboard/#sales-board
+  - title: Whiteboard
+    url: /erp-dashboard/#whiteboard
+    search: white board
   - title: Key Performance Indicators
     url: /erp-key-performance-indicators/
     search: KPI KPIs
@@ -289,5 +301,5 @@ common_features:
   - Access anywhere with any web-browser
   - Multi-currency
   - Unlimited online support
-  - Integration with Xero, Quickbooks, Sage, Intouch and Siemens Opcenter
+  - Integration with Xero, QuickBooks, Sage and Intouch
   - Excel template imports for customers, suppliers, parts, BOMs and current sales and purchase orders
