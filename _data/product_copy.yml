@@ -775,7 +775,9 @@ invoicing:
     items:
     - text: Connect to Xero, QuickBooks or Sage
       url: /accounting-integrations/
-    - Fraction marks invoices as Paid in the invoice list when Xero confirms full payment
+    - Automatically transfer sent invoices and credit notes to Xero
+    - Choose whether they arrive as drafts or approved documents
+    - See fully paid Xero invoices marked as Paid in Fraction’s invoice list
     - Raise credit notes against individual invoice lines
     - Export invoice lines to Excel or PDF
     - Include standalone invoices in sales reports

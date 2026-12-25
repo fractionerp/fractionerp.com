@@ -937,8 +937,8 @@ invoicing:
     title: Invoice from shipment
     text: Raise invoices from despatch data.
   - image: "/assets/img/Invoice web accounts.webp"
-    title: Cloud accounting
-    text: See which invoices are paid in full without leaving Fraction. The invoice list updates automatically from Xero.
+    title: Xero
+    text: With auto-sync and “Send as approved” enabled, marking an invoice as Sent in Fraction creates an approved invoice in Xero. When Xero confirms full payment, Fraction marks it as Paid.
   related:
   - title: Shipping
     url: "/shipping/"
