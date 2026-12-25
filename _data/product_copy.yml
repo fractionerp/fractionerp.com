@@ -1169,7 +1169,45 @@ erp-key-performance-indicators:
   intro: Track how production and delivery performance change over time.
 reports:
   heading: Manufacturing reports
-  intro: Check what each job took, what shipped and how much stock you’re holding.
+  intro: See where a job ran over, what’s left to ship and how much stock you’re holding. Open the records behind the figures or export the detail to Excel.
+  feature_list_title: Reports by area
+  feature_list:
+  - title: Production and quality
+    id: production
+    items:
+    - Compare planned and actual work order costs
+    - text: Check time logged by operator or work centre
+      url: /shopfloor-data-capture-software/
+    - Review operation times and productivity
+    - text: Find recurring issues by process and root cause
+      url: /non-conformance-reports/
+  - title: Sales and purchasing
+    id: sales
+    items:
+    - Check outstanding deliveries by customer and date
+    - Separate manufactured parts from bought-in items
+    - text: Rank a customer’s purchases by quantity or sales value
+      url: /manufacturing-sales-analytics/
+    - Review spending by supplier or product
+  - title: Inventory valuation
+    id: inventory-valuation
+    items:
+    - Include reserved stock in the total on hand
+    - Value bought-in parts at purchase price
+    - Choose planned work order costs or selling prices for manufactured parts
+    - Spot missing prices where stock contributes zero value
+    - Export individual part values or category totals to Excel
+  - title: Favourites and exports
+    id: exports
+    items:
+    - text: Pin up to six reports and KPIs to your dashboard
+      url: /erp-dashboard/
+    - Access your favourites across devices
+    - Export filtered outstanding items to Excel or PDF
+    - Download a customer’s sales summary as a PDF
+  video: https://player.vimeo.com/video/1192856621
+  cta: Which report do you put together by hand?
+  invite: Tell us what you need to see and we’ll show you where to find it in Fraction.
 mrp:
   heading: Material requirements planning (MRP)
   intro: Check what’s missing for each job. Look ahead to see whether stock and incoming orders will cover sales demand.

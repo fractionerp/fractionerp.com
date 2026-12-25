@@ -185,8 +185,9 @@ company_performance:
     description: Monitor trends and performance of sales, orders and on time deliveries.
   - title: Reports
     url: /reports/
+    search: outstanding items inventory valuation work order costs supplier spend Excel PDF exports favourites
     icon: fa fa-1x fa-file-excel
-    description: Review ERP data in reports and export it to Excel when needed.
+    description: Check job costs, outstanding deliveries, supplier spend and inventory values.
 
 workflow_stages:
   - number: "01"
