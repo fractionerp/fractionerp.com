@@ -137,55 +137,69 @@ works-orders:
   examples:
   - title: Run them together
     from: 3 orders
-    to: 1 setup
-    text: Three customers need the same flange. Group their sales lines into one works order and keep the link to each customer.
+    to: 1 works order
+    text: Three customers need the same flange. In Sales Order Demand, group their lines into one production run and keep the link to each customer.
   - title: Make them in batches
-    from: 500 parts
-    to: 5 batches
-    text: Replenish stock in batches of 100. Fraction creates a separate works order for each batch so you can schedule them independently.
-  - title: “Can we have six more?”
-    from: 24 in progress
-    to: 6 extra
-    text: Turning has already started. Raise a parallel works order for the extra six and track both jobs against the same sales order line.
+    from: 100 parts
+    to: 10 batches
+    text: Split the job into batches of 10. Each gets its own works order, numbered WO-1042-A, WO-1042-B, WO-1042-C and so on.
+  - title: “Can we have two more?”
+    from: 10 ordered
+    to: 12 needed
+    text: Increase the original works order to 12, or leave the first ten in production and raise a parallel works order for the extra two.
   feature_list_title: Works order features
   feature_list:
   - title: Planning and priorities
     id: planning
     items:
-    - text: Raise works orders from sales demand
-      url: /sales-order-management-software/#sales-orders
+    - Create group works orders from sales order lines for the same part
     - text: Plan stock replenishment from the MRP forecast
       url: /mrp-software/#forecast
-    - Give subassemblies their own deadlines
+    - text: Create child works orders for subassemblies in a multi-level BOM
+      url: /bill-of-materials-software/
+    - Set earlier deadlines for subassemblies
     - Carry urgent sales priorities through to child works orders
-    - Compare scheduled finish, planned dispatch and customer due dates
-  - title: Materials and routing
+  - title: Job shop changes
     id: routing
     items:
-    - text: Start with the parts and operations on the bill of materials
-      url: /bill-of-materials-software/
-    - Adjust quantities and routing for individual jobs
-    - Review and change material allocations on the works order
-    - Select stock by location, batch or serial number
+    - Add operations and notes as the job progresses
+    - Correct mistakes on a live works order
+    - Change the route for one job without changing the BOM
+    - Adjust quantities or raise a parallel works order for extra parts
     - text: Schedule operations across work centres
       url: /production-scheduling-software/
   - title: Route cards and drawings
     id: route-cards
     items:
-    - Use digital or printed route cards on the shop floor
+    - Scan a route card QR code to open the job on a phone or tablet
+    - View all files attached to the part from the works order
     - Open linked drawings when printing a route card
     - Show tooling and gauge requirements for the job
     - Flag expired calibration and failed gauge checks
-    - List serial numbers issued for the finished part
-  - title: Progress and completion
+  - title: Tracking and costs
+    id: tracking
+    items:
+    - Compare planned and recorded progress on the Works Order Tracking page
+    - text: Track job costs using shop floor data capture (SFDC)
+      url: /shopfloor-data-capture-software/
+    - Compare scheduled finish, planned dispatch and customer due dates
+    - Email customers a delivery schedule based on planned finish dates
+  - title: Scrap and quality
+    id: scrap
+    items:
+    - Allow for the expected scrap rate when planning a moulding run
+    - Record the quantity scrapped against the original job
+    - Create a linked replacement works order as you record scrap
+    - text: Raise a non-conformance report (NCR) directly from a works order
+      url: /non-conformance-reports/
+  - title: Materials and completion
     id: completion
     items:
-    - text: Track progress by operation with shop floor data capture
-      url: /shopfloor-data-capture-software/
-    - Record finished quantities and scrap as work progresses
+    - Change material allocations by location, batch or serial number
+    - List finished part serial numbers on the route card
+    - Record partial completions as parts come off the machine
     - Book finished parts into a stock location and bin
     - Release unused materials when closing a job short
-    - Email customers a delivery schedule based on planned finish dates
   cta: What changes once a job is on the shop floor?
   invite: Tell us about a recent job. We’ll show you how to handle the same changes in Fraction.
 shop-floor-data-capture:
