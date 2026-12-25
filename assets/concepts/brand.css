@@ -486,9 +486,9 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .rack-track{width:100%;background:#eef3f8;border-radius:4px;overflow:hidden}
 .rack-track i{display:flex;width:100%;height:30px;background:linear-gradient(#9fb4cb,#d5e0ed 38%,#8ca3bd);border-radius:3px}
 .rack-piece:first-of-type i{width:20.067%}
-.rack-choice i{width:45%}
+.rack-choice i{width:var(--stock)}
 .rack-choice b{display:none}
-.bar-rack[data-stage="1"] .rack-choice b{display:grid;place-items:center;width:44.667%;border-right:2px solid var(--copper);background:#204270;color:white;font:13px Mono,monospace}
-.bar-rack:is([data-stage="2"],[data-stage="3"]) .rack-choice i{width:4.8%;background:#207960}
+.bar-rack[data-stage="1"] .rack-choice b{display:grid;place-items:center;width:var(--cut);border-right:2px solid var(--copper);background:#204270;color:white;font:13px Mono,monospace}
+.bar-rack:is([data-stage="2"],[data-stage="3"]) .rack-choice i{width:var(--left);background:#207960}
 .bar-rack:not([data-stage="3"]) .pill{background:#e49a60;color:var(--ink)}
 .bar-rack[data-stage="3"] [role=status]{background:#e2f5ee;color:#12654e}

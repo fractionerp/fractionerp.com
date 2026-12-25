@@ -13,20 +13,23 @@ last_modified_at: 2026-12-25
 ---
 <section class="wrap sales-prices bar-example" id="example" aria-labelledby="bar-title">
   <div>
-    <small>Works order · Two shafts</small>
+    <small>Works order · Three shafts</small>
     <h2 id="bar-title">Will a 602 mm offcut do?</h2>
     <p>Each shaft needs 600 mm of steel. The saw takes another 3 mm per cut. That’s the kerf, and it leaves the shortest offcut just 1 mm short.</p>
-    <p>Try allocating both cuts. See which bar Fraction chooses and how much steel goes back on the rack.</p>
+    <p>Try allocating three cuts. See which bars Fraction chooses and how much steel goes back on the rack.</p>
   </div>
   <div class="price-sample bar-rack" data-stage="0">
     <strong>Steel rack · Ø40 mm</strong>
     <div class="rack-piece"><small>BAR-01 · Offcut</small><span>602 mm</span><div class="rack-track"><i></i></div></div>
-    <div class="rack-piece rack-choice"><small>BAR-02 · Offcut</small><span data-length>1,350 mm</span>
+    <div class="rack-piece rack-choice" style="--stock:45%;--cut:44.667%;--left:4.8%"><small>BAR-02 · Offcut</small><span data-length>1,350 mm</span>
       <div class="rack-track"><i><b>600</b><b>600</b></i></div>
     </div>
-    <div class="rack-piece"><small>BAR-03 · Full bar</small><span>3,000 mm</span><div class="rack-track"><i></i></div></div>
+    <div class="rack-piece rack-choice" style="--stock:100%;--cut:20.1%;--left:79.9%">
+      <small>BAR-03 · <span data-type>Full bar</span></small><span data-balance>3,000 mm</span>
+      <div class="rack-track"><i><b>600</b></i></div>
+    </div>
     <div class="shift-result">
-      <p role="status">Two cuts need 1,206 mm including kerf.</p>
+      <p role="status">Three cuts need 1,809 mm including kerf.</p>
       <button class="pill" hidden>Allocate cuts</button>
     </div>
   </div>
@@ -35,16 +38,18 @@ last_modified_at: 2026-12-25
   const rack = document.querySelector('.bar-rack');
   const action = rack.querySelector('button');
   const steps = [
-    ['Two cuts need 1,206 mm including kerf.', 'Allocate cuts'],
-    ['BAR-02 fits both cuts. BAR-01 is 1 mm short for even one.', 'Complete cuts'],
-    ['Two shafts cut. The saw used 6 mm, leaving 144 mm on BAR-02.', 'Check offcut'],
-    ['144 mm is above this site’s 100 mm minimum. BAR-02 stays in stock with its original heat number.', 'Reset example']
+    ['Three cuts need 1,809 mm including kerf.', 'Allocate cuts'],
+    ['Two cuts from BAR-02, one from BAR-03. BAR-01 is 1 mm short.', 'Complete cuts'],
+    ['Three shafts cut. The saw used 6 mm, leaving 144 mm on BAR-02.', 'Check offcut'],
+    ['Both offcuts exceed the 100 mm minimum and return to stock with their original heat numbers.', 'Reset example']
   ];
   action.hidden = false;
   action.addEventListener('click', () => {
     const next = (Number(rack.dataset.stage) + 1) % steps.length;
     rack.dataset.stage = next;
     rack.querySelector('[data-length]').textContent = next < 2 ? '1,350 mm' : '144 mm';
+    rack.querySelector('[data-balance]').textContent = next < 2 ? '3,000 mm' : '2,397 mm';
+    rack.querySelector('[data-type]').textContent = next < 2 ? 'Full bar' : 'Offcut';
     rack.querySelector('[role=status]').textContent = steps[next][0];
     action.textContent = steps[next][1];
   });
