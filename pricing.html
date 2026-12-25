@@ -78,27 +78,40 @@ image: /assets/img/V3-production-tracking.webp
         {% for benefit in site.data.pricing.subscription_includes %}
           <li>
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              {% case forloop.index %}
-                {% when 1 %}
+              {% case benefit.icon %}
+                {% when 'factory' %}
                   <path d="M3 27V5h5l1 12 9-6v6l10-6v16Z"/>
                   <path stroke="var(--copper)" d="M9 22h2m5 0h2m5 0h1"/>
-                {% when 2 %}
+                {% when 'support' %}
                   <path d="M5 18v-3a11 11 0 0 1 22 0v7q0 6-10 6M5 15h4v9H6a3 3 0 0 1-3-3v-3q0-3 2-3Zm22 0h-4v9h3a3 3 0 0 0 3-3v-3q0-3-2-3Z"/>
                   <path stroke="var(--copper)" stroke-width="3" d="M14 28h3"/>
-                {% when 3 %}
-                  <path d="M16 3 27 7v8q0 9-11 14Q5 24 5 15V7Z"/>
-                  <path stroke="var(--copper)" d="m11 16 3 3 7-7"/>
-                {% when 4 %}
+                {% when 'assistant' %}
+                  <path d="M7 5h18a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H13l-7 5v-5a4 4 0 0 1-3-4V9a4 4 0 0 1 4-4Z"/>
+                  <path stroke="var(--copper)" d="M16 9q0 5 5 5-5 0-5 5 0-5-5-5 5 0 5-5Z"/>
+                {% when 'updates' %}
                   <path d="M28 13A12 12 0 0 0 6 9L4 13m0-7v7h7m-7 6a12 12 0 0 0 22 4l2-4m0 7v-7h-7"/>
                   <path stroke="var(--copper)" d="M16 21V11m-4 4 4-4 4 4"/>
               {% endcase %}
             </svg>
-            <h3>{{ benefit.title }}</h3>
-            <p>{{ benefit.text }}</p>
+            {% if benefit.icon == 'assistant' %}
+              <h3><a href="{{ site.data.ai_assistant.url | relative_url }}">{{ benefit.title }} ↗</a></h3>
+              <p>{{ site.data.ai_assistant.monthly_free_messages }} free messages each month, shared across your team.</p>
+            {% else %}
+              <h3>{{ benefit.title }}</h3>
+              <p>{{ benefit.text }}</p>
+            {% endif %}
           </li>
         {% endfor %}
       </ul>
-      <p class="included-ai"><a href="{{ site.data.ai_assistant.url | relative_url }}">AI assistant ↗</a> {{ site.data.ai_assistant.monthly_free_messages }} free messages per customer each month.</p>
+      <p class="plan-limits">Every plan includes unlimited storage, records and transactions.</p>
+      <div class="security-proof">
+        {% include cyber-essentials.html %}
+        <div>
+          <h3>How secure is my data?</h3>
+          <p>Every customer has a separate database. We back it up daily and can enable multi-factor authentication on request.</p>
+          <a href="{{ '/security-and-hosting/' | relative_url }}">Security and hosting ↗</a>
+        </div>
+      </div>
     </div>
   </section>
   <section class="wrap reading">

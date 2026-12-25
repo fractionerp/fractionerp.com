@@ -128,10 +128,13 @@ feature_links:
 
 subscription_includes:
   - title: Shop floor access
+    icon: factory
     text: Add unlimited shop floor data capture users at no extra cost.
   - title: Support and training
+    icon: support
     text: Get unlimited standard support and initial online training for each module.
-  - title: Storage and security
-    text: Unlimited files and records, automatic daily backups and multi-factor authentication.
+  - title: AI assistant
+    icon: assistant
   - title: Access and updates
+    icon: updates
     text: Use Fraction in any web browser. Software updates and new features arrive automatically.

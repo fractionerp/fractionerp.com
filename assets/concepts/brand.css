@@ -97,7 +97,8 @@
 .reading details{padding:18px 0;border-bottom:1px solid var(--line)}
 .reading summary{cursor:pointer;font-weight:500}
 .reading details:first-of-type{margin-top:32px}
-.price-next{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin:32px 0}
+.price-next~p{text-align:center}
+.price-next{display:flex;justify-content:center;align-items:center;gap:24px;flex-wrap:wrap;margin:32px 0}
 .rates .price-next .pill{color:white}
 
 .plan-inclusions{background:white;padding-block:var(--section-gap,52px)}
@@ -106,14 +107,22 @@
 .plan-inclusions svg{color:#315477;display:block;margin-bottom:14px}
 .hybrid .plan-inclusions h3{margin:0;line-height:1.45;font-size:1.125rem;font-weight:500;letter-spacing:-.025em}
 .plan-inclusions p{font-size:.9375rem;line-height:1.55;margin:8px 0 0;max-width:none;color:#465369}
-.plan-inclusions .included-ai{border-top:1px solid var(--line);padding-top:22px;text-align:center}
-.included-ai a{color:var(--blue);font-weight:500;margin-right:8px;white-space:nowrap}
-.included-ai a:hover{text-decoration:underline}
+.plan-inclusions .plan-limits{text-align:center;font-size:.875rem}
+.plan-inclusions h3 a{font:inherit}
+.security-proof{display:flex;align-items:center;justify-content:center;gap:26px}
+.security-proof iframe{border:0;flex:none}
+.security-proof p{max-width:535px;margin:6px 0 10px}
+.security-proof a{color:var(--blue)}
+.security-proof a:hover{text-decoration:underline}
+.plan-inclusions .security-proof{border-top:1px solid var(--line);margin-top:32px;padding-top:32px}
+.security-certificate{background:white;padding:30px 0}
+.security-certificate p{font-size:1rem}
+.security-info details summary{color:var(--ink)}
 @media(max-width:1000px){.plan-inclusions ul{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:590px){
   .plan-inclusions ul{grid-template-columns:1fr;gap:22px;margin-top:26px}
   .plan-inclusions li{display:grid;grid-template-columns:32px 1fr;column-gap:16px}
   .plan-inclusions svg{grid-row:span 2}
   .plan-inclusions p{margin-top:4px}
-  .included-ai a{display:block;margin:0 0 4px}
+  .security-proof{flex-direction:column;text-align:center;gap:12px}
 }
