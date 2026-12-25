@@ -28,7 +28,6 @@ layout: brand
         </li>
       {% endfor %}
     </ol>
-    {% if page.feature_key == "contracts" %}{% include sales-handover.html %}{% endif %}
   {% endif %}
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
   {% if page.content_after_screens %}{{ content }}{% endif %}

@@ -265,19 +265,3 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
   .price-sample table{font-size:.875rem}
   .price-sample :is(th,td){padding-inline:3px}
 }
-
-.sales-handover:not([hidden]){display:grid;grid-template-columns:1fr 1.3fr 245px;align-items:center;gap:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-block:14px 28px}
-.sales-handover strong{font-weight:500}
-.sales-handover span{display:block;color:#465369;font-size:.875rem;line-height:1.45;margin-top:4px}
-.sales-handover .pill{justify-self:end;background:var(--copper);color:var(--ink);font-size:.875rem;cursor:pointer;border:0}
-.sales-handover.complete strong{color:#12654e}
-.sales-handover.complete .pill,.sales-handover .pill:hover{background:var(--ink);color:white}
-.feature-flow li[aria-current]::before{color:#ac581f;font-weight:700}
-@media(max-width:900px){
-  .sales-handover:not([hidden]){grid-template-columns:1fr auto;gap:14px}
-  .sales-handover>div:first-child{grid-column:1/-1}
-}
-@media(max-width:620px){
-  .sales-handover:not([hidden]){grid-template-columns:1fr;padding:18px;margin-top:0}
-  .sales-handover .pill{justify-self:start}
-}
