@@ -1,9 +1,28 @@
 ---
 layout: feature
+content_after_screens: true
+last_modified_at: 2026-12-25
+image: /assets/img/ncr-analytics.webp
 feature_key: non-conformance-reports
 title: Non-Conformance Software for Manufacturers | Fraction ERP
-description: Track NCRs, root cause analysis, corrective actions, quality costs and
-  supplier non-conformances in Fraction ERP.
+description: Link non-conformances to parts, show previous defects on route cards and compare recurring problems by operation, frequency and cost in Fraction ERP.
 keywords: NCR software, non-conformance reports, corrective action software, root
   cause analysis, ISO 9001 quality management
 ---
+<section id="route-card" class="wrap sales-prices" aria-labelledby="ncr-heading">
+  <div>
+    <small>Drive flange · DF-1042</small>
+    <h2 id="ncr-heading">Six months later, the same part is back on the lathe.</h2>
+    <p>Last time, a worn insert left the bore oversize. This time, a different operator sees the previous NCR on the route card before the first cut.</p>
+    <p><a class="more" href="{{ '/assets/files/sample-ncr.pdf' | relative_url }}" download>Download sample NCR (PDF) ↓</a></p>
+  </div>
+  <div class="price-sample">
+    <strong>Route card · WO-1186</strong>
+    <table>
+      <caption>Previous non-conformances · DF-1042</caption>
+      <thead><tr><th>NCR</th><th>Description</th><th>Date</th></tr></thead>
+      <tbody><tr><th>0128</th><td>Bore measured 34.08 mm. Upper limit 34.05 mm.</td><td>12 Jun</td></tr></tbody>
+    </table>
+    <p><a class="more" href="{{ '/inspection-data/' | relative_url }}#report">Original inspection results{% include link-arrow.html %}</a></p>
+  </div>
+</section>

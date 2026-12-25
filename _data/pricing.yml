@@ -110,6 +110,7 @@ feature_links:
   Purchasing: /purchasing/
   Supplier RFQs: /supplier-rfqs/
   Non Conformance Reports: /non-conformance-reports/
+  NCR Analytics: /non-conformance-reports/#analytics
   Shopfloor Data Capture: /shopfloor-data-capture-software/
   Accounts Integrations: /accounting-integrations/
   Auto-scheduling: /production-scheduling-software/#schedule

@@ -336,3 +336,5 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
   .quality-paths article:first-child:after{content:"";position:absolute;left:-15px;top:24px;bottom:-2px;border-left:1px solid #8c9eb4}
 }
 #report .price-sample td.rejected{background:#ffeadb;color:#963810}
+#route-card tr>:nth-child(2){text-align:left;padding-inline:16px;line-height:1.45}
+#route-card td:last-child{white-space:nowrap}

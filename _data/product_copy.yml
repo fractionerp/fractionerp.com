@@ -281,6 +281,8 @@ works-orders:
     - View all files attached to the part from the works order
     - Open linked drawings when printing a route card
     - Show tooling and gauge requirements for the job
+    - text: See previous non-conformances for the part on the route card
+      url: /non-conformance-reports/#route-card
     - Flag expired calibration and failed gauge checks
   - title: Tracking and costs
     id: tracking
@@ -480,7 +482,53 @@ visitor-kiosk:
   intro: Let visitors sign in, print a badge and see who’s still on site.
 non-conformance-reports:
   heading: Non-conformance reports
-  intro: Trace a defect back to the job and follow the corrective action through to closure.
+  intro: Every NCR stays with the part. The next time you make it, the route card shows the operator what went wrong last time.
+  screens:
+  - label: NCR analytics
+    image: ncr-analytics
+    alt: Non-conformance analytics showing grouped results for a selected period
+    caption: Which problems happen most often? Which cost the most? Choose a date range and compare the results.
+  - label: Record an NCR
+    image: ncr-form
+    alt: Non-conformance form for recording a defect, its cause and costs
+    caption: Use predefined root causes, operation types and processes so different descriptions of the same fault count together.
+  - label: NCR register
+    image: ncr-register
+    alt: Register of non-conformance reports
+    caption: Find the report, check who owns the investigation and review its status.
+  feature_list_title: Non-conformance reporting features
+  feature_list:
+  - title: Recording a problem
+    id: reporting
+    items:
+    - text: Raise an NCR against a works order
+      url: /quality/#example
+    - Identify the part, operation and quantity affected
+    - Record the defect and the immediate action taken
+    - Track supplier issues and customer returns
+  - title: Root cause and corrective action
+    id: investigation
+    items:
+    - Work through the 5 Whys and classify the root cause
+    - Assign corrective actions with owners and target dates
+    - Raise a linked rework order when a part can be recovered
+    - Review outstanding actions before closing the NCR
+  - title: NCR analytics
+    id: analytics
+    items:
+    - Select any date range and filter by tags
+    - Group issues by operation, problem type or department
+    - Compare locations, customers and people responsible
+    - Review frequency, severity, avoidability and total cost
+  - title: Reports and route cards
+    id: records
+    items:
+    - Record scrap, rework, replacement and transport costs
+    - Print the investigation and findings in one report
+    - text: Show previous NCRs on route cards for the same part
+      url: /works-orders/#route-cards
+  cta: Which problems keep coming back?
+  invite: Bring a recurring defect. We’ll show you how to trace it, compare costs and flag it for the next run.
 calibration-log:
   heading: Calibration records
   intro: Check which gauges are due for calibration and find their certificates.
