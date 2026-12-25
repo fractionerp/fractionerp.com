@@ -112,12 +112,34 @@ image: /assets/img/V3-production-tracking.webp
       </div>
     </div>
   </section>
-  <section class="wrap reading">
+  <section class="wrap pricing-support" aria-labelledby="support-training">
     <h2 id="support-training">Support and training</h2>
-    <p>Ask us for help in the app or by email. Initial online training is included once for each module, including upgrades. We can split it across shorter sessions.</p>
-    <p>Repeat training, consultancy and customer-led requirements meetings cost &pound;75 for the first hour or part of it, then &pound;37.50 per additional half hour or part of it. UK on-site training and implementation support is &pound;600 per day plus travel. Scope and price are agreed in writing first.</p>
-    <p>Charges are in GBP and exclude VAT where applicable. This applies to new subscriptions and new quotes from 1 January 2027 and to earlier customers from 1 February 2027. Previous arrangements continue until then, and agreed commitments will be honoured. <a href="{{ '/support-policy/' | relative_url }}">Read the support policy</a>.</p>
-    <p><a href="{{ '/data-import/' | relative_url }}">Plan your data import{% include link-arrow.html %}</a></p>
+    <div class="support-columns">
+      <div>
+        <h3>Included with every plan</h3>
+        <dl>
+          <dt>Unlimited standard support</dt>
+          <dd>Ask in the app or by email. We’ll help with settings, explain features and investigate problems.</dd>
+          <dt>Initial online training</dt>
+          <dd>Choose who attends. We’ll train your team once on each module, including any you add later. Training can span several sessions, with no hourly cap.</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Optional services</h3>
+        <dl>
+          <dt>Online <span>£75 per hour</span></dt>
+          <dd>Repeat training, consultancy and requirements meetings. One hour minimum, then £37.50 for each additional half hour or part of it.</dd>
+          <dt>On site in the UK <span>£600 per day</span></dt>
+          <dd>Training or implementation support at your factory, plus agreed travel expenses.</dd>
+        </dl>
+      </div>
+    </div>
+    <p class="support-approval">We agree the work and price with you in writing before any paid work starts.</p>
+    <p class="support-terms">Rates exclude VAT and apply to new subscriptions and quotes from 1 January 2027, and to existing customers from 1 February 2027. We’ll honour existing commitments.</p>
+    <div class="actions">
+      <a href="{{ '/support-policy/' | relative_url }}">Read the support policy{% include link-arrow.html %}</a>
+      <a href="{{ '/data-import/' | relative_url }}">Plan your data import{% include link-arrow.html %}</a>
+    </div>
   </section>
 </main>
 {% include brand-close.html title="Which plan fits your team?" text="Walk us through a typical order and we’ll show you which features you need." %}
