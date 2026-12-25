@@ -211,6 +211,8 @@ shop-floor-data-capture:
     image: V3-SFDC
     alt: Shop floor data capture screen for starting an operation
     caption: Choose the operation and start recording time against the works order.
+    video_label: Watch how to start a job on your phone
+    video_url: https://player.mediadelivery.net/play/853500/d03a7830-68ca-4ce2-9434-74f46182662c
   - label: Active jobs
     image: V3-SFDC-list
     alt: Active shop floor sessions in Fraction ERP
@@ -228,10 +230,10 @@ shop-floor-data-capture:
     from: Bore diameter
     to: 34.02 mm
     text: Record the measurement at the machine. The operator can only complete the operation once all required inspection results are in.
-  - title: Did we allow enough time?
+  - title: Drilling is running over
     from: 60 min planned
     to: 75 min actual
-    text: Drilling took 15 minutes longer than expected. Check the recorded time and job cost before quoting the next batch.
+    text: The operator’s timer turns red at 60 minutes. The supervisor can see which machine is running over and who’s working on it.
   feature_list_title: Shop floor data capture features
   feature_list:
   - title: Finding the next job
@@ -245,10 +247,18 @@ shop-floor-data-capture:
     id: operations
     items:
     - Choose the machine when starting an unassigned operation
-    - Start and stop time against individual operations
     - Record quantities completed as work progresses
-    - Log non-productive time separately
+    - Add notes to the operation as you work
     - Change the machine for one session without changing the planned route
+  - title: Time recording
+    id: time-recording
+    items:
+    - Start and stop the timer for each operation
+    - Track setup time separately from cycle time when needed
+    - Mark short operations complete without running a timer
+    - Log non-productive time separately
+    - text: Time & Attendance blocks clock-out until operators stop all attended work
+      url: /time-and-attendance/
   - title: Instructions and inspection
     id: inspection
     items:
@@ -257,16 +267,23 @@ shop-floor-data-capture:
       url: /sop-software/
     - text: Record inspection results against the operation
       url: /inspection-data/
-    - Require inspection results before an operator can finish the operation
-  - title: Production tracking
+    - text: Request a change to the bill of materials for the BOM manager to review
+      url: /bill-of-materials-software/
+  - title: Live resource status
     id: tracking
     items:
-    - See active operators and jobs on the Production Board
+    - See active jobs on the Production Board
+    - See which operators and machines are idle, active or running over time on separate status pages
+    - See the timer turn red when the planned time is up
+    - text: Update the production schedule when work starts early
+      url: /production-scheduling-software/
+  - title: Reporting and job costs
+    id: reporting
+    items:
+    - Review recorded time and quantities in detailed SFDC reports
     - Compare planned and actual operation times
     - text: Track works order costs using recorded time
       url: /works-orders/#tracking
-    - text: Update the production schedule when work starts early
-      url: /production-scheduling-software/
   cta: What’s happening on the shop floor?
   invite: Follow a job from the operator’s screen to the production office in a live demo.
 purchasing:

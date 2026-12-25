@@ -18,6 +18,9 @@
         <img src="{{ screenshot }}" alt="{{ view.alt | default: view.title | escape }}" {% unless forloop.first %}loading="lazy"{% endunless %}>
       </a>
       {% if view.caption or view.text %}<p>{{ view.caption | default: view.text }}</p>{% endif %}
+      {% if view.video_url %}
+        <p><a class="more" href="{{ view.video_url | escape }}" target="_blank" rel="noopener">{{ view.video_label | escape }}{% include link-arrow.html %}</a></p>
+      {% endif %}
     </div>
   {% endfor %}
 </section>
