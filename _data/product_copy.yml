@@ -159,18 +159,23 @@ reports:
 mrp:
   heading: Material requirements planning (MRP)
   intro: Can we start on Monday? Check the parts on hand and the orders due in against what production needs.
-  example: 24 flanges. Only 18 blanks.
-  steps:
-  - The works order calls for 24 steel blanks.
-  - Check stock and open purchases. Six blanks are missing.
-  - Raise a purchase order for the shortfall.
+  example: What do we still need to buy?
+  action: Try MRP
+  cta: What holds up your jobs?
+  invite: Tell us how you manage materials. We’ll show you how to spot a shortage before work starts.
   screens:
   - title: Requirements
     image: V3-MRP-screen
+    alt: Material demand, available stock and purchase orders by works order
+    caption: Check which job needs each part and when it’s due.
   - title: Stock
     image: V3-stock-alert
+    alt: Stock alerts in Fraction ERP
+    caption: See which parts need attention before you start production.
   - title: Purchasing
     image: V3-Purchase-Order
+    alt: Purchase order with supplier and part details
+    caption: Raise a purchase order for the quantity you still need.
   related:
   - title: Bills of materials
     url: /bill-of-materials-software/
