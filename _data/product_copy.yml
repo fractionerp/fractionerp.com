@@ -211,7 +211,10 @@ shop-floor-data-capture:
     image: V3-SFDC
     alt: Shop floor data capture screen for starting an operation
     caption: Choose the operation and start recording time against the works order.
-    video_label: Watch how to start a job on your phone
+    video_label: Start a job on your phone
+    video_poster: /assets/img/mobile-erp-sfdc.webp
+    video_duration: "0:16"
+    video_embed: https://player.mediadelivery.net/embed/853500/d03a7830-68ca-4ce2-9434-74f46182662c?autoplay=true
     video_url: https://player.mediadelivery.net/play/853500/d03a7830-68ca-4ce2-9434-74f46182662c
   - label: Active jobs
     image: V3-SFDC-list

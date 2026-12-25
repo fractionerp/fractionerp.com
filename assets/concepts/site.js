@@ -78,6 +78,22 @@ move?.addEventListener('click', async () => {
   }
 });
 
+for (const preview of document.querySelectorAll('.phone-preview')) {
+  const player = preview.nextElementSibling;
+  if (!player.showModal) continue;
+  const frame = player.querySelector('iframe');
+  preview.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    player.showModal();
+    frame.src = preview.dataset.embed;
+  });
+  player.addEventListener('close', () => frame.removeAttribute('src'));
+  player.addEventListener('click', event => {
+    if (event.target === player) player.close();
+  });
+}
+
 const stages = document.querySelectorAll('.stages button');
 for (const stage of stages) {
   stage.addEventListener('click', () => {
