@@ -1,6 +1,6 @@
 ---
 layout: brand
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 title: "Manufacturing ERP Pricing | Fraction ERP"
 description: "Compare Fraction ERP plans for manufacturers. Every plan includes an AI assistant with 100 free messages per month per customer."
 keywords: "ERP pricing, manufacturing ERP cost, MRP software pricing, cloud ERP pricing, ERP for small business"
@@ -139,6 +139,20 @@ image: /assets/img/V3-production-tracking.webp
     <div class="actions">
       <a href="{{ '/support-policy/' | relative_url }}">Read the support policy{% include link-arrow.html %}</a>
       <a href="{{ '/data-import/' | relative_url }}">Plan your data import{% include link-arrow.html %}</a>
+    </div>
+  </section>
+  <section id="pricing-faq" class="pricing-faq" aria-labelledby="pricing-faq-title">
+    <div class="wrap reading">
+      <h2 id="pricing-faq-title">Pricing questions</h2>
+      {% for faq in site.data.pricing.faqs %}
+        <details>
+          <summary>{{ faq.question | escape }}</summary>
+          <p>{{ faq.answer | escape }}</p>
+          {% if faq.link %}
+            <p><a href="{{ faq.link | relative_url }}">{{ faq.label }}{% include link-arrow.html %}</a></p>
+          {% endif %}
+        </details>
+      {% endfor %}
     </div>
   </section>
 </main>

@@ -138,3 +138,17 @@ subscription_includes:
   - title: Access and updates
     icon: updates
     text: Use Fraction in any web browser. Software updates and new features arrive automatically.
+
+faqs:
+  - question: Do we need a paid account for everyone?
+    answer: No. If five people manage orders, purchasing and scheduling, and ten operators only use shop floor data capture, you pay for five standard users. The minimum is two standard users.
+  - question: Do we need Time & Attendance to track time on jobs?
+    answer: No. Operators can log time against jobs with free shop floor data capture. Add Time & Attendance if you also want to track shifts, leave and overtime.
+  - question: Can we start with Core and upgrade later?
+    answer: Yes. Core already includes production scheduling. If a customer later asks you to trace parts by batch or serial number, you can upgrade to Advanced. Initial online training for the new modules is included.
+  - question: Do we need to pay someone to move our data?
+    answer: You can import customers, suppliers, parts, bills of materials and open orders yourself using our Excel templates. If you’d like us to help with the migration, we’ll agree the cost with you first.
+    link: /data-import/
+    label: See what you can import
+  - question: Will our bill go up if we take on more orders?
+    answer: No. Every plan includes unlimited transactions, records and file storage. Doubling your order volume won’t change your subscription price.
