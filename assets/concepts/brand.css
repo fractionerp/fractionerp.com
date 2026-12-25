@@ -185,7 +185,13 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .quote-part{font-weight:500;font-size:1.125rem}
 .quote-part img{width:128px;border-radius:8px;background:var(--ink)}
 .quote-demo small,.quote-action span{display:block;margin-top:5px}
-.quote-line dl{margin:0;width:52%;align-items:start;text-align:right}
+.quote-line [hidden]{display:none}
+.quote-breaks{width:60%;border-collapse:collapse;font-size:.9375rem;text-align:right}
+.quote-breaks :is(th,td){padding:6px 10px}
+.quote-breaks th{font-weight:500;color:#465369}
+.quote-breaks tr>:first-child{text-align:left}
+.quote-breaks .requested{background:#eaf1f9;color:#204270;font-weight:600}
+.quote-line dl{margin:0;width:60%;align-items:start;text-align:right}
 .quote-line dt,.quote-action span{color:#465369;font-size:.9375rem}
 .quote-line dd{margin:4px 0 0;font-weight:600;min-height:48px}
 .quote-line dd small{color:var(--blue)}
@@ -195,18 +201,22 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .quote-action button:hover{background:var(--copper);color:var(--ink)}
 .quote-action a{color:var(--blue);font-size:.9375rem}
 .quote-action a:not([hidden]){display:inline-block;margin-top:8px}
-.quote-demo:is([data-step="4"],[data-step="5"]) .quote-action strong{color:#176550}
-.quote-demo[data-step="5"] button{background:var(--ink);color:white}
+.quote-demo:is([data-step="5"],[data-step="6"]) .quote-action strong{color:#176550}
+.quote-demo[data-step="6"] button{background:var(--ink);color:white}
 @media(prefers-reduced-motion:no-preference){
-  .quote-demo[data-step="3"] .quote-action [role=status]{animation:appear .5s both}
-  .quote-demo[data-step="4"] .quote-action [role=status]{animation:appear .65s both}
+  .quote-demo[data-step="4"] .quote-action [role=status]{animation:appear .5s both}
+  .quote-demo[data-step="5"] .quote-action [role=status]{animation:appear .65s both}
 }
 @media(max-width:760px){
   .quote-line,.quote-action{flex-direction:column;align-items:stretch}
   .quote-part{justify-content:flex-start}
   .quote-part img{width:30%}
-  .quote-line dl{width:100%;gap:6px}
-  .quote-line dl div:first-child{text-align:left}
+  .quote-breaks{width:100%;font-size:.875rem}
+  .quote-breaks :is(th,td){padding:6px 3px}
+  .quote-line dl{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .quote-line dl[hidden]{display:none}
+  .quote-line dl div:nth-child(odd){text-align:left}
+  .quote-line dd{min-height:0}
   .quote-line dt,.quote-line dd{font-size:.875rem}
   .quote-demo .auto-head{flex-wrap:wrap}
 }

@@ -13,9 +13,14 @@
         <img src="{{ '/assets/concepts/flange.svg' | relative_url }}" alt="" loading="lazy">
         <div>Drive flange<small>DF–1042 / Rev A</small></div>
       </div>
+      <table class="quote-breaks" hidden aria-label="BOM price breaks and estimated lead times">
+        <thead><tr><th>Quantity</th><th>Unit price</th><th>Lead time</th></tr></thead>
+        <tbody></tbody>
+      </table>
       <dl>
-        <div><dt>Quantity</dt><dd>24</dd></div>
+        <div><dt>Quantity</dt><dd data-units>24</dd></div>
         <div><dt>Unit price</dt><dd data-price>—</dd></div>
+        <div><dt>Lead time</dt><dd data-lead>—</dd></div>
         <div><dt>Total</dt><dd data-total>—</dd></div>
       </dl>
     </div>
@@ -23,11 +28,11 @@
       <div>
         <div role="status" aria-atomic="true">
           <strong data-state>Price needed</strong>
-          <span data-note>Look up the selling price for 24 flanges.</span>
+          <span data-note>Check prices and lead times for this part.</span>
         </div>
         <a href="{{ '/mrp-software/' | relative_url }}#example" hidden>Check materials in MRP{% include link-arrow.html %}</a>
       </div>
-      <button type="button" class="pill">Update price</button>
+      <button type="button" class="pill">View price breaks</button>
     </div>
   </div>
 </section>
