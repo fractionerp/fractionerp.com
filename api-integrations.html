@@ -1,8 +1,66 @@
 ---
-layout: feature
+layout: brand
 feature_key: api-integrations
 title: ERP API & Data Integrations | Fraction ERP
 description: Use the Fraction ERP API with Power BI, Zapier, Excel, Python and custom workflows to support reporting, automation and connected manufacturing data.
 keywords: ERP API, manufacturing API, ERP data integration, Power BI ERP integration, Zapier ERP integration, Excel ERP integration, Python ERP integration
 image: /assets/img/integration.png
 ---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Fraction ERP API</h1>
+    <p>Give your own software access to parts, orders and production data. Choose what each connection can read or change.</p>
+  </div></div>
+  <section class="wrap sales-prices api-example" id="example" aria-labelledby="portal-title">
+    <div>
+      <small>Customer portal · Example</small>
+      <h2 id="portal-title">Can I order another 24 flanges?</h2>
+      <p>Your customer checks stock and places a repeat order in your portal. The portal creates the sales order in Fraction using the existing customer and part records.</p>
+      <p>When the parts leave, the portal can show the shipment details. Nobody has to retype the order.</p>
+    </div>
+    <div class="api-requests">
+      <small>REST API · V2</small>
+      <ol>
+        <li>Check stock<code><b>GET</b> /api/v2/parts/{id}/stock</code></li>
+        <li>Create the sales order<code><b>POST</b> /api/v2/contracts</code></li>
+        <li>Look up shipments<code><b>GET</b> /api/v2/shipments</code></li>
+      </ol>
+    </div>
+  </section>
+  <section class="wrap api-uses" aria-labelledby="api-uses-heading">
+    <h2 id="api-uses-heading">What could you build?</h2>
+    <div class="capabilities">
+      <article id="power-bi">
+        <h3>Power BI</h3>
+        <p>Compare order intake, shipments and invoiced sales in a report that also includes figures from your other systems.</p>
+      </article>
+      <article id="zapier">
+        <h3>Zapier</h3>
+        <p>Set up an API request to create an enquiry in Fraction when an existing customer submits a request for a known part.</p>
+      </article>
+      <article id="excel-python">
+        <h3>Excel and Python</h3>
+        <p>Use a Python script to bring stock levels into a planning workbook. Refresh the figures before the morning meeting.</p>
+      </article>
+      <article id="planning">
+        <h3>Production scheduling</h3>
+        <p>Connect your own planning tool. Preview how each operation would move before publishing the revised schedule to Fraction.</p>
+      </article>
+    </div>
+  </section>
+  <section class="wrap api-access" id="access">
+    <h2>Getting started</h2>
+    <p>API access is included with Pro and Moulding Edition. Create a token for your company and select the permissions it needs. Write access is optional.</p>
+    <p>Sign in to Fraction to explore the endpoints or try a read-only request.</p>
+    <div class="actions">
+      <a class="more" href="{{ site.app_url }}/api-docs">API documentation{% include link-arrow.html %}</a>
+      <a class="more" href="{{ site.app_url }}/api-playground">API playground{% include link-arrow.html %}</a>
+    </div>
+  </section>
+  <div class="wrap related">
+    <a class="more" href="{{ '/integrations/' | relative_url }}">All integrations{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/erp-dashboard/' | relative_url }}">Dashboards{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/reports/' | relative_url }}">Reports{% include link-arrow.html %}</a>
+  </div>
+</main>
+{% include brand-close.html title="What would you like to build?" text="Bring your workflow to the demo. We’ll show you which records you can read and update." %}

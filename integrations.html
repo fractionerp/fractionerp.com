@@ -1,5 +1,5 @@
 ---
-layout: feature
+layout: brand
 feature_key: integrations
 title: Manufacturing ERP Integrations | Fraction ERP
 description: Connect Fraction ERP to accounting, ecommerce, shop-floor, reporting and automation tools without duplicating data between systems.
@@ -9,3 +9,48 @@ keywords: ERP integrations, manufacturing ERP integrations, ecommerce ERP integr
   Power BI, Zapier
 image: /assets/img/cloud-integration.png
 ---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Integrations</h1>
+    <p>Connect Fraction to your accounts, shop floor and online store. Enter the details once and use them wherever the work happens.</p>
+  </div></div>
+  <div class="wrap integration-directory">
+    <section id="accounting" aria-labelledby="accounts-heading">
+      <h2 id="accounts-heading">Accounting</h2>
+      <p>Choose your software to see which records move between systems.</p>
+      <div class="connector-list">
+        {% for service in site.data.accounting %}
+          <a href="{{ '/accounting-integrations/' | relative_url }}#{{ service.id }}">
+            <img src="{{ '/assets/img/integrate-' | append: service.logo | append: '.png' | relative_url }}" alt="">
+            <span>{{ service.name }}{% include link-arrow.html %}</span>
+          </a>
+        {% endfor %}
+        <a href="{{ '/accounting-integrations/' | relative_url }}#lightyear">
+          <strong>Lightyear</strong><span>Accounts payable{% include link-arrow.html %}</span>
+        </a>
+      </div>
+    </section>
+    <div class="connector-pair">
+      <section id="manufacturing">
+        <h2>Manufacturing</h2>
+        <p>See machine data alongside the works orders running on your shop floor.</p>
+        <a class="more" href="{{ '/manufacturing-integrations/' | relative_url }}">Intouch Monitoring{% include link-arrow.html %}</a>
+      </section>
+      <section id="ecommerce">
+        <h2>Ecommerce</h2>
+        <p>Bring orders for spare parts from your online store into Fraction for picking and dispatch.</p>
+        <a class="more" href="{{ '/ecommerce-integrations/' | relative_url }}">Bluepark{% include link-arrow.html %}</a>
+      </section>
+    </div>
+    <section id="api" class="connector-api">
+      <div>
+        <small>REST API · V2</small>
+        <h2>Build your own connection.</h2>
+        <p>Check stock from a customer portal, create a sales order or bring production data into your own reports.</p>
+      </div>
+      <a class="pill" href="{{ '/api-integrations/' | relative_url }}">Explore the API →</a>
+    </section>
+    <p id="request-integration">Use another system? <a class="more" href="{{ '/contact/' | relative_url }}">Request an integration{% include link-arrow.html %}</a></p>
+  </div>
+</main>
+{% include brand-close.html title="What would you like to connect?" text="Tell us which systems you use and where your team enters the same information twice." %}
