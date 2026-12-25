@@ -19,17 +19,7 @@
       </a>
       {% if view.caption or view.text %}<p>{{ view.caption | default: view.text }}</p>{% endif %}
       {% if view.video_url %}
-        <a class="phone-preview" href="{{ view.video_url | escape }}" data-embed="{{ view.video_embed | escape }}" aria-haspopup="dialog">
-          <span class="phone-poster">
-            <img src="{{ view.video_poster | relative_url }}" alt="">
-            <svg aria-hidden="true" viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="currentColor"/><path d="M23 17v22l17-11z" fill="#0b1220"/></svg>
-          </span>
-          <span><small>Watch video · {{ view.video_duration }}</small>{{ view.video_label | escape }}</span>
-        </a>
-        <dialog class="phone-player" aria-label="{{ view.video_label | escape }}">
-          <form method="dialog"><button type="submit" autofocus>Close ×</button></form>
-          <iframe title="{{ view.video_label | escape }}" allow="autoplay; fullscreen" allowfullscreen></iframe>
-        </dialog>
+        {% include phone-preview.html video=view %}
       {% endif %}
     </div>
   {% endfor %}

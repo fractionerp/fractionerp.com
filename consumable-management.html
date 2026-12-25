@@ -6,6 +6,10 @@ description: Issue workshop consumables with VEND, scan QR codes to request more
 last_modified_at: 2026-12-25
 image: /assets/img/consumables-replenishment.jpg
 content_after_screens: true
+video_label: Request more stock by phone
+video_duration: "0:11"
+video_url: https://player.mediadelivery.net/play/853500/9a4bcd09-2b9a-4c74-8cd3-b9739ad56e5c
+video_embed: https://player.mediadelivery.net/embed/853500/9a4bcd09-2b9a-4c74-8cd3-b9739ad56e5c?autoplay=true
 ---
 <section class="wrap consumable-demo" aria-labelledby="drills">
   <div>
@@ -22,11 +26,5 @@ content_after_screens: true
       </li>
     </ol>
   </div>
-  <a class="consumable-video" href="https://vimeo.com/1218698182" target="_blank" rel="noopener">
-    <span class="phone-poster">
-      <img src="{{ page.image | relative_url }}" width="960" height="1707" alt="">
-      <svg aria-hidden="true" viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="currentColor"/><path d="M23 17v22l17-11z" fill="#0b1220"/></svg>
-    </span>
-    <span>Watch on Vimeo · 0:10{% include link-arrow.html %}</span>
-  </a>
+  {% include phone-preview.html video=page standalone=true %}
 </section>
