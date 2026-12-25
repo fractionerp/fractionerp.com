@@ -51,7 +51,7 @@ test('demo and guide forms keep submission and redirect targets', () => {
 
 test('product pages and feature directory link to existing pages and sections', () => {
   const menu = read('index.html').match(/<details class="nav-dropdown product-menu">([\s\S]*?)<\/details>/)[1];
-  const routes = new Set(['features/', 'pricing/', 'customer-price-lists/', 'production-planning-software/',
+  const routes = new Set(['features/', 'pricing/', 'customer-price-lists/',
     'parts-and-inventory/', 'purchasing/', 'supplier-rfqs/']);
   for (const [, href] of menu.matchAll(/href="([^"]+)"/g)) {
     const target = new URL(href, base);
@@ -73,4 +73,11 @@ test('product pages and feature directory link to existing pages and sections', 
       if (target.hash) assert.ok(page.includes('id="' + target.hash.slice(1) + '"'), route + ' → ' + href);
     }
   }
+});
+
+test('production planning redirects to the scheduling page', () => {
+  const redirect = read('production-planning-software/index.html');
+  const destination = new URL('production-scheduling-software/', base);
+  assert.ok(redirect.includes('http-equiv="refresh" content="0; url=' + destination + '"'));
+  assert.ok(!read('features/index.html').includes('href="' + base.pathname + 'production-planning-software/"'));
 });

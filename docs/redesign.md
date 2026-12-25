@@ -31,7 +31,7 @@ The Search Console export covers 23 June to 22 December 2026. The counts below s
 | Query phrase | Impressions | Clicks | Decision |
 | --- | ---: | ---: | --- |
 | purchase order | 11,967 | 0 | Keep the combined stock and purchasing page for the impact of receipts on inventory. Use Purchasing for orders and approval limits, Inventory for bins, picking and stock counts. |
-| production planning | 3,545 | 2 | Give planning its own page for the master production schedule, capacity and materials. Keep operation placement and rescheduling on Scheduling. |
+| production planning | 3,545 | 2 | Keep capacity planning and scheduling on one page. Leave Master Production Schedule in the plan comparison and revisit it later as a short example. |
 | scheduling | 15,443 | 3 | Retain the scheduling URL and demo. Link to the production plan and operator capacity. |
 | bill of materials | 19,593 | 0 | Keep BOM structure, costing, tooling and price breaks together. The existing BOM page had 25,686 impressions and nine clicks across queries. |
 | shop floor data collection | 2,787 | 0 | Use collection and capture on the same SFDC page. They describe the same operator workflow. |

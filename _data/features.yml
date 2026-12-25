@@ -12,8 +12,6 @@ sales_order_processing:
     url: /customer-price-lists/
 
 production:
-  - title: Production planning
-    url: /production-planning-software/
   - title: Material requirements planning
     url: /mrp-software/
   - title: Bill of Materials
@@ -24,7 +22,7 @@ production:
     url: /works-orders/
     icon: fa fa-1x fa-file-lines
     description: Create, release and track production orders from demand through completion.
-  - title: Production Scheduling
+  - title: Production planning and scheduling
     url: /production-scheduling-software/
     icon: fa fa-1x fa-calendar-alt
     description: Automatic or manual scheduling with drag and drop scheduling tools.

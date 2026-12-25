@@ -713,13 +713,11 @@ mrp:
     url: /bill-of-materials-software/
   - title: Stock and purchasing
     url: /purchasing-inventory-software/
-  - title: Production planning
-    url: /production-planning-software/
   - title: MRP vs ERP
     url: /mrp-vs-erp/
   - title: What is MRP?
     url: /what-is-mrp/
-  - title: Scheduling
+  - title: Planning and scheduling
     url: /production-scheduling-software/
 stock:
   heading: Stock and purchasing
@@ -1006,70 +1004,6 @@ attendance:
   - title: User permissions
     url: /user-management/
 
-production-planning:
-  heading: Production planning
-  intro: What do we need to make next week? Bring customer orders and stock jobs together, then check whether the people, machines and materials are available.
-  screens:
-  - title: Machine capacity
-    image: V3-Workcentre-Capacity
-    alt: Available and booked hours by work centre
-    caption: Check where the work is building up before adding another job.
-  - title: Operator capacity
-    image: user-capacity
-    alt: Operator capacity in Fraction ERP
-    caption: A free machine is only half the answer. Check who can run it.
-  - title: Material demand
-    image: V3-MRP-screen
-    alt: Component demand for production orders
-    caption: Check what’s in stock and what’s due before releasing the work.
-  examples:
-  - title: Monday’s review
-    from: 80 sold
-    to: 100 to make
-    text: Customers need 80 housings. Add a stock run of 20 and review the combined workload for the week.
-  - title: Who can run the mill?
-    from: 40 hours free
-    to: 32 staffed hours
-    text: The mill is free all week, but the operator is off on Friday. Check who else can run it before promising a delivery date.
-  - title: Are the castings here?
-    from: 100 needed
-    to: 12 short
-    text: There are 88 castings in stores. Check the supplier’s delivery date for the last 12 before scheduling the final batch.
-  feature_list_title: Production planning features
-  feature_list:
-  - title: Master production schedule
-    id: mps
-    items:
-    - Review sales and stock work by category
-    - Switch between daily, weekly and monthly periods
-    - Compare quantities or sales value
-    - Open the works orders behind a total
-    - Print a summary or a detailed plan for the production meeting
-  - title: Capacity planning
-    id: capacity
-    items:
-    - Check work centre and operator capacity separately
-    - Review daily and weekly workloads
-    - Account for shifts, breaks and existing bookings
-    - Check operator availability against approved leave
-  - title: Material requirements
-    id: materials
-    items:
-    - text: Check existing stock and purchase orders in MRP
-      url: /mrp-software/
-    - Review expected delivery dates against production needs
-    - text: Raise a stock works order for manufactured parts
-      url: /works-orders/#planning
-  - title: From plan to schedule
-    id: scheduling
-    items:
-    - text: Schedule operations in routing order
-      url: /production-scheduling-software/#schedule
-    - Check which orders can finish on time
-    - text: Follow actual progress from the shop floor
-      url: /shopfloor-data-capture-software/#tracking
-  cta: What would next week look like?
-  invite: Bring a typical order mix. We’ll show you how to check the load and schedule the work.
 supplier-rfqs:
   heading: Supplier requests for quotation
   intro: Ask suppliers to quote for the same parts, compare prices and delivery dates, then turn the winning RFQ into a purchase order.
@@ -1178,13 +1112,12 @@ bom:
       url: /quality/#inspections
     - Review changes requested by operators
 production-scheduling:
-  feature_list_title: Production scheduling features
+  feature_list_title: Planning and scheduling features
   feature_list:
   - title: Machine and operator availability
     id: resources
     items:
-    - text: Review machine loads and staffing in the production plan
-      url: /production-planning-software/#capacity
+    - Compare machine and operator capacity by day or week
     - Match machines with approved operators
     - Allow for breaks, working hours and approved leave
     - Reserve operator time for setup on unattended runs
