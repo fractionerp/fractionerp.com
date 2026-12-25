@@ -283,7 +283,7 @@ works-orders:
     - Show tooling and gauge requirements for the job
     - text: See previous non-conformances for the part on the route card
       url: /non-conformance-reports/#route-card
-    - Flag expired calibration and failed gauge checks
+    - Show calibration due dates and gauge status at the time of printing
   - title: Tracking and costs
     id: tracking
     items:
@@ -531,7 +531,7 @@ non-conformance-reports:
   invite: Bring a recurring defect. We’ll show you how to trace it, compare costs and flag it for the next run.
 calibration-log:
   heading: Calibration management
-  intro: Check which gauges are due for calibration. Link them to the parts you make so operators can see their status on the works order and route card.
+  intro: Check which gauges are due for calibration. Link gauges to parts so operators know which equipment to use.
   screens:
   - label: Calibration register
     image: calibration-register
@@ -571,10 +571,9 @@ calibration-log:
   - title: Shop floor checks
     id: route-cards
     items:
-    - text: Print gauge IDs, serial numbers and status on route cards
+    - text: Print gauge IDs and serial numbers on route cards
       url: /works-orders/#route-cards
-    - Flag expired calibration, failed checks and scrapped gauges
-    - Reprint a route card to see the latest status
+    - Show the calibration due date and status at the time of printing
   related:
   - title: Quality and inspection
     url: /quality/
@@ -990,8 +989,7 @@ quality:
     - text: Maintain gauge records and calibration dates
       url: /calibration-log/
     - Link gauges to the bill of materials
-    - Show gauge IDs and calibration status on route cards
-    - Flag failed checks and expired calibrations
+    - Show calibration due dates and gauge status when the route card is printed
   - title: Non-conformance and corrective action
     id: ncr
     items:
