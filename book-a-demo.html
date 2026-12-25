@@ -17,15 +17,17 @@ image: /assets/img/V3-production-tracking.webp
 form: true
 ---
 <main id="main">
-  <div class="dark">
-    <div class="wrap intro">
-      <h1>See Fraction in action.</h1>
-      <p>Start with a short discovery call or go straight to a live demo.</p>
-      <a class="pill demo-jump" href="#demo-request">Request a call or demo ↓</a>
-    </div>
-  </div>
   <div class="wrap enquiry demo-booking">
     <section class="demo-host">
+      <h1>See Fraction in action.</h1>
+      <p>Follow a job from quote to invoice. Watch now or talk it through with me.</p>
+      <div class="demo-options">
+        <a class="pill demo-jump" href="#demo-request">Request a call or demo ↓</a>
+        <a class="demo-watch" href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="var(--ink)"/><path fill="white" d="M15 11.5 25 18 15 24.5Z"/></svg>
+          <span>Watch the recorded demo<small>No sign-up needed</small></span>
+        </a>
+      </div>
       <div class="demo-person">
         <img src="{{ '/assets/img/team/patrick-about.webp' | relative_url }}" width="96" height="120" alt="Patrick Chester">
         <div>
@@ -34,12 +36,11 @@ form: true
           <p>Founder, Fraction ERP</p>
         </div>
       </div>
-      <p>I use Fraction every day to run Oiltech Bearings. I’d like to hear what you make and how you run production.</p>
-      <h3>Start with a short discovery call</h3>
-      <p>New to ERP, exploring your options or have a specific requirement in mind? We’ll talk through what you need and see whether Fraction is a good fit.</p>
-      <h3>Go straight to a demo</h3>
-      <p>Already comparing systems? We’ll follow a job from quote to invoice in about 45 minutes, with time for questions afterwards.</p>
-      <p>I’ll use our demo account and tailor the examples to your products and processes. No preparation needed. We can explore individual features in a second session.</p>
+      <p>I use Fraction every day to run Oiltech Bearings. Tell me what you make and I’ll use examples that fit your factory.</p>
+      <h3>Live demo · 45 minutes</h3>
+      <p>We’ll follow a job through our demo account, with time for questions afterwards. No preparation needed.</p>
+      <h3>Short discovery call</h3>
+      <p>New to ERP or have a specific requirement? We’ll talk through your process and see whether Fraction fits.</p>
       <div class="demo-contact">
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
@@ -48,7 +49,7 @@ form: true
     </section>
     <section class="form-panel" aria-labelledby="demo-request">
       <h2 id="demo-request">Request a call or demo</h2>
-      <p>Choose a session and we’ll be in touch to arrange a time.</p>
+      <p>We’ll be in touch to agree a time.</p>
       {% include forms/hubspot-content.html
         form_type="demo"
         session_choice=true
@@ -61,4 +62,18 @@ form: true
       %}
     </section>
   </div>
+  <dialog class="demo-player" aria-label="Recorded Fraction ERP demo">
+    <form method="dialog"><button autofocus>Close video ×</button></form>
+    <template>{% include recorded-demo.html autoplay=true %}</template>
+  </dialog>
 </main>
+<script>
+  const demoPlayer = document.querySelector('.demo-player');
+  document.querySelector('.demo-watch').addEventListener('click', event => {
+    if (!demoPlayer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    demoPlayer.append(demoPlayer.querySelector('template').content.cloneNode(true));
+    demoPlayer.showModal();
+  });
+  demoPlayer.addEventListener('close', () => demoPlayer.querySelector('iframe')?.remove());
+</script>
