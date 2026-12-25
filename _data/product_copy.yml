@@ -530,8 +530,60 @@ non-conformance-reports:
   cta: Which problems keep coming back?
   invite: Bring a recurring defect. We’ll show you how to trace it, compare costs and flag it for the next run.
 calibration-log:
-  heading: Calibration records
-  intro: Check which gauges are due for calibration and find their certificates.
+  heading: Calibration management
+  intro: Check which gauges are due for calibration. Link them to the parts you make so operators can see their status on the works order and route card.
+  screens:
+  - label: Calibration register
+    image: calibration-register
+    alt: Calibration register showing equipment IDs, serial numbers, due dates and status
+    caption: Check what’s due next or filter the register to see which items have expired.
+  - label: Equipment record
+    image: calibration-record
+    alt: Equipment details and calibration history for a measuring instrument
+    caption: Keep each result, next calibration date and certificate together.
+  - label: Excel import
+    image: import-calibration-records
+    alt: Importing calibration records into Fraction from Excel
+    caption: Bring your existing equipment register across from Excel.
+  feature_list_title: Calibration features
+  feature_list:
+  - title: Equipment register
+    id: register
+    items:
+    - Give each gauge, tool or jig a calibration ID
+    - Record the serial number, brand and equipment type
+    - Filter by equipment type or calibration status
+    - Keep scrapped equipment in the register for reference
+  - title: Calibration history
+    id: history
+    items:
+    - Record the date, pass or fail result and notes for each check
+    - Attach the certificate to the calibration event
+    - See the next due date from the latest event
+    - Correct an entry while keeping its files and original author
+  - title: Gauges on the bill of materials
+    id: gauges
+    items:
+    - Find a gauge by name, calibration ID or serial number
+    - text: Assign gauges to the parts that need them
+      url: /bill-of-materials-software/#instructions
+    - See changes to the gauge list on existing linked works orders
+  - title: Shop floor checks
+    id: route-cards
+    items:
+    - text: Print gauge IDs, serial numbers and status on route cards
+      url: /works-orders/#route-cards
+    - Flag expired calibration, failed checks and scrapped gauges
+    - Reprint a route card to see the latest status
+  related:
+  - title: Quality and inspection
+    url: /quality/
+  - title: Inspection data
+    url: /inspection-data/
+  - title: Non-conformance reports
+    url: /non-conformance-reports/
+  cta: Which gauges does your next job need?
+  invite: We’ll show you how to link a gauge to a part and find its calibration history from the register.
 inspection-data:
   heading: Inspection data
   intro: Set the checks for each operation. Operators record measurements, observations and photos at the machine. Fraction brings them together in one works order report.
