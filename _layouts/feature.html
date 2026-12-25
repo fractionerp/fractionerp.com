@@ -4,21 +4,24 @@ layout: brand
 {% assign feature = site.data.feature_pages[page.feature_key] %}
 {% assign story = site.data.product_copy[page.feature_key] %}
 {% assign screens = story.screens | default: feature.screenshots %}
+{% assign heading = story.heading | default: feature.h1 %}
+{% assign intro = story.intro | default: feature.intro %}
+{% assign target = nil %}
+{% if story.example %}
+  {% assign target = 'example' %}
+  {% assign action = story.action | default: 'Follow the job' %}
+{% elsif screens %}
+  {% assign target = 'screenshots' %}
+  {% assign action = 'See the screens' %}
+{% endif %}
 <main id="main">
-  <div class="dark">
-    <div class="wrap intro">
-      <h1>{{ story.heading | default: feature.h1 }}</h1>
-      <p>{{ story.intro | default: feature.intro }}</p>
-      <div class="actions">
-        <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
-        {% if story.example %}<a href="#example">Follow the job ↓</a>
-        {% elsif feature.video %}<a href="#feature-demo">Watch the demo ↓</a>
-        {% elsif screens %}<a href="#screenshots">See the screens ↓</a>{% endif %}
-      </div>
-    </div>
-  </div>
+  {% include feature-intro.html heading=heading intro=intro target=target action=action %}
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
-  {% if story.example %}
+  {% if page.demo_script %}
+    <div class="scenario" id="example">
+      {% include concept-{{ page.demo_script }}.html %}
+    </div>
+  {% elsif story.example %}
     <section class="dark example" id="example">
       <div class="wrap">
         <h2>{{ story.example }}</h2>
@@ -48,7 +51,7 @@ layout: brand
   {% assign related = story.related | default: feature.related %}
   {% if related %}
     <div class="wrap related">
-      {% for link in related %}<a class="more" href="{{ link.url | relative_url }}">{{ link.title }} ↗</a>{% endfor %}
+      {% for link in related %}<a class="more" href="{{ link.url | relative_url }}">{{ link.title }}{% include link-arrow.html %}</a>{% endfor %}
     </div>
   {% endif %}
 </main>

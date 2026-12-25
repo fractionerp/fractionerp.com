@@ -178,3 +178,35 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .demo-booking .demo-choice label{flex:1 1 186px;padding:12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-weight:500;color:var(--ink)}
 .demo-booking .demo-choice label:has(:checked){background:#eaf1f9;border-color:var(--blue)}
 .demo-booking .fraction-form-options input{accent-color:var(--blue)}
+
+.quote-demo{max-width:980px;margin:auto;font-variant-numeric:tabular-nums}
+.quote-line,.quote-part,.quote-action,.quote-line dl{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.quote-line{padding:22px 0;border-block:1px solid var(--line)}
+.quote-part{font-weight:500;font-size:1.125rem}
+.quote-part img{width:128px;border-radius:8px;background:var(--ink)}
+.quote-demo small,.quote-action span{display:block;margin-top:5px}
+.quote-line dl{margin:0;width:52%;align-items:start;text-align:right}
+.quote-line dt,.quote-action span{color:#465369;font-size:.9375rem}
+.quote-line dd{margin:4px 0 0;font-weight:600;min-height:48px}
+.quote-line dd small{color:var(--blue)}
+.quote-action{margin-top:24px;min-height:76px}
+.quote-action strong{font-weight:500}
+.quote-action button{background:#d98a52;color:var(--ink);font-weight:600}
+.quote-action button:hover{background:var(--copper);color:var(--ink)}
+.quote-action a{color:var(--blue);font-size:.9375rem}
+.quote-action a:not([hidden]){display:inline-block;margin-top:8px}
+.quote-demo:is([data-step="4"],[data-step="5"]) .quote-action strong{color:#176550}
+.quote-demo[data-step="5"] button{background:var(--ink);color:white}
+@media(prefers-reduced-motion:no-preference){
+  .quote-demo[data-step="3"] .quote-action [role=status]{animation:appear .5s both}
+  .quote-demo[data-step="4"] .quote-action [role=status]{animation:appear .65s both}
+}
+@media(max-width:760px){
+  .quote-line,.quote-action{flex-direction:column;align-items:stretch}
+  .quote-part{justify-content:flex-start}
+  .quote-part img{width:30%}
+  .quote-line dl{width:100%;gap:6px}
+  .quote-line dl div:first-child{text-align:left}
+  .quote-line dt,.quote-line dd{font-size:.875rem}
+  .quote-demo .auto-head{flex-wrap:wrap}
+}

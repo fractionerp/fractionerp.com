@@ -1,0 +1,33 @@
+<section class="wrap" aria-labelledby="quote-heading">
+  <div class="auto-intro">
+    <h2 id="quote-heading">{{ story.example }}</h2>
+    <p>The customer wants a price. You’ve already costed the job on the BOM.</p>
+  </div>
+  <div class="board quote-demo">
+    <div class="auto-head">
+      <strong data-document>Enquiry · EN-1042</strong>
+      <small>Demo account</small>
+    </div>
+    <div class="quote-line">
+      <div class="quote-part">
+        <img src="{{ '/assets/concepts/flange.svg' | relative_url }}" alt="" loading="lazy">
+        <div>Drive flange<small>DF–1042 / Rev A</small></div>
+      </div>
+      <dl>
+        <div><dt>Quantity</dt><dd>24</dd></div>
+        <div><dt>Unit price</dt><dd data-price>—</dd></div>
+        <div><dt>Total</dt><dd data-total>—</dd></div>
+      </dl>
+    </div>
+    <div class="quote-action">
+      <div>
+        <div role="status" aria-atomic="true">
+          <strong data-state>Price needed</strong>
+          <span data-note>Look up the selling price for 24 flanges.</span>
+        </div>
+        <a href="{{ '/mrp-software/' | relative_url }}#example" hidden>Check materials in MRP{% include link-arrow.html %}</a>
+      </div>
+      <button type="button" class="pill">Update price</button>
+    </div>
+  </div>
+</section>

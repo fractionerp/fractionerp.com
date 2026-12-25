@@ -8,14 +8,36 @@ crm:
   - Assign a follow-up to the person who can answer.
 contracts:
   heading: Quotes and sales orders
-  intro: Price the job, email the quote and turn approval into an order your production team can use.
+  intro: Use the price from your bill of materials, email the quote and turn it into a sales order when the customer says yes.
   example: A quote for 24 drive flanges.
-  steps:
-  - Choose the flange and enter 24 units.
-  - Update the unit price. “BOM Price” shows where the figure came from.
-  - Email the quotation. When the customer agrees, turn it into a sales order.
-  cta: What does your next quote look like?
-  invite: Bring a part number and a quantity. We’ll show you how to cost the job and send a quote.
+  action: Try a quote
+  screens:
+  - label: Enquiries
+    image: Contracts-V3
+    alt: Enquiries and customer orders in the contract register
+    caption: Find an enquiry or check the status of an existing order.
+  - label: Quotes
+    image: Quote-V3
+    alt: Customer quotation in Fraction
+    caption: Check the parts, quantities and selling prices before you send the quote.
+  - label: Email
+    image: Email-quote-V3
+    alt: Email with the quotation attached
+    caption: Send the quotation directly from the customer record.
+  sections:
+  - title: What if the quantity changes?
+    text: Update the quantity and check the price for that batch size. A larger run spreads the setup cost across more parts.
+  - title: What happens when they say yes?
+    text: Turn the quote into a sales order. The parts and quantities feed into material planning so you can check stock and see what to buy.
+  related:
+  - title: Bill of materials
+    url: /bill-of-materials-software/
+  - title: Material planning
+    url: /mrp-software/
+  - title: Works orders
+    url: /works-orders/
+  cta: How do you quote a job?
+  invite: Tell us what you make. We’ll show you how a similar job goes from enquiry to production in Fraction.
 parts-and-inventory:
   heading: Parts and inventory
   intro: Check how many you have, where they are and which batch they came from.

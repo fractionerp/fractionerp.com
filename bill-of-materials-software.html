@@ -22,15 +22,12 @@ views:
     caption: Start a similar job from a template and change what’s different.
 demo_script: bom
 ---
-  <div class="dark"><div class="wrap intro">
-      <h1>Bills of materials</h1>
-      <p>Build a part from its materials and operations. See what it costs to make one, ten or a hundred before you quote.</p>
-      <div class="actions">
-        <a class="pill" href="#costing">Cost a job ↓</a>
-        <a href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
-      </div>
-    </div>
-  </div>
+  {% include feature-intro.html
+    heading="Bills of materials"
+    intro="Build a part from its materials and operations. See what it costs to make one, ten or a hundred before you quote."
+    target="costing"
+    action="Cost a job"
+  %}
   <main id="main">
     {% include concept-feature-views.html %}
     <div class="scenario">

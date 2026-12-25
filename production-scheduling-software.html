@@ -21,15 +21,12 @@ views:
     caption: See which operations have started and which are still waiting on the shop floor.
 demo_script: auto-schedule
 ---
-  <div class="dark"><div class="wrap intro">
-      <h1>Production scheduling</h1>
-      <p>Can we get this job out by Friday? Check machine time, operator availability and work already booked before you promise a date.</p>
-      <div class="actions">
-        <a class="pill" href="#schedule">Try auto-scheduling ↓</a>
-        <a href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
-      </div>
-    </div>
-  </div>
+  {% include feature-intro.html
+    heading="Production scheduling"
+    intro="Can we get this job out by Friday? Check machine time, operator availability and work already booked before you promise a date."
+    target="schedule"
+    action="Try auto-scheduling"
+  %}
   <main id="main">
     {% include concept-feature-views.html %}
     <div class="scenario">
