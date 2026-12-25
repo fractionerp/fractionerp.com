@@ -20,6 +20,19 @@ layout: brand
 <main id="main">
   {% include feature-intro.html heading=heading intro=intro target=target action=action %}
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
+  {% if story.examples %}
+    <section class="feature-examples" aria-label="Practical examples">
+      <div class="wrap">
+        {% for example in story.examples %}
+          <article>
+            <h2>{{ example.title }}</h2>
+            <p class="example-values">{{ example.from }} <span aria-hidden="true">→</span> {{ example.to }}</p>
+            <p>{{ example.text }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
   {% if page.demo_script %}
     <div class="scenario" id="example">
       {% include concept-{{ page.demo_script }}.html %}
@@ -51,9 +64,6 @@ layout: brand
                 </li>
               {% endfor %}
             </ul>
-            {% if group.example %}
-              <p class="feature-example"><strong>{{ group.example_title }}</strong>{{ group.example }}</p>
-            {% endif %}
           </section>
         {% endfor %}
       </div>

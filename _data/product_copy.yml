@@ -8,76 +8,85 @@ crm:
   - Assign a follow-up to the person who can answer.
 contracts:
   heading: Quotes and sales orders
-  intro: Turn an enquiry into a quote, then a sales order. From the order, reserve stock, plan production or request a deposit.
+  intro: Track an enquiry, send a quote and turn it into a sales order. Allocate finished stock or plan what you need to make.
   screens:
-  - label: Enquiries
+  - label: Contracts
     image: Contracts-V3
-    alt: Enquiries and customer orders in the contract register
-    caption: Find an enquiry or check the status of an existing order.
-  - label: Quotes
+    alt: Contracts register showing sales orders, customer references and production status
+    caption: Switch between enquiries, quotes and sales orders to see where each job stands.
+  - label: Sales order
     image: Quote-V3
-    alt: Customer quotation in Fraction
-    caption: Check the parts, quantities and selling prices before you send the quote.
+    alt: Sales order with customer details, line items, quantities, prices and due dates
+    caption: Check quantities, prices and due dates against the customer’s order.
   - label: Sales KPIs
     image: kpi-1
     alt: Fraction KPI dashboard showing quoted value, quote conversion, order intake and invoiced sales
     caption: Compare quoted value and quote conversion for the month and year to date.
+  examples:
+  - title: Sell by the lot
+    from: 1 lot
+    to: 1,000 parts
+    text: Quote in lots and keep the works order in individual parts. Production sees exactly how many to make.
+  - title: Request a deposit
+    from: £10,000 order
+    to: £3,000 deposit
+    text: Choose 30% of the contract value or select specific order lines to raise a proforma invoice.
+  - title: Supply from stock
+    from: 2 locations
+    to: 1 order line
+    text: Reserve 18 flanges from one location and six from another. Fill the order for 24 without raising a works order.
   feature_list_title: Quote and sales order features
   feature_list:
   - title: Enquiries and follow-ups
     id: enquiries
     items:
     - Track enquiries and customer conversations
-    - Assign each quote to a member of your team
+    - Assign each quote to a team member
     - text: Set follow-up tasks for outstanding quotes
       url: /erp-task-management/
     - Log calls and activity against the contract
-    - Save drawings and files with each contract
+    - Attach drawings and files to any contract
   - title: Quotes and revisions
     id: quotations
     items:
-    - Set an expiry date for each quote
-    - Keep multiple revisions of the same quote
+    - Set quote expiry dates
+    - Keep multiple revisions of each quote
     - Edit quantities, prices and dates across several lines
     - Show lead times in days or weeks
-    - Create a PDF and email it to the customer
+    - Create and email PDF quotations
   - title: Pricing and currencies
     id: pricing-rules
     items:
-    - text: Pull selling prices from the bill of materials
+    - text: Use selling prices from the bill of materials
       url: /bill-of-materials-software/#costing
     - Set customer price lists and quantity breaks
-    - Prepare new prices with a future start date
-    - Set minimum order quantities (MOQ)
-    - Multi-currency quotes · rates refresh every 24 hours
-    example_title: Lot pricing
-    example: Quote per lot of 1,000 parts. The sales order shows 1 lot and the works order shows 1,000 parts to make.
+    - Schedule price changes in advance
+    - Set lot prices and minimum order quantities (MOQ)
+    - Quote in multiple currencies with automatic daily rate updates
   - title: Sales orders and payments
     id: sales-orders
     items:
-    - Turn an accepted quote into a sales order
+    - Convert accepted quotes to sales orders
     - Check for duplicate customer references
     - Copy an order for repeat work
-    - text: Request payment up front with a proforma invoice
+    - text: Raise a proforma invoice for payment up front
       url: /invoicing/#proforma
-    - Choose order lines or a percentage of the contract value
-    example_title: Upfront payments
-    example: Request a 30% deposit on a £10,000 order. Fraction calculates the £3,000 proforma from the sales order.
+    - Select order lines or a percentage of the contract value
   - title: Stock allocation and production
     id: stock-allocation
     items:
-    - Allocate finished stock directly to a sales order line
+    - Allocate finished stock to a sales order line
     - Split allocations across stock locations
-    - Reserve specific serial numbers for an order
-    - See what’s reserved and what’s been picked
-    - text: Check material demand for parts you need to make
+    - Reserve specific serial numbers
+    - Compare reserved and picked quantities
+    - text: Check material demand for parts to manufacture
       url: /mrp-software/#example
   - title: Sales performance
     id: sales-performance
     items:
     - Find sales orders by owner
     - Track KPIs for quotes and customer conversations
-    - Compare quoted values by month and year to date
+    - Compare monthly and year-to-date quote values
     - text: Measure quote conversion and order intake
       url: /manufacturing-sales-analytics/
     - Filter sales by customer, sector or account manager
