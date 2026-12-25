@@ -179,58 +179,6 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .demo-booking .demo-choice label:has(:checked){background:#eaf1f9;border-color:var(--blue)}
 .demo-booking .fraction-form-options input{accent-color:var(--blue)}
 
-.quote-demo{max-width:980px;margin:auto;font-variant-numeric:tabular-nums}
-.quote-line,.quote-part,.quote-action,.quote-line dl{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.quote-line{padding:22px 0;border-block:1px solid var(--line)}
-.quote-part{font-weight:500;font-size:1.125rem}
-.quote-part img{width:128px;border-radius:8px;background:var(--ink)}
-.quote-demo small,.quote-action span{display:block;margin-top:5px}
-.quote-line [hidden]{display:none}
-.quote-breaks{width:100%;margin-top:16px;border-collapse:collapse;font-size:.875rem;text-align:right;color:#465369;background:#f4f7fb}
-.quote-breaks caption{text-align:left;padding:0 0 8px;font-weight:500;color:#465369}
-.quote-breaks :is(th,td){padding:6px 10px}
-.quote-breaks th{font-weight:500;color:#465369}
-.quote-breaks tr>:first-child{text-align:left}
-.quote-line dl{margin:0;width:60%;align-items:start;text-align:right}
-.quote-line dt,.quote-action span{color:#465369;font-size:.9375rem}
-.quote-line dd{margin:4px 0 0;font-weight:600;min-height:48px}
-.quote-line dd small{color:var(--blue);white-space:nowrap}
-.quote-options summary{margin-top:16px;cursor:pointer;color:var(--blue);font-weight:500;font-size:.9375rem}
-.quote-outbox{overflow:hidden;padding:18px 0 0}
-.quote-paper{display:flex;align-items:center;gap:16px;padding:18px;border:1px solid #c9daeb;border-radius:10px;background:#eff5fb}
-.quote-paper svg{color:#315477;flex:none}
-.quote-paper b{margin-left:auto;font-weight:600}
-.quote-paper strong{font-weight:500}
-.quote-action button[aria-disabled=true]{cursor:wait}
-@media(max-width:500px){
-  .quote-paper{display:grid;grid-template-columns:32px 1fr;gap:6px 12px;padding:12px}
-  .quote-paper b{grid-column:2;margin:0}
-}
-.quote-action{margin-top:24px;min-height:76px}
-.quote-action strong{font-weight:500}
-.quote-action button{background:#d98a52;color:var(--ink);font-weight:600}
-.quote-action button:hover{background:var(--copper);color:var(--ink)}
-.quote-action a{color:var(--blue);font-size:.9375rem}
-.quote-action a:not([hidden]){display:inline-block;margin-top:8px}
-.quote-demo:is([data-step="accepted"],[data-step="order"]) .quote-action strong{color:#176550}
-.quote-demo[data-step="order"] button{background:var(--ink);color:white}
-@media(prefers-reduced-motion:no-preference){
-  .quote-demo[data-step="sent"] .quote-action [role=status]{animation:appear .5s both}
-  .quote-demo[data-step="accepted"] .quote-action [role=status]{animation:appear .65s both}
-}
-@media(max-width:760px){
-  .quote-line,.quote-action{flex-direction:column;align-items:stretch}
-  .quote-part{justify-content:flex-start}
-  .quote-part img{width:30%}
-  .quote-breaks{width:100%;font-size:.875rem}
-  .quote-breaks :is(th,td){padding:6px 3px}
-  .quote-line dl{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .quote-line dl div:nth-child(odd){text-align:left}
-  .quote-line dd{min-height:0}
-  .quote-line dt,.quote-line dd{font-size:.875rem}
-  .quote-demo .auto-head{flex-wrap:wrap}
-}
-
 .mrp-example{max-width:980px}
 .mrp-example td small{display:block;color:#50627a;font-size:.75rem}
 .mrp-example table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}
@@ -259,6 +207,7 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
   .mrp-result{flex-direction:column;align-items:stretch}
 }
 
+.views + .feature-list{padding-top:0}
 .feature-list{max-width:1020px;padding-block:var(--section-gap,52px)}
 .feature-list h2,.feature-list>p{text-align:center}
 .feature-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 7%;margin:36px 0}

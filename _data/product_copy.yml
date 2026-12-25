@@ -9,8 +9,6 @@ crm:
 contracts:
   heading: Quotes and sales orders
   intro: Track each enquiry, see who’s following up and turn the agreed quote into a sales order.
-  example: A quote for 24 drive flanges.
-  action: Try a quote
   screens:
   - label: Enquiries
     image: Contracts-V3
