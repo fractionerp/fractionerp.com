@@ -1,8 +1,56 @@
 ---
-layout: feature
+layout: brand
 feature_key: manufacturing-integrations
-title: Shop Floor & Machine Integrations | Fraction ERP
-description: Connect Fraction ERP to Intouch Monitoring so operational data can support production decisions.
+title: Intouch Monitoring Integration | Fraction ERP
+description: Send works orders to Intouch Monitoring and update Fraction with good quantities, scrap and scheduled finish dates.
 keywords: manufacturing ERP integration, shop floor integration, machine data integration, Intouch Monitoring integration
 image: /assets/img/integrate-intouch.webp
 ---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Intouch Monitoring</h1>
+    <p>Send a works order from Fraction to Intouch. Bring production figures and the latest finish date back to the same order.</p>
+  </div></div>
+  <section class="wrap sales-prices accounts-panel" id="example" aria-labelledby="intouch-example">
+    <div>
+      <small>WO-1042 · Moulded housings</small>
+      <h2 id="intouch-example">How many have we made?</h2>
+      <p>By lunchtime, Fraction shows 400 good housings. At the next sync, Intouch reports 650. Fraction adds the 250 made since lunch.</p>
+      <p>If Intouch moves the finish from Thursday to Friday, the target date on the works order moves with it.</p>
+    </div>
+    <div class="price-sample">
+      <table>
+        <caption>Example · Afternoon sync</caption>
+        <thead><tr><th>Fraction</th><th aria-label="Direction"></th><th>Intouch</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Works order</th><td><span role="img" aria-label="Sent to Intouch">→</span></td><td>1,000 housings</td></tr>
+          <tr><th scope="row">400 + 250 good</th><td><span role="img" aria-label="From Intouch">←</span></td><td>650 good</td></tr>
+          <tr><th scope="row">8 scrapped</th><td><span role="img" aria-label="From Intouch">←</span></td><td>8 scrap</td></tr>
+          <tr><th scope="row">Target date</th><td><span role="img" aria-label="From Intouch">←</span></td><td>Friday</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <div class="wrap capabilities intouch-details" id="details">
+    <article>
+      <h2>When a batch number is missing</h2>
+      <p>Fraction holds the affected quantities and shows what needs attention. Link the batch to the works order and sync again. The target date can still update while the quantities are on hold.</p>
+      <a class="more" href="{{ '/traceability/' | relative_url }}">Batch and serial traceability{% include link-arrow.html %}</a>
+    </article>
+    <article>
+      <h2>Getting connected</h2>
+      <p>Available on Pro and Moulding Edition. Once the Intouch connector is enabled for your account, use your Intouch credentials to set up the connection.</p>
+      <a class="more" href="{{ '/pricing/' | relative_url }}">Compare plans{% include link-arrow.html %}</a>
+    </article>
+  </div>
+  <details class="wrap walkthrough" id="feature-demo">
+    <summary>Watch the Intouch Monitoring walkthrough</summary>
+    <iframe loading="lazy" src="https://player.vimeo.com/video/1113540875" title="Intouch Monitoring walkthrough" allowfullscreen></iframe>
+  </details>
+  <div class="wrap related">
+    <a class="more" href="{{ '/integrations/' | relative_url }}">All integrations{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/works-orders/' | relative_url }}">Works orders{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/erp-for-injection-moulding/' | relative_url }}">Injection moulding{% include link-arrow.html %}</a>
+  </div>
+</main>
+{% include brand-close.html title="How do you track a production run?" text="We’ll show you how a works order moves between Fraction and Intouch." %}
