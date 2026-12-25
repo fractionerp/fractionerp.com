@@ -15,17 +15,17 @@ image: /assets/img/V3-production-tracking.webp
   <div class="wrap directory" id="comparisons">
     <section><h2>Switching ERP</h2>
       {% assign options = 'Statii,MRPeasy,E-Max,Fitfactory' | split: ',' %}
-      {% for option in options %}<a href="{{ option | downcase | remove: '-' | prepend: '/' | append: '-alternative/' | relative_url }}">Fraction vs {{ option }} ↗</a>{% endfor %}
+      {% for option in options %}<a href="{{ option | downcase | remove: '-' | prepend: '/' | append: '-alternative/' | relative_url }}">Fraction vs {{ option }}{% include link-arrow.html %}</a>{% endfor %}
     </section>
     <section><h2>Moving from Excel</h2>
-      <a href="{{ '/spreadsheet-assessment/' | relative_url }}">Check spreadsheet readiness ↗</a>
-      <a href="{{ '/mrp-in-excel/' | relative_url }}">MRP in Excel ↗</a>
-      <a href="{{ '/replace-excel-manufacturing/' | relative_url }}">Switching to ERP ↗</a>
+      <a href="{{ '/spreadsheet-assessment/' | relative_url }}">Check spreadsheet readiness{% include link-arrow.html %}</a>
+      <a href="{{ '/mrp-in-excel/' | relative_url }}">MRP in Excel{% include link-arrow.html %}</a>
+      <a href="{{ '/replace-excel-manufacturing/' | relative_url }}">Switching to ERP{% include link-arrow.html %}</a>
     </section>
     <section><h2>Making a shortlist</h2>
-      <a href="{{ '/best-manufacturing-erp-uk/' | relative_url }}">UK manufacturing ERP guide ↗</a>
-      <a href="{{ '/mrp-vs-erp/' | relative_url }}">MRP or ERP? ↗</a>
-      <a data-assessment-cta="compare_erp" href="{{ '/erp-assessment/' | relative_url }}">Do we need ERP? ↗</a>
+      <a href="{{ '/best-manufacturing-erp-uk/' | relative_url }}">UK manufacturing ERP guide{% include link-arrow.html %}</a>
+      <a href="{{ '/mrp-vs-erp/' | relative_url }}">MRP or ERP?{% include link-arrow.html %}</a>
+      <a data-assessment-cta="compare_erp" href="{{ '/erp-assessment/' | relative_url }}">Do we need ERP?{% include link-arrow.html %}</a>
     </section>
   </div>
   <div class="wrap reading" id="how-to-choose">

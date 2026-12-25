@@ -63,8 +63,8 @@
 .plan-grid li,.plan-features p{font-size:.875rem}
 .plan-features li{color:#465369}
 .plan-features a{color:inherit;font:inherit;text-decoration:none}
-.plan-features a svg{display:inline-block;width:.75em;height:.75em;vertical-align:baseline;color:#929ca9}
-.plan-features a:is(:hover,:focus-visible),.plan-features a:is(:hover,:focus-visible) svg{color:var(--blue);text-decoration:none}
+a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:baseline;color:#929ca9}
+.plan-features a:is(:hover,:focus-visible),a:is(:hover,:focus-visible) .link-arrow{color:var(--blue);text-decoration:none}
 .attendance-addon{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(24px,3vw,40px);background:#eaf1f9;border-radius:14px}
 .attendance-addon h2{margin-top:8px}
 .attendance-addon p{max-width:560px;margin:12px 0 16px}
@@ -104,7 +104,7 @@
 .plan-inclusions{background:white;padding-block:var(--section-gap,52px)}
 .plan-inclusions h2{text-align:center}
 .plan-inclusions ul{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;list-style:none;padding:0;margin:36px 0 28px}
-.plan-inclusions svg{color:#315477;display:block;margin-bottom:14px}
+.plan-inclusions li>svg{color:#315477;display:block;margin-bottom:14px}
 .hybrid .plan-inclusions h3{margin:0;line-height:1.45;font-size:1.125rem;font-weight:500;letter-spacing:-.025em}
 .plan-inclusions p{font-size:.9375rem;line-height:1.55;margin:8px 0 0;max-width:none;color:#465369}
 .plan-inclusions .plan-limits{text-align:center;font-size:.875rem}
@@ -122,7 +122,7 @@
 @media(max-width:590px){
   .plan-inclusions ul{grid-template-columns:1fr;gap:22px;margin-top:26px}
   .plan-inclusions li{display:grid;grid-template-columns:32px 1fr;column-gap:16px}
-  .plan-inclusions svg{grid-row:span 2}
+  .plan-inclusions li>svg{grid-row:span 2}
   .plan-inclusions p{margin-top:4px}
   .security-proof{flex-direction:column;text-align:center;gap:12px}
 }

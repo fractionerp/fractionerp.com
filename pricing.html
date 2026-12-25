@@ -30,7 +30,7 @@ image: /assets/img/V3-production-tracking.webp
           <h2>{{ plan.name }}</h2>
           <p class="plan-summary">{{ plan.summary }}</p>
           {% if plan.industry %}
-            <a class="more" href="{{ '/contact/' | relative_url }}">Request a price ↗</a>
+            <a class="more" href="{{ '/contact/' | relative_url }}">Request a price{% include link-arrow.html %}</a>
           {% else %}
             <p class="unit-price"><strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span></strong> per user per month</p>
           {% endif %}
@@ -42,9 +42,7 @@ image: /assets/img/V3-production-tracking.webp
               {% assign destination = site.data.pricing.feature_links[item] %}
               <li>
                 {% if destination %}
-                  <a href="{{ destination | relative_url }}">{{ item | escape }}&nbsp;<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M3 13 13 3M4 3h9v9"/>
-                  </svg></a>
+                  <a href="{{ destination | relative_url }}">{{ item | escape }}{% include link-arrow.html %}</a>
                 {% else %}
                   {{ item | escape }}
                 {% endif %}
@@ -60,16 +58,16 @@ image: /assets/img/V3-production-tracking.webp
         <small>Optional with any plan</small>
         <h2 id="attendance-title">Time &amp; Attendance</h2>
         <p>Clock in by phone or kiosk, manage leave and overtime, and see who’s available on the production schedule.</p>
-        <a href="{{ '/time-and-attendance/' | relative_url }}">Explore Time &amp; Attendance ↗</a>
+        <a href="{{ '/time-and-attendance/' | relative_url }}">Explore Time &amp; Attendance{% include link-arrow.html %}</a>
       </div>
       <div class="addon-price">
         <strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="3">3</span></strong>
         per user per month
       </div>
     </section>
-    <div class="price-next"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/erp-assessment/' | relative_url }}" data-assessment-cta="pricing">Do we need ERP? ↗</a></div>
+    <div class="price-next"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/erp-assessment/' | relative_url }}" data-assessment-cta="pricing">Do we need ERP?{% include link-arrow.html %}</a></div>
     <p>Minimum two standard users. UK prices exclude VAT. Converted prices are estimates.</p>
-    <p><a href="{{ '/features/' | relative_url }}">Explore all features ↗</a></p>
+    <p><a href="{{ '/features/' | relative_url }}">Explore all features{% include link-arrow.html %}</a></p>
   </section>
   <section id="subscription" class="plan-inclusions" aria-labelledby="inclusions-title">
     <div class="wrap">
@@ -94,7 +92,7 @@ image: /assets/img/V3-production-tracking.webp
               {% endcase %}
             </svg>
             {% if benefit.icon == 'assistant' %}
-              <h3><a href="{{ site.data.ai_assistant.url | relative_url }}">{{ benefit.title }} ↗</a></h3>
+              <h3><a href="{{ site.data.ai_assistant.url | relative_url }}">{{ benefit.title }}{% include link-arrow.html %}</a></h3>
               <p>{{ site.data.ai_assistant.monthly_free_messages }} free messages each month, shared across your team.</p>
             {% else %}
               <h3>{{ benefit.title }}</h3>
@@ -109,7 +107,7 @@ image: /assets/img/V3-production-tracking.webp
         <div>
           <h3>How secure is my data?</h3>
           <p>Every customer has a separate database. We back it up daily and can enable multi-factor authentication on request.</p>
-          <a href="{{ '/security-and-hosting/' | relative_url }}">Security and hosting ↗</a>
+          <a href="{{ '/security-and-hosting/' | relative_url }}">Security and hosting{% include link-arrow.html %}</a>
         </div>
       </div>
     </div>
@@ -119,7 +117,7 @@ image: /assets/img/V3-production-tracking.webp
     <p>Ask us for help in the app or by email. Initial online training is included once for each module, including upgrades. We can split it across shorter sessions.</p>
     <p>Repeat training, consultancy and customer-led requirements meetings cost &pound;75 for the first hour or part of it, then &pound;37.50 per additional half hour or part of it. UK on-site training and implementation support is &pound;600 per day plus travel. Scope and price are agreed in writing first.</p>
     <p>Charges are in GBP and exclude VAT where applicable. This applies to new subscriptions and new quotes from 1 January 2027 and to earlier customers from 1 February 2027. Previous arrangements continue until then, and agreed commitments will be honoured. <a href="{{ '/support-policy/' | relative_url }}">Read the support policy</a>.</p>
-    <p><a href="{{ '/data-import/' | relative_url }}">Plan your data import ↗</a></p>
+    <p><a href="{{ '/data-import/' | relative_url }}">Plan your data import{% include link-arrow.html %}</a></p>
   </section>
 </main>
 {% include brand-close.html title="Which plan fits your team?" text="Walk us through a typical order and we’ll show you which features you need." %}
