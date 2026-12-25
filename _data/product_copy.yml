@@ -1246,10 +1246,11 @@ attendance:
     - Set limits for late starts and early finishes
     - Find missing clock-ins and clock-outs
     - Correct a shift and see who changed it and when
-  - title: Overtime
+  - title: Overtime rules and rates
     id: overtime
     items:
-    - Set overtime thresholds and rates by day
+    - Set how many hours count as standard time each week
+    - Choose which days each overtime rate applies to, such as time and a half on Saturdays
     - Approve extra hours manually or automatically
     - Account for unpaid breaks and time worked to make up a late start
   - title: Payroll exports

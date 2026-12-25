@@ -144,7 +144,7 @@ people:
     description: Log operator training, approval and completion records in one controlled place.
   - title: Time & Attendance
     url: /time-and-attendance/
-    search: clocking clock in overtime absence Bradford factor GPS geofencing kiosk payroll SSP
+    search: clocking clock in overtime rules rates absence Bradford factor GPS geofencing kiosk payroll SSP
     icon: fa fa-1x fa-business-time
     description: Connect clocking, leave, sickness and staff availability directly to production scheduling.
 
