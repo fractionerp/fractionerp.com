@@ -79,6 +79,11 @@
     if (country && form.classList.contains("fraction-hubspot-form--demo")) {
       var message = data.get("message");
       var comments = "Country: " + country;
+      var session = data.get("session_choice");
+      if (session) {
+        comments = "Requested session: " + session + "\n" + comments;
+        data.delete("session_choice");
+      }
       if (message) comments += "\n\n" + message;
 
       // The published demo form includes a comments field for the enquiry.

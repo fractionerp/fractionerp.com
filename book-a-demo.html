@@ -2,7 +2,7 @@
 layout: brand
 last_modified_at: 2026-12-25
 title: "Book a Demo | Fraction ERP"
-description: "Book a live demo with Patrick Chester. Follow a manufacturing job from quote to invoice in about 45 minutes, with time for your questions afterwards."
+description: "Start with a short call about your requirements or book a live Fraction ERP demo with Patrick Chester."
 keywords: "ERP demo, manufacturing ERP demo, book a demo, Fraction ERP demo, MRP software demo"
 redirect_from:
   - /sales-order-management-software/book-a-demo/
@@ -20,8 +20,8 @@ form: true
   <div class="dark">
     <div class="wrap intro">
       <h1>See Fraction in action.</h1>
-      <p>Follow one job from quote to invoice in about 45 minutes, with time for your questions afterwards.</p>
-      <a class="pill demo-jump" href="#demo-request">Book a demo ↓</a>
+      <p>Start with a short call or go straight to a live demo.</p>
+      <a class="pill demo-jump" href="#demo-request">Request a call or demo ↓</a>
     </div>
   </div>
   <div class="wrap enquiry demo-booking">
@@ -29,17 +29,17 @@ form: true
       <div class="demo-person">
         <img src="{{ '/assets/img/team/patrick-about.webp' | relative_url }}" width="96" height="120" alt="Patrick Chester">
         <div>
-          <small>Your demo host</small>
+          <small>Who you’ll speak to</small>
           <h2>Patrick Chester</h2>
           <p>Founder, Fraction ERP</p>
         </div>
       </div>
-      <p>I use Fraction every day to run Oiltech Bearings. I’ll start by asking what you make and how a typical job moves through your factory.</p>
-      <h3>What will we cover?</h3>
-      <p>We’ll quote a job, check materials, schedule production and follow it through to dispatch and invoicing.</p>
-      <p>We’ll use our demo account and focus on what matters to you, whether that’s machine capacity, moulding cycles or components for an electronics assembly.</p>
-      <h3>Do I need to prepare anything?</h3>
-      <p>No drawings or data needed. If you’d like to explore a particular feature in depth, we can arrange a second demo.</p>
+      <p>I use Fraction every day to run Oiltech Bearings. I’d like to hear what you make and how you run production.</p>
+      <h3>Start with a short call</h3>
+      <p>New to ERP, exploring your options or have a specific requirement in mind? We’ll talk through what you need and see whether Fraction is a good fit.</p>
+      <h3>Go straight to a demo</h3>
+      <p>Already comparing systems? We’ll follow a job from quote to invoice in about 45 minutes, with time for questions afterwards.</p>
+      <p>I’ll use our demo account and tailor the examples to your products and processes. No preparation needed. We can explore individual features in a second session.</p>
       <div class="demo-contact">
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
@@ -47,15 +47,16 @@ form: true
       </div>
     </section>
     <section class="form-panel" aria-labelledby="demo-request">
-      <h2 id="demo-request">Book a demo</h2>
-      <p>We’ll be in touch to arrange a time that suits you.</p>
+      <h2 id="demo-request">Request a call or demo</h2>
+      <p>Choose a session and we’ll be in touch to arrange a time.</p>
       {% include forms/hubspot-content.html
         form_type="demo"
+        session_choice=true
         target="book-demo-form"
         form_id="072de23b-0398-4bb2-85b6-c88115fe276b"
         lead_source_detail="Book a Demo"
-        message_label="What do you make, and what would you like to see?"
-        submit_text="Request a demo"
+        message_label="What do you make, and what would you like to discuss?"
+        submit_text="Send request"
         redirect_url="/success/"
       %}
     </section>
