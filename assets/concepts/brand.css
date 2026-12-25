@@ -62,7 +62,7 @@
 .plan-grid li,.plan-features p{font-size:.875rem}
 .plan-features li{color:#465369}
 .plan-features a{color:inherit;font:inherit;text-decoration:none}
-.plan-features a svg{display:inline-block;width:.85em;height:.85em;vertical-align:-.05em;color:#617d99}
+.plan-features a svg{display:inline-block;width:.75em;height:.75em;vertical-align:baseline;color:#929ca9}
 .plan-features a:is(:hover,:focus-visible),.plan-features a:is(:hover,:focus-visible) svg{color:var(--blue);text-decoration:none}
 .attendance-addon{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(24px,3vw,40px);background:#eaf1f9;border-radius:14px}
 .attendance-addon h2{margin-top:8px}
