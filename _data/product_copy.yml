@@ -763,6 +763,12 @@ invoicing:
     - Automatically create a draft invoice on dispatch if enabled
     - Check the currency, exchange rate and payment terms
     - Open the linked shipment from the invoice register
+  - title: Commercial invoices and packing lists
+    id: commercial-invoices
+    items:
+    - Create a commercial invoice from an existing sales invoice
+    - Choose the lines to include and check HS codes and countries of origin
+    - Print or email the commercial invoice and packing list
   - title: Sending invoices
     id: sending
     items:
@@ -770,7 +776,7 @@ invoicing:
     - Preview a PDF before sending
     - Email multiple invoices in one go
     - Review failed or skipped emails before retrying
-  - title: Accounts and credits
+  - title: Accounting integrations
     id: accounts
     items:
     - text: Connect to Xero, QuickBooks or Sage
@@ -778,6 +784,9 @@ invoicing:
     - Automatically transfer sent invoices and credit notes to Xero
     - Choose whether they arrive as drafts or approved documents
     - See fully paid Xero invoices marked as Paid in Fraction’s invoice list
+  - title: Credit notes and reporting
+    id: credits
+    items:
     - Raise credit notes against individual invoice lines
     - Export invoice lines to Excel or PDF
     - Include standalone invoices in sales reports

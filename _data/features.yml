@@ -117,7 +117,7 @@ business:
     description: Create shipments, send customer notifications and raise invoices from despatch data.
   - title: Invoicing
     url: /invoicing/
-    search: proforma invoices
+    search: proforma commercial invoices packing lists HS codes export documents
     icon: fa fa-solid fa-money-check-dollar
     description: Raise invoices from shipment data and push them to your accounting software.
   - title: Task Management
