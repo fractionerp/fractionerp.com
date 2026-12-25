@@ -781,6 +781,7 @@ invoicing:
     items:
     - text: Connect to Xero, QuickBooks or Sage
       url: /accounting-integrations/
+    - Link part categories to Xero’s chart of accounts so Fraction applies the correct sales nominal code to each invoice line automatically
     - Automatically transfer sent invoices and credit notes to Xero
     - Choose whether they arrive as drafts or approved documents
     - See fully paid Xero invoices marked as Paid in Fraction’s invoice list
