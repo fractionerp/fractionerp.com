@@ -17,6 +17,15 @@ small{color:#50627a}
 nav,.brand,#links,.actions,.bar,figcaption,.stages{display:flex;align-items:center;justify-content:space-between}
 nav{height:88px;position:relative}
 .brand{font-size:30px;letter-spacing:-.055em;gap:9px}
+nav .brand{font-weight:650;letter-spacing:.065em}
+@media(max-width:460px){
+  .hybrid nav .brand{font-size:clamp(14px,calc(7vw - 8.5px),23px);letter-spacing:.035em}
+}
+@media(max-width:375px){
+  .hybrid nav.wrap{width:calc(100% - 20px)}
+  .hybrid nav .brand span,.hybrid nav .brand img{height:18px;width:auto}
+  .hybrid nav .brand span{width:18px}
+}
 .brand span{width:28px;overflow:hidden}
 .brand img{height:28px;display:block}
 #links{gap:clamp(20px,3vw,48px)}
