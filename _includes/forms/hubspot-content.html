@@ -123,6 +123,8 @@
   <p class="fraction-form-privacy">
     {% if form_type == "newsletter" %}
       We’ll use your email to send Fraction ERP product updates. You can unsubscribe at any time.
+    {% elsif form_type == "demo" %}
+      We’ll use your details to arrange your {% if include.session_choice %}call or {% endif %}demo.
     {% elsif is_tier_two %}
       We’ll use your details to respond to your enquiry and contact you about Fraction ERP.
     {% else %}
