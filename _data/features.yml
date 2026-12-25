@@ -141,11 +141,11 @@ people:
   - title: Leave management
     url: /leave-management/
     search: holidays holiday requests annual leave time off team cover absence calendar Bradford Factor SSP
-  - title: Training Log
+  - title: Training records
     url: /training-log/
-    search: training records
+    search: training log skills matrix competence employee history
     icon: fa fa-1x fa-clipboard-user
-    description: Log operator training, approval and completion records in one controlled place.
+    description: Record completed training, individual outcomes and supporting evidence.
   - title: Time & Attendance
     url: /time-and-attendance/
     search: clocking clock in overtime rules rates absence Bradford factor GPS geofencing kiosk payroll SSP

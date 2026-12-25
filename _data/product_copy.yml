@@ -870,7 +870,44 @@ customer-returns:
   intro: Find the original shipment, record what came back and decide what happens next.
 training-log:
   heading: Training records
-  intro: Check who’s trained for the job and when their training needs to be renewed.
+  intro: Log a training session once. Fraction updates each employee’s history with what they covered, who trained them and how they got on.
+  feature_list_title: Training log features
+  feature_list:
+  - title: Training sessions
+    id: sessions
+    items:
+    - Record the trainer, date and type of training
+    - Add office and shop floor staff to the same session
+    - text: Link the session to an SOP revision or an operation
+      url: /sop-software/
+    - Record informal training without a linked procedure
+  - title: Individual outcomes
+    id: outcomes
+    items:
+    - Record competence separately for each attendee
+    - Distinguish practical experience from further training
+    - Mark competence as not applicable where appropriate
+  - title: Training history and evidence
+    id: evidence
+    items:
+    - Open a session from an employee’s training history
+    - Attach photos, certificates and other supporting files
+    - Export a PDF training record for an audit
+  - title: Skills Matrix
+    id: skills-matrix
+    items:
+    - See which operators are approved for each operation
+    - Export the matrix to Excel and import changes in bulk
+    - Manage operator approvals separately from training outcomes
+  related:
+  - title: Standard operating procedures
+    url: /sop-software/
+  - title: Risk assessments
+    url: /risk-assessment-software/
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  cta: How do you keep track of training?
+  invite: We’ll follow a session from the shop floor to an employee’s training history.
 invoicing:
   heading: Invoicing
   intro: Ask for a deposit before work starts, invoice each delivery as it leaves or raise a standalone invoice for a service.
