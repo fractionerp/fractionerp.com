@@ -38,7 +38,7 @@ crm:
     url: "/sales-order-management-software/"
   - title: Sales Analytics
     url: "/manufacturing-sales-analytics/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: Task Management
     url: "/erp-task-management/"
@@ -262,7 +262,7 @@ production-scheduling:
     url: "/works-orders/"
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   cta_title: Plan Production Against Real Capacity
   cta_text: Use works order demand, workcentre loading and drag-and-drop changes to
@@ -350,7 +350,7 @@ purchasing:
     url: "/parts-and-inventory/"
   - title: Customer Returns
     url: "/customer-returns/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   cta_title: Buy the Right Parts at the Right Time
   cta_text: Let one consolidated MRP forecast per part drive purchasing with fewer
@@ -979,7 +979,7 @@ erp-task-management:
     title: Task visibility
     text: See what needs attention.
   related:
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: User Management
     url: "/user-management/"
@@ -1234,7 +1234,7 @@ api-integrations:
   related:
   - title: Reports
     url: "/reports/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: ERP Integrations
     url: "/integrations/"
@@ -1242,7 +1242,7 @@ api-integrations:
   cta_text: Talk to us about the reporting, automation or API workflow you need to
     connect.
 dashboard:
-  h1: Manufacturing ERP Dashboard
+  h1: Dashboards
   intro: See every exception, alert and overdue item that needs attention — the moment
     you open Fraction ERP.
   bullets:
@@ -1329,7 +1329,7 @@ erp-key-performance-indicators:
   related:
   - title: Manufacturing Sales Analytics
     url: "/manufacturing-sales-analytics/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: Reports
     url: "/reports/"
@@ -1378,7 +1378,7 @@ reports:
   related:
   - title: Sales Analytics
     url: "/manufacturing-sales-analytics/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: KPIs
     url: "/erp-key-performance-indicators/"

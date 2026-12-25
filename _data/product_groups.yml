@@ -16,7 +16,7 @@ planning:
       url: /mrp-software/
     - title: Works orders
       url: /works-orders/
-    - title: Dashboard
+    - title: Dashboards
       url: /erp-dashboard/
     - title: KPIs
       url: /erp-key-performance-indicators/

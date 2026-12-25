@@ -817,7 +817,7 @@ api-integrations:
   heading: API integrations
   intro: Connect Fraction to the systems your team has built.
 dashboard:
-  heading: Dashboard and boards
+  heading: Dashboards
   intro: Start the day with late jobs, stock shortages and outstanding orders. Open a dashboard tile to see the records behind it.
   feature_list_title: A board for each team
   feature_list:
