@@ -82,9 +82,9 @@ quality_management:
     description: Create BOM inspection routines for text, sizes, photos, dropdowns and tolerance-based production checks.
   - title: Customer Returns
     url: /customer-returns/
-    search: RMA
+    search: RMA return authorisation rework replacement NCR
     icon: fa fa-1x fa-rotate-left
-    description: Authorise returned products, link them to customer orders and track reason, rectification and replacement shipment.
+    description: Track returns from the original sales order through rework or replacement to dispatch.
   - title: Traceability
     url: /traceability/
     search: serial numbers batches lots FIFO

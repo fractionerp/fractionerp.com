@@ -897,7 +897,50 @@ shipping:
   invite: See how Fraction handles split deliveries, their paperwork and the remaining balance.
 customer-returns:
   heading: Customer returns
-  intro: Find the original shipment, record what came back and decide what happens next.
+  intro: Raise a return authorisation (RMA) against the original sales order. Manage rework or replacement and send the parts back without invoicing the customer twice.
+  workflow_label: From return authorisation to dispatch
+  workflow:
+  - title: Raise the RMA
+    text: Select the parts and quantities from the sales order.
+  - title: Send to customer
+    text: Send the RMA so the customer can return the goods.
+  - title: Receive
+    text: Mark the parts as received and check their condition.
+  - title: Decide
+    text: Rework the parts or scrap them and make replacements.
+  - title: Raise a work order
+    text: Create the work order directly from the RMA.
+  - title: Dispatch
+    text: Once the work is complete, ship the parts back.
+  workflow_summary: The final dispatch closes the RMA. No new invoice.
+  feature_list_title: Customer returns features
+  feature_list:
+  - title: Return records
+    id: authorisation
+    items:
+    - text: Link the RMA to the original sales order
+      url: /sales-order-management-software/
+    - Record the reason for return and attach photos or files
+    - text: Link a non-conformance report (NCR) to investigate the cause
+      url: /non-conformance-reports/
+  - title: Rework or replacement
+    id: rectification
+    items:
+    - Set a due date for the return work order
+    - Rework the customer’s parts and send them back without changing stock levels
+    - text: Create a replacement work order from the part’s bill of materials
+      url: /works-orders/
+    - Deduct replacement parts from stock on dispatch
+  - title: Dispatch and credit
+    id: return-dispatch
+    items:
+    - Include return notes on the delivery paperwork
+    - Dispatch a partial shipment and keep the balance open
+    - Issue a credit for some or all of the returned parts
+    - Close the return once all work is complete and every line has shipped or been credited
+  video: https://player.vimeo.com/video/1198516987
+  cta: How do you handle customer returns?
+  invite: We’ll follow a returned part from the original sales order to the replacement shipment.
 training-log:
   heading: Training records
   intro: Log a training session once. Fraction updates each employee’s history with what they covered, who trained them and how they got on.

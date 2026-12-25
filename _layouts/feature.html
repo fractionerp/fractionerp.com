@@ -23,7 +23,7 @@ layout: brand
 <main id="main">
   {% include feature-intro.html heading=heading intro=intro target=target action=action %}
   {% if story.workflow %}
-    <ol class="wrap feature-flow" aria-label="From enquiry to sales order">
+    <ol class="wrap feature-flow" aria-label="{{ story.workflow_label | default: 'From enquiry to sales order' | escape }}">
       {% for stage in story.workflow %}
         <li>
           <strong>{{ stage.title }}</strong>
