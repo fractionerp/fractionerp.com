@@ -20,10 +20,10 @@ contracts:
     image: Quote-V3
     alt: Customer quotation in Fraction
     caption: Check the parts, quantities and selling prices before you send the quote.
-  - label: Email
-    image: Email-quote-V3
-    alt: Email with the quotation attached
-    caption: Send the quotation directly from the customer record.
+  - label: Sales KPIs
+    image: kpi-1
+    alt: Fraction KPI dashboard showing quoted value, quote conversion, order intake and invoiced sales
+    caption: Compare quoted value and quote conversion for the month and year to date.
   feature_list_title: Quote and sales order features
   feature_list:
   - title: Enquiries and follow-ups
