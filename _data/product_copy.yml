@@ -619,8 +619,38 @@ coshh-register:
   cta: Where do you keep your safety data sheets?
   invite: See how to find the current sheet, the assessment and the approval record for one substance.
 visitor-kiosk:
-  heading: Visitor sign-in
-  intro: Let visitors sign in, print a badge and see who’s still on site.
+  heading: Visitor registration
+  intro: Visitors sign in at reception. Fraction emails their host and keeps a live list of who’s on site.
+  feature_list_title: Visitor registration features
+  feature_list:
+  - title: Reception kiosk
+    id: visitor-kiosk-overview
+    items:
+    - Use a tablet or computer with your company branding
+    - Give visitors a dedicated sign-in screen without an ERP login
+    - Protect kiosk access with a PIN and reset sessions remotely
+  - title: Site declarations
+    id: declarations
+    items:
+    - Write your own visitor declaration
+    - Require visitors to accept it before completing sign-in
+    - Record their name, company, vehicle registration and host
+  - title: Badges and notifications
+    id: badges
+    items:
+    - Email the selected Fraction user when their visitor arrives
+    - Print a badge with the visitor’s name, host and arrival time
+    - Reprint a badge from reception on a compatible ID card printer
+  - title: On-site list and history
+    id: history
+    items:
+    - text: Check the live visitor list on the dashboard or a phone
+      url: /erp-dashboard/
+    - Let visitors sign out or have reception do it for them
+    - Look up arrival and departure times after the visit
+  video: https://player.vimeo.com/video/1209286421
+  cta: Who’s at reception?
+  invite: See the kiosk from a visitor’s point of view, then check what their host sees in Fraction.
 non-conformance-reports:
   heading: Non-conformance reports
   intro: Every NCR stays with the part. The next time you make it, the route card shows the operator what went wrong last time.

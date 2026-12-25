@@ -554,15 +554,15 @@ visitor-kiosk:
     badge printing and live on-site visibility.
   screenshots:
   - image: /assets/img/visitor-registration-sign-in.webp
-    title: Self-service visitor registration
+    title: Sign-in
     alt: Fraction ERP visitor registration kiosk with visitor details and declaration confirmation
     text: Visitors enter their details, select who they are visiting and accept your declaration before registering.
   - image: /assets/img/visitor-registration-badge.webp
-    title: Visitor badge printing
+    title: Badge
     alt: Fraction ERP printable visitor badge showing visitor, company, host, arrival time and vehicle
     text: Create a clear visitor badge containing the details your team needs for on-site identification.
   - image: /assets/img/visitor-registration-dashboard.webp
-    title: Live visitors on the ERP dashboard
+    title: On site
     alt: Fraction ERP dashboard showing a live Visitors On Site panel
     text: See who is currently on site directly from the ERP dashboard without checking a separate system.
   related:

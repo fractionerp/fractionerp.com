@@ -97,6 +97,7 @@ health_safety:
     description: Create and maintain workplace risk assessments with hazards, controls and review information.
   - title: Visitor Registration
     url: /visitor-kiosk/
+    search: kiosk reception badge sign in visitors declarations
     icon: fa fa-1x fa-id-badge
     description: Let visitors sign in, complete declarations, print badges and notify their host without an ERP user account.
   - title: COSHH Register
