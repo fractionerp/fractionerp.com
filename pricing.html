@@ -71,12 +71,37 @@ image: /assets/img/V3-production-tracking.webp
     <p>Minimum two standard users. UK prices exclude VAT. Converted prices are estimates.</p>
     <p><a href="{{ '/features/' | relative_url }}">Explore all features ↗</a></p>
   </section>
-  <section id="subscription" class="wrap reading">
-    <h2>Every plan includes</h2>
-    <ul>
-      <li><a href="{{ site.data.ai_assistant.url | relative_url }}">AI assistant</a> · {{ site.data.ai_assistant.allowance }}</li>
-      {% for item in site.data.pricing.subscription_includes %}<li>{{ item }}</li>{% endfor %}
-    </ul>
+  <section id="subscription" class="plan-inclusions" aria-labelledby="inclusions-title">
+    <div class="wrap">
+      <h2 id="inclusions-title">Every plan includes</h2>
+      <ul>
+        {% for benefit in site.data.pricing.subscription_includes %}
+          <li>
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              {% case forloop.index %}
+                {% when 1 %}
+                  <path d="M3 27V5h5l1 12 9-6v6l10-6v16Z"/>
+                  <path stroke="var(--copper)" d="M9 22h2m5 0h2m5 0h1"/>
+                {% when 2 %}
+                  <path d="M5 18v-3a11 11 0 0 1 22 0v7q0 6-10 6M5 15h4v9H6a3 3 0 0 1-3-3v-3q0-3 2-3Zm22 0h-4v9h3a3 3 0 0 0 3-3v-3q0-3-2-3Z"/>
+                  <path stroke="var(--copper)" stroke-width="3" d="M14 28h3"/>
+                {% when 3 %}
+                  <path d="M16 3 27 7v8q0 9-11 14Q5 24 5 15V7Z"/>
+                  <path stroke="var(--copper)" d="m11 16 3 3 7-7"/>
+                {% when 4 %}
+                  <path d="M28 13A12 12 0 0 0 6 9L4 13m0-7v7h7m-7 6a12 12 0 0 0 22 4l2-4m0 7v-7h-7"/>
+                  <path stroke="var(--copper)" d="M16 21V11m-4 4 4-4 4 4"/>
+              {% endcase %}
+            </svg>
+            <h3>{{ benefit.title }}</h3>
+            <p>{{ benefit.text }}</p>
+          </li>
+        {% endfor %}
+      </ul>
+      <p class="included-ai"><a href="{{ site.data.ai_assistant.url | relative_url }}">AI assistant ↗</a> {{ site.data.ai_assistant.monthly_free_messages }} free messages per customer each month.</p>
+    </div>
+  </section>
+  <section class="wrap reading">
     <h2 id="support-training">Support and training</h2>
     <p>Ask us for help in the app or by email. Initial online training is included once for each module, including upgrades. We can split it across shorter sessions.</p>
     <p>Repeat training, consultancy and customer-led requirements meetings cost &pound;75 for the first hour or part of it, then &pound;37.50 per additional half hour or part of it. UK on-site training and implementation support is &pound;600 per day plus travel. Scope and price are agreed in writing first.</p>

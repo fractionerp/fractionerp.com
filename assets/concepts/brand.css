@@ -99,3 +99,21 @@
 .reading details:first-of-type{margin-top:32px}
 .price-next{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin:32px 0}
 .rates .price-next .pill{color:white}
+
+.plan-inclusions{background:white;padding-block:var(--section-gap,52px)}
+.plan-inclusions h2{text-align:center}
+.plan-inclusions ul{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;list-style:none;padding:0;margin:36px 0 28px}
+.plan-inclusions svg{color:#315477;display:block;margin-bottom:14px}
+.hybrid .plan-inclusions h3{margin:0;line-height:1.45;font-size:1.125rem;font-weight:500;letter-spacing:-.025em}
+.plan-inclusions p{font-size:.9375rem;line-height:1.55;margin:8px 0 0;max-width:none;color:#465369}
+.plan-inclusions .included-ai{border-top:1px solid var(--line);padding-top:22px;text-align:center}
+.included-ai a{color:var(--blue);font-weight:500;margin-right:8px;white-space:nowrap}
+.included-ai a:hover{text-decoration:underline}
+@media(max-width:1000px){.plan-inclusions ul{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:590px){
+  .plan-inclusions ul{grid-template-columns:1fr;gap:22px;margin-top:26px}
+  .plan-inclusions li{display:grid;grid-template-columns:32px 1fr;column-gap:16px}
+  .plan-inclusions svg{grid-row:span 2}
+  .plan-inclusions p{margin-top:4px}
+  .included-ai a{display:block;margin:0 0 4px}
+}

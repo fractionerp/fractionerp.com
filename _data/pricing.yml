@@ -127,10 +127,11 @@ feature_links:
   InTouch integration: /manufacturing-integrations/
 
 subscription_includes:
-  - Multi-factor authentication (MFA)
-  - Unlimited, free SFDC users
-  - Unlimited standard support, plus initial online training for each module
-  - Automatic software updates with new features
-  - Automatic daily backup
-  - Access anywhere with any web-browser
-  - Unlimited file storage and records
+  - title: Shop floor access
+    text: Add unlimited shop floor data capture users at no extra cost.
+  - title: Support and training
+    text: Get unlimited standard support and initial online training for each module.
+  - title: Storage and security
+    text: Unlimited files and records, automatic daily backups and multi-factor authentication.
+  - title: Access and updates
+    text: Use Fraction in any web browser. Software updates and new features arrive automatically.
