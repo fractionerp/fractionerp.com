@@ -9,6 +9,24 @@ last_modified_at: 2026-12-25
 content_after_screens: true
 feature_key: attendance
 ---
+<section class="wrap sales-prices leave-capacity" id="availability" aria-labelledby="availability-heading">
+  <div>
+    <small>Leave and production scheduling</small>
+    <h2 id="availability-heading">Friday afternoon off? The schedule already knows.</h2>
+    <p>Alex requests half a day on the phone. Check who else is away and approve the request. Fraction updates Alex’s availability on the production schedule automatically.</p>
+    <p>The planner can see that Alex is available for the morning shift only. There’s no second calendar to update.</p>
+    <p><a class="more" href="{{ '/production-scheduling-software/' | relative_url }}">Explore production scheduling{% include link-arrow.html %}</a></p>
+  </div>
+  <div class="price-sample">
+    <strong>Alex · Friday</strong>
+    <div class="shift-hours"><span>08:00</span><span>12:00</span><span>16:00</span></div>
+    <div class="shift-blocks"><span>Available</span><span data-afternoon>Available</span></div>
+    <div class="shift-result">
+      <p role="status">8 hours available · Half-day request pending</p>
+      <button class="pill" hidden>Approve leave</button>
+    </div>
+  </div>
+</section>
 <section class="wrap sales-prices clock-options" aria-label="Clocking options">
   <img src="{{ '/assets/img/attendance-geofence.svg' | relative_url }}" width="540" height="350" alt="Example geofence with a 100 metre radius around a factory at 54.9783° N, 1.6178° W">
   <div>
@@ -40,12 +58,42 @@ feature_key: attendance
     </div>
   </div>
 </section>
+<section class="wrap sales-prices" id="bradford" aria-labelledby="bradford-heading">
+  <div>
+    <small>Automatic Bradford Factor scoring</small>
+    <h2 id="bradford-heading">Five days off. Two different patterns.</h2>
+    <p>One week away and five separate Mondays add up to the same number of days. The Bradford Factor gives more weight to repeated absences.</p>
+    <p>Choose which leave types count. Fraction calculates each employee’s score automatically from qualifying absences over the last 12 months.</p>
+  </div>
+  <div class="price-sample">
+    <strong>Bradford Factor</strong>
+    <table>
+      <caption>Example · Rolling 12 months</caption>
+      <thead><tr><th>Absences</th><th>Days</th><th>Score</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">One five-day absence</th><td>5</td><td>5</td></tr>
+        <tr><th scope="row">Five separate Mondays</th><td>5</td><td>125</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
 <div class="wrap attendance-guides">
   <a class="phone-preview" href="https://vimeo.com/1222097571">▶ Watch the attendance walkthrough</a>
   <a class="phone-preview" href="https://vimeo.com/1222112355">▶ Watch GPS clocking setup</a>
   <a class="more" href="{{ '/pricing/' | relative_url }}#attendance">Optional with any plan · See pricing{% include link-arrow.html %}</a>
 </div>
 <script type="module">
+  const capacity = document.querySelector('.leave-capacity');
+  const approval = capacity.querySelector('button');
+  approval.hidden = false;
+  approval.addEventListener('click', () => {
+    const approved = capacity.classList.toggle('approved');
+    capacity.querySelector('[data-afternoon]').textContent = approved ? 'Annual leave' : 'Available';
+    capacity.querySelector('[role=status]').textContent = approved
+      ? '4 hours available · Schedule updated'
+      : '8 hours available · Half-day request pending';
+    approval.textContent = approved ? 'Reset example' : 'Approve leave';
+  });
   const shift = document.querySelector('.shift-example');
   const advance = shift.querySelector('button');
   const steps = [

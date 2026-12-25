@@ -1213,7 +1213,7 @@ bar-stock:
     url: /bill-of-materials-software/
 attendance:
   heading: Time & Attendance
-  intro: Clock in on a phone, desktop or shared tablet. Check hours against the shift plan, approve overtime and export the figures for payroll.
+  intro: Approve leave and the production schedule updates automatically. Track hours, review overtime and prepare payroll in the same place.
   feature_list_title: Time and attendance features
   feature_list:
   - title: Clocking in and out
@@ -1237,9 +1237,6 @@ attendance:
     - Check remaining days and request full or half days from a phone
     - Receive email notifications about leave requests
     - Check team cover before approving leave
-    - text: Reflect approved leave in production capacity
-      url: /production-scheduling-software/
-    - Review sickness patterns and Bradford Factor scores
   - title: Shift exceptions
     id: exceptions
     items:
