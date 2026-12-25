@@ -78,25 +78,68 @@ move?.addEventListener('click', async () => {
   }
 });
 
-for (const preview of document.querySelectorAll('.phone-preview')) {
-  const player = preview.nextElementSibling;
-  if (!player.showModal) continue;
-  const frame = player.querySelector('iframe');
-  preview.addEventListener('click', event => {
+// Keep direct links as a fallback and load the external player only on request.
+function videoSource(link) {
+  if (link.dataset.embed) return link.dataset.embed;
+  const url = new URL(link.href);
+  if (url.hostname === 'vimeo.com' && /^\/\d+$/.test(url.pathname)) {
+    return 'https://player.vimeo.com/video' + url.pathname + '?autoplay=1&dnt=1';
+  }
+  let id;
+  if (url.hostname === 'youtu.be') id = url.pathname.slice(1);
+  if (['www.youtube.com', 'youtube.com'].includes(url.hostname)) {
+    id = url.pathname === '/watch' ? url.searchParams.get('v') : url.pathname.split('/embed/')[1];
+  }
+  if (id && /^[\w-]{11}$/.test(id)) return 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+}
+let closeVideo;
+for (const link of document.querySelectorAll('.phone-preview, .blog-content a[href]')) {
+  const src = videoSource(link);
+  if (!src) continue;
+  link.setAttribute('aria-expanded', 'false');
+  link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    player.showModal();
-    frame.src = preview.dataset.embed;
-  });
-  player.addEventListener('close', () => frame.removeAttribute('src'));
-  player.addEventListener('click', event => {
-    if (event.target === player) player.close();
+    const expanded = link.getAttribute('aria-expanded') === 'true';
+    if (closeVideo) closeVideo(false);
+    if (expanded) return;
+    const player = document.createElement('div');
+    player.className = 'inline-video';
+    const frame = document.createElement('iframe');
+    frame.title = link.textContent.trim() || 'Video';
+    frame.allow = 'autoplay; fullscreen; picture-in-picture';
+    frame.allowFullscreen = true;
+    frame.src = src;
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Close video ×';
+    player.append(frame, close);
+    const phone = link.classList.contains('phone-preview');
+    const anchor = phone ? link : link.closest('p, li') || link;
+    if (anchor.matches('li')) anchor.append(player);
+    else anchor.after(player);
+    if (phone) link.hidden = true;
+    link.setAttribute('aria-expanded', 'true');
+    closeVideo = (restoreFocus = true) => {
+      player.remove();
+      link.hidden = false;
+      link.setAttribute('aria-expanded', 'false');
+      if (restoreFocus) link.focus();
+      closeVideo = null;
+    };
+    close.addEventListener('click', () => closeVideo());
+    player.scrollIntoView({block: 'nearest'});
+    close.focus({preventScroll: true});
   });
 }
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && closeVideo) closeVideo();
+});
 
 const stages = document.querySelectorAll('.stages button');
 for (const stage of stages) {
   stage.addEventListener('click', () => {
+    if (closeVideo) closeVideo(false);
     for (const button of stages) {
       button.setAttribute('aria-pressed', String(button === stage));
       document.getElementById(button.getAttribute('aria-controls')).hidden = button !== stage;

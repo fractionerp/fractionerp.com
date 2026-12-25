@@ -26,3 +26,7 @@ main [style*="background: #47b2e4"]{background:var(--blue)!important}
 main .breadcrumbs{margin-top:0;background:var(--paper)}
 body #main{margin-top:0;padding-top:0}
 main .blog-content{font-size:1.0625rem;line-height:1.75;color:#38485d}
+
+.blog-content .inline-video{margin:1rem auto;text-align:center;max-width:880px}
+.blog-content .inline-video iframe{display:block;border:0;width:100%;height:auto;aspect-ratio:16/9;background:#0b1220;border-radius:12px}
+.blog-content .inline-video button{border:0;background:transparent;color:#235f99;padding:10px;cursor:pointer}

@@ -1214,10 +1214,10 @@ consumables:
       url: /supplier-rfqs/
     - text: Raise a purchase order for selected requests
       url: /purchasing/#purchase-orders
-  - title: Back in stores
+  - title: Goods received note (GRN)
     id: stores
     items:
-    - Book in the quantity that arrives against the order
+    - Record the quantity delivered against the purchase order
     - Choose the receiving location and bin
     - text: Scan bin labels during a stocktake
       url: /parts-and-inventory/#movements

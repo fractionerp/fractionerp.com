@@ -1,11 +1,7 @@
-<a class="phone-preview{% if include.standalone %} consumable-video{% endif %}" href="{{ include.video.video_url | escape }}" data-embed="{{ include.video.video_embed | escape }}" aria-haspopup="dialog">
+<a class="phone-preview{% if include.standalone %} consumable-video{% endif %}" href="{{ include.video.video_url | escape }}" data-embed="{{ include.video.video_embed | escape }}" aria-expanded="false">
   <span class="phone-poster">
     <img src="{{ include.video.video_poster | default: include.video.image | relative_url }}" alt="">
     <svg aria-hidden="true" viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="currentColor"/><path d="M23 17v22l17-11z" fill="#0b1220"/></svg>
   </span>
   <span><small>Watch video · {{ include.video.video_duration }}</small>{{ include.video.video_label | escape }}</span>
 </a>
-<dialog class="phone-player" aria-label="{{ include.video.video_label | escape }}">
-  <form method="dialog"><button type="submit" autofocus>Close ×</button></form>
-  <iframe title="{{ include.video.video_label | escape }}" allow="autoplay; fullscreen" allowfullscreen></iframe>
-</dialog>
