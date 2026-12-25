@@ -8,7 +8,7 @@ crm:
   - Assign a follow-up to the person who can answer.
 contracts:
   heading: Quotes and sales orders
-  intro: Use the price from your bill of materials, email the quote and turn it into a sales order when the customer says yes.
+  intro: Track each enquiry, see who’s following up and turn the agreed quote into a sales order.
   example: A quote for 24 drive flanges.
   action: Try a quote
   screens:
@@ -24,11 +24,34 @@ contracts:
     image: Email-quote-V3
     alt: Email with the quotation attached
     caption: Send the quotation directly from the customer record.
-  sections:
-  - title: What if the quantity changes?
-    text: Update the quantity and check the price for that batch size. A larger run spreads the setup cost across more parts.
-  - title: What happens when they say yes?
-    text: Turn the quote into a sales order. The parts and quantities feed into material planning so you can check stock and see what to buy.
+  feature_list_title: Quote and sales order features
+  feature_list:
+  - title: Enquiries and follow-ups
+    items:
+    - Track enquiries and customer conversations
+    - Assign each quote to a member of your team
+    - text: Set follow-up tasks for outstanding quotes
+      url: /erp-task-management/
+    - Log activity and save files against each contract
+  - title: Quotations
+    items:
+    - Set an expiry date for each quote
+    - Keep multiple revisions of the same quote
+    - Compare price breaks and lead times
+    - Create a PDF and email it to the customer
+  - title: Pricing and currencies
+    items:
+    - Use BOM prices or customer price lists
+    - Set lot prices and minimum order quantities (MOQ)
+    - Quote in multiple currencies
+    - Update exchange rates automatically every 24 hours
+  - title: Sales orders and reporting
+    items:
+    - Turn an accepted quote into a sales order
+    - Pass order quantities to material planning
+    - Track KPIs for quotes and customer conversations
+    - text: Measure quote conversion and order intake
+      url: /manufacturing-sales-analytics/
   related:
   - title: Bill of materials
     url: /bill-of-materials-software/
