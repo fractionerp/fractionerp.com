@@ -10,6 +10,9 @@ layout: brand
 {% if story.example %}
   {% assign target = 'example' %}
   {% assign action = story.action | default: 'Follow the job' %}
+{% elsif story.feature_list %}
+  {% assign target = 'details' %}
+  {% assign action = 'Explore features' %}
 {% elsif screens %}
   {% assign target = 'screenshots' %}
   {% assign action = 'See the screens' %}
@@ -35,7 +38,7 @@ layout: brand
       <h2 id="feature-list-title">{{ story.feature_list_title }}</h2>
       <div class="feature-groups">
         {% for group in story.feature_list %}
-          <section>
+          <section id="{{ group.id }}">
             <h3>{{ group.title }}</h3>
             <ul>
               {% for item in group.items %}
@@ -48,6 +51,9 @@ layout: brand
                 </li>
               {% endfor %}
             </ul>
+            {% if group.example %}
+              <p class="feature-example"><strong>{{ group.example_title }}</strong>{{ group.example }}</p>
+            {% endif %}
           </section>
         {% endfor %}
       </div>

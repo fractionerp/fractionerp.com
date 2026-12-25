@@ -101,6 +101,8 @@ plans:
 feature_links:
   AI Assistant: /ai-assistant/
   Sales Order Management: /sales-order-management-software/
+  Proforma Invoicing: /invoicing/#proforma
+  Price List Management: /sales-order-management-software/#pricing-rules
   Bill of Materials: /bill-of-materials-software/
   Works Orders: /works-orders/
   MRP Demand: /mrp-software/

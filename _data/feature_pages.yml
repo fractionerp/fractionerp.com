@@ -924,8 +924,9 @@ invoicing:
       information.
   - title: Connect accounts
     text: Push invoice information to supported cloud accounting platforms.
-  - title: Keep operations aligned
-    text: Make invoicing part of the same sales, shipping and stock workflow.
+  - title: Request payment up front
+    id: proforma
+    text: Raise a proforma invoice directly from the sales order. Select individual order lines or request a percentage of the contract value. For example, a 30% deposit on a £10,000 order comes to £3,000.
   - title: Reduce admin time
     text: Remove repetitive invoice entry and keep records consistent across systems.
   screenshots:

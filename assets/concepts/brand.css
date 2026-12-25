@@ -215,6 +215,8 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .feature-groups ul{list-style:none;padding:0;margin:16px 0 0;color:#465369;font-size:.9375rem}
 .feature-groups li+li{margin-top:9px}
 .feature-groups a{font:inherit}
+.feature-groups .feature-example{margin:18px 0 0;padding:16px 20px;background:#eaf1f9;border-radius:10px;font-size:.9375rem;line-height:1.55}
+.feature-example strong{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
 .feature-list>p{max-width:none;font-size:.9375rem}
 .feature-list>p a{font-size:inherit;color:var(--blue)}
 @media(max-width:760px){

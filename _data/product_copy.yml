@@ -8,7 +8,7 @@ crm:
   - Assign a follow-up to the person who can answer.
 contracts:
   heading: Quotes and sales orders
-  intro: Track each enquiry, see who’s following up and turn the agreed quote into a sales order.
+  intro: Turn an enquiry into a quote, then a sales order. From the order, reserve stock, plan production or request a deposit.
   screens:
   - label: Enquiries
     image: Contracts-V3
@@ -25,31 +25,62 @@ contracts:
   feature_list_title: Quote and sales order features
   feature_list:
   - title: Enquiries and follow-ups
+    id: enquiries
     items:
     - Track enquiries and customer conversations
     - Assign each quote to a member of your team
     - text: Set follow-up tasks for outstanding quotes
       url: /erp-task-management/
-    - Log activity and save files against each contract
-  - title: Quotations
+    - Log calls and activity against the contract
+    - Save drawings and files with each contract
+  - title: Quotes and revisions
+    id: quotations
     items:
     - Set an expiry date for each quote
     - Keep multiple revisions of the same quote
-    - Compare price breaks and lead times
+    - Edit quantities, prices and dates across several lines
+    - Show lead times in days or weeks
     - Create a PDF and email it to the customer
   - title: Pricing and currencies
+    id: pricing-rules
     items:
-    - Use BOM prices or customer price lists
-    - Set lot prices and minimum order quantities (MOQ)
-    - Quote in multiple currencies
-    - Update exchange rates automatically every 24 hours
-  - title: Sales orders and reporting
+    - text: Pull selling prices from the bill of materials
+      url: /bill-of-materials-software/#costing
+    - Set customer price lists and quantity breaks
+    - Prepare new prices with a future start date
+    - Set minimum order quantities (MOQ)
+    - Multi-currency quotes · rates refresh every 24 hours
+    example_title: Lot pricing
+    example: Quote per lot of 1,000 parts. The sales order shows 1 lot and the works order shows 1,000 parts to make.
+  - title: Sales orders and payments
+    id: sales-orders
     items:
     - Turn an accepted quote into a sales order
-    - Pass order quantities to material planning
+    - Check for duplicate customer references
+    - Copy an order for repeat work
+    - text: Request payment up front with a proforma invoice
+      url: /invoicing/#proforma
+    - Choose order lines or a percentage of the contract value
+    example_title: Upfront payments
+    example: Request a 30% deposit on a £10,000 order. Fraction calculates the £3,000 proforma from the sales order.
+  - title: Stock allocation and production
+    id: stock-allocation
+    items:
+    - Allocate finished stock directly to a sales order line
+    - Split allocations across stock locations
+    - Reserve specific serial numbers for an order
+    - See what’s reserved and what’s been picked
+    - text: Check material demand for parts you need to make
+      url: /mrp-software/#example
+  - title: Sales performance
+    id: sales-performance
+    items:
+    - Find sales orders by owner
     - Track KPIs for quotes and customer conversations
+    - Compare quoted values by month and year to date
     - text: Measure quote conversion and order intake
       url: /manufacturing-sales-analytics/
+    - Filter sales by customer, sector or account manager
   related:
   - title: Bill of materials
     url: /bill-of-materials-software/
@@ -57,7 +88,7 @@ contracts:
     url: /mrp-software/
   - title: Works orders
     url: /works-orders/
-  cta: How do you quote a job?
+  cta: How do you handle a new order?
   invite: Tell us what you make. We’ll show you how a similar job goes from enquiry to production in Fraction.
 parts-and-inventory:
   heading: Parts and inventory
@@ -141,7 +172,7 @@ training-log:
   intro: Check who’s trained for the job and when their training needs to be renewed.
 invoicing:
   heading: Invoicing
-  intro: Raise an invoice from the goods you dispatched and pass it to accounts.
+  intro: Request a deposit before work starts or invoice the goods you’ve dispatched.
   example: Ten shipped. Fourteen still to make.
   steps:
   - Start with the delivery note.
