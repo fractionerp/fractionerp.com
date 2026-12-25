@@ -133,7 +133,7 @@ business:
     description: Assign production, quality and admin actions with owners and due dates.
   - title: User Management
     url: /user-management/
-    search: permissions roles access rights MFA passkeys SFDC spending limits
+    search: permissions roles access rights MFA passkeys SFDC spending limits company documents staff handbook
     icon: fa fa-1x fa-gauge
     description: Choose who can open each page, edit records and approve purchases.
   - title: ERP Integrations
