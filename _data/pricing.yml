@@ -43,7 +43,7 @@ plans:
       - Group Workcentres
       - Master Production Schedule
       - Cert. of Conformance
-      - Key Performance Indicators (KPIs)
+      - Key Performance Indicators
       - Multi-currency
       - Commercial Invoices
       - BOM Tooling and Jigs
@@ -110,7 +110,7 @@ feature_links:
   Accounts Integrations: /accounting-integrations/
   Automatic Production Scheduling: /production-scheduling-software/#schedule
   MRP Demand + Forecast: /purchasing/
-  Key Performance Indicators (KPIs): /erp-key-performance-indicators/
+  Key Performance Indicators: /erp-key-performance-indicators/
   Task Management: /erp-task-management/
   Calibration Log: /calibration-log/
   Serial Traceability: /traceability/
