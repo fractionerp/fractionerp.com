@@ -1,6 +1,6 @@
 crm:
   heading: Manufacturing CRM
-  intro: Who spoke to the customer last? See the conversation, the open quote and who’s following up, all on the customer record.
+  intro: Who spoke to the customer last? When did the supplier promise delivery? Keep conversations and follow-ups with each company.
   examples:
   - title: A drawing arrives
     from: Enquiry
@@ -10,10 +10,10 @@ crm:
     from: Phone call
     to: Task
     text: Log what the buyer said and give the follow-up to a colleague with a due date. Friday comes round surprisingly quickly.
-  - title: A repeat order
-    from: Their reference
-    to: Your part
-    text: Look up the customer’s part number and check the previous order before quoting the next batch.
+  - title: “We can deliver on Thursday”
+    from: Supplier call
+    to: Follow-up
+    text: Log the new date against the supplier and set a task to check dispatch. The next person who takes the call has the whole story.
   feature_list_title: Manufacturing CRM features
   feature_list:
   - title: Customers and contacts
@@ -29,7 +29,8 @@ crm:
     - Log calls, meetings, emails and notes
     - Record the contact and date for each conversation
     - Filter the activity history by event type
-    - Review tasks alongside customer conversations
+    - text: Review supplier conversations, files and follow-up tasks
+      url: /purchasing/#suppliers
   - title: Enquiries and follow-ups
     id: follow-ups
     items:
@@ -166,10 +167,10 @@ parts-and-inventory:
     from: 18 + 6
     to: 24 picked
     text: Pick 18 flanges from bin A3 and six from B2. Compare the picked quantities with the reservation before dispatch.
-  - title: Count on the shelf
-    from: 35 expected
-    to: 34 counted
-    text: Check the stock movements for that bin. If a part really is missing, record the adjustment against the right location.
+  - title: Take the last two drills
+    from: 2 issued
+    to: 0 left
+    text: Issue both drills with VEND. Scan the QR code to request another box. The buyer sees the request on the dashboard.
   feature_list_title: Inventory management features
   feature_list:
   - title: Part records
@@ -183,19 +184,35 @@ parts-and-inventory:
   - title: Locations and picking
     id: picking
     items:
-    - Give each stock location and bin its own code
-    - Print QR labels for locations and bins
+    - Assign location and bin codes and print QR labels
+    - See picking lists for sales orders and works orders on one page
     - Split reservations and picks across bins
     - Check reserved quantities against picked quantities
-  - title: Stock movements
+  - title: Stock transfers and counts
     id: movements
     items:
-    - Receive goods into a default bin or choose another
-    - Transfer stock between locations
-    - Review transaction notes when investigating a discrepancy
-    - Count stock on mobile or print a count sheet
-  - title: Replenishment and traceability
+    - Move stock between locations and bins
+    - Transfer unallocated stock between compatible part numbers
+    - Scan a part, bin or location QR code during a mobile stocktake
+    - Review cycle counts due today or print a count sheet
+  - title: VEND and on-demand replenishment
     id: replenishment
+    items:
+    - Use VEND as a digital vending machine for consumables
+    - Deduct the quantity from stock as soon as it’s issued
+    - Scan a QR code to request more stock from the shop floor
+    - text: Review requests on the dashboard before placing an order
+      url: /purchasing/#demand
+  - title: Inventory valuation
+    id: valuation
+    items:
+    - Include reserved stock still on the shelf
+    - Value bought-in parts at their configured purchase price
+    - Use planned works order costs or selling prices for manufactured parts
+    - text: Export inventory valuation reports by part or category to Excel
+      url: /reports/#inventory-valuation
+  - title: Planning and traceability
+    id: traceability
     items:
     - Review stock alerts and orders already due
     - text: Plan purchases or stock works orders in MRP
@@ -379,7 +396,7 @@ shop-floor-data-capture:
   invite: Follow a job from the operator’s screen to the production office in a live demo.
 purchasing:
   heading: Purchasing
-  intro: Turn material demand into supplier quotes and purchase orders. See what’s been approved, what’s due and what’s still missing.
+  intro: Buy parts for resale, materials for production and consumables for the shop floor. See what’s approved, what’s due and what’s still missing.
   examples:
   - title: Buy together
     from: 4 jobs
@@ -395,19 +412,33 @@ purchasing:
     text: Receive 42 against the purchase order. The buyer can chase the missing eight while production gets started with the first delivery.
   feature_list_title: Purchasing features
   feature_list:
-  - title: Suppliers and prices
+  - title: Supplier CRM
     id: suppliers
     items:
-    - Store supplier contacts and their part numbers
-    - Set supplier preferences for each part
+    - Check approved supplier status before placing an order
+    - Keep contacts, terms and files on the supplier record
+    - Log calls, meetings and emails, then assign follow-up tasks
+    - Review the supplier’s non-conformance history
+  - title: Where demand comes from
+    id: demand
+    items:
+    - Buy traded items directly from Sales Order Demand without a works order
+    - text: Consolidate material requirements across manufacturing jobs in MRP
+      url: /mrp-software/#purchasing
+    - text: Review on-demand replenishment requests from the shop floor
+      url: /parts-and-inventory/#replenishment
+    - Turn selected requests into supplier RFQs or purchase orders
+  - title: Suppliers and prices
+    id: quotes
+    items:
+    - Record supplier part numbers and preferred suppliers
     - text: Request quotes by supplier category
       url: /supplier-rfqs/
     - Compare quoted prices and delivery dates
   - title: Purchase orders
     id: purchase-orders
     items:
-    - text: Raise orders directly from MRP demand
-      url: /mrp-software/#purchasing
+    - Combine demand for the same part or keep order lines separate
     - Order from the part record or copy a previous order
     - Edit multiple order lines together
     - Review the exchange rate on a foreign currency order
@@ -640,7 +671,7 @@ erp-key-performance-indicators:
   intro: Track how production and delivery performance change over time.
 reports:
   heading: Manufacturing reports
-  intro: Check where time went on a job, what shipped and what’s still on order.
+  intro: Check what each job took, what shipped and how much stock you’re holding.
 mrp:
   heading: Material requirements planning (MRP)
   intro: Check what’s missing for each job. Look ahead to see whether stock and incoming orders will cover sales demand.
@@ -757,9 +788,10 @@ stock:
   - title: Place the order
     id: orders
     items:
+    - text: Buy traded items from sales orders or combine production demand in MRP
+      url: /purchasing/#demand
     - text: Ask several suppliers to quote for the same parts
       url: /supplier-rfqs/
-    - Combine demand for the same part across jobs
     - text: Review prices and approvals before emailing the purchase order
       url: /purchasing/
   - title: Receive a delivery
@@ -774,8 +806,22 @@ stock:
     items:
     - Allocate eligible goods to outstanding demand on receipt
     - Select the right batches for traceable materials
-    - text: Move, pick and count stock by location
-      url: /parts-and-inventory/
+    - text: Pick for sales orders and works orders from one page
+      url: /parts-and-inventory/#picking
+  - title: Shop floor consumables
+    id: consumables
+    items:
+    - text: Issue consumables with VEND, a digital vending machine
+      url: /parts-and-inventory/#replenishment
+    - Scan a QR code to request a top-up
+    - See replenishment requests on the dashboard
+  - title: Stock control
+    id: stock-control
+    items:
+    - Scan location or bin labels to take stock
+    - Transfer stock between locations
+    - text: Check inventory value by part and category
+      url: /parts-and-inventory/#valuation
   related:
   - title: Inventory management
     url: /parts-and-inventory/

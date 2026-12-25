@@ -1353,6 +1353,11 @@ reports:
   sections:
   - title: Production reporting
     text: Review works order performance, operation statistics and production outcomes.
+  - title: Inventory valuation
+    id: inventory-valuation
+    text: See the value of stock on hand, including reserved parts. Use purchase prices for bought-in items and choose planned works order costs or selling prices for manufactured parts.
+  - title: Stock by category
+    text: Review the totals by category, check the individual part values and export either view to Excel. Parts without a price contribute zero.
   - title: Sales reporting
     text: Analyse customer, quote, contract and sales order data from the same ERP
       system.
