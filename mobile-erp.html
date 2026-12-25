@@ -1,13 +1,44 @@
 ---
 layout: feature
 permalink: /mobile-erp/
-title: "Mobile ERP App for Manufacturing | Fraction ERP"
-description: "Use Fraction ERP Mobile on iOS and Android for live stock checks, shop floor data capture, SOPs, production status and connected task management."
-keywords: "mobile ERP, ERP mobile app, manufacturing mobile app, mobile inventory management, mobile shop floor data capture, ERP app iOS Android"
+title: Mobile ERP App for Manufacturing | Fraction ERP
+description: See available stock, scan a route card, record production time and check procedures from the Fraction ERP mobile app for iOS and Android.
 image: /assets/img/fraction-erp-mobile-app.webp
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-25
 feature_key: mobile
+content_before_screens: true
+example_action: See the app
+phones:
+  - title: In stores
+    image: mobile-erp-inventory
+    alt: Part record for M8 cap screws showing 50 in stock and 48 free
+    text: There are 50 on the shelf. Only 48 are free to use.
+  - title: At the machine
+    image: mobile-erp-sfdc
+    alt: Injection moulding operation showing planned, logged and remaining time
+    text: Check the time left on the job and record how many you’ve made.
+  - title: At inspection
+    image: mobile-erp-sop
+    alt: Approved procedure for using a micrometer with instructions and sign-off
+    text: Open the approved instructions for checking a part with a micrometer.
 ---
-<div class="wrap reading"><h2>One live set of records.</h2>
-<p>Use your usual permissions and sign in with multi-factor authentication. You’ll need an internet connection.</p>
-<div class="actions"><a href="https://apps.apple.com/gb/app/fraction-erp/id6781279300">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.fraction.erp&amp;hl=en">Google Play ↗</a></div></div>
+<section class="wrap mobile-gallery" id="example" aria-label="Fraction mobile app screens">
+  {% for phone in page.phones %}
+    <article>
+      <h2>{{ phone.title }}</h2>
+      <p>{{ phone.text }}</p>
+      {% assign src = '/assets/img/' | append: phone.image | append: '.webp' | relative_url %}
+      <a href="{{ src }}" aria-label="View full-size screen · {{ phone.title }}">
+        <img src="{{ src }}" alt="{{ phone.alt }}" width="1170" height="2532">
+      </a>
+    </article>
+  {% endfor %}
+</section>
+<section class="wrap calibration-audit" id="download">
+  <h2>Fraction for iOS and Android</h2>
+  <p>Sign in with your Fraction account. Your usual permissions apply and you’ll need an internet connection.</p>
+  <div class="actions">
+    <a class="more" href="https://apps.apple.com/gb/app/fraction-erp/id6781279300">App Store{% include link-arrow.html %}</a>
+    <a class="more" href="https://play.google.com/store/apps/details?id=com.fraction.erp&amp;hl=en">Google Play{% include link-arrow.html %}</a>
+  </div>
+</section>

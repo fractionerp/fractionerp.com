@@ -1166,45 +1166,148 @@ dashboard:
   invite: See how to follow a dashboard alert back to the order, part or job that needs attention.
 erp-key-performance-indicators:
   heading: Manufacturing KPIs
-  intro: Track how production and delivery performance change over time.
+  intro: How’s business today? Open Fraction to see revenue, new orders, quote conversion and delivery performance in real time. No waiting for month end.
+  screens:
+  - title: KPI overview
+    image: kpi-1
+    alt: Invoiced sales, order intake, quotes, delivery and quality figures for the month and year to date
+    caption: Check the month against the year so far, then open a measure to see the trend.
+  - title: Invoiced sales
+    image: kpi-2
+    caption: Select a customer and a date range to see when you invoiced the work.
+  - title: On-time delivery
+    image: kpi-3
+    caption: Compare delivery performance week by week for one customer or across the business.
+  index_title: What can you measure?
+  index_intro: Pin up to six KPIs and reports to your dashboard. Each manager can keep their own favourites.
+  measures:
+  - title: Sales and delivery
+    id: sales
+    items:
+    - icon: invoice
+      title: Invoiced sales
+      text: See revenue by invoice date. Filter by customer to check who accounted for a strong month.
+    - icon: intake
+      title: Order intake
+      text: See the value of orders received, including work you’ve yet to ship or invoice.
+    - icon: quote
+      title: Quoted value
+      text: Check how much work you quoted for each customer over the period.
+    - icon: conversion
+      title: Quote conversion
+      text: See what percentage of the value you quoted turned into orders.
+    - icon: delivery
+      title: On-time delivery
+      text: Check the share of shipment lines dispatched on time against the agreed dates.
+    - icon: supplier
+      title: Supplier delivery
+      text: Check whether suppliers delivered on time and in full. Each order line counts once the last items arrive.
+  - title: Costs and quality
+    id: costs
+    items:
+    - icon: quality
+      title: Cost of quality
+      text: Track the costs recorded on non-conformance reports and see which customers’ jobs account for them.
+    - icon: ratio
+      title: Productivity
+      text: Compare invoiced sales with wage costs from Time &amp; Attendance over the same period.
+    - icon: overtime
+      title: Overtime
+      text: Compare overtime with standard hours and see what the extra shifts cost at your configured rates.
+  - title: Shop floor performance · Pro and Moulding
+    id: production
+    items:
+    - icon: machine
+      title: Work centre utilisation
+      text: Compare scheduled or logged production time with the hours each work centre has available.
+    - icon: target
+      title: Work centre effectiveness
+      text: Check whether a busy machine also finishes operations close to the planned time.
+    - icon: trend
+      title: Production efficiency
+      text: Compare planned and logged times by operation to find jobs that repeatedly run over.
+    - icon: person
+      title: Operator utilisation
+      text: See how much of each operator’s available time they logged on production.
+    - icon: pace
+      title: Operator efficiency
+      text: Compare the planned run time with the time an operator logged on completed work.
+    - icon: approval
+      title: Operator effectiveness
+      text: Combine utilisation with timing accuracy to see who stays busy and finishes close to plan.
+  related:
+  - title: Sales analytics
+    url: /manufacturing-sales-analytics/
+  - title: Reports
+    url: /reports/
+  - title: Intelligence Centre
+    url: /ai-in-erp/
+  cta: What do you check first each morning?
+  invite: We’ll show you how to bring those figures together on your dashboard.
 reports:
   heading: Manufacturing reports
-  intro: See where a job ran over, what’s left to ship and how much stock you’re holding. Open the records behind the figures or export the detail to Excel.
-  feature_list_title: Reports by area
-  feature_list:
+  intro: Open a report to see the latest orders, shipments and shop floor records. Check what’s changed today, then export the detail when you need it.
+  index_title: Find the report you need
+  index_intro: Save up to six reports and KPIs as dashboard favourites. Your shortcuts follow you across devices.
+  measures:
+  - title: Sales and dispatch
+    id: sales
+    items:
+    - icon: customers
+      title: Sales by customer
+      text: Compare sales across your customers and see which accounts bring in the most revenue.
+    - icon: person
+      title: Customer sales report
+      text: Pick one customer. Rank parts by quantity or value, then open a part to check prices and order references.
+    - icon: box
+      title: Product sales
+      text: See which products sold over the period and narrow the results to a single customer.
+    - icon: delivery
+      title: Outstanding items
+      text: Check what’s left to ship by date, split by manufactured and bought-in parts. Export to PDF or Excel.
+  - title: Purchasing and materials
+    id: purchasing
+    items:
+    - icon: spend
+      title: Spend by supplier
+      text: Compare purchase order values across suppliers before your next price review.
+    - icon: quote
+      title: Product spend
+      text: Check how much you spent on individual products over the period.
+    - icon: stock
+      id: inventory-valuation
+      title: Inventory valuation
+      text: Export stock by part or category, including reserved items. Use purchase prices for bought-in parts and planned work order costs or selling prices for manufactured parts. Unpriced items count as zero.
+    - icon: tax
+      title: Plastic Packaging Tax
+      text: Review packaging data for Plastic Packaging Tax reporting in the Moulding Edition.
   - title: Production and quality
     id: production
     items:
-    - Compare planned and actual work order costs
-    - text: Check time logged by operator or work centre
-      url: /shopfloor-data-capture-software/
-    - Review operation times and productivity
-    - text: Find recurring issues by process and root cause
-      url: /non-conformance-reports/
-  - title: Sales and purchasing
-    id: sales
+    - icon: list
+      title: Works orders
+      text: Find a completed or archived job when a customer asks for a repeat order.
+    - icon: ratio
+      title: Work order profitability
+      text: Compare planned and actual labour and material costs to see where a job lost margin.
+    - icon: machine
+      title: Operations
+      text: Review individual operations across work orders to find recurring delays.
+    - icon: alert
+      title: NCR analytics
+      text: Group non-conformances by root cause or process to see where problems recur.
+  - title: Shop floor data capture (SFDC)
+    id: shop-floor
     items:
-    - Check outstanding deliveries by customer and date
-    - Separate manufactured parts from bought-in items
-    - text: Rank a customer’s purchases by quantity or sales value
-      url: /manufacturing-sales-analytics/
-    - Review spending by supplier or product
-  - title: Inventory valuation
-    id: inventory-valuation
-    items:
-    - Include reserved stock in the total on hand
-    - Value bought-in parts at purchase price
-    - Choose planned work order costs or selling prices for manufactured parts
-    - Spot missing prices where stock contributes zero value
-    - Export individual part values or category totals to Excel
-  - title: Favourites and exports
-    id: exports
-    items:
-    - text: Pin up to six reports and KPIs to your dashboard
-      url: /erp-dashboard/
-    - Access your favourites across devices
-    - Export filtered outstanding items to Excel or PDF
-    - Download a customer’s sales summary as a PDF
+    - icon: clock
+      title: SFDC logs
+      text: Check individual shop floor time entries by operator or work centre.
+    - icon: bars
+      title: SFDC analytics
+      text: Compare shop floor activity across the team over a selected period.
+    - icon: pace
+      title: SFDC productivity
+      text: Review employee utilisation and see which operations took longer than planned.
   video: https://player.vimeo.com/video/1192856621
   cta: Which report do you put together by hand?
   invite: Tell us what you need to see and we’ll show you where to find it in Fraction.
@@ -1439,21 +1542,138 @@ quality:
     url: /shopfloor-data-capture-software/
   cta: What would you need to show an auditor?
   invite: Pick a part. We’ll follow its inspection records, gauges and corrective actions together.
+sales-analytics:
+  heading: Sales analytics
+  intro: See who’s placing orders, who’s gone quiet and how much of your revenue depends on a handful of customers. Included with Pro.
+  screens:
+  - title: Sales by customer
+    image: sales-report
+    caption: Check individual customer totals in the Sales by Customer report.
+  feature_list_title: Inside the Sales Board
+  feature_list:
+  - title: Sales trends
+    id: sales-review-periods
+    items:
+    - Compare with the previous period or the same period last year
+    - Track revenue alongside order intake and quoted value
+    - Check whether a change came from order size or order count
+  - title: Customer mix
+    id: customer-analysis
+    items:
+    - Check each customer’s share of revenue
+    - Separate new customers from returning buyers
+    - Filter by sector, country, region or account manager
+  - title: Follow-up
+    id: sales-follow-up
+    items:
+    - text: Check the quotes still waiting for a decision
+      url: /sales-order-management-software/
+    - text: Record a call against the customer
+      url: /crm/
+    - text: Give the next action an owner and due date
+      url: /erp-task-management/
+  - title: Production planning
+    id: sales-to-production
+    items:
+    - text: Check outstanding items against promised dates
+      url: /reports/#sales
+    - text: Review capacity before agreeing a delivery date
+      url: /production-scheduling-software/
+  related:
+  - title: Dashboards
+    url: /erp-dashboard/#sales-board
+  - title: Reports
+    url: /reports/
+  cta: Where’s your next order coming from?
+  invite: We’ll compare two months of sales and find the customers worth following up.
+intelligence-centre:
+  heading: Intelligence Centre
+  intro: See which jobs lost money, which operations ran over and where material costs rose. Fraction puts the most important findings first. Included with Pro.
+  screens:
+  - title: Intelligence Centre
+    image: /assets/img/intelligence-centre.png
+    caption: The Decision Queue ranks findings by severity and impact. Open a finding to check the records behind it.
+  feature_list_title: What the Intelligence Centre checks
+  feature_list:
+  - title: Margin and cost
+    id: what-it-finds
+    items:
+    - Review gross margin by period and category
+    - text: Compare labour and material costs against the work order plan
+      url: /works-orders/
+    - Spot changes in purchase prices before quoting repeat work
+  - title: Shop floor time
+    id: operations
+    items:
+    - Find operations that repeatedly take longer than planned
+    - text: Open the time entries behind a finding
+      url: /shopfloor-data-capture-software/
+    - Check for gaps in the data before changing a standard time
+  - title: Review history
+    id: review-history
+    items:
+    - Mark a finding as reviewed to clear it from the team’s queue
+    - See who reviewed it and when
+    - Reopen a finding if you need to investigate further
+  - title: Updated figures
+    id: refresh
+    items:
+    - Open the page to calculate results from current records
+    - Refresh the selected period without losing your filters
+    - Keep historical totals intact when marking a finding as reviewed
+  related:
+  - title: Manufacturing KPIs
+    url: /erp-key-performance-indicators/
+  - title: Reports
+    url: /reports/
+  cta: Which jobs would you quote differently?
+  invite: We’ll trace a cost overrun back to the work order and the time logged on the shop floor.
 mobile:
   heading: Mobile ERP
-  intro: Look up stock, record progress and open work instructions on iOS or Android.
-  screens:
-  - title: Inventory
-    image: mobile-erp-inventory
-  - title: Shop floor
-    image: mobile-erp-sfdc
-  - title: Procedures
-    image: mobile-erp-sop
+  intro: Check stock in stores, start a job at the machine or open the latest work instructions on your phone. The office sees the same records.
+  feature_list_title: What you can do on your phone
+  feature_list:
+  - title: On the shop floor
+    id: production
+    items:
+    - text: Scan a route card to open the job
+      url: /works-orders/#route-cards
+    - text: Log time, quantities and notes against an operation
+      url: /shopfloor-data-capture-software/
+    - Check which machines are running or over time
+  - title: In stores and dispatch
+    id: stores
+    items:
+    - text: Scan a bin label to count stock
+      url: /parts-and-inventory/#cycle-counts
+    - text: Request more consumables by QR code
+      url: /consumable-management/
+    - text: Photograph the parts and packaging before dispatch
+      url: /shipping/
+  - title: Tasks and documents
+    id: documents
+    items:
+    - text: Check the tasks assigned to you
+      url: /erp-task-management/
+    - text: Read company documents from your profile
+      url: /user-management/#company-documents
+    - text: Open the approved procedure for an operation
+      url: /sop-software/
+  - title: Time and attendance
+    id: attendance
+    items:
+    - text: Clock in and out within the agreed site radius
+      url: /time-and-attendance/
+    - text: Check leave allowance and request time off
+      url: /leave-management/
+    - Requires the Time & Attendance add-on
   related:
-  - title: Permissions
+  - title: User permissions
     url: /user-management/
   - title: Shop floor data capture
     url: /shopfloor-data-capture-software/
+  cta: What would you like to do from the shop floor?
+  invite: We’ll show you how a job looks on a phone and what the office sees as it progresses.
 engineering:
   heading: ERP for precision engineering
   intro: Cost a drawing, schedule the machines and keep inspection results with the job.

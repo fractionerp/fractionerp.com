@@ -50,7 +50,6 @@ plans:
       - Task Management
       - Subcontract Management
       - NCR Analytics
-      - Production KPIs
       - Calibration Log
       - Serial Traceability
       - Batch Traceability
@@ -78,6 +77,7 @@ plans:
       - Visitor Registration
       - Intelligence Centre
       - Sales Analytics
+      - Production KPIs
       - Risk Assessments
       - COSHH Register
       - Bar Stock Management
@@ -116,6 +116,7 @@ feature_links:
   Auto-scheduling: /production-scheduling-software/#schedule
   MRP Demand + Forecast: /mrp-software/#forecast
   Key Performance Indicators: /erp-key-performance-indicators/
+  Production KPIs: /erp-key-performance-indicators/#production
   Task Management: /erp-task-management/
   Calibration Log: /calibration-log/
   Serial Traceability: /traceability/
@@ -126,6 +127,7 @@ feature_links:
   CRM: /crm/
   Training Log: /training-log/
   Intelligence Centre: /ai-in-erp/
+  Sales Analytics: /manufacturing-sales-analytics/
   Risk Assessments: /risk-assessment-software/
   COSHH Register: /coshh-register/
   Bar Stock Management: /bar-stock-management-software/

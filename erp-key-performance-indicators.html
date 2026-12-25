@@ -1,9 +1,67 @@
 ---
 layout: feature
 feature_key: erp-key-performance-indicators
-title: Manufacturing KPI Software | Fraction ERP
-description: Track manufacturing KPIs such as on-time delivery, NCR rates, productivity
-  and operational performance in Fraction ERP.
-keywords: manufacturing KPI software, ERP KPIs, production KPIs, on time delivery,
-  NCR rates, performance reporting
+title: Real-Time Manufacturing KPIs | Fraction ERP
+description: See invoiced revenue, order intake, quote conversion and on-time delivery as your team records work. Track quality costs, productivity and machine utilisation.
+last_modified_at: 2026-12-25
+content_before_screens: true
+example_action: Check the figures
+periods:
+  - label: Month to date
+    metrics:
+      - [Invoiced sales, '£84,600', '0,51 14,49 25,41 46,41 58,35 75,30 86,30 101,22 120,20 130,12 147,12 160,6', '£12,400 invoiced today']
+      - [Order intake, '£96,000', '0,52 12,45 29,45 40,43 56,30 70,28 92,28 108,20 126,20 140,9 160,5', '32 orders received']
+      - [Quote conversion, '40%', '0,36 16,27 32,30 49,35 61,27 82,29 96,19 114,22 130,14 146,18 160,12', '£72,000 won of £180,000']
+      - [On-time delivery, '95%', '0,9 12,13 26,23 40,20 55,26 78,21 93,18 110,25 125,17 141,15 160,12', '38 of 40 lines on time']
+  - label: Year to date
+    metrics:
+      - [Invoiced sales, '£924,600', '0,52 16,46 32,45 48,41 64,34 80,32 96,23 112,22 128,18 144,9 160,5', '£84,600 invoiced this month']
+      - [Order intake, '£1,056,000', '0,53 16,50 32,41 48,37 64,35 80,23 96,20 112,19 128,13 144,11 160,6', '352 orders received']
+      - [Quote conversion, '36%', '0,32 16,38 32,30 48,35 64,33 80,25 96,28 112,25 128,20 144,24 160,21', '£720,000 won of £2m']
+      - [On-time delivery, '92%', '0,22 16,19 32,28 48,33 64,25 80,30 96,23 112,26 128,22 144,19 160,17', '368 of 400 lines on time']
 ---
+<section class="wrap kpi-example" id="example" aria-labelledby="kpi-example-title">
+  <div class="kpi-heading">
+    <h2 id="kpi-example-title">Business at a glance <small>Example figures</small></h2>
+    <div role="group" aria-label="Reporting period" hidden>
+      {% for period in page.periods %}
+        <button type="button" aria-pressed="{{ forloop.first }}" aria-controls="period-{{ forloop.index }}">{{ period.label }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <div aria-live="polite">
+    {% for period in page.periods %}
+      <div class="kpi-strip" id="period-{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}>
+        {% for metric in period.metrics %}
+          <article>
+            <h3>{{ metric[0] }}</h3>
+            <strong>{{ metric[1] }}</strong>
+            <svg viewBox="0 0 168 58" aria-hidden="true">
+              <path d="M3 55H163M3 30H163M3 5H163" stroke="#e5edf5" fill="none"/>
+              <polyline points="{{ metric[2] }}" transform="translate(3 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="163" cy="{{ metric[2] | split: ',' | last }}" r="3" fill="currentColor"/>
+            </svg>
+            <p>{{ metric[3] }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+<script type="module">
+  const periods = document.querySelector('.kpi-heading [role="group"]');
+  periods.hidden = false;
+  periods.addEventListener('click', event => {
+    if (!event.target.matches('button')) return;
+    for (const button of periods.children) {
+      const active = event.target === button;
+      button.setAttribute('aria-pressed', String(active));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+    }
+  });
+</script>
+<section class="wrap kpi-today">
+  <h2>It’s 10 am. A £12,400 order just shipped.</h2>
+  <p>You took the order last month, so it’s already in last month’s order intake. Invoice it today and this month’s sales rise from £72,200 to £84,600.</p>
+  <p>Open the KPI and the new figure is there. Nobody has to run a month-end report.</p>
+</section>

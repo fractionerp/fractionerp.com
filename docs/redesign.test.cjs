@@ -10,7 +10,8 @@ const base = new URL(read('index.html').match(/rel="canonical" href="([^"]+)"/)[
 test('main buyer routes have canonical URLs and one heading', () => {
   for (const route of ['', 'features/', 'pricing/', 'book-a-demo/', 'sales-order-management-software/',
     'production-scheduling-software/', 'bill-of-materials-software/', 'case-studies/', 'blog/',
-    'erp-for-electronics/', 'security-and-hosting/', 'erp-manufacturing-workflow/']) {
+    'erp-for-electronics/', 'security-and-hosting/', 'erp-manufacturing-workflow/',
+    'reports/', 'erp-key-performance-indicators/', 'manufacturing-sales-analytics/', 'ai-in-erp/', 'mobile-erp/']) {
     const html = read(route + 'index.html');
     assert.ok(html.includes('rel="canonical" href="' + new URL(route, base) + '"'), route);
     assert.equal(html.match(/<h1\b/g)?.length, 1, route);
@@ -80,4 +81,17 @@ test('production planning redirects to the scheduling page', () => {
   const destination = new URL('production-scheduling-software/', base);
   assert.ok(redirect.includes('http-equiv="refresh" content="0; url=' + destination + '"'));
   assert.ok(!read('features/index.html').includes('href="' + base.pathname + 'production-planning-software/"'));
+});
+
+test('KPI and report catalogues pair each title with an icon and explanation', () => {
+  for (const route of ['reports/', 'erp-key-performance-indicators/']) {
+    const html = read(route + 'index.html');
+    const entries = html.split('id="measure-heading"')[1].split('</main>')[0].match(/<article\b[^>]*>[\s\S]*?<\/article>/g);
+    assert.equal(entries.length, 15, route);
+    for (const entry of entries) {
+      assert.match(entry, /<path d="M[^"]+"/);
+      assert.match(entry, /<h4>[^<]+<\/h4>/);
+      assert.match(entry, /<p>[^<]+<\/p>/);
+    }
+  }
 });

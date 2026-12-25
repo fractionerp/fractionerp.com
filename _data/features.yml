@@ -159,10 +159,12 @@ people:
 company_performance:
   - title: Sales Analytics
     url: /manufacturing-sales-analytics/
+    search: sales board customers revenue orders quoted value
     icon: fa-solid fa-chart-line
     description: Explore manufacturing sales measures, customer trends and order intake analysis. Available on the Pro plan.
   - title: Intelligence Centre
     url: /ai-in-erp/
+    search: gross margin decision queue job costs profitability
     icon: fa fa-1x fa-magnifying-glass-chart
     description: Turn live ERP data into a ranked, rules-based decision queue with evidence linked to every finding.
   - title: Dashboards
@@ -180,7 +182,7 @@ company_performance:
     search: white board
   - title: Key Performance Indicators
     url: /erp-key-performance-indicators/
-    search: KPI KPIs
+    search: KPI KPIs revenue order intake quote conversion on time delivery productivity overtime utilisation efficiency
     icon: fa fa-1x fa-gauge
     description: Monitor trends and performance of sales, orders and on time deliveries.
   - title: Reports

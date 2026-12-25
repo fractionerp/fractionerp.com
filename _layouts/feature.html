@@ -64,7 +64,9 @@ layout: brand
     </section>
   {% endif %}
   {% assign capabilities = story.sections | default: feature.sections %}
-  {% if story.feature_list %}
+  {% if story.measures %}
+    {% include measure-index.html story=story %}
+  {% elsif story.feature_list %}
     {% include product-feature-list.html story=story %}
   {% elsif capabilities %}
     <section class="wrap capabilities" id="{{ feature.metric_anchor | default: 'details' }}">
