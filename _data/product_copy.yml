@@ -845,19 +845,6 @@ quality:
   - title: Corrective actions
     image: Quality NCR and CA
     caption: Give each action an owner and a target date. Review the evidence before closing the report.
-  examples:
-  - title: Before turning
-    from: Gauge 17
-    to: Check due
-    text: The route card flags an expired calibration. Check the gauge record and choose a suitable replacement before starting the job.
-  - title: At inspection
-    from: 34.00 ± 0.05 mm
-    to: 34.08 mm
-    text: The bore is oversize. Record the measurement against the operation and raise a non-conformance report from the works order.
-  - title: Before the next batch
-    from: Worn tool
-    to: New check
-    text: The investigation finds a worn insert. Assign someone to review the tool change interval and check the next run.
   feature_list_title: Quality management features
   feature_list:
   - title: Inspection routines
