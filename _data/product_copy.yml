@@ -1049,7 +1049,7 @@ invoicing:
   invite: Follow an order from deposit to delivery note and see what reaches accounts.
 erp-task-management:
   heading: Task management
-  intro: Give each action an owner and a due date. Follow up a quote, chase a supplier or check what’s still open from yesterday’s production meeting.
+  intro: Give each action an owner and a due date. The Fraction mobile app puts everyone’s task list in their pocket.
   feature_list_title: Task management features
   feature_list:
   - title: Assign the action
