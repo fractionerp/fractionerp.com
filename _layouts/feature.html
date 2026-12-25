@@ -28,6 +28,9 @@ layout: brand
         </li>
       {% endfor %}
     </ol>
+    {% if story.workflow_summary %}
+      <p class="wrap feature-flow-summary">{{ story.workflow_summary }}</p>
+    {% endif %}
   {% endif %}
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
   {% if page.content_after_screens %}{{ content }}{% endif %}

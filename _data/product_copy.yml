@@ -22,6 +22,7 @@ contracts:
     text: Add their order reference to the quote.
   - title: Confirm the order
     text: Create the sales order and email the acknowledgement.
+  workflow_summary: Six steps. No retyping. No spreadsheets in between.
   screens:
   - label: Contracts
     image: Contracts-V3
