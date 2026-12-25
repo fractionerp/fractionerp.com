@@ -24,8 +24,8 @@ plans:
       - Accounts Integrations
       - Dashboard
       - Reports
-      - Automatic Production Scheduling
-      - Drag and Drop Production Scheduling
+      - Auto-scheduling
+      - Drag-and-drop scheduling
 
   - name: Advanced
     summary: Manage forecasts, subcontract work and traceability.
@@ -90,12 +90,12 @@ plans:
     inherits_label: "All pro features plus:"
     features:
       - Mould & tool management
-      - BOMs defined by material content
-      - Demand calculated with scrap rates
-      - Industry-specific packaging & labelling
+      - Material-based BOMs
+      - Demand incl. scrap
+      - Packaging & labelling
       - Cavity and cycle tracking
       - Production run visibility
-      - InTouch monitoring integration
+      - InTouch integration
     industry: true
 
 feature_links:
@@ -108,7 +108,7 @@ feature_links:
   Non Conformance Reports: /non-conformance-reports/
   Shopfloor Data Capture: /shopfloor-data-capture-software/
   Accounts Integrations: /accounting-integrations/
-  Automatic Production Scheduling: /production-scheduling-software/#schedule
+  Auto-scheduling: /production-scheduling-software/#schedule
   MRP Demand + Forecast: /purchasing/
   Key Performance Indicators: /erp-key-performance-indicators/
   Task Management: /erp-task-management/
@@ -124,7 +124,7 @@ feature_links:
   Risk Assessments: /risk-assessment-software/
   Bar Stock Management: /bar-stock-management-software/
   Mould & tool management: /erp-for-injection-moulding/#details
-  InTouch monitoring integration: /manufacturing-integrations/
+  InTouch integration: /manufacturing-integrations/
 
 subscription_includes:
   - Multi-factor authentication (MFA)
