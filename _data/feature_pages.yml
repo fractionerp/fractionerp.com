@@ -445,19 +445,11 @@ health-safety-software:
     text: This is not positioned as a full enterprise EHS suite. It is a practical
       health and safety layer for manufacturers who want fewer spreadsheets and
       better control.
-  screenshots:
-  - image: "/assets/img/dashboard-overview.webp"
-    title: Safety records in context
-    text: Keep safety activity visible alongside operational data.
-  - image: "/assets/img/sop-manager.webp"
-    title: Controlled records
-    text: Manage documents and records in a structured system.
-  - image: "/assets/img/V3-production-tracking.webp"
-    title: Manufacturing context
-    text: Connect health and safety records to real production activity.
   related:
   - title: Risk Assessment Software
     url: "/risk-assessment-software/"
+  - title: COSHH register
+    url: "/coshh-register/"
   - title: Visitor Registration
     url: "/visitor-kiosk/"
   - title: SOP Software
@@ -501,16 +493,6 @@ risk-assessment-software:
   - title: Part of a wider safety category
     text: Risk assessments and the COSHH Register are available in the Health and
       Safety category on the Pro plan.
-  screenshots:
-  - image: "/assets/img/dashboard-overview.webp"
-    title: Risk visibility
-    text: Keep safety records visible inside the ERP environment.
-  - image: "/assets/img/V3-production-tracking.webp"
-    title: Shop floor context
-    text: Manage workplace safety records around real operational activity.
-  - image: "/assets/img/sop-manager.webp"
-    title: Controlled documentation
-    text: Keep structured records instead of scattered files.
   related:
   - title: Health and Safety Software
     url: "/health-safety-software/"

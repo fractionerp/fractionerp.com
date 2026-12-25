@@ -1,8 +1,59 @@
 ---
 layout: feature
-last_modified_at: 2026-10-27
+last_modified_at: 2026-12-25
+content_before_screens: true
+example_action: Compare risk scores
 feature_key: risk-assessment-software
 title: Risk Assessment Software for Manufacturers | Fraction ERP
 description: Create and manage workplace risk assessments inside Fraction ERP so SME manufacturers can keep safety records connected to people, processes and operations.
 keywords: risk assessment software, workplace risk assessment software, manufacturing risk assessment software, health and safety risk assessment software, risk assessment ERP
 ---
+<section class="wrap sales-prices safety-example" id="example" aria-labelledby="risk-question">
+  <div>
+    <small>Example · Goods in</small>
+    <h2 id="risk-question">What changes when the walkways move?</h2>
+    <p>People walking to stores cross a forklift route. The team changes the layout to separate the two routes, then reassesses the likelihood of a collision.</p>
+    <p>In this example, the potential severity stays at 4. The assessor lowers the likelihood from 4 to 2. Fraction calculates the new score.</p>
+    <p>The highest residual score across all hazards sets the rating for the whole assessment.</p>
+  </div>
+  <div class="price-sample risk-preview">
+    <div class="risk-switch" role="group" aria-label="Compare risk scores">
+      <button aria-pressed="true" data-likelihood="4">Initial risk</button>
+      <button aria-pressed="false" data-likelihood="2">Residual risk</button>
+    </div>
+    <table aria-label="Risk scores by severity and likelihood">
+      <thead><tr><th>Severity</th>{% for l in (1..5) %}<th scope="col">{{ l }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for severity in (1..5) reversed %}
+          <tr><th scope="row">{{ severity }}</th>
+          {% for likelihood in (1..5) %}
+            {% assign score = severity | times: likelihood %}
+            <td class="{% if score >= 15 %}high{% elsif score >= 8 %}medium{% else %}low{% endif %}"{% if severity == 4 and likelihood == 4 %} aria-current="true"{% endif %}>{{ score }}</td>
+          {% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <small>Likelihood →</small>
+    <p role="status">Initial risk · 4 × 4 = 16 · High</p>
+  </div>
+</section>
+<details class="wrap walkthrough" id="feature-demo">
+  <summary>Watch the risk assessment walkthrough</summary>
+  <iframe loading="lazy" src="https://player.vimeo.com/video/1203929650" title="Risk assessments in Fraction" allowfullscreen></iframe>
+</details>
+<script type="module">
+  const preview = document.querySelector('.risk-preview');
+  const choices = preview.querySelectorAll('button');
+  for (const choice of choices) {
+    choice.addEventListener('click', () => {
+      for (const option of choices) option.setAttribute('aria-pressed', String(option === choice));
+      const likelihood = Number(choice.dataset.likelihood);
+      preview.querySelector('[aria-current]').removeAttribute('aria-current');
+      const cell = preview.querySelector('tbody').rows[1].cells[likelihood];
+      cell.setAttribute('aria-current', 'true');
+      const band = cell.className;
+      preview.querySelector('[role=status]').textContent =
+        choice.textContent + ' · 4 × ' + likelihood + ' = ' + cell.textContent + ' · ' + band[0].toUpperCase() + band.slice(1);
+    });
+  }
+</script>

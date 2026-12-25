@@ -520,10 +520,104 @@ sop-software:
   invite: We’ll show you what the operator sees and how to check who’s signed off.
 health-safety-software:
   heading: Health and safety
-  intro: Keep safety procedures, risk assessments and training records together.
+  intro: Keep workplace risk assessments, substance records and employee sign-offs together.
+  feature_list_title: Health and safety features
+  feature_list:
+  - title: Workplace risk assessments
+    id: risk-assessments
+    items:
+    - text: Compare initial and residual risk scores
+      url: /risk-assessment-software/
+    - Record hazards, controls and review dates
+    - Check who has read the latest revision
+  - title: COSHH register
+    id: coshh-register
+    items:
+    - text: Manage substance assessments and safety data sheets
+      url: /coshh-register/
+    - Record who uses each substance and how
+    - Track reviews and approvals
 risk-assessment-software:
   heading: Risk assessments
-  intro: Record the hazard, the controls and who needs to review them.
+  intro: See how each control changes the risk. Keep the assessment, review date and team sign-offs together in Fraction.
+  feature_list_title: Risk assessment features
+  feature_list:
+  - title: Hazards and controls
+    id: hazards
+    items:
+    - Link an assessment to one or more work centres
+    - Record who could be harmed and how
+    - List existing controls and further actions for each hazard
+    - Compare initial and residual risk scores
+  - title: Review and approval
+    id: review
+    items:
+    - Assign an owner and set the next review date
+    - Find assessments marked Review Due
+    - Keep approved versions locked until approval is revoked
+    - Record what changed when you approve a new revision
+  - title: Shop floor sign-off
+    id: sign-off
+    items:
+    - Assign individuals or all active employees
+    - text: Open assigned assessments from the Production Board
+      url: /erp-dashboard/#production-board
+    - Read supporting files and sign off on a phone
+    - Keep signed assessments available for reference
+  - title: Training records
+    id: training
+    items:
+    - See who has signed and who still needs to
+    - Require a fresh sign-off when a revision needs retraining
+    - Print a controlled PDF of the assessment
+  related:
+  - title: COSHH register
+    url: /coshh-register/
+  - title: Standard operating procedures
+    url: /sop-software/
+  - title: Health and safety
+    url: /health-safety-software/
+  cta: How do you share a revised assessment?
+  invite: See what your team reads on the shop floor and how you can follow up outstanding sign-offs.
+coshh-register:
+  heading: COSHH register
+  intro: Keep each substance’s safety data sheet alongside the assessment of how your team uses it, who’s exposed and when it needs reviewing.
+  feature_list_title: COSHH register features
+  feature_list:
+  - title: Substances and tasks
+    id: substances
+    items:
+    - Record the substance, supplier and manufacturer
+    - Describe the task and who could be exposed
+    - Identify the routes of exposure for that specific use
+  - title: Control measures
+    id: controls
+    items:
+    - Record existing controls and protective equipment
+    - Document storage and disposal arrangements
+    - Keep emergency information with the assessment
+  - title: Safety data sheets
+    id: documents
+    items:
+    - Attach the current safety data sheet (SDS) with its issue date
+    - Mark the SDS as not applicable where appropriate
+    - Keep supporting files with the substance record
+  - title: Approval and review
+    id: review
+    items:
+    - Assign an owner and set a review date
+    - Check for missing details before approval
+    - Record who approved the assessment and why
+    - Archive records for substances you no longer use
+  related:
+  - title: Risk assessments
+    url: /risk-assessment-software/
+  - title: Standard operating procedures
+    url: /sop-software/
+  - title: Health and safety
+    url: /health-safety-software/
+  cta: Where do you keep your safety data sheets?
+  invite: See how to find the current sheet, the assessment and the approval record for one substance.
 visitor-kiosk:
   heading: Visitor sign-in
   intro: Let visitors sign in, print a badge and see who’s still on site.

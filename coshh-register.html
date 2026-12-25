@@ -1,0 +1,50 @@
+---
+layout: feature
+feature_key: coshh-register
+content_before_screens: true
+example_action: Follow a review
+title: COSHH Register for Manufacturers | Fraction ERP
+description: Manage COSHH assessments, safety data sheets, controls, review dates and approvals in Fraction ERP.
+last_modified_at: 2026-12-25
+---
+<section class="wrap sales-prices safety-example" id="example" aria-labelledby="sheet-question">
+  <div>
+    <small>Example · Parts washing</small>
+    <h2 id="sheet-question">The supplier sent a new safety data sheet. Now what?</h2>
+    <p>The cleaning fluid is the same, but the supplier has revised its safety data sheet. The team needs to review what’s changed and whether it affects how they wash parts.</p>
+    <p>Fraction protects the approved record. Revoke approval before replacing the sheet, then have an authorised reviewer check the assessment and record the reason for approval.</p>
+  </div>
+  <div class="price-sample coshh-preview">
+    <strong>Cleaning fluid · Parts washer</strong>
+    <dl>
+      <div><dt>Assessment</dt><dd data-state>Approved</dd></div>
+      <div><dt>SDS issue date</dt><dd data-sheet>12 Feb 2026</dd></div>
+      <div><dt>Owner</dt><dd>Alex Morgan</dd></div>
+    </dl>
+    <div class="shift-result">
+      <p role="status">New sheet received · 8 Sep 2026</p>
+      <button class="pill" hidden>Revoke approval</button>
+    </div>
+  </div>
+</section>
+<script type="module">
+  const record = document.querySelector('.coshh-preview');
+  const action = record.querySelector('button');
+  const stages = [
+    ['Approved', '12 Feb 2026', 'New sheet received · 8 Sep 2026', 'Revoke approval'],
+    ['Draft', '12 Feb 2026', 'The record is open for revision.', 'Attach new sheet'],
+    ['Draft', '8 Sep 2026', 'The new sheet is attached. The assessment still needs review.', 'Show reviewer’s decision'],
+    ['Approved', '8 Sep 2026', 'The reviewer checked the revised sheet against the task and recorded the basis for approval.', 'Reset example']
+  ];
+  let step = 0;
+  action.hidden = false;
+  action.addEventListener('click', () => {
+    step = (step + 1) % stages.length;
+    const [state, sheet, note, label] = stages[step];
+    record.querySelector('[data-state]').textContent = state;
+    record.querySelector('[data-sheet]').textContent = sheet;
+    record.querySelector('[role=status]').textContent = note;
+    record.classList.toggle('reviewed', step === 3);
+    action.textContent = label;
+  });
+</script>

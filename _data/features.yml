@@ -100,7 +100,8 @@ health_safety:
     icon: fa fa-1x fa-id-badge
     description: Let visitors sign in, complete declarations, print badges and notify their host without an ERP user account.
   - title: COSHH Register
-    url: /health-safety-software/#coshh-register
+    url: /coshh-register/
+    search: substances chemical safety data sheets SDS
     icon: fa fa-1x fa-flask
     description: Organise COSHH substance records alongside operational ERP data. Available on the Pro plan.
 
