@@ -256,6 +256,13 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .sales-prices p{font-size:1rem;margin-top:16px;line-height:1.55}
 .price-sample{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,34px)}
 .price-sample strong{font-weight:500;font-size:1.125rem}
+.trace-chain{list-style:none;padding:0;margin:20px 0 0}
+.trace-chain li{position:relative;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:12px 0 12px 22px;font-size:.9375rem}
+.trace-chain li::before{content:"";position:absolute;left:4px;inset-block:0;width:1px;background:var(--line)}
+.trace-chain li:first-child::before{top:50%}
+.trace-chain li:last-child::before{bottom:50%}
+.trace-chain li::after{content:"";position:absolute;left:0;top:calc(50% - 4.5px);width:9px;height:9px;background:#204270;border-radius:50%}
+.trace-chain li:first-child::after{background:#db894e}
 .price-sample table{border-collapse:collapse;width:100%;text-align:right;font-size:.9375rem;font-variant-numeric:tabular-nums}
 .price-sample caption{text-align:left;color:#50627a;padding:4px 0 16px}
 .price-sample :is(th,td){padding:10px 6px;font-weight:400;border-bottom:1px solid var(--line)}
