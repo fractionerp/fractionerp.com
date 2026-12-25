@@ -2,10 +2,12 @@
 sales_order_processing:
   - title: CRM
     url: /crm/
+    search: enquiries customers follow up
     icon: fa-solid fa-users
     description: Track customer relationships, sales actions and follow-ups alongside your ERP data.
   - title: Contracts
     url: /sales-order-management-software/
+    search: quotations enquiries contracts MOQ lot pricing
     icon: fa-regular fa-file
     description: Manage enquiries, quotes and sales orders from the same customer record.
   - title: Customer price lists
@@ -14,12 +16,15 @@ sales_order_processing:
 production:
   - title: Material requirements planning
     url: /mrp-software/
+    search: MRP materials demand forecasting
   - title: Bill of Materials
     url: /bill-of-materials-software/
+    search: BOM BOMs costing
     icon: fa fa-1x fa-list
     description: Define part structure, operations and instructions for production and estimate production costs.
   - title: Works Orders
     url: /works-orders/
+    search: work order route cards
     icon: fa fa-1x fa-file-lines
     description: Create, release and track production orders from demand through completion.
   - title: Production planning and scheduling
@@ -28,6 +33,7 @@ production:
     description: Automatic or manual scheduling with drag and drop scheduling tools.
   - title: Shop Floor Data Capture
     url: /shopfloor-data-capture-software/
+    search: SFDC shopfloor time tracking
     icon: fa fa-regular fa-clock
     description: Real time data collection from production to track all processes and orders.
 
@@ -36,6 +42,7 @@ materials:
     url: /purchasing-inventory-software/
   - title: Parts and Inventory
     url: /parts-and-inventory/
+    search: stock bins picking
     icon: fa-solid fa-gears
     description: Manage parts, stock levels and traceability with FIFO stock rotation and batch expiry dates.
   - title: Purchase orders
@@ -44,6 +51,7 @@ materials:
     url: /supplier-rfqs/
   - title: Consumable management
     url: /consumable-management/
+    search: VEND replenishment
   - title: Bar stock and offcuts
     url: /bar-stock-management-software/
 
@@ -52,10 +60,12 @@ quality_management:
     url: /quality/
   - title: Standard Operating Procedures
     url: /sop-software/
+    search: SOP SOPs work instructions procedures
     icon: fa fa-1x fa-list-ol
     description: Digital SOPs with step-by-step content, revision control, training assignments and ISO 9001-ready audit trail.
   - title: Non-Conformance Reports
     url: /non-conformance-reports/
+    search: NCR NCRs nonconformance corrective actions
     icon: fa fa-1x fa-triangle-exclamation
     description: Track and manage non-conformances with root cause analysis, corrective actions and 5 Why methodology.
   - title: Calibration Log
@@ -68,10 +78,12 @@ quality_management:
     description: Create BOM inspection routines for text, sizes, photos, dropdowns and tolerance-based production checks.
   - title: Customer Returns
     url: /customer-returns/
+    search: RMA
     icon: fa fa-1x fa-rotate-left
     description: Authorise returned products, link them to customer orders and track reason, rectification and replacement shipment.
   - title: Traceability
     url: /traceability/
+    search: serial numbers batches lots FIFO
     icon: fa fa-1x fa-barcode
     description: Serial and batch traceability with FIFO stock management and batch expiry dates.
 
@@ -100,10 +112,12 @@ business:
     description: Use Excel templates to import customers, suppliers, parts, BOMs and current sales and purchase orders.
   - title: Shipping
     url: /shipping/
+    search: dispatch despatch delivery notes box labels
     icon: fa fa-1x fa-truck
     description: Create shipments, send customer notifications and raise invoices from despatch data.
   - title: Invoicing
     url: /invoicing/
+    search: proforma invoices
     icon: fa fa-solid fa-money-check-dollar
     description: Raise invoices from shipment data and push them to your accounting software.
   - title: Task Management
@@ -122,10 +136,12 @@ business:
 people:
   - title: Training Log
     url: /training-log/
+    search: training records
     icon: fa fa-1x fa-clipboard-user
     description: Log operator training, approval and completion records in one controlled place.
   - title: Time & Attendance
     url: /time-and-attendance/
+    search: clocking clock in overtime absence Bradford factor
     icon: fa fa-1x fa-business-time
     description: Connect clocking, leave, sickness and staff availability directly to production scheduling.
 
@@ -144,6 +160,7 @@ company_performance:
     description: See business exceptions including late deliveries and shipments. Monitor processes in real time.
   - title: Key Performance Indicators
     url: /erp-key-performance-indicators/
+    search: KPI KPIs
     icon: fa fa-1x fa-gauge
     description: Monitor trends and performance of sales, orders and on time deliveries.
   - title: Reports

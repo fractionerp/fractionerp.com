@@ -349,3 +349,12 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .calibration-audit{background:#eaf1f9;border-radius:14px;text-align:center;padding:clamp(24px,4vw,48px)}
 .hybrid .calibration-audit h2{font-size:1.35rem}
 .calibration-audit p{max-width:680px;margin:12px auto 0;font-size:1rem;text-wrap:pretty}
+
+.feature-search{position:relative;max-width:480px;margin:26px auto 0;color:var(--ink)}
+.feature-search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#50627a;pointer-events:none}
+.feature-search input{width:100%;border:0;border-radius:12px;padding:14px 14px 14px 46px;font:inherit;color:inherit;background:white}
+.feature-search input:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.feature-search input::placeholder{color:#50627a}
+.directory [hidden]{display:none}
+.feature-count:not(:empty){padding-top:28px;color:#465369}
+.feature-count:not(:empty)+.directory{padding-top:18px}
