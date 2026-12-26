@@ -780,3 +780,8 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 @media(max-width:740px){
   .about-principles,.about-pace{grid-template-columns:1fr;gap:20px}
 }
+
+#customer-quotes{border-top:1px solid var(--line)}
+#customer-quotes blockquote,.customer-story blockquote{margin-inline:0;line-height:1.55}
+.customer-story cite:has(img){display:flex;align-items:center;gap:14px}
+.customer-story cite img{border-radius:50%;object-fit:cover}

@@ -20,7 +20,9 @@ layout: brand
   </article>
   <div role="navigation" class="wrap related" aria-label="More customer stories">
     <a class="more" href="{{ '/case-studies/' | relative_url }}">All customer stories{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/features/' | relative_url }}">All features{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/lp/erp-strategy-call/' | relative_url }}">Free ERP strategy call{% include link-arrow.html %}</a>
     <a class="more" href="{{ page.next_story | relative_url }}">{{ page.next_title }}{% include link-arrow.html %}</a>
   </div>
 </main>
-{% include brand-close.html title=page.cta text=page.invite %}
+<div id="cta">{% include brand-close.html title=page.cta text=page.invite %}</div>

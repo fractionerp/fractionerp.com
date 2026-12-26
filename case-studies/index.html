@@ -23,6 +23,14 @@ last_modified_at: 2026-12-26
       </a>
     {% endfor %}
   </div>
+  <section id="customer-quotes" class="wrap reading">
+    <h2>What customers say</h2>
+    {% for customer in site.data.testimonials %}
+      {% if customer.name == "Dave Crossman" or customer.name == "Sarah Borman" %}
+        <blockquote>“{{ customer.quote | escape }}”<cite>{{ customer.name }}, {{ customer.title }}</cite></blockquote>
+      {% endif %}
+    {% endfor %}
+  </section>
   <div class="wrap related"><a class="more" href="{{ '/industries/' | relative_url }}">Find your industry{% include link-arrow.html %}</a></div>
 </main>
-{% include brand-close.html %}
+<div id="cta">{% include brand-close.html %}</div>
