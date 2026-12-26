@@ -40,3 +40,48 @@
 @media(max-width:760px){.as-header{padding:17px 5%;gap:12px}.as-header-label{display:none}.as-brand img{width:100px}.as-intro{grid-template-columns:1fr;gap:35px;padding:35px 0}.as-intro h1{font-size:64px}.as-intro h1 br:nth-of-type(2){display:none}.as-outcomes h2{font-size:27px}.as-intro-lead{font-size:17px}.as-scene{padding-top:27px;min-height:0}.as-scene h1{font-size:34px}.as-choices{grid-template-columns:1fr}.as-choice{min-height:62px}.as-controls{gap:16px}.as-controls .as-small{display:none}.as-controls .as-button{margin-left:auto}.as-verdicts{grid-template-columns:1fr;margin-bottom:30px}.as-verdict{padding:15px 0;border-bottom:1px solid var(--as-line);display:flex;justify-content:space-between;align-items:center;gap:15px}.as-verdict:last-child{border:0}.as-verdict strong{font-size:17px;text-align:right}.as-verdict span{margin:0}.as-report-grid,.as-fit-panel{grid-template-columns:1fr;gap:25px}.as-fit-panel h2{margin:0}.as-review-invite{align-items:start;flex-direction:column;gap:10px}.as-contact{padding:22px}.as-footer span{max-width:240px}.as-flow{gap:7px}.as-flow span{padding:8px 10px;font-size:11px}.as-result-controls{gap:15px}.as-result-controls>.as-button{width:100%}}
 @media(prefers-reduced-motion:reduce){.assessment-body *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{.assessment-body{background:#fff;color:#000;font-size:11pt}.as-header,.as-footer,.as-result-controls,.as-review-invite,.as-contact,#cookie-consent,.as-skip,.as-intro,.as-journey{display:none!important}.as-main{padding:0;max-width:none}.as-result{padding:0}.as-result>h1{font-size:28pt}.as-result-summary{font-size:12pt}.as-verdicts{margin:18px 0}.as-report-grid{display:block}.as-actions-panel{margin-top:20px;background:#f4f4f4}.as-fit-panel{margin:20px 0}.as-answer-details{display:block}.as-answer-details::details-content{display:block}.as-answer-details dl{display:grid!important}.as-result h2{font-size:18pt}.as-result h3{font-size:15pt}.as-actions-panel,.as-fit-panel,.as-verdicts{break-inside:avoid}.as-result a{color:#000}.as-reasons li{font-size:11pt}.as-answer-details summary{font-weight:bold}}
+
+/* Fraction assessment. Keep the spreadsheet assessment's layout independent. */
+.erp-check{--as-ink:var(--ink);--as-muted:#465369;--as-line:var(--line);--as-blue:var(--blue);--as-paper:var(--paper);--as-soft:#eaf1f9;font-family:Albert,sans-serif}
+.erp-check :is(h1,h2,h3),.erp-check .as-verdict strong{font-family:inherit}
+.erp-check .as-main,.erp-check .as-footer{width:min(90%,1050px);padding-inline:0}
+.assessment-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.assessment-nav a{color:white;font-size:.925rem}
+.assessment-nav .brand{font-size:1.35rem;font-weight:650;letter-spacing:.045em;gap:8px}
+.assessment-nav .brand span{width:22px}
+.assessment-nav .brand img{height:22px;width:auto}
+.assessment-nav .link-arrow{width:.8em;height:.8em}
+.erp-check .as-intro{align-items:center;gap:6%}
+.erp-check .as-intro h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;margin:12px 0 22px}
+.erp-check .as-eyebrow,.erp-check .as-progress,.erp-check .as-outcome-number{font:400 .8rem Mono,monospace;text-transform:none;letter-spacing:0}
+.erp-check .as-intro-lead,.erp-check .as-promise{max-width:430px;font-size:1.0625rem;line-height:1.55;font-weight:400}
+.erp-check .as-small{font-size:.875rem;line-height:1.5}
+.erp-check .as-button,.erp-check .fraction-form-submit{border-radius:32px;font:500 1rem Albert,sans-serif!important;padding:12px 22px;min-height:46px}
+.erp-check .as-intro .as-text-button{display:block}
+.erp-check .as-outcomes{background:white;border:1px solid var(--line);padding:clamp(18px,3vw,36px);border-radius:16px}
+.erp-check .as-outcomes h2{margin:0 0 22px;font-size:1.5rem}
+.erp-check .as-outcomes li{gap:14px;padding-block:17px}
+.erp-check .as-outcomes li:last-child{padding-bottom:0}
+.erp-check .as-outcomes h3{font-size:1.125rem;margin:0 0 6px}
+.erp-check .as-outcomes li p{font-size:.95rem;line-height:1.5}
+.erp-check .as-scene h1,.erp-check .as-result>h1{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.035em}
+.erp-check .as-scene{padding-top:26px}
+.erp-check .as-choice{padding:13px 15px;border-radius:10px}
+.erp-check .as-choice strong{font-size:1rem;font-weight:500}
+.erp-check .as-choice small{font:400 .875rem/1.35 Albert,sans-serif;letter-spacing:0}
+.erp-check .as-controls{height:auto}
+.erp-check .as-contact{border-radius:16px}
+.erp-check .as-result h2{font-size:1.5rem;margin-bottom:14px}
+.erp-check .as-result .as-eyebrow{margin-bottom:10px}
+.erp-check .as-result .fraction-form-privacy{max-width:none;font-size:.875rem}
+@media(max-width:760px){
+  .erp-check .as-intro{gap:26px}
+  .erp-check .as-intro .as-small{margin-bottom:0}
+  .assessment-nav .wrap{height:60px;width:92%}
+  .assessment-nav .brand{font-size:1.05rem}
+  .assessment-nav a{font-size:.8125rem}
+  .erp-check .as-controls .as-button{font-size:.875rem!important;padding:10px 14px}
+  .erp-check .as-progress{font-size:.72rem;gap:6px}
+  .erp-check .as-contact{padding:18px}
+}
+@media print{.assessment-nav{display:none}}
