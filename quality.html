@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 layout: feature
 title: Manufacturing Quality Management Software | Fraction ERP
 description: Manage standard operating procedures (SOPs), inspections, calibration, non-conformance reports and corrective actions in Fraction ERP.
@@ -12,6 +12,14 @@ content_after_screens: true
   <div class="wrap">
     <h2 id="quality-example">Inspection at source</h2>
     <p>The operator opens the SOP in mobile shop floor data capture (SFDC), checks where to measure the bore and records the diameter.</p>
+    {% assign inspection = '/assets/img/product/flange-inspection.webp' | relative_url %}
+    <a class="inspection-detail" href="{{ inspection }}">
+      <span class="inspection-row">
+        <span><img src="{{ inspection }}" alt="Bore sample 1 measures 34.08 mm, outside the permitted range of 33.95 to 34.05 mm." loading="lazy"></span>
+        <span><img src="{{ inspection }}" alt="" loading="lazy"></span>
+      </span>
+      <span>View full inspection screenshot</span>
+    </a>
     <div class="bore-check">
       <div>
         <small>WO-1042 · Drive flange</small>

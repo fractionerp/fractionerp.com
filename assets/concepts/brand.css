@@ -325,6 +325,13 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .quality-flow p{font-size:1rem;line-height:1.55;margin-top:10px}
 .quality-flow b,.bore-scale strong{font-weight:500}
 .quality-flow .more{font-size:.9375rem;white-space:normal}
+.inspection-detail{display:block;text-align:center;font-size:.9375rem;color:var(--blue);margin-bottom:20px;cursor:zoom-in}
+/* Keep the reading and badge together by clipping the empty middle of the field. */
+.inspection-row{display:flex;overflow:hidden;border-radius:14px;margin-bottom:10px;height:clamp(126px,32vw,200px)}
+.inspection-row span{position:relative;overflow:hidden;width:61%}
+.inspection-row span+span{width:39%}
+.inspection-row img{position:absolute;top:-524%;left:0;height:666.5%;width:auto;max-width:none}
+.inspection-row span+span img{left:auto;right:0}
 .bore-check{background:#eaf1f9;border-radius:14px;display:grid;grid-template-columns:1fr 1.1fr auto;align-items:center;gap:5%;padding:28px 32px}
 .bore-check h3{font-size:1.45rem;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .bore-check h3 span{color:#963810;background:#ffeadb;font-size:.875rem;letter-spacing:0;padding:4px 10px;border-radius:20px}
