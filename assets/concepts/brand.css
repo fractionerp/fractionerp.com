@@ -357,11 +357,6 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .feature-count:not(:empty){padding-top:28px;color:#465369}
 .feature-count:not(:empty)+.directory{padding-top:18px}
 
-.integrations-menu a+h3{margin:16px 0 2px}
-@media(min-width:821px){
-  .integrations-menu .nav-panel{max-width:570px;right:15%}
-  .integrations-menu .nav-columns{grid-template-columns:1fr 1.25fr 1fr}
-}
 .accounts-switch{display:flex;max-width:680px;margin-block:36px 0}
 .accounts-switch a{flex:1;display:grid;place-items:center;background:white;border-bottom:2px solid var(--line);height:78px}
 .accounts-switch img{width:62%;max-width:140px;max-height:34px;object-fit:contain}

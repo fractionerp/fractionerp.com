@@ -119,6 +119,8 @@ strong{font-weight:500}
 .screen p{margin:0;font-size:18px;max-width:75%}
 .customer-proof{padding-bottom:clamp(90px,11vw,180px)}
 .customer-proof img{width:100%;aspect-ratio:1.15;object-fit:cover;border-radius:12px}
+.factory-crop{position:relative;overflow:hidden;aspect-ratio:2.1;width:100%;border-radius:12px}
+.factory-crop img{position:absolute;width:115.5%;max-width:none;left:-7.75%;top:-50%;aspect-ratio:auto;height:auto;border-radius:0}
 .closing{padding:clamp(80px,10vw,145px) 0}
 @media(prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
@@ -141,6 +143,7 @@ strong{font-weight:500}
   .challenge h1{font-size:clamp(43px,10.6vw,76px)}
   figure,.customer-proof img{max-width:500px;margin:auto}
   .customer-proof img{order:2}
+  .factory-crop{order:2;max-width:500px;margin:auto}
   .screen .bar,.result{align-items:flex-start;flex-direction:column;gap:16px}
   .screen p{max-width:100%}
 }
@@ -311,6 +314,11 @@ strong{font-weight:500}
   .nav-shortcuts{margin-top:16px;padding-top:8px}
 }
 
+.integrations-menu a+h3{margin-top:20px}
+@media(min-width:821px){
+  .integrations-menu .nav-panel{max-width:570px;right:15%}
+  .integrations-menu .nav-columns{grid-template-columns:1fr 1.25fr 1fr}
+}
 .customers-menu .nav-columns a span{
   display:block;margin-top:4px;color:#50627a;font-size:.8125rem;line-height:1.35;
 }
