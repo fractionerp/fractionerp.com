@@ -681,6 +681,16 @@ non-conformance-reports:
     image: ncr-register
     alt: Register of non-conformance reports
     caption: Find the report, check who owns the investigation and review its status.
+  - label: Assign a task
+    image: /assets/img/product/ncr-task.webp
+    preview_height: 550
+    alt: New task linked to NCR43 with an assignee and a due date for refresher training
+    caption: Assign refresher training on the start-of-shift checks and set a due date.
+  - label: Corrective actions
+    image: /assets/img/product/ncr-actions.webp
+    preview_height: 530
+    alt: NCR43 showing an open training task with its owner and target date
+    caption: Check the corrective action on the original NCR to see who owns it and whether it’s still open.
   feature_list_title: Non-conformance reporting features
   feature_list:
   - title: Recording a problem
@@ -1524,9 +1534,16 @@ quality:
   - title: NCR register
     image: Quality NCR register
     caption: Find outstanding reports and check who’s investigating each one.
-  - title: Corrective actions
-    image: Quality NCR and CA
-    caption: Give each action an owner and a target date. Review the evidence before closing the report.
+  - label: Assign a task
+    image: /assets/img/product/ncr-task.webp
+    preview_height: 550
+    alt: New task linked to NCR43 with an assignee and a due date for refresher training
+    caption: Assign refresher training on the start-of-shift checks and set a due date.
+  - label: Corrective actions
+    image: /assets/img/product/ncr-actions.webp
+    preview_height: 530
+    alt: NCR43 showing an open training task with its owner and target date
+    caption: Check the corrective action on the original NCR to see who owns it and whether it’s still open.
   - title: Quality costs
     image: /assets/img/product/kpi-quality.webp
     preview_height: 1010
