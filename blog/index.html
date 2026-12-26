@@ -3,6 +3,16 @@ layout: brand
 title: "Manufacturing ERP Insights, Guides & Comparisons | Fraction ERP"
 description: "Insights, guides and updates about manufacturing ERP, MRP, production scheduling, and how to improve your operations."
 keywords: "ERP blog, manufacturing software blog, production scheduling tips, MRP guides, shop floor data, manufacturing insights"
+guides:
+  - title: Is MRP worth it for a small business?
+    icon: machine
+    url: /blog/mrp-software-for-small-business/
+  - title: How do purchase orders affect stock?
+    icon: box
+    url: /blog/purchase-order-inventory-management-systems/
+  - title: How do you track non-conformances?
+    icon: quality
+    url: /blog/non-conformance-dashboard/
 redirect_from:
   - /blog/general-updates-to-fraction-erp/
   - /blog/empty-1/
@@ -16,10 +26,19 @@ redirect_from:
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>Manufacturing guides and updates</h1>
-    <p>Find a practical answer, compare your options or see what’s new in Fraction.</p>
+    <p>Practical advice for running a factory and choosing your first ERP system.</p>
   </div></div>
 
   <section id="blog" class="wrap archive">
+    <div class="blog-picks" aria-label="Featured guides" role="region">
+      {% for guide in page.guides %}
+        <a href="{{ guide.url | relative_url }}">
+          <svg class="industry-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[guide.icon] }}"/></svg>
+          <span>{{ guide.title }}{% include link-arrow.html %}</span>
+        </a>
+      {% endfor %}
+    </div>
+    <h2>Browse articles</h2>
     <div class="archive-tools">
       <input type="search" id="blog-search" aria-label="Search articles" placeholder="Search articles">
       <select aria-label="Filter by topic" id="blog-topic">
@@ -30,16 +49,20 @@ redirect_from:
         {% endfor %}
       </select>
     </div>
-    <p id="matches" role="status"></p>
+    <div class="blog-results">
+      <p id="matches" role="status"></p>
+      <button id="blog-clear" hidden>Clear filters</button>
+    </div>
     <div id="blog-grid">
       {% for post in site.posts %}
         <article data-topic="{{ post.category | escape }}" data-terms="{{ post.description | strip_html | escape }}">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
           <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          <small>{{ post.category | replace: '-', ' ' | capitalize | replace: 'Erp', 'ERP' }}</small>
         </article>
       {% endfor %}
     </div>
     <button class="pill" id="show-more" hidden>More articles</button>
   </section>
 </main>
-<script defer src="{{ '/assets/concepts/archive.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/concepts/archive.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

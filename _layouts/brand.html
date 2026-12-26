@@ -12,7 +12,7 @@
     {% if page.demo_script == 'bom' %}<link rel="stylesheet" href="{{ '/assets/concepts/bom.css' | relative_url }}?v={{ version }}">{% endif %}
     <script defer src="{{ '/assets/concepts/' | append: page.demo_script | append: '.js' | relative_url }}?v={{ version }}"></script>
   {% endif %}
-  {% if page.form or page.form_id %}
+  {% if page.form or page.form_id or content contains 'data-hubspot-api-form' %}
     <link rel="stylesheet" href="{{ '/assets/css/forms.min.css' | relative_url }}">
     <script defer src="{{ '/assets/js/hubspot-forms.min.js' | relative_url }}"></script>
   {% endif %}
