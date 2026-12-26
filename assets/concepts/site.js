@@ -235,7 +235,6 @@ for (const modes of document.querySelectorAll('.screen-modes')) {
         button.setAttribute('aria-pressed', String(button === option));
       }
       link.href = image.src = option.dataset.src;
-      modes.querySelector('small').textContent = option.dataset.scale;
     });
   }
   modes.hidden = false;

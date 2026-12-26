@@ -778,7 +778,7 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .customer-story cite img{border-radius:50%;object-fit:cover}
 
 .views .screen:has(.screen-modes){max-width:1024px;margin-inline:auto}
-.screen-modes:not([hidden]){display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.screen-modes:not([hidden]){display:flex;align-items:center;justify-content:flex-end;margin-bottom:12px}
 .screen-modes [role=group]{display:flex;border:1px solid var(--line);border-radius:24px;padding:3px;background:white}
 .screen-modes button{display:grid;place-items:center;width:40px;height:34px;border-radius:20px;color:#50627a}
 .screen-modes button:hover{background:#eaf1f9}
