@@ -1,0 +1,14 @@
+{% assign endorsement = site.data.customer_quotes[include.key] %}
+<figure class="customer-quote{% unless include.inline %} wrap{% endunless %}">
+  <blockquote>“{{ endorsement.text | escape }}”</blockquote>
+  <figcaption>
+    {% if endorsement.photo %}<img src="{{ endorsement.photo | relative_url }}" alt="" width="52" height="52" loading="lazy">{% endif %}
+    <div>
+      <strong>{{ endorsement.name }}</strong>
+      {{ endorsement.role }}
+      {% if endorsement.story %}
+        <a href="{{ endorsement.story | relative_url }}">Read customer story{% include link-arrow.html %}</a>
+      {% endif %}
+    </div>
+  </figcaption>
+</figure>

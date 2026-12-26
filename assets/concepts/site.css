@@ -243,7 +243,6 @@ strong{font-weight:500}
   .nav-actions{gap:9px}
 }
 
-#customers h2{margin-top:20px;font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.24}
 .customer-links{display:flex;flex-wrap:wrap;column-gap:28px;border-top:1px solid var(--line);margin-top:36px}
 #customers .product-note{font-size:15px;max-width:none}
 .product-note a{font-size:inherit;text-decoration:underline;text-underline-offset:3px}
@@ -454,3 +453,14 @@ strong{font-weight:500}
 .workflow-resource{display:block;width:fit-content;margin:18px auto 0;color:#50627a;font-size:.875rem;font-weight:400}
 .workflow-resource:hover{text-decoration:underline}
 .workflow-resource .link-arrow{width:.75em;height:.75em;color:#929ca9}
+
+/* Customer quotations shared by the homepage, guides and product pages. */
+.customer-quote{min-width:0}
+.customer-quote.wrap{max-width:760px;padding-block:var(--section-gap,52px)}
+.customer-quote blockquote{margin:0;padding-left:clamp(16px,2vw,26px);border-left:3px solid var(--copper);font-size:clamp(1.125rem,1.8vw,1.45rem);line-height:1.45;letter-spacing:-.02em;text-wrap:pretty}
+.customer-quote figcaption{justify-content:flex-start;gap:14px;border:0;padding:20px 0 0 calc(clamp(16px,2vw,26px) + 3px);color:#465369;font:400 .925rem/1.45 Albert,sans-serif;letter-spacing:0}
+.customer-quote figcaption img{width:52px;height:52px;flex:none;border-radius:50%;object-fit:cover;object-position:center top;order:0}
+.customer-quote strong{display:block;color:var(--ink);font-weight:550}
+.customer-quote figcaption a{display:block;width:fit-content;margin-top:6px;color:var(--blue);font-size:.925rem}
+.customer-quote a:hover{text-decoration:underline}
+.customer-quote .link-arrow{width:.75em;height:.75em;color:#929ca9}

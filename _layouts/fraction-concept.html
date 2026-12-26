@@ -94,12 +94,7 @@
     <section id="customers" class="customer-proof wrap">
       <div class="split">
         <img src="{{ '/assets/img/cambridge-rapid-factory.webp' | relative_url }}" alt="Cambridge Rapid’s sheet metal manufacturing facility" loading="lazy">
-        <div>
-          <small>Cambridge Rapid · Sheet metal fabrication</small>
-          <h2>“You can tell Fraction has been written by people who have actually run an engineering business”</h2>
-          <p>Esther Cornell, Managing Director</p>
-          <a class="more" href="{{ '/case-studies/cambridge-rapid/' | relative_url }}">Read Cambridge Rapid’s story ↗</a>
-        </div>
+        {% include customer-quote.html key="cambridge" inline=true %}
       </div>
       <div class="customer-links">
         <a class="more" href="{{ '/case-studies/' | relative_url }}">All customer stories ↗</a>

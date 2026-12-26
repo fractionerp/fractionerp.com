@@ -63,6 +63,7 @@ layout: brand
       </div>
     </section>
   {% endif %}
+  {% if page.customer_quote %}{% include customer-quote.html key=page.customer_quote %}{% endif %}
   {% assign capabilities = story.sections | default: feature.sections %}
   {% if story.measures %}
     {% include measure-index.html story=story %}

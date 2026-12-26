@@ -1,0 +1,34 @@
+# Verbatim excerpts from the customer stories and testimonials.yml.
+cambridge:
+  name: Esther Cornell
+  role: Managing Director, Cambridge Rapid
+  photo: /assets/img/esther-cornell-cambridge-rapid.webp
+  story: /case-studies/cambridge-rapid/
+  text: "You can tell Fraction has been written by people who have actually run an engineering business — it's not theoretical, it reflects how these businesses genuinely work."
+trinity:
+  name: Carl Buckley
+  role: Managing Director, Trinity Precision Engineering
+  story: /case-studies/trinity-precision-engineering/
+  text: "We're especially impressed by how effortlessly Fraction handles materials ordering and RFQs — it's intuitive, streamlined, and saves us time."
+oiltech:
+  name: Patrick Chester
+  role: Managing Director, Oiltech Bearings and founder of Fraction ERP
+  photo: /assets/img/team/patrick-chester.jpg
+  story: /case-studies/oiltech/
+  text: "Accurate stock inventory and managing the part demand now means nothing is overlooked, down to the smallest screw or pin."
+rmi:
+  name: Remy Medway
+  role: RMI Fabrications
+  text: "The system is easy to learn and we were able to implement Fraction a bit at a time."
+atelier_support:
+  name: Sarah Borman
+  role: Production Manager, Atelier
+  text: "The support that we are given is second to none, the team are more than happy to listen to feedback and have made a few tweaks that have made our lives even easier."
+atelier_sales:
+  name: Sarah Borman
+  role: Production Manager, Atelier
+  text: "From setting up customer and supplier records right through to raising an invoice the process is simple, yet all of the information is there and easy to find."
+black_hills:
+  name: Dave Crossman
+  role: Managing Director, Black Hills Products
+  text: "We no longer struggle with spreadsheets since implementing Fraction ERP. We spend much less time on admin and chasing information."
