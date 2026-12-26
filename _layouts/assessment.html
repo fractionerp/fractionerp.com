@@ -1,32 +1,20 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  {% if page.assessment_type == 'spreadsheet' %}
-    {% include head.html %}
-  {% else %}
-    {% include head.html brand=true %}
-    <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-    <link rel="stylesheet" href="{{ '/assets/css/forms.min.css' | relative_url }}">
-  {% endif %}
+  {% include head.html brand=true %}
+  <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/forms.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/erp-assessment.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.assessment_type == 'spreadsheet' %}<link rel="stylesheet" href="{{ '/assets/css/spreadsheet-assessment.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
 </head>
-<body class="assessment-body{% unless page.assessment_type == 'spreadsheet' %} erp-check{% endunless %}">
+<body class="assessment-body erp-check">
   <a class="as-skip" href="#main">Skip to assessment</a>
-  {% if page.assessment_type == 'spreadsheet' %}
-  <header class="as-header">
-    <a class="as-brand" href="{{ '/' | relative_url }}" aria-label="Fraction ERP home"><img src="{{ '/assets/img/logo.png' | relative_url }}" width="150" alt="Fraction ERP"></a>
-    <span class="as-header-label">{{ page.assessment_label | default: 'THE MANUFACTURING ASSESSMENT' }}</span>
-    <a class="as-exit" href="{{ '/' | relative_url }}">Back to Fraction <span aria-hidden="true">↗</span></a>
-  </header>
-  {% else %}
   <header class="dark assessment-nav">
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="Fraction ERP home"><span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>FRACTION</a>
       <a href="{{ '/' | relative_url }}">Back to Fraction{% include link-arrow.html %}</a>
     </div>
   </header>
-  {% endif %}
   {{ content }}
   <footer class="as-footer"><span>Made by Fraction ERP · Practical advice for manufacturers</span><a href="{{ '/privacy/' | relative_url }}">Privacy</a></footer>
   {% include cookie-consent.html %}

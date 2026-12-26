@@ -1,8 +1,14 @@
 ---
-layout: default
+layout: brand
 ---
 <main id="main">
-  <section class="inner-page">
-    {{ content }}
-  </section>
+  <div class="dark" id="pricing">
+    <div class="wrap intro post-heading">
+      <a href="{{ '/blog/' | relative_url }}">Manufacturing guides</a>
+      <h1>{{ page.heading | escape }}</h1>
+      <p>{{ page.intro | escape }}</p>
+    </div>
+  </div>
+  <div class="guide">{{ content }}</div>
+  <div id="cta">{% include brand-close.html %}</div>
 </main>
