@@ -83,10 +83,11 @@ contracts:
     image: Quote-V3
     alt: Sales order with customer details, line items, quantities, prices and due dates
     caption: Check quantities, prices and due dates against the customer’s order.
-  - label: Sales KPIs
-    image: kpi-1
-    alt: Fraction KPI dashboard showing quoted value, quote conversion, order intake and invoiced sales
-    caption: Compare quoted value and quote conversion for the month and year to date.
+  - label: Quote conversion
+    image: /assets/img/product/kpi-quote-conversion.webp
+    preview_height: 1010
+    alt: Quote conversion by month with the January rate highlighted at 37.5%
+    caption: See how much of your quoted work turns into orders, customer by customer.
   examples:
   - title: Sell by the lot
     from: 1 lot
@@ -1183,16 +1184,31 @@ erp-key-performance-indicators:
   heading: Manufacturing KPIs
   intro: How’s business today? Open Fraction to see revenue, new orders, quote conversion and delivery performance in real time. No waiting for month end.
   screens:
-  - title: KPI overview
-    image: kpi-1
-    alt: Invoiced sales, order intake, quotes, delivery and quality figures for the month and year to date
-    caption: Check the month against the year so far, then open a measure to see the trend.
   - title: Invoiced sales
-    image: kpi-2
-    caption: Select a customer and a date range to see when you invoiced the work.
+    image: /assets/img/product/kpi-invoiced-sales.webp
+    preview_height: 1010
+    alt: Monthly invoiced sales with September, October and November each above 100,000
+    caption: Filter by customer to see who drove the rise in invoiced sales from August to September.
+  - title: Order intake
+    image: /assets/img/product/kpi-order-intake.webp
+    preview_height: 1010
+    alt: Monthly order intake peaking in October, with month and year totals
+    caption: October brought in the most new work. Compare it with what you invoiced that month.
+  - title: Quoted value
+    image: /assets/img/product/kpi-quoted-value.webp
+    preview_height: 1010
+    alt: Monthly value of quotes created from January to December, with the highest total in October
+    caption: See how much work you quoted for each month, across the business or for one customer.
+  - title: Quote conversion
+    image: /assets/img/product/kpi-quote-conversion.webp
+    preview_height: 1010
+    alt: Monthly quote conversion chart with 32.3% for the month and 42.7% for the year to date
+    caption: How much of the work you quoted did you win? Compare this month with the year so far.
   - title: On-time delivery
-    image: kpi-3
-    caption: Compare delivery performance week by week for one customer or across the business.
+    image: /assets/img/product/kpi-on-time-delivery.webp
+    preview_height: 1010
+    alt: Monthly on-time delivery rate dipping below 70% in August and recovering to 96% in October
+    caption: Delivery performance dipped in August. Filter by customer to see who was affected.
   index_title: What can you measure?
   index_intro: Pin up to six KPIs and reports to your dashboard. Each manager can keep their own favourites.
   measures:

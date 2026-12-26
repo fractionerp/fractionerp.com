@@ -3,6 +3,12 @@
 .views .screen img{max-height:640px;object-fit:contain}
 .views .screen img.screen-preview{object-fit:cover;object-position:top}
 .views .stages:has(button:nth-child(4)){max-width:680px}
+.views .stages:has(button:nth-child(5)){max-width:900px}
+@media(max-width:740px){
+  .views .stages:has(button:nth-child(5):last-child){display:grid;grid-template-columns:repeat(6,1fr)}
+  .views .stages:has(button:nth-child(5):last-child) button{grid-column:span 2}
+  .views .stages:has(button:nth-child(5):last-child) button:nth-child(n+4){grid-column:span 3}
+}
 @media(max-width:580px){.views .stages:has(button:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
 .example,.capabilities,.directory,.reading,.enquiry,.rates{padding-block:var(--section-gap,52px)}
 .example h2{text-align:center}
