@@ -4,6 +4,9 @@
 .views .screen img.screen-preview{object-fit:cover;object-position:top}
 .views .stages:has(button:nth-child(4)){max-width:680px}
 .views .stages:has(button:nth-child(5)){max-width:900px}
+.views .stages:has(button:nth-child(6)){max-width:1024px;display:grid;grid-template-columns:repeat(6,1fr)}
+@media(max-width:980px){.views .stages:has(button:nth-child(6)){grid-template-columns:repeat(3,1fr)}}
+@media(max-width:580px){.views .stages:has(button:nth-child(6)){grid-template-columns:repeat(2,1fr)}}
 @media(max-width:740px){
   .views .stages:has(button:nth-child(5):last-child){display:grid;grid-template-columns:repeat(6,1fr)}
   .views .stages:has(button:nth-child(5):last-child) button{grid-column:span 2}

@@ -1214,6 +1214,11 @@ erp-key-performance-indicators:
     preview_height: 1010
     alt: Monthly costs from non-conformance reports, with a year-to-date quality cost ratio of 1.55%
     caption: Quality costs peaked in August. Compare the monthly cost of non-conformance across customers.
+  - title: Production efficiency
+    image: /assets/img/product/kpi-production-efficiency.webp
+    preview_height: 1000
+    alt: Weekly production efficiency averaging 89% across all operations, with a peak in late June
+    caption: Filter by operation to see where actual times regularly exceed the plan.
   index_title: What can you measure?
   index_intro: Pin up to six KPIs and reports to your dashboard. Each manager can keep their own favourites.
   measures:
