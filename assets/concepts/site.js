@@ -137,22 +137,20 @@ document.addEventListener('keydown', event => {
 });
 
 const stages = document.querySelectorAll('.stages button');
-for (const stage of stages) {
-  stage.addEventListener('click', () => {
-    if (closeVideo) closeVideo(false);
-    for (const button of stages) {
-      button.setAttribute('aria-pressed', String(button === stage));
-      document.getElementById(button.getAttribute('aria-controls')).hidden = button !== stage;
-    }
-  });
+function showStage(stage) {
+  if (closeVideo) closeVideo(false);
+  for (const button of stages) {
+    button.setAttribute('aria-pressed', String(button === stage));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = button !== stage;
+  }
 }
-
 const advance = document.querySelector('#advance');
 const jobSteps = [...document.querySelectorAll('#order .progress button')];
 if (jobSteps.length) {
   const detail = document.querySelector('#job-detail');
   function selectStep(index) {
     const step = jobSteps[index];
+    showStage(stages[index]);
     document.querySelector('#order [aria-current]').removeAttribute('aria-current');
     step.parentElement.setAttribute('aria-current', 'step');
     detail.querySelector('[role=status]').textContent = step.dataset.example;
@@ -160,10 +158,13 @@ if (jobSteps.length) {
     advance.textContent = step.dataset.action + ' →';
   }
   const currentStep = () => jobSteps.findIndex(step => step.parentElement.hasAttribute('aria-current'));
+  stages.forEach((stage, index) => stage.addEventListener('click', () => selectStep(index)));
   jobSteps.forEach((step, index) => step.addEventListener('click', () => selectStep(index)));
   advance.addEventListener('click', () => selectStep((currentStep() + 1) % jobSteps.length));
-  detail.querySelector('a').addEventListener('click', () => stages[currentStep()].click());
-} else if (advance) {
+} else {
+  stages.forEach(stage => stage.addEventListener('click', () => showStage(stage)));
+}
+if (advance && !jobSteps.length) {
   const steps = [
     ['The customer has a quote for 24 drive flanges.', 'Plan job'],
     ['The CNC lathe is booked for 10:00.', 'Start machining'],

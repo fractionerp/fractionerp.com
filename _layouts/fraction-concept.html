@@ -65,7 +65,7 @@
         {% if page.challenger %}<small>02 / Inside Fraction</small><h2>That was one job.<br>Here’s the rest of the factory.</h2>
         {% else %}<h2>Simple by default.<br>Powerful when needed.</h2>{% endif %}
         {% if page.hybrid %}
-        <p>From the first enquiry to your accounts, explore how each part of the business works together.</p>
+        <p>Choose a stage to see what your team sees in Fraction.</p>
         {% else %}
         <p>From quoting to dispatch, explore the screens your team uses at each step.</p>
         {% endif %}
@@ -89,8 +89,11 @@
         {% endfor %}
       {% endif %}
     </section>
-    {% if page.hybrid %}{% include concept-questions.html %}{% endif %}
     {% if page.hybrid %}
+      <div class="scenario">
+        {% include concept-schedule.html %}
+      </div>
+      {% include concept-questions.html %}
     <section id="customers" class="customer-proof wrap">
       <div class="split">
         <div class="factory-crop"><img src="{{ '/assets/img/cambridge-rapid-factory.webp' | relative_url }}" alt="Cambridge Rapid’s sheet metal manufacturing facility" loading="lazy"></div>
@@ -114,36 +117,51 @@
     </section>
     {% endif %}
     {% if page.hybrid %}
-      <div class="scenario">
-        {% include concept-schedule.html %}
-      </div>
       {% assign core = site.data.pricing.plans.first %}
-      <section id="setup" class="wrap split">
-        <div>
-          <h2>You have a factory to run.</h2>
-          <p>We can split your team’s online training into shorter sessions. Once you’re up and running, you can reach us in Fraction or by email.</p>
-        </div>
-        <div class="cost">
-          <small>{{ core.name }} plan</small>
-          <p><strong><span class="plan-currency">{{ core.currency }}</span><span class="plan-price" data-base-price="{{ core.price }}">{{ core.price }}</span></strong> per user per month</p>
-          <p>Minimum two standard users. UK prices exclude VAT.</p>
-          <a class="more" href="{{ '/pricing/' | relative_url }}">See plans, training and setup costs ↗</a>
+      <section id="setup" class="home-setup" aria-labelledby="setup-title">
+        <div class="wrap setup-overview">
+          <div class="cost">
+            <h2 id="setup-title">Straightforward from day one.</h2>
+            <small>{{ core.name }} plan</small>
+            <p><strong><span class="plan-currency">{{ core.currency }}</span><span class="plan-price" data-base-price="{{ core.price }}">{{ core.price }}</span></strong> per user per month</p>
+            <p>Minimum two standard users. UK prices exclude VAT.</p>
+            <a class="more" href="{{ '/pricing/' | relative_url }}">Compare plans and pricing{% include link-arrow.html %}</a>
+          </div>
+          <dl>
+            {% for benefit in site.data.home_benefits %}
+              <div>
+                <dt>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[benefit.icon] }}"/></svg>
+                  <a href="{{ benefit.url | relative_url }}">{{ benefit.title }}{% include link-arrow.html %}</a>
+                </dt>
+                <dd>{{ benefit.text }}</dd>
+              </div>
+            {% endfor %}
+          </dl>
         </div>
       </section>
     {% endif %}
   </main>
   <div class="dark closing">
     <div class="wrap">
-      <h2>{% if page.challenger or page.hybrid %}Bring us a tricky job.{% else %}See your workflow in Fraction.{% endif %}</h2>
       {% if page.hybrid %}
-      <p>Show us the order that takes three spreadsheets and a phone call. We’ll walk through it together in Fraction.</p>
+      <h2>Less admin. Fewer mistakes.</h2>
+      <p>See how your team can take a job from quote to invoice without retyping the same details at every step.</p>
       {% else %}
+      <h2>See your workflow in Fraction.</h2>
       <p>Walk us through a typical order. We’ll show you how to run it in Fraction.</p>
       {% endif %}
-      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a></div>
+      <div class="actions">
+        <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
+        {% if page.hybrid %}
+          <a data-watch-demo href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">Watch the demo <span aria-hidden="true">▷</span></a>
+        {% else %}
+          <a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a>
+        {% endif %}
+      </div>
     </div>
   </div>
-  {% if page.hybrid %}{% include concept-footer.html %}{% endif %}
+  {% if page.hybrid %}{% include demo-player.html %}{% include concept-footer.html %}{% endif %}
   {% if page.url == "/" %}{% include brand-consent.html %}{% endif %}
 </body>
 </html>

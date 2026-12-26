@@ -1,0 +1,14 @@
+  <dialog class="demo-player" aria-label="Recorded Fraction ERP demo">
+    <form method="dialog"><button autofocus>Close video ×</button></form>
+    <template>{% include recorded-demo.html autoplay=true %}</template>
+  </dialog>
+<script>
+  const demoPlayer = document.querySelector('.demo-player');
+  document.querySelector('[data-watch-demo]').addEventListener('click', event => {
+    if (!demoPlayer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    demoPlayer.append(demoPlayer.querySelector('template').content.cloneNode(true));
+    demoPlayer.showModal();
+  });
+  demoPlayer.addEventListener('close', () => demoPlayer.querySelector('iframe')?.remove());
+</script>

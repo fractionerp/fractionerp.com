@@ -23,7 +23,7 @@ form: true
       <p>Follow a job from quote to invoice. Watch now or talk it through with me.</p>
       <div class="demo-options">
         <a class="pill demo-jump" href="#demo-request">Request a call or demo ↓</a>
-        <a class="demo-watch" href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">
+        <a class="demo-watch" data-watch-demo href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">
           <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="var(--ink)"/><path fill="white" d="M15 11.5 25 18 15 24.5Z"/></svg>
           <span>Watch the recorded demo<small>No sign-up needed</small></span>
         </a>
@@ -58,18 +58,5 @@ form: true
       %}
     </section>
   </div>
-  <dialog class="demo-player" aria-label="Recorded Fraction ERP demo">
-    <form method="dialog"><button autofocus>Close video ×</button></form>
-    <template>{% include recorded-demo.html autoplay=true %}</template>
-  </dialog>
+  {% include demo-player.html %}
 </main>
-<script>
-  const demoPlayer = document.querySelector('.demo-player');
-  document.querySelector('.demo-watch').addEventListener('click', event => {
-    if (!demoPlayer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    demoPlayer.append(demoPlayer.querySelector('template').content.cloneNode(true));
-    demoPlayer.showModal();
-  });
-  demoPlayer.addEventListener('close', () => demoPlayer.querySelector('iframe')?.remove());
-</script>
