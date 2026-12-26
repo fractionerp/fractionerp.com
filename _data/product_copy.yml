@@ -83,6 +83,11 @@ contracts:
     image: Quote-V3
     alt: Sales order with customer details, line items, quantities, prices and due dates
     caption: Check quantities, prices and due dates against the customer’s order.
+  - title: Quoted value
+    image: /assets/img/product/kpi-quoted-value.webp
+    preview_height: 1010
+    alt: Monthly value of quotes created from January to December, with the highest total in October
+    caption: See how much work you quoted for each month, across the business or for one customer.
   - label: Quote conversion
     image: /assets/img/product/kpi-quote-conversion.webp
     preview_height: 1010
@@ -1194,11 +1199,6 @@ erp-key-performance-indicators:
     preview_height: 1010
     alt: Monthly order intake peaking in October, with month and year totals
     caption: October brought in the most new work. Compare it with what you invoiced that month.
-  - title: Quoted value
-    image: /assets/img/product/kpi-quoted-value.webp
-    preview_height: 1010
-    alt: Monthly value of quotes created from January to December, with the highest total in October
-    caption: See how much work you quoted for each month, across the business or for one customer.
   - title: Quote conversion
     image: /assets/img/product/kpi-quote-conversion.webp
     preview_height: 1010
@@ -1209,6 +1209,11 @@ erp-key-performance-indicators:
     preview_height: 1010
     alt: Monthly on-time delivery rate dipping below 70% in August and recovering to 96% in October
     caption: Delivery performance dipped in August. Filter by customer to see who was affected.
+  - title: Quality
+    image: /assets/img/product/kpi-quality.webp
+    preview_height: 1010
+    alt: Monthly costs from non-conformance reports, with a year-to-date quality cost ratio of 1.55%
+    caption: Quality costs peaked in August. Compare the monthly cost of non-conformance across customers.
   index_title: What can you measure?
   index_intro: Pin up to six KPIs and reports to your dashboard. Each manager can keep their own favourites.
   measures:
@@ -1522,6 +1527,11 @@ quality:
   - title: Corrective actions
     image: Quality NCR and CA
     caption: Give each action an owner and a target date. Review the evidence before closing the report.
+  - title: Quality costs
+    image: /assets/img/product/kpi-quality.webp
+    preview_height: 1010
+    alt: Monthly costs from non-conformance reports, with a year-to-date quality cost ratio of 1.55%
+    caption: Costs recorded on each NCR feed straight into the monthly quality figures.
   feature_list_title: Quality management features
   feature_list:
   - title: Standard operating procedures (SOPs)
