@@ -813,3 +813,11 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .sfdc-devices .screen img{border:0;box-shadow:none;max-height:none;border-radius:clamp(8px,1vw,15px)}
 .sfdc-devices .phone-poster img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top;opacity:.72}
 @media(max-width:760px){.sfdc-devices{grid-template-columns:minmax(0,1fr)}}
+
+.views .screen:not([hidden]):has(.assignment-email){display:grid;grid-template-columns:minmax(0,1fr) 28%;column-gap:3%;align-items:center}
+.views .screen:has(.assignment-email) p{grid-column:1/-1;text-wrap:balance}
+.views .assignment-email img{aspect-ratio:920/1160;object-fit:cover;object-position:center 40%}
+@media(max-width:760px){
+  .views .screen:not([hidden]):has(.assignment-email){grid-template-columns:1fr;row-gap:16px}
+  .assignment-email{width:min(100%,320px);margin:auto}
+}

@@ -928,9 +928,12 @@ erp-task-management:
   - image: "/assets/img/tasks-1.png"
     title: Task list
     text: Manage team actions in one view.
-  - image: "/assets/img/blog/7c44e86fd17faa6a48d8e0175aeeaa24/CreateNewTasks.jpg"
-    title: New task
-    text: Assign an action during the production meeting.
+  - label: Assign a task
+    image: /assets/img/product/ncr-task.webp
+    preview_height: 550
+    alt: New task linked to NCR43 with an assignee and a due date for refresher training
+    notification_image: /assets/img/product/task-assignment-email.webp
+    caption: Assign refresher training from NCR43. With notifications enabled, the assignee gets an email with the NCR reference, due date and a link to open the task.
   - image: "/assets/img/blog/7c44e86fd17faa6a48d8e0175aeeaa24/DashboardTasks.jpg"
     title: Dashboard
     text: Check outstanding tasks on your dashboard.

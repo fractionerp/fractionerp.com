@@ -31,6 +31,11 @@
       <a href="{{ screenshot }}" aria-label="Open full-size {{ view.label | default: view.title | downcase | escape }} screenshot">
         <img src="{{ screenshot }}" {% if view.preview_height %}class="screen-preview" style="aspect-ratio:2000 / {{ view.preview_height }}"{% endif %} alt="{{ view.alt | default: view.title | escape }}" {% unless forloop.first %}loading="lazy"{% endunless %}>
       </a>
+      {% if view.notification_image %}
+        <a class="assignment-email" href="{{ view.notification_image | relative_url }}" aria-label="Open full-size task notification email">
+          <img src="{{ view.notification_image | relative_url }}" loading="lazy" alt="Email assigning task 9 for NCR43, with a 31 December 2026 due date and a View task link">
+        </a>
+      {% endif %}
       {% if view.caption or view.text %}<p>{{ view.caption | default: view.text }}</p>{% endif %}
       {% if view.video_url %}
         {% include phone-preview.html video=view %}
