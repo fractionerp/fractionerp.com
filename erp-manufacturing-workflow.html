@@ -1,10 +1,11 @@
 ---
 layout: brand
 permalink: /erp-manufacturing-workflow/
-title: Free ERP Manufacturing Workflow
-description: "Download a practical manufacturing workflow to align sales, purchasing, production, quality and delivery before ERP implementation."
+title: Manufacturing ERP Workflow | Free Process Map | Fraction ERP
+description: Follow a manufacturing order from enquiry and costing through material planning, scheduling, production and dispatch to accounts. Get the one-page workflow PDF.
 keywords: manufacturing workflow, erp workflow, production workflow, manufacturing process map
-image: /assets/img/implementation-guide.webp
+last_modified_at: 2026-12-26
+image: /assets/img/V3-production-tracking.webp
 redirect_from:
   - /erp-manufacturing-workflow.php
 form: true
@@ -12,14 +13,45 @@ form: true
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>Manufacturing ERP workflow</h1>
-    <p>Follow a customer order from enquiry to invoice.</p>
+    <p>Follow one order from enquiry to invoice. See where sales, purchasing and the shop floor share the same information.</p>
+    <div class="actions"><a class="pill" href="#workflow-request">Get the workflow PDF ↓</a></div>
   </div></div>
-<section class="wrap enquiry"><div><h2>One order, start to finish</h2><p>Download the workflow and mark where your team retypes information, waits for an update or switches spreadsheets.</p>
-<p><a href="{{ '/' | relative_url }}#order">Follow a job online →</a></p></div>
-<div class="form-panel">{% include forms/hubspot-content.html
-      target="manufacturing-workflow-form"
-      form_id="62895e64-92ee-49af-9cf0-8a491fc47e1f"
-      lead_source_detail="Downloaded: ERP Manufacturing Workflow"
-      redirect_url="/lead-magnet-success/"
-    %}</div></section>
+
+  <figure class="wrap order-map" aria-labelledby="map-caption">
+    <ol aria-label="Manufacturing workflow">
+      <li><a href="{{ '/sales-order-management-software/' | relative_url }}">Enquiry<small>Cost and quote</small></a></li>
+      <li><a href="{{ '/sales-order-management-software/' | relative_url }}#sales-orders">Sales order<small>Confirm the order</small></a></li>
+      <li><a href="{{ '/works-orders/' | relative_url }}">Works order<small>Define the job</small></a></li>
+      <li class="map-branch">
+        <a href="{{ '/production-scheduling-software/' | relative_url }}">Scheduling<small>People and machines</small></a>
+        <a href="{{ '/mrp-software/' | relative_url }}">Materials<small>Stock and purchasing</small></a>
+      </li>
+      <li><a href="{{ '/shopfloor-data-capture-software/' | relative_url }}">Production<small>Make and inspect</small></a></li>
+      <li><a href="{{ '/shipping/' | relative_url }}">Dispatch<small>Ship the parts</small></a></li>
+      <li><a href="{{ '/invoicing/' | relative_url }}">Invoice<small>Send to accounts</small></a></li>
+    </ol>
+    <figcaption id="map-caption">Select a stage to explore it in Fraction.</figcaption>
+  </figure>
+
+  <section class="wrap enquiry workflow-guide" id="guide" aria-labelledby="guide-title">
+    <div>
+      <small>Example · 24 drive flanges</small>
+      <h2>The lathe’s free. Is the steel here?</h2>
+      <p>The customer accepts your quote for 24 flanges. The parts and operations you used to cost the job now tell the team what to buy and what to schedule.</p>
+      <p>There are 18 blanks in stock. Purchasing orders the other six while the planner checks when the lathe and operator are both free.</p>
+      <p>Once all 24 flanges pass inspection and ship, the delivery note becomes the basis for the invoice. The figures go straight to accounts.</p>
+      <p><a class="more" href="{{ '/' | relative_url }}#order">Follow the job on screen{% include link-arrow.html %}</a></p>
+    </div>
+    <div class="form-panel" id="workflow-request">
+      <h2 id="guide-title">Get the one-page workflow</h2>
+      <p>We’ll email you the PDF. Print it out and mark where your team waits for updates or enters the same details twice.</p>
+      {% include forms/hubspot-content.html
+         target="manufacturing-workflow-form"
+         form_id="62895e64-92ee-49af-9cf0-8a491fc47e1f"
+         lead_source_detail="Downloaded: ERP Manufacturing Workflow"
+         submit_text="Email me the workflow"
+         redirect_url="/lead-magnet-success/"
+      %}
+    </div>
+  </section>
 </main>

@@ -616,3 +616,40 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
   .buyer-table td small{display:block;margin-bottom:6px}
   .buyer-cost .price-sample table{font-size:.8125rem;table-layout:fixed;overflow-wrap:anywhere}
 }
+
+/* Order routing, with concurrent capacity and material checks */
+.order-map{padding-block:clamp(28px,4vw,48px)}
+.order-map ol{--gap:clamp(16px,2vw,30px);display:grid;grid-template-columns:repeat(3,1fr) 1.22fr repeat(3,1fr);align-items:center;gap:var(--gap);list-style:none;padding:0;margin:0}
+.order-map li{position:relative;min-width:0}
+.order-map a{display:block;background:white;border:1px solid var(--line);border-radius:10px;padding:14px 2px;text-align:center;font-size:clamp(.875rem,1.3vw,1rem)}
+.order-map a:hover,.order-map a:focus-visible{border-color:var(--blue)}
+.order-map small{display:block;margin-top:5px;font:400 clamp(.75rem,1vw,.875rem) Albert,sans-serif;letter-spacing:0}
+.order-map li:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:var(--gap);height:1px;background:#95abc4}
+.order-map .map-branch{display:grid;gap:14px}
+.order-map .map-branch a{background:#eaf1f9;border-color:#ccdaea;position:relative}
+.order-map .map-branch::before,.order-map li.map-branch::after{content:"";position:absolute;top:calc(25% - 3.5px);height:calc(50% + 7px);width:calc(var(--gap)/2);border:1px solid #95abc4;background:none}
+.order-map .map-branch::before{right:100%;border-right:0;border-radius:6px 0 0 6px}
+.order-map li.map-branch::after{left:100%;border-left:0;border-radius:0 6px 6px 0}
+.order-map li:nth-child(3)::after{width:calc(var(--gap)/2)}
+.order-map li:nth-child(5)::before{content:"";position:absolute;right:100%;top:50%;height:1px;width:calc(var(--gap)/2);background:#95abc4}
+.order-map figcaption{border:0;padding:0;display:block;text-align:center;margin-top:16px;color:#50627a;font:400 .875rem Albert,sans-serif;letter-spacing:0}
+.workflow-guide{border-top:1px solid var(--line);grid-template-columns:1fr 1fr;align-items:center;scroll-margin-top:16px}
+.workflow-guide h2{margin-block:10px 18px}
+.workflow-guide .form-panel p:first-of-type{margin-bottom:20px}
+.workflow-guide>div:first-child p+p{margin-top:16px}
+@media(max-width:1050px){
+  .order-map ol{grid-template-columns:1fr;max-width:500px;margin:auto;--gap:18px}
+  .order-map li:not(.map-branch) a{display:flex;align-items:center;justify-content:space-between;padding:11px 16px}
+  .order-map li:not(.map-branch) small{margin:0}
+  .order-map li:not(:last-child)::after{left:50%;top:100%;height:var(--gap);width:1px}
+  .order-map li:nth-child(3)::after{height:9px}
+  .order-map .map-branch{grid-template-columns:1fr 1fr}
+  .order-map .map-branch::before,.order-map li.map-branch::after{left:calc(25% - 3.5px);width:calc(50% + 7px);height:9px;border:1px solid #95abc4;background:none}
+  .order-map .map-branch::before{top:-9px;border-bottom:0;border-radius:6px 6px 0 0}
+  .order-map li.map-branch::after{top:100%;border-top:0;border-radius:0 0 6px 6px}
+  .order-map li:nth-child(5)::before{top:-9px;left:50%;width:1px;height:9px}
+}
+@media(max-width:820px){
+  .workflow-guide{grid-template-columns:1fr;gap:28px;max-width:520px}
+  .workflow-guide .form-panel{grid-row:1}
+}

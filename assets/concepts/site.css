@@ -451,3 +451,6 @@ strong{font-weight:500}
   .hybrid nav .brand span{width:22px}
   .hybrid nav .pill{padding-inline:14px}
 }
+.workflow-resource{display:block;width:fit-content;margin:18px auto 0;color:#50627a;font-size:.875rem;font-weight:400}
+.workflow-resource:hover{text-decoration:underline}
+.workflow-resource .link-arrow{width:.75em;height:.75em;color:#929ca9}
