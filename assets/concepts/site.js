@@ -224,3 +224,19 @@ if (preferences) {
   });
 }
 })();
+
+for (const modes of document.querySelectorAll('.screen-modes')) {
+  const link = modes.parentElement.querySelector('a');
+  const image = link.querySelector('img');
+  const options = modes.querySelectorAll('button');
+  for (const option of options) {
+    option.addEventListener('click', () => {
+      for (const button of options) {
+        button.setAttribute('aria-pressed', String(button === option));
+      }
+      link.href = image.src = option.dataset.src;
+      modes.querySelector('small').textContent = option.dataset.scale;
+    });
+  }
+  modes.hidden = false;
+}
