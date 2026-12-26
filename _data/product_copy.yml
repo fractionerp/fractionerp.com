@@ -242,9 +242,9 @@ works-orders:
     alt: Works order list showing quantities completed, parts allocation and target ship dates
     caption: Find urgent job S23/1. All the parts are allocated and the target ship date matches the due date.
   - label: Job details
-    image: V3-Works-Order-detail
-    alt: Works order showing the part, quantities and production operations
-    caption: Check the parts and operations for this job before work starts.
+    image: /assets/img/product/drive-flange-works-order.webp
+    alt: Urgent works order S23/1 for 24 drive flanges showing material allocations, operators and scheduled times
+    caption: Check who’s running each operation and when the last flange is due off the machine.
   - label: Routing
     image: V3-Works-Order-edit-route
     alt: Editing the routing for an individual works order
@@ -1717,9 +1717,13 @@ engineering:
   - [Unit cost, £24.00]
   screens:
   - title: Costing
-    image: V3-BOM-job-costing
+    image: /assets/img/product/drive-flange-costing.webp
+    alt: Drive flange BOM with setup, machining and material costs by batch size
+    caption: Double the batch from 24 to 48 and the setup cost per flange falls from £2.50 to £1.25.
   - title: Works order
-    image: V3-Works-Order-detail
+    image: /assets/img/product/drive-flange-works-order.webp
+    alt: Scheduled turning, boring, drilling and broaching operations for 24 drive flanges
+    caption: Follow the job from the first turning operation to the final keyway.
   - title: Progress
     image: V3-production-tracking
   details: From drawing to inspection

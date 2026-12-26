@@ -13,21 +13,21 @@
   link: Explore bills of materials
   url: /bill-of-materials-software/
 - label: Works Orders
-  example: Sales order confirmed. We schedule 24 flanges on the CNC lathe under WO–1042.
+  example: We raise works order S23/1 for 24 flanges. All four operations are scheduled.
   action: Check materials
-  image: V3-Works-Order-detail
-  alt: Works order with the parts and operations needed for production
+  image: product/drive-flange-works-order
+  alt: Urgent works order S23/1 for 24 drive flanges with allocated parts and scheduled operations
   link: Explore works orders
   url: /works-orders/
 - label: Materials
-  example: We have 18 blanks in stock. A purchase order covers the six we need.
+  example: We had 18 blanks in stock. The other six have arrived and all 24 are allocated.
   action: Start production
-  image: V3-MRP-screen
-  alt: Material requirements planning in Fraction
+  image: product/demand
+  alt: MRP showing 24 steel blanks and 24 parallel keys allocated to S23/1
   link: Explore MRP and purchasing
   url: /purchasing/
 - label: Production
-  example: All 24 blanks are in. The team machines the flanges and checks the finished parts.
+  example: The team machines the flanges and checks the finished parts.
   action: Dispatch order
   image: V3-production-tracking
   alt: Production tracking across works orders
