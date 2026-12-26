@@ -3,19 +3,51 @@ layout: brand
 title: "Compare ERP Systems for Manufacturing | Fraction ERP"
 description: "Compare Fraction ERP with Statii, MRPeasy, EMAX and Fitfactory. Review manufacturing features, pricing models and what to test in a software demo."
 keywords: compare manufacturing ERP, ERP comparison, Statii alternative, MRPeasy alternative, EMAX alternative, Fitfactory alternative, best manufacturing ERP, ERP for manufacturers
-last_modified_at: 2026-10-23
+last_modified_at: 2026-12-26
 image: /assets/img/V3-production-tracking.webp
 ---
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>Compare manufacturing ERP systems</h1>
-    <p>Take the same job to every demo. Ask each supplier to cost it, schedule it and deal with a late delivery.</p>
+    <p>Take the same job to every demo. Change the quantity, bring the delivery forward and see what happens next.</p>
   </div></div>
 
-  <div class="wrap directory" id="comparisons">
+  <section class="wrap comparison-links" id="comparisons" aria-label="Compare Fraction with another system">
+    {% assign competitors = site.pages | where: 'layout', 'erp-comparison' | sort: 'supplier' %}
+    {% for competitor in competitors %}
+      <a href="{{ competitor.url | relative_url }}">
+        <h2>Fraction vs {{ competitor.supplier }}{% include link-arrow.html %}</h2>
+        <p>{{ competitor.intro }}</p>
+      </a>
+    {% endfor %}
+  </section>
+  <section class="wrap sales-prices" id="how-to-choose" aria-labelledby="job-test">
+    <div>
+      <small>Demo checklist · 24 drive flanges</small>
+      <h2 id="job-test">Now ask for 48 by Friday.</h2>
+      <p>Start with a quote for 24 parts. Double the quantity and keep the delivery date. Ask each supplier to make the change on screen.</p>
+      <p>Keep an eye on how often someone has to type the same information twice.</p>
+    </div>
+    <div class="price-sample">
+      <strong>Four things to check</strong>
+      <ol>
+        <li><a href="{{ '/bill-of-materials-software/' | relative_url }}#costing">Costing{% include link-arrow.html %}</a> Does the setup cost per part fall?</li>
+        <li><a href="{{ '/mrp-software/' | relative_url }}#example">Materials{% include link-arrow.html %}</a> Is there enough free stock for 48?</li>
+        <li><a href="{{ '/production-scheduling-software/' | relative_url }}#schedule">Scheduling{% include link-arrow.html %}</a> Which other orders will move?</li>
+        <li><a href="{{ '/reports/' | relative_url }}#example">Dispatch{% include link-arrow.html %}</a> If 30 ship today, where do the remaining 18 appear?</li>
+      </ol>
+    </div>
+  </section>
+  <section class="wrap calibration-audit">
+    <h2>What does the first year cost?</h2>
+    <p>Count office users and operators separately. Ask each supplier to include setup, data imports, training, support and any devices you need on the shop floor.</p>
+    <p><a class="more" href="{{ '/pricing/' | relative_url }}">See Fraction pricing{% include link-arrow.html %}</a></p>
+  </section>
+  <div class="wrap directory">
     <section><h2>Switching ERP</h2>
-      {% assign options = 'Statii,MRPeasy,E-Max,Fitfactory' | split: ',' %}
-      {% for option in options %}<a href="{{ option | downcase | remove: '-' | prepend: '/' | append: '-alternative/' | relative_url }}">Fraction vs {{ option }}{% include link-arrow.html %}</a>{% endfor %}
+      <a href="{{ '/data-import/' | relative_url }}">What can we import?{% include link-arrow.html %}</a>
+      <a href="{{ '/erp-implementation-guide/' | relative_url }}">How long will it take?{% include link-arrow.html %}</a>
+      <a href="{{ '/case-studies/' | relative_url }}">Customer stories{% include link-arrow.html %}</a>
     </section>
     <section><h2>Moving from Excel</h2>
       <a href="{{ '/spreadsheet-assessment/' | relative_url }}">Check spreadsheet readiness{% include link-arrow.html %}</a>
@@ -28,13 +60,5 @@ image: /assets/img/V3-production-tracking.webp
       <a data-assessment-cta="compare_erp" href="{{ '/erp-assessment/' | relative_url }}">Do we need ERP?{% include link-arrow.html %}</a>
     </section>
   </div>
-  <div class="wrap reading" id="how-to-choose">
-    <h2>What happens when the plan changes?</h2>
-    <p>Ask to see an urgent job fitted into a full day. Which other orders move? Can the team still inspect everything before the shift ends?</p>
-    <p><a href="{{ '/' | relative_url }}#schedule">Try that scenario in Fraction →</a></p>
-    <h2>What does the first year cost?</h2>
-    <p>Count office users and shop floor operators separately. Ask what the subscription covers, then add training, migration and any extra consultancy.</p>
-    <p><a href="{{ '/pricing/' | relative_url }}">Calculate your monthly cost →</a></p>
-  </div>
 </main>
-{% include brand-close.html %}
+{% include brand-close.html title="Bring us the job you’re comparing." text="We’ll work through it with you in Fraction, including the last-minute changes." %}
