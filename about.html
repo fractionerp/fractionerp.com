@@ -1,34 +1,56 @@
 ---
 layout: brand
 permalink: /about/
-title: "About Fraction ERP | UK manufacturing ERP since 2019"
-description: "Founded in 2019 and used by about 35 UK manufacturers. Built and supported in Newcastle by people who run a factory on it."
-last_modified_at: 2026-11-15
+title: "About Fraction ERP | Manufacturing software built in Newcastle"
+description: "How a scheduling problem led Patrick Chester to build Fraction ERP, and how his team at Oiltech Bearings uses it to run production today."
+last_modified_at: 2026-12-26
 image: /assets/img/team/patrick-about.webp
 footer_phone: false
-faqs:
-  - question: How long have you been going?
-    answer: Fraction was founded in 2019. We launched to other manufacturers in 2021.
-  - question: Is the business stable?
-    answer: About 35 UK manufacturers use Fraction, and revenue has roughly doubled each year. Patrick Chester, our founder, is also managing director of Oiltech Bearings. His own manufacturing business depends on Fraction every day.
-  - question: What happens to our data?
-    answer: Every plan includes automatic daily backups, and you can export your data to Excel at any time.
 ---
 <main id="main">
-  <div class="dark"><div class="wrap intro">
-    <h1>It started with a scheduling problem.</h1>
-    <p>In 2015, Patrick Chester needed to plan production around two constraints at once. His ERP couldn’t do it.</p>
-  </div></div>
+  <div class="dark">
+    <div class="wrap intro post-heading">
+      <small>About Fraction</small>
+      <h1>It started with a scheduling problem.</h1>
+      <p>A machine is free on Tuesday. The person who can run it is busy until Thursday. When can you promise delivery?</p>
+    </div>
+  </div>
 
-  <article class="wrap reading">
-    <img class="founder" src="{{ '/assets/img/team/patrick-about.webp' | relative_url }}" alt="Patrick Chester, founder of Fraction ERP">
-    <h2>Two seats. One expensive meeting.</h2>
-    <p>Patrick worked in engineering operations. When he saw the price for two scheduling seats, he decided to build a better tool himself.</p>
-    <p>The first version ran alongside the existing ERP. It handled bills of materials, scheduling, tracking and inspection.</p>
-    <h2>Then he needed the rest of the system.</h2>
-    <p>In 2018 Patrick started a manufacturing business. This time he wanted to run the whole operation on the same software. He founded Fraction in 2019, and the first paying customers went live in 2021.</p>
-    <p>Today, Patrick runs <a href="{{ '/case-studies/oiltech/' | relative_url }}">Oiltech Bearings</a> using Fraction. Our team in Newcastle builds and supports the software.</p>
-    <p><a href="{{ '/contact/' | relative_url }}">Talk to the team ↗</a></p>
+  <article class="wrap story-lead about-story">
+    <div>
+      <h2>Two seats. One expensive meeting.</h2>
+      <p>In 2015, Patrick Chester was managing operations at an engineering company. Its ERP couldn’t schedule two constraints at once. Then came the price for two scheduling licences.</p>
+      <p>Patrick decided there and then to build a better tool. The first version ran alongside the existing ERP, handling bills of materials, scheduling, job tracking and inspection.</p>
+      <p>When Patrick started Oiltech Bearings in 2018, he wanted to run the whole business on the same system. He founded Fraction in 2019. The first paying customers went live in 2021.</p>
+    </div>
+    <img src="{{ '/assets/img/oiltech-bearing-ndt.jpg' | relative_url }}" alt="An operator at Oiltech Bearings inspecting a bearing with an ultrasonic probe" width="907" height="1210">
   </article>
+
+  <section class="about-production">
+    <div class="wrap reading">
+      <h2>So, can we do Tuesday?</h2>
+      <p>At Oiltech, the team can now check the machine and the operator together. If Thursday is the first slot that works, they can see what that means for inspection and dispatch before they give the customer a date.</p>
+      <p>Patrick still runs Oiltech on Fraction. When a job changes halfway through production, he gets to use the software from the other side of the demo.</p>
+      <div class="about-links">
+        <a href="{{ '/production-scheduling-software/' | relative_url }}#schedule">Try the scheduling example{% include link-arrow.html %}</a>
+        <a href="{{ '/case-studies/oiltech/' | relative_url }}">See how Oiltech works{% include link-arrow.html %}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap about-people">
+    <h2>The people behind Fraction</h2>
+    <p>We build and support Fraction in Newcastle upon Tyne.</p>
+    <div class="story-grid">
+      {% for person in site.data.team %}
+        <div>
+          <img src="{{ person.image | relative_url }}" loading="lazy" alt="" width="96" height="96">
+          <h3>{{ person.name }}</h3>
+          <p>{{ person.role }}</p>
+        </div>
+      {% endfor %}
+    </div>
+    <a class="more" href="{{ '/contact/' | relative_url }}">Talk to the team{% include link-arrow.html %}</a>
+  </section>
+  {% include brand-close.html title="What makes a job tricky for you?" text="Bring an example to your demo. Patrick will show you how he’d handle it in Fraction." %}
 </main>
-{% include brand-close.html %}
