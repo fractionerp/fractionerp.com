@@ -1283,7 +1283,7 @@ erp-key-performance-indicators:
   cta_text: 'Use live ERP data to monitor on-time delivery, NCR rates and production
     performance.'
 reports:
-  h1: Manufacturing Reports and Business Intelligence
+  h1: Reports
   intro: Drill into the data behind your manufacturing operation and export the information
     needed to make better decisions.
   bullets:

@@ -1245,8 +1245,8 @@ erp-key-performance-indicators:
   cta: What do you check first each morning?
   invite: We’ll show you how to bring those figures together on your dashboard.
 reports:
-  heading: Manufacturing reports
-  intro: Open a report to see the latest orders, shipments and shop floor records. Check what’s changed today, then export the detail when you need it.
+  heading: Reports
+  intro: See what’s happening across your business today. Check sales, supplier spend, stock levels, production and quality in real time.
   index_title: Find the report you need
   index_intro: Save up to six reports and KPIs as dashboard favourites. Your shortcuts follow you across devices.
   measures:
