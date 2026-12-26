@@ -1,6 +1,9 @@
 .scheduling .views .stages{max-width:760px}
 .views .stages button{align-self:stretch;width:auto;font-size:clamp(.8125rem,1.3vw,1rem);padding:12px 4px;overflow-wrap:anywhere}
 .views .screen img{max-height:640px;object-fit:contain}
+.views .screen img.screen-preview{object-fit:cover;object-position:top}
+.views .stages:has(button:nth-child(4)){max-width:680px}
+@media(max-width:580px){.views .stages:has(button:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
 .example,.capabilities,.directory,.reading,.enquiry,.rates{padding-block:var(--section-gap,52px)}
 .example h2{text-align:center}
 .example ol{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:0;list-style:none;margin:34px 0 0;counter-reset:stage}
@@ -777,7 +780,7 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .customer-story cite:has(img){display:flex;align-items:center;gap:14px}
 .customer-story cite img{border-radius:50%;object-fit:cover}
 
-.views .screen:has(.screen-modes){max-width:1024px;margin-inline:auto}
+.views .screen:has(.screen-modes,.screen-preview,img[src*="/product/"]){max-width:1024px;margin-inline:auto}
 .screen-modes:not([hidden]){display:flex;align-items:center;justify-content:flex-end;margin-bottom:12px}
 .screen-modes [role=group]{display:flex;border:1px solid var(--line);border-radius:24px;padding:3px;background:white}
 .screen-modes button{display:grid;place-items:center;width:40px;height:34px;border-radius:20px;color:#50627a}

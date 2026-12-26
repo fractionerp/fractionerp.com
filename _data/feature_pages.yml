@@ -127,6 +127,10 @@ parts-and-inventory:
   - image: "/assets/img/V3-stock-alert.webp"
     title: Stock alerts
     text: See parts that need attention.
+  - title: Kitting
+    image: /assets/img/product/kitting.webp
+    alt: Sales and works orders with allocation and picking progress by due date
+    caption: Check which parts are reserved and which still need picking for each order.
   - image: "/assets/img/V3-manage-stock.webp"
     title: Stock management
     text: Adjust and review inventory records.
@@ -336,11 +340,17 @@ purchasing:
     text: Link faulty or incorrect supplied materials to return workflows and purchasing
       records.
   screenshots:
-  - image: "/assets/img/V3-MRP-screen.webp"
-    title: Material demand
-    text: Check how much each job needs before combining requirements.
+  - title: Demand
+    image: /assets/img/product/demand.webp
+    preview_height: 766
+    alt: Material requirements for a drive flange with 24 keys and 24 steel blanks allocated
+    caption: The urgent job has all 24 blanks and keys allocated. The highlighted rows show shortages on other jobs.
+  - title: Purchase orders
+    image: /assets/img/product/purchase-orders.webp
+    alt: Purchase order list with supplier names, values, approvals and late orders
+    caption: See which orders need approval and which suppliers to chase.
   - image: "/assets/img/V3-Purchase-Order.webp"
-    title: Purchase orders
+    title: Order details
     text: Create and approve supplier orders.
   - image: "/assets/img/V3-Email-Purchase-Order.webp"
     title: Email POs
@@ -742,9 +752,10 @@ traceability:
   - title: Customer shipment records
     text: Know which serials and batches were shipped to each customer.
   screenshots:
-  - image: "/assets/img/V3-manage-stock.webp"
-    title: Stock transactions
-    text: Trace movement through inventory.
+  - title: Traceability
+    image: /assets/img/product/traceability.webp
+    alt: Batch and serial numbers with source references, quantities and expiry dates
+    caption: Look up a batch or serial number to see what’s available, allocated or already shipped.
   - image: "/assets/img/V3-Works-Order-detail.webp"
     title: Production links
     text: Connect traceability to works orders.
@@ -874,9 +885,10 @@ invoicing:
   - title: Reduce admin time
     text: Remove repetitive invoice entry and keep records consistent across systems.
   screenshots:
-  - image: "/assets/img/Invoice accounts integration.webp"
-    title: Accounts integration
-    text: Connect invoices to accounting software.
+  - title: Invoices and credits
+    image: /assets/img/product/invoices.webp
+    alt: Invoices and credits with delivery notes, contract references and Sage and Xero indicators
+    caption: Trace an invoice back to its delivery note and sales order.
   - image: "/assets/img/Invoice from shipments.webp"
     title: Invoice from shipment
     text: Raise invoices from despatch data.
@@ -1214,17 +1226,21 @@ dashboard:
   video_text: A short walkthrough of how the exception tiles, drill-downs and daily
     meeting view work in practice.
   screenshots:
-  - image: "/assets/img/dashboard-overview.webp"
-    title: Dashboard overview
-    text: 'The exception tiles your team opens every morning: late jobs, stock alerts,
-      outstanding POs and quality tasks.'
-  - image: "/assets/img/dashboard-stock-alert.webp"
-    title: Stock alerts
-    text: Parts below minimum level, with a direct link to the purchase order screen.
-  - image: "/assets/img/dashboard-search.webp"
-    title: Global search
-    text: Find any part, contract or order from anywhere in the system without navigating
-      menus.
+  - title: Dashboard
+    image: /assets/img/product/dashboard.webp
+    preview_height: 865
+    alt: Dashboard tiles showing late jobs, stock alerts, open quotes and outstanding tasks
+    caption: Open a red figure to see the records that need attention.
+  - title: Production Board
+    image: /assets/img/product/production-board.webp
+    preview_height: 580
+    alt: Production shortcuts for time recording, kitting, procedures and stock counts
+    caption: Start a job, pick parts or check a procedure from the shop floor.
+  - title: Sales Board
+    image: /assets/img/product/sales-board-light.webp
+    dark_image: /assets/img/product/sales-board-dark.webp
+    alt: Sales Board showing revenue, order intake, average order value and quoted value
+    caption: Compare orders received with revenue for the same period. Filter by customer, region or account manager.
   related_title: Also in Fraction ERP
   related:
   - title: Sales Analytics
@@ -1310,6 +1326,10 @@ reports:
     text: Export report data when your team needs spreadsheet analysis or external
       sharing.
   screenshots:
+  - title: Reports
+    image: /assets/img/product/reports.webp
+    alt: Report library with favourites for outstanding items, shop floor logs and NCR analytics
+    caption: Star up to six reports and KPIs to open them from your dashboard.
   - image: "/assets/img/sfdc-report.webp"
     title: SFDC report
     text: Review captured shop floor data.

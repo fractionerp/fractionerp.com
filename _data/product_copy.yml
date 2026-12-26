@@ -69,10 +69,16 @@ contracts:
     text: Create the sales order and email the acknowledgement.
   workflow_summary: Six steps. No retyping. No spreadsheets in between.
   screens:
-  - label: Contracts
-    image: Contracts-V3
-    alt: Contracts register showing sales orders, customer references and production status
-    caption: Switch between enquiries, quotes and sales orders to see where each job stands.
+  - title: Orders
+    image: /assets/img/product/sales-orders.webp
+    preview_height: 617
+    alt: Sales orders with quote numbers, order values and production status
+    caption: Match sales order S23 to quote Q14 and see that the job is in production.
+  - title: Quotes
+    image: /assets/img/product/quotes.webp
+    preview_height: 580
+    alt: Four open quotes showing customer references, values and dates
+    caption: Check the date and value of each outstanding quote.
   - label: Sales order
     image: Quote-V3
     alt: Sales order with customer details, line items, quantities, prices and due dates
@@ -230,10 +236,11 @@ works-orders:
   heading: Works orders
   intro: Make to order or replenish stock. Give the shop floor the drawings, materials and instructions for each job, then follow progress operation by operation.
   screens:
-  - label: Works orders
-    image: V3-Works-Order-register
-    alt: Works order register with production quantities, dates and job status
-    caption: Find a job by customer or PO reference and check when production is due to finish.
+  - title: Works orders
+    image: /assets/img/product/works-orders.webp
+    preview_height: 1179
+    alt: Works order list showing quantities completed, parts allocation and target ship dates
+    caption: Find urgent job S23/1. All the parts are allocated and the target ship date matches the due date.
   - label: Job details
     image: V3-Works-Order-detail
     alt: Works order showing the part, quantities and production operations
@@ -538,6 +545,12 @@ health-safety-software:
     - Record who uses each substance and how
     - Track reviews and approvals
 risk-assessment-software:
+  screens:
+  - title: Risk assessments
+    image: /assets/img/product/risk-assessments.webp
+    preview_height: 580
+    alt: Risk assessment register with scores, review dates and training sign-offs
+    caption: See how many people have signed off each assessment and when the next review is due.
   heading: Risk assessments
   intro: See how each control changes the risk. Keep the assessment, review date and team sign-offs together in Fraction.
   feature_list_title: Risk assessment features
@@ -828,9 +841,11 @@ shipping:
   heading: Dispatch
   intro: Ship what’s ready. Fraction uses the same shipment details for box labels, customer emails and automatic invoicing. Your dashboard KPIs update as you dispatch.
   screens:
-  - label: Shipments due
-    image: V3-Shipments
-    caption: See which orders are due to leave.
+  - title: Shipments
+    image: /assets/img/product/shipments.webp
+    preview_height: 571
+    alt: Six deliveries against one sales order with invoice and certificate of conformity links
+    caption: One order, six deliveries. Open the invoice or certificate for each shipment.
   - label: Create shipment
     image: V3-Create-Shipments
     caption: Choose the lines and quantities leaving today. The balance stays on the sales order.
@@ -1319,14 +1334,15 @@ mrp:
   cta: What holds up your jobs?
   invite: Tell us how you manage materials. We’ll show you how to spot a shortage before work starts.
   screens:
-  - title: MRP demand
-    image: V3-MRP-screen
-    alt: Material demand, available stock and purchase orders by works order
-    caption: See which jobs need each part and what’s already on order.
-  - title: Stock
-    image: V3-stock-alert
-    alt: Stock alerts in Fraction ERP
-    caption: Check which parts need attention before production starts.
+  - title: Demand
+    image: /assets/img/product/demand.webp
+    preview_height: 766
+    alt: Material requirements for a drive flange with 24 keys and 24 steel blanks allocated
+    caption: The urgent job has all 24 blanks and keys allocated. The highlighted rows show shortages on other jobs.
+  - title: Forecast
+    image: /assets/img/product/forecast.webp
+    alt: Expanded inventory forecast for drive flange DF-1042 showing the linked works order and sales order
+    caption: The customer needs 24 flanges. There are none on the shelf, but all 24 are in production.
   - title: Purchasing
     image: V3-Purchase-Order
     alt: Purchase order with supplier and part details
@@ -1396,9 +1412,14 @@ stock:
   - title: Stock alerts
     image: V3-stock-alert
     caption: Check low stock against upcoming demand before placing another order.
-  - title: Purchase order
-    image: V3-Purchase-Order
-    caption: Confirm the supplier, price and delivery date for the missing parts.
+  - title: Purchase orders
+    image: /assets/img/product/purchase-orders.webp
+    alt: Purchase order list with supplier names, values, approvals and late orders
+    caption: See which orders need approval and which suppliers to chase.
+  - title: Kitting
+    image: /assets/img/product/kitting.webp
+    alt: Sales and works orders with allocation and picking progress by due date
+    caption: Check which parts are reserved and which still need picking for each order.
   - title: Inventory
     image: V3-manage-stock
     caption: Check the stock balance and where the parts are held.
@@ -1546,6 +1567,11 @@ sales-analytics:
   heading: Sales analytics
   intro: See who’s placing orders, who’s gone quiet and how much of your revenue depends on a handful of customers. Included with Pro.
   screens:
+  - title: Sales Board
+    image: /assets/img/product/sales-board-light.webp
+    dark_image: /assets/img/product/sales-board-dark.webp
+    alt: Sales Board showing revenue, order intake, average order value and quoted value
+    caption: Compare orders received with revenue for the same period. Filter by customer, region or account manager.
   - title: Sales by customer
     image: sales-report
     caption: Check individual customer totals in the Sales by Customer report.

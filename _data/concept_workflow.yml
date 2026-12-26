@@ -8,8 +8,8 @@
 - label: Engineering
   example: We cost the materials and machining time. The customer accepts the quote.
   action: Raise works order
-  image: V3-BOM-main-screen
-  alt: Bill of materials showing parts and manufacturing operations
+  image: product/drive-flange
+  alt: Drive flange DF-1042 with a steel blank, a parallel key and four machining operations
   link: Explore bills of materials
   url: /bill-of-materials-software/
 - label: Works Orders
