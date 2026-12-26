@@ -328,21 +328,16 @@ works-orders:
   invite: Tell us about a recent job. We’ll show you how to handle the same changes in Fraction.
 shop-floor-data-capture:
   heading: Shop floor data capture
-  intro: Operators record time and progress at the machine. The office sees it live. Every plan includes unlimited shop floor data capture (SFDC) users at no extra cost.
+  intro: Operators record time and progress at the machine. The office sees it live.
   screens:
-  - label: Start a job
-    image: V3-SFDC
-    alt: Shop floor data capture screen for starting an operation
-    caption: Choose the operation and start recording time against the works order.
-    video_label: Start a job on your phone
-    video_poster: /assets/img/mobile-erp-sfdc.webp
-    video_duration: "0:16"
-    video_embed: https://player.mediadelivery.net/embed/853500/d03a7830-68ca-4ce2-9434-74f46182662c?autoplay=true
-    video_url: https://player.mediadelivery.net/play/853500/d03a7830-68ca-4ce2-9434-74f46182662c
-  - label: Active jobs
-    image: V3-SFDC-list
-    alt: Active shop floor sessions in Fraction ERP
-    caption: See who’s working on each job without interrupting the operator.
+  - label: Work centres
+    image: /assets/img/product/sfdc-workcentres.webp
+    alt: Five active work centres with Injection Moulding Machine 1 over its planned time
+    caption: See which machines are running and spot jobs that have gone over their planned time.
+  - label: Operators
+    image: /assets/img/product/sfdc-operators.webp
+    alt: Operator status board showing four active operators, one over planned time
+    caption: Check who’s working on a job and who might need help with an overrun.
   - label: Progress
     image: V3-production-tracking
     alt: Production tracking screen showing progress across works orders

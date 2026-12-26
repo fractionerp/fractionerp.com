@@ -796,3 +796,13 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .screen-modes button:hover{background:#eaf1f9}
 .screen-modes button[aria-pressed=true]{color:white;background:var(--ink)}
 .screen-modes svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+
+.sfdc-operator,.sfdc-supervisor{text-align:center}
+.sfdc-operator{padding-block:var(--section-gap,48px)}
+.sfdc-operator>p{margin:12px auto 0}
+.sfdc-devices{display:grid;grid-template-columns:minmax(0,1fr) 21%;column-gap:3%;align-items:center}
+.sfdc-devices .views{width:100%;padding-bottom:0}
+.sfdc-devices .screen>a{display:block;background:#10151d;padding:clamp(7px,1vw,15px);border-radius:clamp(15px,2vw,30px);box-shadow:0 12px 30px #13294a24}
+.sfdc-devices .screen img{border:0;box-shadow:none;max-height:none;border-radius:clamp(8px,1vw,15px)}
+.sfdc-devices .phone-poster img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top;opacity:.72}
+@media(max-width:760px){.sfdc-devices{grid-template-columns:minmax(0,1fr)}}

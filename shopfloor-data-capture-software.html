@@ -2,10 +2,47 @@
 layout: feature
 title: "Shop Floor Data Capture Software | Fraction ERP"
 description: "Shop floor data collection for manufacturers. Record times, quantities and inspection results at the machine, with unlimited SFDC users on every plan."
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 keywords: shop floor data capture software, SFDC manufacturing, production tracking, shop floor visibility, manufacturing ERP, real-time production data
 redirect_from:
   - /shop-floor-data-capture/
-image: /assets/img/sfdc-full.jpg
+image: /assets/img/product/sfdc-active.webp
 feature_key: shop-floor-data-capture
+content_before_screens: true
+phone:
+  video_label: Start a job on your phone
+  video_poster: /assets/img/mobile-erp-sfdc.webp
+  video_duration: "0:16"
+  video_embed: https://player.mediadelivery.net/embed/853500/d03a7830-68ca-4ce2-9434-74f46182662c?autoplay=true
+  video_url: https://player.mediadelivery.net/play/853500/d03a7830-68ca-4ce2-9434-74f46182662c
+tablet_views:
+  - label: In progress
+    image: /assets/img/product/sfdc-active.webp
+    alt: Saw operation in progress on works order S14/1 with a timer and stop and complete controls
+    caption: Check the instructions, record setup time and see how much time is left on the job.
+  - label: Home
+    image: /assets/img/product/sfdc-home.webp
+    alt: Tablet home screen with large buttons for shop floor tasks
+    caption: Open a job, check a kit or find a standard operating procedure from the same tablet.
+  - label: Sign in
+    image: /assets/img/product/sfdc-pin.webp
+    alt: Operator selection and four-digit PIN keypad on a shared tablet
+    caption: Operators select their name and enter a PIN to start work on a shared device.
+  - label: Parts
+    image: /assets/img/product/sfdc-parts.webp
+    alt: Required parts, allocated quantities and stock locations for the P200 pump assembly
+    caption: Check which parts the job needs, how many are allocated and where to find them.
+  - label: BOM updates
+    image: /assets/img/product/sfdc-bom.webp
+    alt: Operator requesting extra setup time for a four-jaw chuck on works order S14/1
+    caption: Flag a change for the next run, such as extra setup time to fit a four-jaw chuck.
 ---
+<section class="wrap sfdc-operator" aria-labelledby="operator-heading">
+  <h2 id="operator-heading">Designed for the shop floor.</h2>
+  <p>Every plan includes unlimited shop floor data capture (SFDC) users at no extra cost.</p>
+  <div class="sfdc-devices">
+    {% include concept-feature-views.html views=page.tablet_views gallery="tablet" %}
+    {% include phone-preview.html video=page.phone %}
+  </div>
+</section>
+<h2 class="wrap sfdc-supervisor">See what’s running across the shop floor.</h2>

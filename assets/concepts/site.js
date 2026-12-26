@@ -139,7 +139,7 @@ document.addEventListener('keydown', event => {
 const stages = document.querySelectorAll('.stages button');
 function showStage(stage) {
   if (closeVideo) closeVideo(false);
-  for (const button of stages) {
+  for (const button of stage.closest('.stages').querySelectorAll('button')) {
     button.setAttribute('aria-pressed', String(button === stage));
     document.getElementById(button.getAttribute('aria-controls')).hidden = button !== stage;
   }
