@@ -1,20 +1,28 @@
 ---
 layout: brand
-title: "ERP Software for Manufacturing Industries | Fraction ERP"
-description: "Find the right ERP system for your manufacturing business. Explore industry-specific ERP for injection moulding, engineering, and fabrication."
-keywords: manufacturing ERP industries, ERP for manufacturing, injection moulding ERP, engineering ERP, fabrication ERP
+title: ERP for Manufacturing Industries | Fraction ERP
+description: See how Fraction handles repeat machining jobs, fabrication schedules, injection moulding runs and electronics assembly.
 image: /assets/img/V3-production-tracking.webp
+last_modified_at: 2026-12-26
 ---
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>What do you make?</h1>
-    <p>Explore the work that goes into a part, a batch or an assembly.</p>
+    <p>Follow a job through Fraction, from a repeat order for machined parts to a production run of 4,800 caps.</p>
   </div></div>
-  <div class="wrap directory">
-    <section><h2>Precision engineering</h2><p>Machining time, tolerances and inspection records.</p><a href="{{ '/erp-for-engineering/' | relative_url }}">Explore the workflow ↗</a></section>
-    <section><h2>Fabrication</h2><p>Sheet stock, cutting lists and press brake capacity.</p><a href="{{ '/erp-for-fabrication/' | relative_url }}">Explore the workflow ↗</a></section>
-    <section><h2>Injection moulding</h2><p>Tool availability, material demand and cycle times.</p><a href="{{ '/erp-for-injection-moulding/' | relative_url }}">Explore the workflow ↗</a></section>
-    <section><h2>Electronics assembly</h2><p>Component lists, assembly instructions and serial numbers.</p><a href="{{ '/erp-for-electronics/' | relative_url }}">Explore the workflow ↗</a></section>
+  <div class="wrap industry-grid">
+    {% assign keys = 'engineering,fabrication,moulding,electronics' | split: ',' %}
+    {% for key in keys %}
+      {% assign job = site.data.product_copy[key] %}
+      {% assign destination = site.pages | where: 'feature_key', key | first %}
+      <a href="{{ destination.url | relative_url }}">
+        <svg class="industry-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[job.icon] }}"/></svg>
+        <h2>{{ job.name }}{% include link-arrow.html %}</h2>
+        <p>{{ job.intro }}</p>
+        <span class="more">{{ job.question }}</span>
+      </a>
+    {% endfor %}
   </div>
+  <div class="wrap related"><a class="more" href="{{ '/case-studies/' | relative_url }}">Meet our customers{% include link-arrow.html %}</a></div>
 </main>
 {% include brand-close.html %}

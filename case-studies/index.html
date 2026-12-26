@@ -1,20 +1,28 @@
 ---
 layout: brand
-title: "Manufacturing ERP Case Studies | Fraction ERP"
-description: "See how manufacturers use Fraction ERP to reduce admin, improve stock accuracy, and manage production with greater visibility."
-keywords: "manufacturing ERP case studies, MRP case studies, Fraction ERP customers, manufacturing software success stories"
+title: Manufacturing ERP Customer Stories | Fraction ERP
+description: See how Cambridge Rapid, Trinity Precision Engineering and Oiltech Bearings use Fraction for production scheduling, purchasing and repeat work.
 image: /assets/img/cambridge-rapid-factory.webp
 permalink: /case-studies/
+last_modified_at: 2026-12-26
 ---
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>Who uses Fraction?</h1>
-    <p>Three manufacturers. Three different reasons to change.</p>
+    <p>Meet the teams planning sheet metal production, buying material for CNC jobs and making bearings to order.</p>
   </div></div>
-  <div class="wrap directory">
-    <section><h2>Cambridge Rapid</h2><p>See how a sheet metal team plans production.</p><a href="{{ '/case-studies/cambridge-rapid/' | relative_url }}">Read the story ↗</a></section>
-    <section><h2>Trinity Precision Engineering</h2><p>Follow the process from supplier enquiries to ordering materials.</p><a href="{{ '/case-studies/trinity-precision-engineering/' | relative_url }}">Read the story ↗</a></section>
-    <section><h2>Oiltech Bearings</h2><p>One of Fraction’s owners also runs Oiltech. See how the team uses Fraction every day.</p><a href="{{ '/case-studies/oiltech/' | relative_url }}">Read the story ↗</a></section>
+  <div class="wrap story-grid">
+    {% assign stories = site.pages | where: 'layout', 'customer-story' | sort: 'position' %}
+    {% for story in stories %}
+      <a href="{{ story.url | relative_url }}">
+        <img src="{{ story.image | relative_url }}" alt="{{ story.photo_alt }}">
+        <small>{{ story.sector }}</small>
+        <h2>{{ story.company }}</h2>
+        <p>{{ story.summary }}</p>
+        <span class="more">Read the story{% include link-arrow.html %}</span>
+      </a>
+    {% endfor %}
   </div>
+  <div class="wrap related"><a class="more" href="{{ '/industries/' | relative_url }}">Find your industry{% include link-arrow.html %}</a></div>
 </main>
 {% include brand-close.html %}

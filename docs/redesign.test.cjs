@@ -95,3 +95,20 @@ test('KPI and report catalogues pair each title with an icon and explanation', (
     }
   }
 });
+
+test('customer and industry directories link to the full stories and worked examples', () => {
+  for (const [route, grid, count, marker] of [
+    ['case-studies', 'story-grid', 3, 'class="wrap customer-story"'],
+    ['industries', 'industry-grid', 4, 'id="example"']
+  ]) {
+    const directory = read(route + '/index.html').split('class="wrap ' + grid + '"')[1].split('</div>')[0];
+    const destinations = new Set([...directory.matchAll(/href="([^"]+)"/g)].map(match => match[1]));
+    assert.equal(destinations.size, count);
+    for (const href of destinations) {
+      assert.ok(href.startsWith(base.pathname), href);
+      const html = read(href.slice(base.pathname.length) + 'index.html');
+      assert.ok(html.includes(marker), href);
+      assert.equal(html.match(/<h1\b/g)?.length, 1, href);
+    }
+  }
+});

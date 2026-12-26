@@ -1675,40 +1675,70 @@ mobile:
   cta: What would you like to do from the shop floor?
   invite: We’ll show you how a job looks on a phone and what the office sees as it progresses.
 engineering:
+  name: Precision engineering
   heading: ERP for precision engineering
-  intro: Cost a drawing, schedule the machines and keep inspection results with the job.
-  example: A tight tolerance on a repeat job.
-  steps:
-  - Check the BOM and previous costing.
-  - Plan the turning and milling operations.
-  - Record the final inspection against the job.
+  icon: target
+  intro: Quote repeat parts, plan machine and operator time together and keep inspection results with the job.
+  part: 24 drive flanges
+  question: Can we still make it for last year’s price?
+  problem: The drawing hasn’t changed. The steel price has. Copy the previous bill of materials, update the blank cost and check the run time against the last job.
+  decision: One hour of setup costs £60 whether you make one flange or 24. Spread it across the batch before you set the new price.
+  caption: Cost per flange · 24 off
+  rows:
+  - [Material, £12.50]
+  - [Setup per part, £2.50]
+  - [Turning and drilling, £9.00]
+  - [Unit cost, £24.00]
   screens:
-  - title: Works order
-    image: V3-Works-Order-detail
   - title: Costing
     image: V3-BOM-job-costing
+  - title: Works order
+    image: V3-Works-Order-detail
   - title: Progress
     image: V3-production-tracking
-  related:
-  - title: Trinity Precision Engineering
-    url: /case-studies/trinity-precision-engineering/
-  - title: Oiltech Bearings
-    url: /case-studies/oiltech/
-  - title: Works orders
-    url: /works-orders/
-  sections:
-  - title: Quoting repeat work
-    text: Start from a previous bill of materials. Review setup time, cycle time and bought-in parts before you set a price.
-  - title: Tracing a finished part
-    text: Use batch and serial records to link the part you shipped to its production history.
+  details: From drawing to inspection
+  links:
+  - icon: quote
+    title: Bill of materials
+    url: /bill-of-materials-software/
+    text: Price a single part and compare quantity breaks as setup is shared across the batch.
+  - icon: stock
+    title: Bar stock
+    url: /bar-stock-management-software/
+    text: Find the shortest offcut that covers the finished length and the saw cut.
+  - icon: machine
+    title: Scheduling
+    url: /production-scheduling-software/
+    text: Check capacity for turning, milling and inspection before promising a date.
+  - icon: quality
+    title: Inspection records
+    url: /inspection-data/
+    text: Set bore tolerances and record the actual measurement at the machine.
+  - icon: list
+    title: Traceability
+    url: /traceability/
+    text: Trace a finished part back to its work order and material batch.
+  - icon: ratio
+    title: Job costs
+    url: /reports/#production
+    text: Compare the labour and materials you allowed for with what the job took.
+  stories: [/case-studies/trinity-precision-engineering/, /case-studies/oiltech/]
+  cta: Bring a repeat job.
+  invite: We’ll show you how to review the last run before quoting the next one.
 fabrication:
+  name: Fabrication
   heading: ERP for fabricators
-  intro: Follow a batch from sheet stock through cutting, folding and dispatch.
-  example: A batch of folded guards.
-  steps:
-  - Check sheet stock against demand.
-  - Schedule the laser before the press brake.
-  - Record completed quantities at each work centre.
+  icon: machine
+  intro: Check sheet stock, plan cutting and folding in sequence and see which jobs are ready for dispatch.
+  part: 60 folded guards
+  question: The laser’s free. What about the press brake?
+  problem: Cutting takes an hour. Folding takes two. The laser can start at 9 am, but the brake is booked until 2 pm.
+  decision: Starting at 1 pm still gets the guards folded by 4 pm. That leaves the morning free for a rush job and saves four hours of waiting between operations.
+  caption: Revised schedule · Tuesday
+  rows:
+  - [Laser cutting, '13:00 – 14:00']
+  - [Press brake, '14:00 – 16:00']
+  - [Ready for inspection, '16:00']
   screens:
   - title: Materials
     image: V3-MRP-screen
@@ -1716,26 +1746,50 @@ fabrication:
     image: V3-Scheduling
   - title: Shop floor
     image: V3-SFDC
-  related:
-  - title: Cambridge Rapid
-    url: /case-studies/cambridge-rapid/
-  - title: Scheduling
-    url: /production-scheduling-software/
-  - title: Material planning
+  details: From sheet stock to finished guards
+  links:
+  - icon: stock
+    title: Material planning
     url: /mrp-software/
-  sections:
-  - title: Where will the job wait?
-    text: Check capacity at each stage. A clear laser schedule doesn’t help if the press brake is already booked.
-  - title: Keep instructions at the bench
-    text: Give operators the current process and safety documents alongside their work.
+    text: Check how much sheet is free after allowing for other jobs.
+  - icon: spend
+    title: Purchasing
+    url: /purchasing/
+    text: Combine demand for the same grade and thickness before placing an order.
+  - icon: clock
+    title: Production scheduling
+    url: /production-scheduling-software/
+    text: Check the effect on folding and welding when the cutting plan changes.
+  - icon: list
+    title: Works orders
+    url: /works-orders/
+    text: Keep drawings, operation notes and route cards together for each job.
+  - icon: pace
+    title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+    text: See how many parts are cut and how many still need folding.
+  - icon: delivery
+    title: Dispatch
+    url: /shipping/
+    text: Photograph the finished batch and packing before it leaves the workshop.
+  stories: [/case-studies/cambridge-rapid/]
+  cta: Where does work queue up in your shop?
+  invite: We’ll follow a job through the machines you use and check where it has to wait.
 moulding:
+  name: Injection moulding
   heading: ERP for injection moulding
-  intro: Plan material around scrap, check tool availability and follow the run by cavity and cycle.
-  example: A repeat run with a four-cavity tool.
-  steps:
-  - Check the material content and scrap allowance.
-  - Plan the run around the tool and cycle time.
-  - Compare actual output with the quantity ordered.
+  icon: box
+  intro: Plan a run around the mould, the machine and the resin. Track cycles, cavities and usable output with the Moulding Edition.
+  part: 4,800 caps
+  question: How long will the tool be on the press?
+  problem: A four-cavity tool makes four caps every 30 seconds. At full output, that’s 1,200 cycles and ten hours of running time.
+  decision: That’s the starting point. Allow for setup and expected scrap before you book the press and order the resin.
+  caption: Run time before setup and scrap
+  rows:
+  - [Active cavities, 4]
+  - [Cycle time, 30 seconds]
+  - [Output per hour, 480 caps]
+  - [Run time, 10 hours]
   screens:
   - title: Materials
     image: V3-MRP-screen
@@ -1743,20 +1797,84 @@ moulding:
     image: V3-Workcentre-Capacity
   - title: Costing
     image: V3-BOM-job-costing
-  related:
-  - title: Moulding Edition
-    url: /pricing/
-  - title: Bill of materials
+  details: Inside the Moulding Edition
+  links:
+  - icon: machine
+    title: Moulds and tooling
     url: /bill-of-materials-software/
-  - title: Shop floor
+    text: Plan repeat runs with multi-cavity tools and family moulds.
+  - icon: stock
+    title: Material demand
+    url: /mrp-software/
+    text: Use the material content of each part to calculate demand for the run.
+  - icon: ratio
+    title: Scrap allowance
+    url: /works-orders/
+    text: Allow for expected losses when setting the work order quantity.
+  - icon: pace
+    title: Production tracking
     url: /shopfloor-data-capture-software/
-  sections:
-  - title: Plan by tool and cavity
-    text: Account for multi-cavity and family moulds when you plan a run. Include expected scrap in the amount of material
-      you order.
-  - title: From machine to packing
-    text: Track cycles and output, then prepare the packaging and labels for dispatch. Moulding Edition also supports InTouch
-      monitoring.
+    text: Check actual output against the number of good parts ordered.
+  - icon: trend
+    title: Intouch Monitoring
+    url: /manufacturing-integrations/
+    text: Connect the production plan with activity on the moulding machines.
+  - icon: delivery
+    title: Packing and labels
+    url: /shipping/
+    text: Prepare box labels and delivery paperwork for the finished parts.
+  cta: Bring a tool and a cycle time.
+  invite: We’ll plan a run from material demand through to packed parts.
+electronics:
+  name: Electronics assembly
+  heading: ERP for electronics assembly
+  icon: list
+  intro: Check component availability, give the team the right build instructions and trace each finished unit by serial number.
+  part: 50 control boxes
+  question: Can we build all 50 units?
+  problem: Each box needs two connectors. With 80 free in stock, you can build 40 boxes today.
+  decision: Check when the remaining 20 connectors are due before committing to a delivery date for the last ten boxes.
+  caption: Connector demand
+  rows:
+  - [Required, 100]
+  - [Free stock, 80]
+  - [Shortfall, 20]
+  - [Ready to build, 40 units]
+  screens:
+  - title: Components
+    image: V3-BOM-main-screen
+  - title: Shortages
+    image: V3-MRP-screen
+  - title: Assembly
+    image: V3-Works-Order-detail
+  details: From component list to serial number
+  links:
+  - icon: list
+    title: Bill of materials
+    url: /bill-of-materials-software/
+    text: Break the box down into subassemblies, connectors and fixings.
+  - icon: stock
+    title: Material planning
+    url: /mrp-software/
+    text: Check component demand against free stock and incoming orders.
+  - icon: box
+    title: Works orders
+    url: /works-orders/
+    text: Create child work orders for subassemblies ahead of the final build.
+  - icon: approval
+    title: Assembly instructions
+    url: /sop-software/
+    text: Open the approved procedure at the bench and record sign-off.
+  - icon: quality
+    title: Test results
+    url: /inspection-data/
+    text: Record a measurement or a pass or fail result for each check.
+  - icon: target
+    title: Traceability
+    url: /traceability/
+    text: Follow a component batch through production to the units you shipped.
+  cta: Bring a bill of materials.
+  invite: We’ll check what’s available and plan the next build together.
 bar-stock:
   heading: Bar stock management
   intro: You have enough steel in total. Is any one bar long enough for the cut? Fraction checks each length and uses suitable offcuts first.

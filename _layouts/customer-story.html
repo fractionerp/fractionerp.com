@@ -1,0 +1,26 @@
+---
+layout: brand
+---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>{{ page.company }}</h1>
+    <p>{{ page.summary }}</p>
+  </div></div>
+  <article class="wrap customer-story">
+    <div class="story-lead">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.photo_alt }}">
+      <div>
+        <small>{{ page.sector }}</small>
+        <h2>{{ page.question }}</h2>
+        <p>{{ page.background }}</p>
+        <a class="more" href="{{ page.industry_url | relative_url }}">{{ page.industry }}{% include link-arrow.html %}</a>
+      </div>
+    </div>
+    <div class="wrap reading">{{ content }}</div>
+  </article>
+  <div role="navigation" class="wrap related" aria-label="More customer stories">
+    <a class="more" href="{{ '/case-studies/' | relative_url }}">All customer stories{% include link-arrow.html %}</a>
+    <a class="more" href="{{ page.next_story | relative_url }}">{{ page.next_title }}{% include link-arrow.html %}</a>
+  </div>
+</main>
+{% include brand-close.html title=page.cta text=page.invite %}

@@ -1,0 +1,50 @@
+---
+layout: brand
+---
+{% assign job = site.data.product_copy[page.feature_key] %}
+<main id="main">
+  {% include feature-intro.html heading=job.heading intro=job.intro target="example" action="Follow the job" %}
+  <section class="wrap sales-prices" id="example" aria-labelledby="job-title">
+    <div id="setup">
+      <small>Example · {{ job.part }}</small>
+      <h2 id="job-title">{{ job.question }}</h2>
+      <p>{{ job.problem }}</p>
+      <p>{{ job.decision }}</p>
+    </div>
+    <div class="price-sample">
+      <strong>{{ job.part }}</strong>
+      <table>
+        <caption>{{ job.caption }}</caption>
+        <tbody>
+          {% for row in job.rows %}<tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] }}</td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% include concept-feature-views.html views=job.screens %}
+  <section class="wrap industry-details" id="details" aria-label="Related features">
+    <h2>{{ job.details }}</h2>
+    <div class="measure-grid">
+      {% for item in job.links %}
+        <article>
+          <svg class="industry-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[item.icon] }}"/></svg>
+          <h3><a class="more" href="{{ item.url | relative_url }}">{{ item.title }}{% include link-arrow.html %}</a></h3>
+          <p>{{ item.text }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% if job.stories %}
+    <div class="wrap industry-stories">
+      {% for url in job.stories %}
+        {% assign customer = site.pages | where: 'url', url | first %}
+        <a href="{{ url | relative_url }}"><img loading="lazy" src="{{ customer.image | relative_url }}" alt=""><span><small>{{ customer.company }}</small>{{ customer.question }}{% include link-arrow.html %}</span></a>
+      {% endfor %}
+    </div>
+  {% endif %}
+  <div class="wrap related">
+    <a class="more" href="{{ '/industries/' | relative_url }}">All industries{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/features/' | relative_url }}">Explore all features{% include link-arrow.html %}</a>
+  </div>
+</main>
+{% include brand-close.html title=job.cta text=job.invite %}
