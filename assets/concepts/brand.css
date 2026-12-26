@@ -578,3 +578,10 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
   .industry-grid{grid-template-columns:1fr}
   .industry-stories a{gap:12px;padding:12px}
 }
+.implementation.enquiry{grid-template-columns:1fr 1fr}
+.implementation section{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.implementation small{color:var(--blue)}
+.implementation h3{margin:5px 0 0;font-size:1.2rem;font-weight:500;letter-spacing:-.02em}
+.implementation .timing-note{margin-top:24px;font-size:.9rem;color:#50627a}
+.implementation .form-panel>p{margin-bottom:20px}
+@media(max-width:820px){.implementation.enquiry{grid-template-columns:1fr;gap:32px;max-width:560px}}

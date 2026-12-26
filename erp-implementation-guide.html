@@ -1,7 +1,8 @@
 ---
 layout: brand
 title: ERP Implementation Guide for Manufacturers | Fraction ERP
-description: Download a practical ERP implementation guide for manufacturers selecting, preparing for and introducing their first ERP system.
+description: Plan your move to Fraction ERP. Start with new orders or prepare for a full migration with a go-live date. Download the implementation guide for manufacturers.
+last_modified_at: 2026-12-26
 keywords: erp implementation guide, production management software, MRP system, ERP software
 hide_cookie_consent: true
 redirect_from:
@@ -12,14 +13,36 @@ form: true
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>ERP implementation guide</h1>
-    <p>Plan the move while the factory keeps running.</p>
+    <p>Start with the next order or move the whole team across on an agreed date. Both routes keep production running.</p>
   </div></div>
-<section class="wrap enquiry"><div><h2>Where to start</h2><p>Use the guide to organise your data, agree responsibilities and prepare your team for the change.</p>
-</div>
-<div class="form-panel">{% include forms/hubspot-content.html
-            target="implementation-guide-form"
-            form_id="4a432a7b-16c2-4734-8a20-3c2b4af74246"
-            lead_source_detail="Downloaded: ERP Implementation Guide"
-            redirect_url="/lead-magnet-success/"
-          %}</div></section>
+  <section class="wrap enquiry implementation" aria-label="Planning your move to Fraction">
+    <div>
+      <h2>How long does it take?</h2>
+      <section>
+        <small>About a week</small>
+        <h3>Start with new orders</h3>
+        <p>For a small team, pick a day to start putting every new order into Fraction. Finish existing jobs in your current system.</p>
+        <p>Start with the steps you use every day. Add features as you need them, from shop floor time tracking to inspection records.</p>
+      </section>
+      <section>
+        <small>About a month</small>
+        <h3>Move the whole team together</h3>
+        <p>For a larger migration, agree a go-live date. Import your parts, customers and suppliers, then run a familiar job through Fraction with the team.</p>
+        <p>Before switching, check that open sales and purchase orders match your current system.</p>
+        <p><a class="more" href="{{ '/data-import/' | relative_url }}">See what you can import{% include link-arrow.html %}</a></p>
+      </section>
+      <p class="timing-note">These are planning estimates. Allow extra time if your records need tidying or your team needs more practice.</p>
+    </div>
+    <div class="form-panel" id="guide">
+      <h2>Get the implementation guide</h2>
+      <p>Plan what to bring across, who’s responsible and how to prepare your team.</p>
+      {% include forms/hubspot-content.html
+         target="implementation-guide-form"
+         form_id="4a432a7b-16c2-4734-8a20-3c2b4af74246"
+         lead_source_detail="Downloaded: ERP Implementation Guide"
+         submit_text="Get the guide"
+         redirect_url="/lead-magnet-success/"
+      %}
+    </div>
+  </section>
 </main>
