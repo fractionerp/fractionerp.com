@@ -2046,9 +2046,7 @@ bar-stock:
     items:
     - Set a minimum length for offcuts to keep
     - Review shorter pieces marked Scrap Pending before writing them off
-    - Select multiple offcuts to sell or scrap together
-    - text: Create a sales order line for each offcut sold
-      url: /sales-order-management-software/
+    - Select multiple offcuts to scrap together
   - title: Stock counts
     id: counts
     items:
