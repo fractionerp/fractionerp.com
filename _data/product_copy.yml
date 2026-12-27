@@ -2008,6 +2008,20 @@ electronics:
   invite: We’ll check what’s available and plan the next build together.
 bar-stock:
   heading: Bar stock management
+  screens:
+  - title: Bar inventory
+    image: /assets/img/product/bar-inventory.webp
+    preview_height: 650
+    alt: Inventory for steel-bar-100 with one bar in Warehouse A and two in bin B01 in Warehouse B
+    caption: Two bars in bin B01 share a batch number. Each has its own reference so you can track its remaining length separately.
+  - title: BOM cut length
+    image: /assets/img/product/bar-bom.webp
+    alt: Adding 100 mm diameter steel bar to the MF-2010 bill of materials with a cut length of 345
+    caption: Set the finished cut length on the bill of materials. Override the default kerf if the saw cuts a different width.
+  - title: MRP allocation
+    image: /assets/img/product/bar-allocation.webp
+    alt: MRP allocation showing two pieces selected from the bar in Warehouse A and one from a bar in Warehouse B
+    caption: Allocate three whole pieces across two bars. Fraction checks that each cut fits with room for the saw kerf.
   intro: You have enough steel in total. Is any one bar long enough for the cut? Fraction checks each length and uses suitable offcuts first.
   feature_list_title: Bar and linear stock features
   feature_list:
