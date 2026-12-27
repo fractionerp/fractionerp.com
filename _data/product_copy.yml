@@ -465,6 +465,8 @@ purchasing:
   - title: Goods received
     id: receiving
     items:
+    - text: Review goods received notes (GRNs) by purchase order and part
+      url: /purchasing/#goods-received-notes
     - Record part deliveries and supplier delivery references
     - text: Book goods into a location or bin
       url: /parts-and-inventory/#movements
