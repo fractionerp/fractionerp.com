@@ -453,6 +453,7 @@ purchasing:
     items:
     - Combine demand for the same part or keep order lines separate
     - Order from the part record or copy a previous order
+    - Get an alert if the quantity falls below the minimum order quantity (MOQ) or isn’t a multiple of the pack size
     - Edit multiple order lines together
     - Review the exchange rate on a foreign currency order
   - title: Approvals and issue
