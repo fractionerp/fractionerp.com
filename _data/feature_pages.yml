@@ -915,9 +915,10 @@ invoicing:
     preview_height: 612
     alt: Commercial invoice settings showing the HS code, country of origin, quantity and unit price for the drive flanges
     caption: Choose the lines to include, check the HS codes and countries of origin, then enter the delivery terms.
-  - image: "/assets/img/Invoice web accounts.webp"
-    title: Xero
-    text: With auto-sync and “Send as approved” enabled, marking an invoice as Sent in Fraction creates an approved invoice in Xero. When Xero confirms full payment, Fraction marks it as Paid.
+  - title: Xero
+    image: /assets/img/product/invoices-xero.webp
+    alt: Invoices and credits register with green Xero ticks beside INV278 through INV272
+    caption: Green ticks show which invoices have been sent to Xero. With auto-sync and “Send as approved” enabled, marking an invoice as Sent in Fraction creates an approved invoice in Xero. When Xero confirms full payment, Fraction marks the invoice as Paid.
   related:
   - title: Shipping
     url: "/shipping/"
