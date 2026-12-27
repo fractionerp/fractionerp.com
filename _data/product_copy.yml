@@ -2176,6 +2176,21 @@ supplier-rfqs:
   invite: See how to request prices for a real set of parts and turn one reply into an order.
 customer-price-lists:
   heading: Customer price lists
+  screens:
+  - title: Price lists
+    image: /assets/img/product/price-list-register.webp
+    preview_height: 710
+    alt: Price lists for individual customers and groups, with currencies and expired dates in red
+    caption: Filter by part, currency or customer. The UK distributor price list for BRACKET-500 expired on 20 December 2026.
+  - title: Quantity breaks
+    image: /assets/img/product/price-list-bracket.webp
+    preview_height: 1050
+    alt: BRACKET-500 price list editor with four selected customers and four quantity breaks in GBP
+    caption: Choose which customers get the agreed prices and set a minimum quantity for each price. In this example, four or more brackets cost £21 each.
+  - title: Customer PDF
+    image: /assets/img/product/price-list-bracket-pdf.webp
+    alt: BRACKET-500 distributor price list showing validity dates and agreed prices of £34, £32, £33 and £21
+    caption: Customers see the validity dates and price for each quantity break. The BOM reference price stays internal.
   intro: Agree prices by customer, currency and quantity. Prepare the next price change without altering the quotes you’ve already sent.
   feature_list_title: Price list features
   feature_list:
