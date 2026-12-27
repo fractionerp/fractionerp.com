@@ -2109,6 +2109,10 @@ attendance:
 supplier-rfqs:
   heading: Supplier requests for quotation
   screens:
+  - title: From MRP
+    image: /assets/img/product/rfq-mrp.webp
+    alt: Create RFQ with duplicate parts consolidated and all seven fastener suppliers selected
+    caption: Combine five MRP lines into one request for 2,008 M8 × 20 socket head screws. Ask all seven fastener suppliers to quote for the full quantity.
   - title: By category
     image: /assets/img/product/rfq-category.webp
     alt: Supplier category menu with bronze selected and all eligible suppliers included
