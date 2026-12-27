@@ -852,15 +852,35 @@ customer-returns:
     text: Link customer returns to NCRs, corrective actions and traceability records
       when the return points to a wider quality issue.
   screenshots:
-  - image: "/assets/img/V3-manage-stock.webp"
-    title: Stock context
-    text: Keep returns linked to inventory records.
-  - image: "/assets/img/ncr-register.webp"
-    title: Quality links
-    text: Connect returns to quality issues.
-  - image: "/assets/img/V3-Shipments.webp"
-    title: Shipment links
-    text: Trace returns back to customer despatches.
+  - title: Open returns
+    image: /assets/img/product/rma17-list.webp
+    preview_height: 786
+    alt: Open returns list showing RMA000017 for Kestrelbrook Controls against sales order S283
+    caption: Find an open return by its RMA number, sales order or customer reference.
+  - title: Return details
+    image: /assets/img/product/rma17-details.webp
+    preview_height: 1166
+    alt: RMA000017 with six parts from S283 and a note asking for the drawing revision and a mating panel
+    caption: Six brackets don’t sit flush against the mating panel. Record the mismatch and ask the customer to confirm the drawing revision.
+  - title: Authorisation
+    image: /assets/img/product/rma17-authorisation.webp
+    alt: Return authorisation showing the return address, RMA number, quantity and reason for return
+    caption: Print or email the authorisation so the customer knows where to send the brackets and which reference to include.
+  - title: Plan rework
+    image: /assets/img/product/rma17-confirm.webp
+    preview_height: 930
+    alt: Confirmation prompt for a rework order covering six brackets due on 30 December 2026
+    caption: Choose rework for the six brackets and confirm the due date. For replacements, start from the part’s bill of materials.
+  - title: Works order
+    image: /assets/img/product/rma17-order.webp
+    preview_height: 840
+    alt: Return works order RMA000017 awaiting planning with controls to add parts and operations
+    caption: Add the operations needed to correct the fit. Use View Return to check the customer’s original notes.
+  - title: Credit note
+    image: /assets/img/product/rma17-credit.webp
+    preview_height: 1084
+    alt: Credit note form for RMA000017 showing six units at £29.96 each and a restock quantity of zero
+    caption: If you agree a credit instead, review the amount and choose how many items to restock. Here the proposed credit is £179.76 before VAT.
   related:
   - title: Shipping
     url: "/shipping/"
