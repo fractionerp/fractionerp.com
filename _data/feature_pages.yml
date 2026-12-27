@@ -42,12 +42,15 @@ crm:
     image: /assets/img/product/crm-account-terms.webp
     alt: Customer register columns showing country, tax rate, payment terms, currency, bank account, GBP credit limit and account ID
     caption: Check payment terms, currency and credit limits across customer accounts before quoting.
-  - image: "/assets/img/CRM-log-event.webp"
-    title: Log activity
-    text: Record calls, emails and follow-up notes.
-  - image: "/assets/img/CRM-track-tasks.webp"
-    title: Track tasks
-    text: Keep sales actions visible to the team.
+  - title: Log event
+    image: /assets/img/product/crm-alderwick-event.webp
+    alt: Log Event form for a call on the Alderwick Drives activity timeline, with fields for the date, contact and notes
+    caption: Record what you agreed on a call and link the notes to the person you spoke to.
+  - title: Add task
+    image: /assets/img/product/crm-alderwick-task.webp
+    preview_height: 530
+    alt: New Task form with Alderwick Drives as the reference, Chris as the assignee and 7 January 2027 as the due date
+    caption: Ask Chris to find out why orders dropped last quarter. Set a deadline and keep the task linked to Alderwick Drives.
   related:
   - title: Sales Orders
     url: "/sales-order-management-software/"
