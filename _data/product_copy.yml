@@ -988,6 +988,27 @@ customer-returns:
 training-log:
   heading: Training records
   intro: Log a training session once. Fraction updates each employee’s history with what they covered, who trained them and how they got on.
+  screens:
+  - label: Training history
+    image: /assets/img/product/training-history.webp
+    preview_height: 870
+    alt: Alice Turner’s training history showing trainers, procedures and individual competence outcomes
+    caption: Alice needed more practice with dimensional checks in September. In October, her trainer signed her off as competent.
+  - label: Employee timeline
+    image: /assets/img/product/training-timeline.webp
+    preview_height: 990
+    alt: Alice’s development reviews and practice plans with training references and follow-up dates
+    caption: Record what the operator needs to practise and agree a date to review progress.
+  - label: Training log
+    image: /assets/img/product/training-log.webp
+    preview_height: 877
+    alt: Training log with the type filter open and sessions linked to procedures and operations
+    caption: Filter sessions by type or SOP to find the trainer, date and number of attendees.
+  - label: Approved operators
+    image: /assets/img/product/training-operators.webp
+    preview_height: 1012
+    alt: Operations list showing approved operators for each job and the Skills Matrix export button
+    caption: Check who can cover each operation before assigning work. Seven operators are approved for the bandsaw.
   feature_list_title: Training log features
   feature_list:
   - title: Training sessions
