@@ -24,9 +24,20 @@ crm:
     text: Give sales teams visibility of the operational information they need before
       promising dates or chasing work.
   screenshots:
-  - image: "/assets/img/CRM-customer-record.webp"
-    title: Customer record
-    text: Keep customer details and activity together.
+  - title: Activity history
+    image: /assets/img/product/crm-alderwick-activity.webp
+    alt: Alderwick Drives timeline of calls, meetings, emails and notes about drive flange order WO-1042
+    caption: Follow the enquiry through to an order for 24 drive flanges. Harry asked for the order reference on every carton and Tom confirmed delivery to bay 4.
+  - title: Contacts
+    image: /assets/img/product/crm-alderwick-contacts.webp
+    preview_height: 540
+    alt: Four Alderwick Drives contacts covering purchasing, quality, goods in and production planning
+    caption: Find the right person for each question. Priya approved the inspection report format and Rachel confirmed the production schedule.
+  - title: Delivery addresses
+    image: /assets/img/product/crm-alderwick-addresses.webp
+    preview_height: 585
+    alt: Delivery addresses and shipping instructions for Alderwick Drives in Burton, Derby and Nottingham
+    caption: Check delivery instructions for each site. Derby accepts deliveries at bay 4 between 07:30 and 15:00, while Nottingham uses the side entrance for small parcels.
   - title: Account terms
     image: /assets/img/product/crm-account-terms.webp
     alt: Customer register columns showing country, tax rate, payment terms, currency, bank account, GBP credit limit and account ID
