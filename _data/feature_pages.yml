@@ -934,9 +934,10 @@ erp-task-management:
     alt: New task linked to NCR43 with an assignee and a due date for refresher training
     notification_image: /assets/img/product/task-assignment-email.webp
     caption: Assign refresher training from NCR43. With notifications enabled, the assignee gets an email with the NCR reference, due date and a link to open the task.
-  - image: "/assets/img/blog/7c44e86fd17faa6a48d8e0175aeeaa24/DashboardTasks.jpg"
+  - image: /assets/img/product/tasks-dashboard.webp
+    alt: Tasks dashboard showing eight tasks in total, four assigned to me and one of mine overdue
     title: Dashboard
-    text: Check outstanding tasks on your dashboard.
+    text: See how many tasks are assigned to you and how many are overdue.
   related:
   - title: Dashboards
     url: "/erp-dashboard/"

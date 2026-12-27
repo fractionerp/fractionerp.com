@@ -790,6 +790,7 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 @media(max-width:740px){
   .about-principles,.about-pace{grid-template-columns:1fr;gap:20px}
 }
+.views .screen img[src$="/tasks-dashboard.webp"]{max-width:422px;margin-inline:auto;border:0;box-shadow:none}
 
 #customer-quotes{border-top:1px solid var(--line)}
 #customer-quotes blockquote,.customer-story blockquote{margin-inline:0;line-height:1.55}
