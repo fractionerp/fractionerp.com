@@ -2266,6 +2266,31 @@ production-scheduling:
 
 consumables:
   heading: Consumable management
+  screens:
+  - title: Mobile home
+    image: /assets/img/product/consumables-home.webp
+    alt: Mobile home screen with Vend, Replenishment and GRN shortcuts side by side
+    caption: Choose Vend to take items from stock or Replenishment to ask purchasing for more.
+  - title: Issue stock
+    image: /assets/img/product/consumables-vend.webp
+    alt: VEND screen with one black plug selected from bin 3e3e
+    caption: Find the item by part number, description or bin. Enter the quantity and tap Vend Stock to deduct it from stock.
+  - title: Find a part
+    image: /assets/img/product/consumables-list.webp
+    alt: Replenishment list showing abrasives, oil absorbent pads and degreaser with their bin locations
+    caption: Scan the shelf QR code or search the list of parts available for on-demand replenishment.
+  - title: Request stock
+    image: /assets/img/product/consumables-request.webp
+    alt: Search for oil showing three packs of ABS-50 oil absorbent pads selected for bin C-11 in Store B
+    caption: The oil absorbent pads in bin C-11 are running low. Request three packs of 50 from your phone.
+  - title: Request sent
+    image: /assets/img/product/consumables-sent.webp
+    alt: Green confirmation that the replenishment request went to purchasing
+    caption: Once the request goes through, the buyer can review it on the purchasing dashboard.
+  - title: Duplicate check
+    image: /assets/img/product/consumables-duplicate.webp
+    alt: Warning showing a previous request for three packs of ABS-50 and a new request for one
+    caption: If someone requests another pack within seven days, they can see when the first three were requested and decide whether to send another request.
   intro: Keep track of drills, gloves and cutting inserts as they leave stores. When supplies run low, request more from the shop floor.
   feature_list_title: Consumable management features
   feature_list:
