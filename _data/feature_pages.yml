@@ -1021,7 +1021,7 @@ user-management:
   intro: Control who can access each part of your ERP, who can approve key records
     and how shop floor users interact with production data.
   bullets:
-  - Set module-level permissions
+  - Choose which pages each user can open
   - Control approval roles and spend limits
   - Use unlimited free shop floor data capture users
   video:
@@ -1034,19 +1034,25 @@ user-management:
   - title: Scale users as you grow
     text: Add and manage users as your business changes without losing permission
       control.
-  - title: Module permissions
-    text: Choose which modules each user can access with clear role-based settings.
+  - title: Page access
+    text: Select a whole menu, then clear the pages a user doesn’t need.
   - title: Approval control
     text: Set who can approve BOMs, purchase orders and spending decisions.
   - title: Shop floor access
     text: Give operators the access they need without exposing broader ERP administration.
   screenshots:
-  - image: "/assets/img/users.webp"
-    title: User management
-    text: Manage users in one place.
-  - image: "/assets/img/user-2.webp"
-    title: Permissions
-    text: Set module and role access.
+  - label: User roles
+    image: /assets/img/product/user-roles.webp
+    alt: Role switches with SFDC Editor enabled and Administrators disabled
+    caption: Give a shift supervisor the SFDC Editor role so they can correct production time entries without administrator access.
+  - label: Page access
+    image: /assets/img/product/user-page-access.webp
+    alt: Page selections grouped by menu, with Reports ticked under Business and three of seven Home pages selected
+    caption: Choose which pages the supervisor can open. Select Reports under Business, or tick a menu heading to select every page in that menu.
+  - label: User list
+    image: /assets/img/product/users-role-overview.webp
+    alt: Roles and last login columns from the user list with administrator accounts highlighted
+    caption: Review each account’s roles and last login. Highlighted badges show which accounts have administrator access.
   - image: "/assets/img/user-capacity.webp"
     title: User capacity
     text: Plan capacity for key users.
