@@ -349,12 +349,24 @@ purchasing:
     image: /assets/img/product/purchase-orders.webp
     alt: Purchase order list with supplier names, values, approvals and late orders
     caption: See which orders need approval and which suppliers to chase.
-  - image: "/assets/img/V3-Purchase-Order.webp"
-    title: Order details
-    text: Create and approve supplier orders.
-  - image: "/assets/img/V3-Email-Purchase-Order.webp"
-    title: Email POs
-    text: Send purchase orders directly.
+  - title: Order details
+    image: /assets/img/product/po28-details.webp
+    preview_height: 805
+    alt: Approved purchase order PO000028 for 24 EN8 steel blanks due on 6 January 2027
+    caption: Check the quantity, price and delivery date. AH Allen Steel is supplying 24 EN8 blanks at £12 each.
+  - title: Approval log
+    image: /assets/img/product/po28-approval.webp
+    preview_height: 565
+    alt: Activity log showing Admin created the order and approved revision 0 on 27 December 2026
+    caption: See who created the order, who approved it and when.
+  - title: Printed order
+    image: /assets/img/product/po28-print.webp
+    alt: Purchase order PO000028 showing the dimensions of the steel blanks and the £288 subtotal before VAT
+    caption: The supplier’s copy shows the delivery address, material specification and total of £345.60 including VAT.
+  - title: Supplier email
+    image: /assets/img/product/po28-email.webp
+    alt: Supplier email with PO000028 attached and the purchase terms selected
+    caption: Review the message and choose whether to include your terms and conditions with the purchase order PDF.
   related:
   - title: Parts and Inventory
     url: "/parts-and-inventory/"
