@@ -2108,6 +2108,19 @@ attendance:
 
 supplier-rfqs:
   heading: Supplier requests for quotation
+  screens:
+  - title: By category
+    image: /assets/img/product/rfq-category.webp
+    alt: Supplier category menu with bronze selected and all eligible suppliers included
+    caption: Choose a category to invite every eligible supplier to quote for the same parts.
+  - title: One at a time
+    image: /assets/img/product/rfq-invited.webp
+    alt: Three suppliers marked as invited with their currencies and contact names
+    caption: Check who’s already been invited before adding another supplier to the request.
+  - title: RFQ list
+    image: /assets/img/product/rfq-list.webp
+    alt: RFQ list showing three suppliers under RFQ9/1, RFQ9/2 and RFQ9/3
+    caption: Each supplier has a separate request. The shared RFQ9 number keeps all three together.
   intro: Ask suppliers to quote for the same parts, compare prices and delivery dates, then turn the winning RFQ into a purchase order.
   feature_list_title: Supplier RFQ features
   feature_list:
