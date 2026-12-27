@@ -886,12 +886,23 @@ invoicing:
     text: Remove repetitive invoice entry and keep records consistent across systems.
   screenshots:
   - title: Invoices and credits
-    image: /assets/img/product/invoices.webp
-    alt: Invoices and credits with delivery notes, contract references and Sage and Xero indicators
-    caption: Trace an invoice back to its delivery note and sales order.
-  - image: "/assets/img/Invoice from shipments.webp"
-    title: Invoice from shipment
-    text: Raise invoices from despatch data.
+    image: /assets/img/product/inv281-register.webp
+    preview_height: 782
+    alt: Invoice register showing INV281 marked as sent for Alderwick Drives, with links to delivery note DN202608366 and sales order S23
+    caption: Trace invoice INV281 back to the delivery note and sales order without searching for either reference.
+  - title: Sales invoice
+    image: /assets/img/product/inv281-invoice.webp
+    alt: Invoice excerpt for 24 drive flanges at £48 each, with £230.40 VAT and a total of £1,382.40
+    caption: Check the delivered quantity against the invoice. The 24 flanges come to £1,152 before VAT.
+  - title: Customer email
+    image: /assets/img/product/inv281-email.webp
+    alt: Invoice email with customer reference WO-1042 in the subject and INV281 attached as a PDF
+    caption: Review the message and send the invoice PDF to the customer’s accounts team.
+  - title: Export details
+    image: /assets/img/product/inv281-export.webp
+    preview_height: 612
+    alt: Commercial invoice settings showing the HS code, country of origin, quantity and unit price for the drive flanges
+    caption: Choose the lines to include, check the HS codes and countries of origin, then enter the delivery terms.
   - image: "/assets/img/Invoice web accounts.webp"
     title: Xero
     text: With auto-sync and “Send as approved” enabled, marking an invoice as Sent in Fraction creates an approved invoice in Xero. When Xero confirms full payment, Fraction marks it as Paid.

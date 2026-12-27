@@ -1072,7 +1072,7 @@ invoicing:
     from: £10,000 order
     to: £3,000 deposit
     text: Request 30% up front on a proforma invoice. The customer can see what to pay before you buy the material.
-  - title: On dispatch
+  - title: A partial delivery
     from: 24 ordered
     to: 10 invoiced
     text: Only ten flanges left today. Create the invoice from the shipment and leave the other 14 for the next delivery.
