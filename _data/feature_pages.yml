@@ -27,6 +27,10 @@ crm:
   - image: "/assets/img/CRM-customer-record.webp"
     title: Customer record
     text: Keep customer details and activity together.
+  - title: Account terms
+    image: /assets/img/product/crm-account-terms.webp
+    alt: Customer register columns showing country, tax rate, payment terms, currency, bank account, GBP credit limit and account ID
+    caption: Check payment terms, currency and credit limits across customer accounts before quoting.
   - image: "/assets/img/CRM-log-event.webp"
     title: Log activity
     text: Record calls, emails and follow-up notes.
