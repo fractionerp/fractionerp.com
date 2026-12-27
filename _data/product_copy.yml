@@ -2275,10 +2275,6 @@ consumables:
     image: /assets/img/product/consumables-vend.webp
     alt: VEND screen with one black plug selected from bin 3e3e
     caption: Find the item by part number, description or bin. Enter the quantity and tap Vend Stock to deduct it from stock.
-  - title: Find a part
-    image: /assets/img/product/consumables-list.webp
-    alt: Replenishment list showing abrasives, oil absorbent pads and degreaser with their bin locations
-    caption: Scan the shelf QR code or search the list of parts available for on-demand replenishment.
   - title: Request stock
     image: /assets/img/product/consumables-request.webp
     alt: Search for oil showing three packs of ABS-50 oil absorbent pads selected for bin C-11 in Store B
