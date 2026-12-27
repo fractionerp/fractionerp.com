@@ -1053,9 +1053,10 @@ user-management:
     image: /assets/img/product/users-role-overview.webp
     alt: Roles and last login columns from the user list with administrator accounts highlighted
     caption: Review each account’s roles and last login. Highlighted badges show which accounts have administrator access.
-  - image: "/assets/img/user-capacity.webp"
-    title: User capacity
-    text: Plan capacity for key users.
+  - label: User capacity
+    image: /assets/img/product/user-capacity.webp
+    alt: Default User Capacity showing daily start and finish times and weekly hours for five users
+    caption: Set each person’s usual working hours. Finishing at 1 pm instead of 3 pm on Fridays brings Adam’s weekly capacity down from 35 hours to 33.
   related:
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
