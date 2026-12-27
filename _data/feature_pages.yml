@@ -987,9 +987,15 @@ erp-task-management:
   - title: Connect work to operations
     text: Keep task management close to production, quality and commercial records.
   screenshots:
-  - image: "/assets/img/tasks-1.png"
-    title: Task list
-    text: Manage team actions in one view.
+  - label: Task list
+    image: /assets/img/product/tasks-list.webp
+    alt: Open and overdue tasks for Alderwick Drives and corrective actions linked to NCRs, with assignees and due dates
+    caption: See who owns each action and when it’s due. Filter by category or select Overdue to see what needs chasing.
+  - label: Task details
+    image: /assets/img/product/task-ncr42.webp
+    preview_height: 800
+    alt: Open task 8 linked to NCR42 to check the offset and record the first-off diameter after each insert change
+    caption: Open task 8 to check what needs measuring. Add a comment or attach a photo before marking the corrective action complete.
   - label: Assign a task
     image: /assets/img/product/ncr-task.webp
     preview_height: 550
