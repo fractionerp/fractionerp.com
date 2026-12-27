@@ -1,6 +1,6 @@
 ---
 layout: feature
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 content_after_screens: true
 image: /assets/img/calibration-register.webp
 feature_key: calibration-log
@@ -12,16 +12,19 @@ keywords: calibration management software, calibration log, equipment calibratio
 <section class="wrap sales-prices" id="example" aria-labelledby="gauge-heading">
   <div>
     <small>Drive flange · DF-1042</small>
-    <h2 id="gauge-heading">Gauge details on the route card.</h2>
-    <p>Before measuring the first flange, the operator can check which bore gauge to use, when it’s due for calibration and its status when the card was printed.</p>
+    <h2 id="gauge-heading">Spot an expired calibration on the route card.</h2>
+    <p>The drive flange BOM lists two gauges. When the team printed the route card for S23/1, the vernier was current but the CMM’s calibration had expired.</p>
+    <p>Operators can match each gauge to its serial number and check the warning before measuring the first part.</p>
+    <p><a class="more" href="{{ '/assets/img/product/drive-flange-route-gauges.webp' | relative_url }}">View the printed gauge section{% include link-arrow.html %}</a></p>
   </div>
   <div class="price-sample">
-    <strong>Route card · WO-1186</strong>
+    <strong>Route card · S23/1</strong>
     <table>
-      <caption>Printed 7 Dec</caption>
-      <thead><tr><th>Gauge</th><th>Calibration due</th><th>Status at print</th></tr></thead>
+      <caption>Printed 27 Dec 2026 · 08:35</caption>
+      <thead><tr><th>Gauge</th><th>Calibration ID</th><th>Status at print</th></tr></thead>
       <tbody>
-        <tr><th>Bore gauge · BG-17</th><td>9 Dec</td><td>Current</td></tr>
+        <tr><th scope="row">300 mm vernier</th><td>123</td><td>Current</td></tr>
+        <tr><th scope="row">CMM</th><td>FE-037</td><td class="rejected">Expired</td></tr>
       </tbody>
     </table>
   </div>

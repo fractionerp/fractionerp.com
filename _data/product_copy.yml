@@ -754,6 +754,11 @@ calibration-log:
     image: calibration-record
     alt: Equipment details and calibration history for a measuring instrument
     caption: Keep each result, next calibration date and certificate together.
+  - label: BOM gauges
+    image: /assets/img/product/drive-flange-gauges.webp
+    preview_height: 520
+    alt: DF-1042 bill of materials showing current calibration for the 300 mm vernier and expired calibration for CMM FE-037
+    caption: Check the gauges assigned to the drive flange. The red badge flags one expired calibration.
   - label: Excel import
     image: import-calibration-records
     alt: Importing calibration records into Fraction from Excel
@@ -786,7 +791,7 @@ calibration-log:
     items:
     - text: Print gauge IDs and serial numbers on route cards
       url: /works-orders/#route-cards
-    - Show the calibration due date and status at the time of printing
+    - Flag expired calibrations on the printed route card
   related:
   - title: Quality and inspection
     url: /quality/
