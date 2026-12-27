@@ -791,6 +791,8 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
   .about-principles,.about-pace{grid-template-columns:1fr;gap:20px}
 }
 .views .screen img[src$="/tasks-dashboard.webp"]{max-width:422px;margin-inline:auto;border:0;box-shadow:none}
+/* Keep the central SOP panel legible when the tablet screenshot narrows. */
+.views .screen img[src*="/sop-sfdc-"]{height:min(640px,145vw);object-fit:cover}
 
 #customer-quotes{border-top:1px solid var(--line)}
 #customer-quotes blockquote,.customer-story blockquote{margin-inline:0;line-height:1.55}

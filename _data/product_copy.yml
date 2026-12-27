@@ -482,14 +482,31 @@ sop-software:
   heading: Standard operating procedures
   intro: Give operators the current instructions at the machine. When you release a revision, decide whether the team needs to sign off again.
   screens:
-  - label: SOP manager
-    image: sop-manager
-    alt: Standard operating procedures in Fraction ERP
-    caption: Manage procedures, revisions and training in one place.
-  - label: On the shop floor
-    image: mobile-erp-sop
-    alt: Fraction SOPs on a mobile device
-    caption: Open a procedure on your phone while you work.
+  - label: Shop floor
+    image: /assets/img/product/sop-sfdc-light.webp
+    dark_image: /assets/img/product/sop-sfdc-dark.webp
+    alt: Approved DES-01 packing instructions open on job S14/1 in SFDC, with a photo of the divided carton
+    caption: Open the approved procedure from the job in SFDC. Check the packing photo before sealing the carton.
+  - label: Instructions
+    image: /assets/img/product/sop-packing.webp
+    preview_height: 950
+    alt: Approved packing procedure DES-01 with a photo of machined components in separate carton compartments
+    caption: Show the dispatch team how to pack each component so finished faces can’t rub together.
+  - label: SOP register
+    image: /assets/img/product/sop-register.webp
+    preview_height: 950
+    alt: SOP register showing draft and approved procedures, training progress and outstanding sign-offs
+    caption: Filter by department to see which procedures are approved and where training is outstanding.
+  - label: Training
+    image: /assets/img/product/sop-training.webp
+    preview_height: 950
+    alt: Two people trained on revision 0 of DES-01 and three still to sign off
+    caption: Check who has signed off the packing procedure, which revision they read and when.
+  - label: Revision history
+    image: /assets/img/product/sop-history.webp
+    preview_height: 950
+    alt: Revision history showing the first approval of DES-01 on 19 November 2026
+    caption: See who approved the current revision and review the change summary for each release.
   feature_list_title: SOP features
   feature_list:
   - title: Writing procedures
