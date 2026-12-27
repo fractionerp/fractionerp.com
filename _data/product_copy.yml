@@ -881,13 +881,23 @@ shipping:
     alt: Six deliveries against one sales order with invoice and certificate of conformity links
     caption: One order, six deliveries. Open the invoice or certificate for each shipment.
   - label: Create shipment
-    image: V3-Create-Shipments
-    caption: Choose the lines and quantities leaving today. The balance stays on the sales order.
-  - label: Email notification
-    image: V3-Email-Shipments
-    caption: Fraction fills in the customer’s order reference, part numbers, quantities, courier and tracking number. You can attach the delivery note too.
+    image: /assets/img/product/dispatch-create.webp
+    alt: Shipment for sales order S23 with all 24 DF-1042 drive flanges selected for delivery to Alderwick Drives by DHL
+    caption: Choose how many parts to ship, then add the courier, tracking number and box dimensions. All 24 flanges are ready for dispatch.
+  - label: Delivery note
+    image: /assets/img/product/dispatch-delivery-note.webp
+    alt: Delivery note excerpt for DN202608366 showing 24 drive flanges, the customer’s order reference WO-1042 and DHL tracking details
+    caption: The delivery note shows the customer’s order reference, the quantity delivered and the tracking number.
+  - label: Certificate
+    image: /assets/img/product/dispatch-certificate.webp
+    alt: Certificate of conformance excerpt for 24 DF-1042 drive flanges supplied to Alderwick Drives
+    caption: Match the certificate of conformance to the delivery note using the same shipment number, DN202608366.
+  - label: Customer email
+    image: /assets/img/product/dispatch-email.webp
+    alt: Draft shipment notification for WO-1042 listing the part number, quantity, courier and tracking number
+    caption: Review the email before sending it. Fraction fills in the shipment details and you can attach the delivery note.
   examples:
-  - title: Before the courier arrives
+  - title: When only part of the order is ready
     from: 10 flanges
     to: 2 boxes
     text: Use the mobile app to photograph the flanges and how they’re packed. If a box goes missing or arrives damaged, you have a record of what left your factory.
