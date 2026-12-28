@@ -593,18 +593,25 @@ visitor-kiosk:
   screenshots_intro: Follow the visitor journey from self-service registration to
     badge printing and live on-site visibility.
   screenshots:
-  - image: /assets/img/visitor-registration-sign-in.webp
-    title: Sign-in
-    alt: Fraction ERP visitor registration kiosk with visitor details and declaration confirmation
-    text: Visitors enter their details, select who they are visiting and accept your declaration before registering.
-  - image: /assets/img/visitor-registration-badge.webp
-    title: Badge
-    alt: Fraction ERP printable visitor badge showing visitor, company, host, arrival time and vehicle
-    text: Create a clear visitor badge containing the details your team needs for on-site identification.
-  - image: /assets/img/visitor-registration-dashboard.webp
-    title: On site
-    alt: Fraction ERP dashboard showing a live Visitors On Site panel
-    text: See who is currently on site directly from the ERP dashboard without checking a separate system.
+  - title: Sign-in
+    image: /assets/img/product/visitor-registration.webp
+    preview_height: 465
+    alt: Visitor registration form with host selection and a declaration covering site rules and confidentiality
+    caption: Record the visitor’s details, select their host and confirm the site declaration.
+  - title: Badge
+    image: /assets/img/product/visitor-badge.webp
+    alt: Visitor badge for Aisha Patel from Westmere Industrial Supplies, visiting Patrick Chester at 05:16
+    caption: Print a badge with the visitor’s company, host, arrival time and vehicle registration.
+  - title: On site
+    image: /assets/img/product/visitor-current.webp
+    preview_height: 475
+    alt: Five current visitors listed with their companies, hosts, arrival times and sign-out buttons
+    caption: Reception can reprint a label or sign a visitor out from the current list.
+  - title: Dashboard
+    image: /assets/img/product/visitor-dashboard.webp
+    preview_height: 637
+    alt: Visitors On Site panel showing the same five visitors and their hosts on the Fraction dashboard
+    caption: See who’s on site and who they’re visiting without leaving the dashboard.
   related:
   - title: Health and Safety Software
     url: /health-safety-software/
