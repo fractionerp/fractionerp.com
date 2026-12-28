@@ -24,21 +24,26 @@ crm:
     text: Give sales teams visibility of the operational information they need before
       promising dates or chasing work.
   screenshots:
-  - image: "/assets/img/CRM-customer-record.webp"
-    title: Customer record
-    text: Keep customer details and activity together.
-  - image: "/assets/img/CRM-log-event.webp"
-    title: Log activity
-    text: Record calls, emails and follow-up notes.
-  - image: "/assets/img/CRM-track-tasks.webp"
-    title: Track tasks
-    text: Keep sales actions visible to the team.
+  - title: Activity history
+    image: /assets/img/product/crm-alderwick-activity.webp
+    alt: Alderwick Drives timeline of calls, meetings, emails and notes about drive flange order WO-1042
+    caption: Alderwick’s order for 24 flanges includes the buyer’s request for a reference on every carton.
+  - title: Delivery addresses
+    image: /assets/img/product/crm-alderwick-addresses.webp
+    preview_height: 585
+    alt: Delivery addresses and shipping instructions for Alderwick Drives in Burton, Derby and Nottingham
+    caption: The Derby site accepts deliveries at bay 4 between 07:30 and 15:00.
+  - title: Add task
+    image: /assets/img/product/crm-alderwick-task.webp
+    preview_height: 530
+    alt: New Task form with Alderwick Drives as the reference, Chris as the assignee and 7 January 2027 as the due date
+    caption: Chris owns the follow-up on Alderwick’s drop in orders.
   related:
   - title: Sales Orders
     url: "/sales-order-management-software/"
   - title: Sales Analytics
     url: "/manufacturing-sales-analytics/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: Task Management
     url: "/erp-task-management/"
@@ -121,21 +126,26 @@ parts-and-inventory:
     text: Keep drawings, certificates and supporting documents available where your
       team needs them.
   screenshots:
-  - image: "/assets/img/V3-parts-register.webp"
-    title: Parts register
-    text: Manage all parts from one screen.
-  - image: "/assets/img/V3-stock-alert.webp"
-    title: Stock alerts
-    text: See parts that need attention.
-  - image: "/assets/img/V3-manage-stock.webp"
-    title: Stock management
-    text: Adjust and review inventory records.
+  - title: Stock by bin
+    image: /assets/img/product/part-inventory.webp
+    preview_height: 525
+    alt: Inventory for M8X20.SKT showing 40 units in bin A02, 5 in B02 and 54 with no location set
+    caption: Of 99 screws in stock, 40 are in bin A02 and five are in B02. The other 54 have no location assigned.
+  - title: Stock alerts
+    image: /assets/img/product/stock-alert.webp
+    preview_height: 440
+    alt: Filtered stock alert showing minus five units of free stock for Serial-Component-2
+    caption: Stock alerts flag a shortfall of five components.
+  - title: Kitting
+    image: /assets/img/product/kitting.webp
+    alt: Sales and works orders with allocation and picking progress by due date
+    caption: See which parts still need to be picked for each order.
   related:
   - title: MRP & Purchasing
     url: "/purchasing/"
   - title: Traceability
     url: "/traceability/"
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   cta_title: Keep Parts and Stock Records Accurate
   cta_text: Manage part records, stock levels and traceability without separate stock
@@ -217,7 +227,7 @@ works-orders:
     title: Edit routing
     text: Adjust operations and instructions.
   related:
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
@@ -262,7 +272,7 @@ production-scheduling:
     url: "/works-orders/"
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   cta_title: Plan Production Against Real Capacity
   cta_text: Use works order demand, workcentre loading and drag-and-drop changes to
@@ -336,21 +346,31 @@ purchasing:
     text: Link faulty or incorrect supplied materials to return workflows and purchasing
       records.
   screenshots:
-  - image: "/assets/img/V3-MRP-screen.webp"
-    title: MRP forecast
-    text: Review consolidated requirements per part.
-  - image: "/assets/img/V3-Purchase-Order.webp"
-    title: Purchase orders
-    text: Create and approve supplier orders.
-  - image: "/assets/img/V3-Email-Purchase-Order.webp"
-    title: Email POs
-    text: Send purchase orders directly.
+  - title: Demand
+    image: /assets/img/product/demand.webp
+    preview_height: 766
+    alt: Material requirements for a drive flange with 24 keys and 24 steel blanks allocated
+    caption: All 24 blanks and keys are reserved for the urgent job. Other jobs still need materials.
+  - title: Purchase orders
+    image: /assets/img/product/purchase-orders.webp
+    alt: Purchase order list with supplier names, values, approvals and late orders
+    caption: Outstanding approvals and late orders show buyers where to follow up.
+  - title: Order details
+    image: /assets/img/product/po28-details.webp
+    preview_height: 805
+    alt: Approved purchase order PO000028 for 24 EN8 steel blanks due on 6 January 2027
+    caption: AH Allen Steel is supplying 24 EN8 blanks at £12 each.
+  - title: Approval log
+    image: /assets/img/product/po28-approval.webp
+    preview_height: 565
+    alt: Activity log showing Admin created the order and approved revision 0 on 27 December 2026
+    caption: The log records who approved each revision and when.
   related:
   - title: Parts and Inventory
     url: "/parts-and-inventory/"
   - title: Customer Returns
     url: "/customer-returns/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   cta_title: Buy the Right Parts at the Right Time
   cta_text: Let one consolidated MRP forecast per part drive purchasing with fewer
@@ -445,19 +465,11 @@ health-safety-software:
     text: This is not positioned as a full enterprise EHS suite. It is a practical
       health and safety layer for manufacturers who want fewer spreadsheets and
       better control.
-  screenshots:
-  - image: "/assets/img/dashboard-overview.webp"
-    title: Safety records in context
-    text: Keep safety activity visible alongside operational data.
-  - image: "/assets/img/sop-manager.webp"
-    title: Controlled records
-    text: Manage documents and records in a structured system.
-  - image: "/assets/img/V3-production-tracking.webp"
-    title: Manufacturing context
-    text: Connect health and safety records to real production activity.
   related:
   - title: Risk Assessment Software
     url: "/risk-assessment-software/"
+  - title: COSHH register
+    url: "/coshh-register/"
   - title: Visitor Registration
     url: "/visitor-kiosk/"
   - title: SOP Software
@@ -501,16 +513,6 @@ risk-assessment-software:
   - title: Part of a wider safety category
     text: Risk assessments and the COSHH Register are available in the Health and
       Safety category on the Pro plan.
-  screenshots:
-  - image: "/assets/img/dashboard-overview.webp"
-    title: Risk visibility
-    text: Keep safety records visible inside the ERP environment.
-  - image: "/assets/img/V3-production-tracking.webp"
-    title: Shop floor context
-    text: Manage workplace safety records around real operational activity.
-  - image: "/assets/img/sop-manager.webp"
-    title: Controlled documentation
-    text: Keep structured records instead of scattered files.
   related:
   - title: Health and Safety Software
     url: "/health-safety-software/"
@@ -571,18 +573,20 @@ visitor-kiosk:
   screenshots_intro: Follow the visitor journey from self-service registration to
     badge printing and live on-site visibility.
   screenshots:
-  - image: /assets/img/visitor-registration-sign-in.webp
-    title: Self-service visitor registration
-    alt: Fraction ERP visitor registration kiosk with visitor details and declaration confirmation
-    text: Visitors enter their details, select who they are visiting and accept your declaration before registering.
-  - image: /assets/img/visitor-registration-badge.webp
-    title: Visitor badge printing
-    alt: Fraction ERP printable visitor badge showing visitor, company, host, arrival time and vehicle
-    text: Create a clear visitor badge containing the details your team needs for on-site identification.
-  - image: /assets/img/visitor-registration-dashboard.webp
-    title: Live visitors on the ERP dashboard
-    alt: Fraction ERP dashboard showing a live Visitors On Site panel
-    text: See who is currently on site directly from the ERP dashboard without checking a separate system.
+  - title: Sign-in
+    image: /assets/img/product/visitor-registration.webp
+    preview_height: 465
+    alt: Visitor registration form with host selection and a declaration covering site rules and confidentiality
+    caption: Visitors confirm the site rules at reception.
+  - title: Badge
+    image: /assets/img/product/visitor-badge.webp
+    alt: Visitor badge for Aisha Patel from Westmere Industrial Supplies, visiting Patrick Chester at 05:16
+    caption: Aisha’s badge identifies her company and host.
+  - title: Dashboard
+    image: /assets/img/product/visitor-dashboard.webp
+    preview_height: 637
+    alt: Visitors On Site panel showing the same five visitors and their hosts on the Fraction dashboard
+    caption: Five visitors are on site. The dashboard shows who’s hosting each one.
   related:
   - title: Health and Safety Software
     url: /health-safety-software/
@@ -708,17 +712,12 @@ inspection-data:
     text: Create a final inspection report for each work order, combining all captured
       inspection data and photos into one production quality record.
   screenshots:
-  - image: "/assets/img/V3-BOM-main-screen.webp"
-    title: BOM inspection routines
-    text: Apply and adjust inspection requirements on the BOM.
-  - image: "/assets/img/V3-SFDC.webp"
-    title: SFDC inspection capture
-    text: Operators record inspection data during production.
-  - image: "/assets/img/V3-production-tracking.webp"
-    title: Production quality record
-    text: Keep captured checks connected to the work order.
+  - title: Inspection results
+    image: /assets/img/product/flange-inspection.webp
+    alt: Shop floor inspection showing a bore of 34.08 mm outside the 33.95 to 34.05 mm tolerance
+    caption: The operator can see which measurement failed while the job is still at the machine.
   related:
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
@@ -760,15 +759,19 @@ traceability:
   - title: Customer shipment records
     text: Know which serials and batches were shipped to each customer.
   screenshots:
-  - image: "/assets/img/V3-manage-stock.webp"
-    title: Stock transactions
-    text: Trace movement through inventory.
-  - image: "/assets/img/V3-Works-Order-detail.webp"
-    title: Production links
-    text: Connect traceability to works orders.
-  - image: "/assets/img/V3-Shipments.webp"
-    title: Shipment records
-    text: Link batches and serials to customers.
+  - title: Batch search
+    image: /assets/img/product/trace-lookup.webp
+    preview_height: 475
+    alt: Parts Traceability search for 286 showing two shipped batches of KB-420-BK with no stock remaining
+    caption: Two batches supplied all 600 housings on order S286.
+  - title: Batch history
+    image: /assets/img/product/trace-history.webp
+    alt: Transaction log for S286/10-2 showing 250 housings made from resin batch PL-2611-B12 and shipments of 50 and 200 to Kestrelbrook Controls
+    caption: Resin batch PL-2611-B12 went into 250 housings for Kestrelbrook Controls.
+  - title: Delivery note
+    image: /assets/img/product/trace-note.webp
+    alt: Delivery note excerpt for Kestrelbrook Controls listing both batch numbers and quantities against customer order KBC-2612-418
+    caption: The delivery note confirms that 50 of the 400 housings came from batch S286/10-2.
   related:
   - title: Parts and Inventory
     url: "/parts-and-inventory/"
@@ -847,15 +850,21 @@ customer-returns:
     text: Link customer returns to NCRs, corrective actions and traceability records
       when the return points to a wider quality issue.
   screenshots:
-  - image: "/assets/img/V3-manage-stock.webp"
-    title: Stock context
-    text: Keep returns linked to inventory records.
-  - image: "/assets/img/ncr-register.webp"
-    title: Quality links
-    text: Connect returns to quality issues.
-  - image: "/assets/img/V3-Shipments.webp"
-    title: Shipment links
-    text: Trace returns back to customer despatches.
+  - title: Return details
+    image: /assets/img/product/rma17-details.webp
+    preview_height: 1166
+    alt: RMA000017 with six parts from S283 and a note asking for the drawing revision and a mating panel
+    caption: Six brackets from order S283 don’t sit flush against the mating panel.
+  - title: Works order
+    image: /assets/img/product/rma17-order.webp
+    preview_height: 840
+    alt: Return works order RMA000017 awaiting planning with controls to add parts and operations
+    caption: The team can plan the rework against the original return number.
+  - title: Credit note
+    image: /assets/img/product/rma17-credit.webp
+    preview_height: 1084
+    alt: Credit note form for RMA000017 showing six units at £29.96 each and a restock quantity of zero
+    caption: The credit note shows six returned brackets at £29.96 each.
   related:
   - title: Shipping
     url: "/shipping/"
@@ -867,46 +876,8 @@ customer-returns:
   cta_text: Keep return authorisations linked to customer orders, quality records
     and replacement shipment activity.
 training-log:
-  h1: Training Log Software for Manufacturing Teams
-  intro: Quickly log operators' training records and approve completion so training
-    evidence stays connected to the people doing the work.
-  bullets:
-  - Log operator training against people, roles or activities
-  - Approve training completion once the operator has been signed off
-  - Keep training evidence available for supervisors, quality teams and audits
-  sections:
-  - title: Record operator training
-    text: Add a quick training log when an operator has completed training for a
-      process, task, procedure or area of responsibility.
-  - title: Approve completion
-    text: Let authorised users approve the training completion record so the business
-      has a clear sign-off trail instead of relying on informal notes.
-  - title: Keep training evidence together
-    text: Keep operator training history in the same ERP environment as procedures,
-      production and quality records.
-  - title: Support shop floor control
-    text: Give supervisors a practical record of who has been trained, what has been
-      approved and where gaps still need attention.
-  screenshots:
-  - image: "/assets/img/users.webp"
-    title: People records
-    text: Keep training records close to user and operator information.
-  - image: "/assets/img/sop-manager.webp"
-    title: Procedure context
-    text: Connect training evidence to controlled procedures and work instructions.
-  - image: "/assets/img/V3-production-tracking.webp"
-    title: Shop floor context
-    text: Support production control with approved operator training records.
-  related:
-  - title: SOP Software
-    url: "/sop-software/"
-  - title: User Management
-    url: "/user-management/"
-  - title: Shop Floor Data Capture
-    url: "/shopfloor-data-capture-software/"
-  cta_title: Keep Operator Training Records Under Control
-  cta_text: See how Fraction ERP can help you log operator training and approve
-    completion without relying on scattered spreadsheets.
+  h1: Training records
+  intro: Record completed training, individual competence and supporting evidence.
 invoicing:
   h1: Manufacturing Invoicing with Xero, Sage and QuickBooks
   intro: Raise invoices from connected shipping and order data, then push information
@@ -924,20 +895,25 @@ invoicing:
       information.
   - title: Connect accounts
     text: Push invoice information to supported cloud accounting platforms.
-  - title: Keep operations aligned
-    text: Make invoicing part of the same sales, shipping and stock workflow.
+  - title: Request payment up front
+    id: proforma
+    text: Raise a proforma invoice directly from the sales order. Select individual order lines or request a percentage of the contract value. For example, a 30% deposit on a £10,000 order comes to £3,000.
   - title: Reduce admin time
     text: Remove repetitive invoice entry and keep records consistent across systems.
   screenshots:
-  - image: "/assets/img/Invoice accounts integration.webp"
-    title: Accounts integration
-    text: Connect invoices to accounting software.
-  - image: "/assets/img/Invoice from shipments.webp"
-    title: Invoice from shipment
-    text: Raise invoices from despatch data.
-  - image: "/assets/img/Invoice web accounts.webp"
-    title: Cloud accounting
-    text: Reduce duplicate entry into accounts.
+  - title: Invoices and credits
+    image: /assets/img/product/inv281-register.webp
+    preview_height: 782
+    alt: Invoice register showing INV281 marked as sent for Alderwick Drives, with links to delivery note DN202608366 and sales order S23
+    caption: Invoice INV281 links back to the delivery note and sales order.
+  - title: Sales invoice
+    image: /assets/img/product/inv281-invoice.webp
+    alt: Invoice excerpt for 24 drive flanges at £48 each, with £230.40 VAT and a total of £1,382.40
+    caption: The 24 delivered flanges come to £1,152 before VAT.
+  - title: Xero
+    image: /assets/img/product/invoices-xero.webp
+    alt: Invoices and credits register with green Xero ticks beside INV278 through INV272
+    caption: Green ticks identify invoices sent to Xero. Full payments sync back to Fraction.
   related:
   - title: Shipping
     url: "/shipping/"
@@ -968,17 +944,23 @@ erp-task-management:
   - title: Connect work to operations
     text: Keep task management close to production, quality and commercial records.
   screenshots:
-  - image: "/assets/img/tasks-1.png"
-    title: Task list
-    text: Manage team actions in one view.
-  - image: "/assets/img/blog/7c44e86fd17faa6a48d8e0175aeeaa24/CreateNewTasks.jpg"
-    title: Daily meeting
-    text: Capture actions from production reviews.
-  - image: "/assets/img/blog/7c44e86fd17faa6a48d8e0175aeeaa24/DashboardTasks.jpg"
-    title: Task visibility
-    text: See what needs attention.
+  - label: Task list
+    image: /assets/img/product/tasks-list.webp
+    alt: Open and overdue tasks for Alderwick Drives and corrective actions linked to NCRs, with assignees and due dates
+    caption: Overdue actions appear alongside the person responsible.
+  - label: Task details
+    image: /assets/img/product/task-ncr42.webp
+    preview_height: 800
+    alt: Open task 8 linked to NCR42 to check the offset and record the first-off diameter after each insert change
+    caption: Task 8 links the first-off diameter check to NCR42.
+  - label: Assign a task
+    image: /assets/img/product/ncr-task.webp
+    preview_height: 550
+    alt: New task linked to NCR43 with an assignee and a due date for refresher training
+    notification_image: /assets/img/product/task-assignment-email.webp
+    caption: The owner can receive the task and due date by email.
   related:
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: User Management
     url: "/user-management/"
@@ -992,7 +974,7 @@ user-management:
   intro: Control who can access each part of your ERP, who can approve key records
     and how shop floor users interact with production data.
   bullets:
-  - Set module-level permissions
+  - Choose which pages each user can open
   - Control approval roles and spend limits
   - Use unlimited free shop floor data capture users
   video:
@@ -1005,22 +987,25 @@ user-management:
   - title: Scale users as you grow
     text: Add and manage users as your business changes without losing permission
       control.
-  - title: Module permissions
-    text: Choose which modules each user can access with clear role-based settings.
+  - title: Page access
+    text: Select a whole menu, then clear the pages a user doesn’t need.
   - title: Approval control
     text: Set who can approve BOMs, purchase orders and spending decisions.
   - title: Shop floor access
     text: Give operators the access they need without exposing broader ERP administration.
   screenshots:
-  - image: "/assets/img/users.webp"
-    title: User management
-    text: Manage users in one place.
-  - image: "/assets/img/user-2.webp"
-    title: Permissions
-    text: Set module and role access.
-  - image: "/assets/img/user-capacity.webp"
-    title: User capacity
-    text: Plan capacity for key users.
+  - label: User roles
+    image: /assets/img/product/user-roles.webp
+    alt: Role switches with SFDC Editor enabled and Administrators disabled
+    caption: A supervisor can correct shop floor time without administrator rights.
+  - label: Page access
+    image: /assets/img/product/user-page-access.webp
+    alt: Page selections grouped by menu, with Reports ticked under Business and three of seven Home pages selected
+    caption: The supervisor has access to Reports under Business.
+  - label: User capacity
+    image: /assets/img/product/user-capacity.webp
+    alt: Default User Capacity showing daily start and finish times and weekly hours for five users
+    caption: Each person’s working hours feed into capacity planning.
   related:
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
@@ -1049,8 +1034,7 @@ integrations:
       do not have to be re-keyed. <a href="https://fractionerp.com/accounting-integrations/">View accounting integrations</a>.
   - id: manufacturing
     title: Manufacturing integrations
-    text: Connect operational systems such as Intouch Monitoring and Siemens Opcenter
-      where shop floor or machine data needs to support ERP decisions. <a href="https://fractionerp.com/manufacturing-integrations/">View manufacturing integrations</a>.
+    text: Connect Intouch Monitoring to Fraction to see production data alongside works orders. <a href="https://fractionerp.com/manufacturing-integrations/">View manufacturing integrations</a>.
   - id: ecommerce
     title: Ecommerce integrations
     text: Bring webstore orders into Fraction ERP for engineering and manufacturing
@@ -1150,9 +1134,6 @@ manufacturing-integrations:
   - title: Intouch Monitoring
     text: Use Intouch Monitoring integration where production or monitoring data needs
       to support works order visibility and operational decisions in Fraction ERP.
-  - title: Siemens Opcenter
-    text: Fraction ERP can support work order integration workflows with Siemens Opcenter
-      where scheduled jobs need to move between systems.
   - title: Shop floor and machine data
     text: Bring useful operational signals back into the ERP context instead of leaving
       them isolated in a separate production system.
@@ -1202,7 +1183,7 @@ ecommerce-integrations:
     url: "/sales-order-management-software/"
   - title: Inventory & Purchasing
     url: "/purchasing-inventory-software/"
-  - title: Bill of Materials
+  - title: Bill of materials
     url: "/bill-of-materials-software/"
   cta_title: Connect Your Webstore to ERP
   cta_text: Talk to us about ecommerce orders, spare parts, custom parts and the ERP
@@ -1220,12 +1201,15 @@ api-integrations:
     or a custom workflow that goes beyond a standard connector.
   sections:
   - title: Power BI reporting
+    id: power-bi
     text: Use ERP data in Power BI where management reporting, operational dashboards
       or analysis needs to sit outside the ERP interface.
   - title: Zapier automation
+    id: zapier
     text: Use Zapier for simpler workflow automation where a lightweight connection
       between business tools is enough.
   - title: Excel and Python
+    id: excel-python
     text: Export, analyse or automate ERP data using familiar tools where your team
       has an existing reporting or scripting workflow.
   - title: REST API access
@@ -1234,7 +1218,7 @@ api-integrations:
   related:
   - title: Reports
     url: "/reports/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: ERP Integrations
     url: "/integrations/"
@@ -1242,7 +1226,7 @@ api-integrations:
   cta_text: Talk to us about the reporting, automation or API workflow you need to
     connect.
 dashboard:
-  h1: Manufacturing ERP Dashboard
+  h1: Dashboards
   intro: See every exception, alert and overdue item that needs attention — the moment
     you open Fraction ERP.
   bullets:
@@ -1270,17 +1254,21 @@ dashboard:
   video_text: A short walkthrough of how the exception tiles, drill-downs and daily
     meeting view work in practice.
   screenshots:
-  - image: "/assets/img/dashboard-overview.webp"
-    title: Dashboard overview
-    text: 'The exception tiles your team opens every morning: late jobs, stock alerts,
-      outstanding POs and quality tasks.'
-  - image: "/assets/img/dashboard-stock-alert.webp"
-    title: Stock alerts
-    text: Parts below minimum level, with a direct link to the purchase order screen.
-  - image: "/assets/img/dashboard-search.webp"
-    title: Global search
-    text: Find any part, contract or order from anywhere in the system without navigating
-      menus.
+  - title: Dashboard
+    image: /assets/img/product/dashboard.webp
+    preview_height: 865
+    alt: Dashboard tiles showing late jobs, stock alerts, open quotes and outstanding tasks
+    caption: Open a red figure to see the records that need attention.
+  - title: Production Board
+    image: /assets/img/product/production-board.webp
+    preview_height: 580
+    alt: Production shortcuts for time recording, kitting, procedures and stock counts
+    caption: Start a job, pick parts or check a procedure from the shop floor.
+  - title: Sales Board
+    image: /assets/img/product/sales-board-light.webp
+    dark_image: /assets/img/product/sales-board-dark.webp
+    alt: Sales Board showing revenue, order intake, average order value and quoted value
+    caption: Compare orders received with revenue for the same period. Filter by customer, region or account manager.
   related_title: Also in Fraction ERP
   related:
   - title: Sales Analytics
@@ -1329,7 +1317,7 @@ erp-key-performance-indicators:
   related:
   - title: Manufacturing Sales Analytics
     url: "/manufacturing-sales-analytics/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: Reports
     url: "/reports/"
@@ -1339,7 +1327,7 @@ erp-key-performance-indicators:
   cta_text: 'Use live ERP data to monitor on-time delivery, NCR rates and production
     performance.'
 reports:
-  h1: Manufacturing Reports and Business Intelligence
+  h1: Reports
   intro: Drill into the data behind your manufacturing operation and export the information
     needed to make better decisions.
   bullets:
@@ -1352,6 +1340,11 @@ reports:
   sections:
   - title: Production reporting
     text: Review works order performance, operation statistics and production outcomes.
+  - title: Inventory valuation
+    id: inventory-valuation
+    text: See the value of stock on hand, including reserved parts. Use purchase prices for bought-in items and choose planned works order costs or selling prices for manufactured parts.
+  - title: Stock by category
+    text: Review the totals by category, check the individual part values and export either view to Excel. Parts without a price contribute zero.
   - title: Sales reporting
     text: Analyse customer, quote, contract and sales order data from the same ERP
       system.
@@ -1361,19 +1354,29 @@ reports:
     text: Export report data when your team needs spreadsheet analysis or external
       sharing.
   screenshots:
-  - image: "/assets/img/sfdc-report.webp"
-    title: SFDC report
-    text: Review captured shop floor data.
-  - image: "/assets/img/works-order-stats.webp"
-    title: Works order stats
-    text: Analyse production performance.
-  - image: "/assets/img/sales-report.webp"
-    title: Sales report
-    text: Review sales and contract data.
+  - title: Reports
+    image: /assets/img/product/reports.webp
+    alt: Report library with favourites for outstanding items, shop floor logs and NCR analytics
+    caption: Your six favourite reports and KPIs are always close at hand.
+  - label: SFDC logs
+    image: /assets/img/product/report-sfdc-logs.webp
+    preview_height: 1071
+    alt: Shop floor logs showing planned time, recorded duration, variance and operator for each operation
+    caption: Compare recorded time with the estimate for each operation.
+  - label: Work order costs
+    image: /assets/img/product/report-work-order-costs.webp
+    preview_height: 670
+    alt: Work Order Profitability report with parts, labour and total cost variances for completed orders
+    caption: See how much of a cost overrun came from labour and how much came from parts.
+  - label: Sales by customer
+    image: /assets/img/product/report-customer-sales.webp
+    preview_height: 1060
+    alt: Customer sales ranked by value in GBP, led by Westhaven Instruments and Oakwell Motion Systems
+    caption: Sales by customer shows which accounts generated the most revenue.
   related:
   - title: Sales Analytics
     url: "/manufacturing-sales-analytics/"
-  - title: Dashboard
+  - title: Dashboards
     url: "/erp-dashboard/"
   - title: KPIs
     url: "/erp-key-performance-indicators/"

@@ -1,5 +1,15 @@
 ---
+last_modified_at: 2026-12-28
+content_after_screens: true
+image: /assets/img/product/inv281-register.webp
 layout: feature
+documents:
+  - title: Commercial invoice
+    image: /assets/img/product/inv281-commercial.webp
+    alt: Commercial invoice excerpt showing the goods value of £1,152, HS code and UK origin
+  - title: Packing list
+    image: /assets/img/product/inv281-packing.webp
+    alt: Packing list excerpt showing the quantity, net weight and customer reference without prices
 feature_key: invoicing
 title: Manufacturing Invoicing Software | Fraction ERP
 description: Raise invoices from shipments and connect manufacturing invoicing to
@@ -7,3 +17,16 @@ description: Raise invoices from shipments and connect manufacturing invoicing t
 keywords: manufacturing invoicing software, ERP invoicing, Xero integration, Sage
   integration, QuickBooks integration
 ---
+<section class="wrap views invoice-documents" aria-labelledby="export-heading">
+  <h2 id="export-heading">One shipment, two export documents</h2>
+  <p>Compare the same 24 drive flanges on the commercial invoice and packing list for order S23.</p>
+  {% for document in page.documents %}
+    <div class="screen">
+      <h3>{{ document.title }}</h3>
+      {% assign excerpt = document.image | relative_url %}
+      <a href="{{ excerpt }}" aria-label="Open full-size {{ document.title | downcase }} excerpt">
+        <img src="{{ excerpt }}" alt="{{ document.alt }}" loading="lazy">
+      </a>
+    </div>
+  {% endfor %}
+</section>

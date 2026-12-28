@@ -1,14 +1,19 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
+  {% if page.url == "/" %}
+  {% include head.html brand=true %}
+  {% else %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Fraction | {{ page.title }}</title>
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/concepts/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script defer src="{{ '/assets/concepts/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body class="{% if page.challenger %}challenge{% else %}quiet{% endif %}{% if page.hybrid %} hybrid{% endif %}">
+  {% unless page.url == "/" %}
   <div class="compare" role="group" aria-label="Compare homepage concepts">
     {% assign concepts = 'quiet,challenger,three' | split: ',' %}
     {% for concept in concepts %}
@@ -16,21 +21,24 @@
       <a class="switch" href="{{ path | relative_url }}" {% if page.url == path %}aria-current="page"{% endif %}>Concept {{ forloop.index }}</a>
     {% endfor %}
   </div>
+  {% endunless %}
+  <a class="skip-brand" href="#main">Skip to main content</a>
   <header class="dark">
     {% include concept-nav.html %}
     {{ content }}
   </header>
-  <main>
+  <main id="main">
     {% if page.challenger %}
       {% include concept-schedule.html %}
     {% else %}
       <section id="order" class="wrap board" aria-label="Example order">
-        <div class="bar"><strong>Drive flange · 24 units</strong><small>Example　/　WO–1042</small></div>
+        <div class="bar"><strong>Drive flange · 24 units</strong><small>Customer ref　/　WO-1042</small></div>
         <ol class="progress">
           {% if page.hybrid %}
           {% for stage in site.data.concept_workflow %}
           <li {% if forloop.first %}aria-current="step"{% endif %}>
             <button type="button" data-example="{{ stage.example | escape }}" data-action="{{ stage.action | escape }}"
+                    data-url="{{ stage.url | relative_url }}" data-link="{{ stage.link | escape }}"
                     aria-controls="job-detail" aria-label="{{ forloop.index }}. {{ stage.label }}">{{ stage.label }}</button>
           </li>
           {% endfor %}
@@ -43,7 +51,7 @@
           {% assign first_stage = site.data.concept_workflow.first %}
           <div id="job-detail">
             <span role="status">{{ first_stage.example }}</span>
-            <a href="#product">Explore {{ first_stage.label }} ↓</a>
+            <a href="{{ first_stage.url | relative_url }}">{{ first_stage.link }} ↗</a>
           </div>
           <button id="advance" class="pill">{{ first_stage.action }} →</button>
           {% else %}
@@ -53,19 +61,17 @@
         </div>
       </section>
     {% endif %}
+    {% if page.hybrid %}
+    <div id="product" class="wrap">
+      <a class="workflow-resource" href="{{ '/erp-manufacturing-workflow/' | relative_url }}">Get the one-page workflow{% include link-arrow.html %}</a>
+    </div>
+    {% else %}
     <section id="product" class="wrap">
       <div class="lead">
         {% if page.challenger %}<small>02 / Inside Fraction</small><h2>That was one job.<br>Here’s the rest of the factory.</h2>
-        {% else %}<h2>Simple by default.<br>Powerful when needed.</h2>{% endif %}
-        {% if page.hybrid %}
-        <p>From the first enquiry to your accounts, explore how each part of the business works together.</p>
-        {% else %}
+        {% else %}<h2>From quote to dispatch</h2>{% endif %}
         <p>From quoting to dispatch, explore the screens your team uses at each step.</p>
-        {% endif %}
       </div>
-      {% if page.hybrid %}
-        {% include concept-workflow.html %}
-      {% else %}
         {% assign stages = 'Quote|Quote-V3|Build a quote from the parts and operations the job needs.|sales-order-management-software|sales orders,Plan|V3-Scheduling|Check machine capacity and move work between available slots.|production-scheduling-software|scheduling,Make|V3-Works-Order-detail|Open the works order to check parts and operations on the shop floor.|works-orders|works orders,Dispatch|V3-Shipments|Check which orders are ready to ship and create a delivery note.|shipping|shipping' | split: ',' %}
         <div class="stages" role="group" aria-label="Job stages">
           {% for stage in stages %}{% assign fields = stage | split: '|' %}
@@ -80,29 +86,40 @@
           <div class="bar"><p>{{ fields[2] }}</p><a class="more" href="{{ '/' | append: fields[3] | append: '/' | relative_url }}">Explore {{ fields[4] }} ↗</a></div>
         </div>
         {% endfor %}
-      {% endif %}
     </section>
-    {% if page.hybrid %}{% include concept-questions.html %}{% endif %}
+    {% endif %}
     {% if page.hybrid %}
+      <div class="scenario">
+        {% include concept-schedule.html %}
+      </div>
+      {% include concept-questions.html %}
+    <section class="wrap home-industries" aria-labelledby="industries-title">
+      <h2 id="industries-title">What do you manufacture?</h2>
+      <div>
+        {% assign sectors = 'engineering,fabrication,moulding,electronics' | split: ',' %}
+        {% for key in sectors %}
+          {% assign industry = site.data.product_copy[key] %}
+          {% assign destination = site.pages | where: 'feature_key', key | first %}
+          <a href="{{ destination.url | relative_url }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[industry.icon] }}"/></svg>
+            <span>{{ industry.name }}{% include link-arrow.html %}</span>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
     <section id="customers" class="customer-proof wrap">
       <div class="split">
-        <img src="{{ '/assets/img/cambridge-rapid-factory.webp' | relative_url }}" alt="Cambridge Rapid’s sheet metal manufacturing facility" loading="lazy">
-        <div>
-          <small>Cambridge Rapid · Sheet metal fabrication</small>
-          <h2>“You can tell Fraction has been written by people who have actually run an engineering business”</h2>
-          <p>Esther Cornell, Managing Director</p>
-          <a class="more" href="{{ '/case-studies/cambridge-rapid/' | relative_url }}">Read Cambridge Rapid’s story ↗</a>
-        </div>
+        <div class="factory-crop"><img src="{{ '/assets/img/cambridge-rapid-factory.webp' | relative_url }}" alt="Cambridge Rapid’s sheet metal manufacturing facility" loading="lazy"></div>
+        {% include customer-quote.html key="cambridge" inline=true %}
       </div>
       <div class="customer-links">
         <a class="more" href="{{ '/case-studies/' | relative_url }}">All customer stories ↗</a>
-        <a class="more" href="{{ '/industries/' | relative_url }}">Explore by industry ↗</a>
       </div>
       <p class="product-note">One of Fraction’s owners also runs <a href="{{ '/case-studies/oiltech/' | relative_url }}">Oiltech Bearings</a>, where the team puts the software to work every day.</p>
     </section>
     {% else %}
     <section id="factory" class="customer-proof split wrap">
-      <img src="{{ '/assets/img/oiltech-bearing-ndt.jpg' | relative_url }}" alt="An engineer inspecting a bearing at Oiltech" loading="lazy">
+      <img src="{{ '/assets/img/oiltech-bearing-ndt.webp' | relative_url }}" alt="An engineer inspecting a bearing at Oiltech" loading="lazy">
       <div>
         <small>Oiltech Bearings</small>
         {% if page.challenger %}<h2>Our toughest critics work on our shop floor.</h2>{% else %}<h2>We run a manufacturing business too.</h2>{% endif %}
@@ -112,35 +129,51 @@
     </section>
     {% endif %}
     {% if page.hybrid %}
-      <div class="scenario">
-        {% include concept-schedule.html %}
-      </div>
       {% assign core = site.data.pricing.plans.first %}
-      <section id="setup" class="wrap split">
-        <div>
-          <h2>You have a factory to run.</h2>
-          <p>We can split your team’s online training into shorter sessions. Once you’re up and running, you can reach us in Fraction or by email.</p>
-        </div>
-        <div class="cost">
-          <small>{{ core.name }} plan</small>
-          <p><strong><span class="plan-currency">{{ core.currency }}</span><span class="plan-price" data-base-price="{{ core.price }}">{{ core.price }}</span></strong> per user per month</p>
-          <p>Minimum two standard users. UK prices exclude VAT.</p>
-          <a class="more" href="{{ '/pricing/' | relative_url }}">See plans, training and setup costs ↗</a>
+      <section id="setup" class="home-setup" aria-labelledby="setup-title">
+        <div class="wrap setup-overview">
+          <div class="cost">
+            <h2 id="setup-title">What does it cost?</h2>
+            <small>{{ core.name }} plan</small>
+            <p><strong><span class="plan-currency">{{ core.currency }}</span><span class="plan-price" data-base-price="{{ core.price }}">{{ core.price }}</span></strong> per user per month</p>
+            <p>Shop floor data capture users are free. UK prices exclude VAT.</p>
+            <a class="more" href="{{ '/pricing/' | relative_url }}">Compare plans and pricing{% include link-arrow.html %}</a>
+          </div>
+          <dl>
+            {% for benefit in site.data.home_benefits %}
+              <div>
+                <dt>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[benefit.icon] }}"/></svg>
+                  <a href="{{ benefit.url | relative_url }}">{{ benefit.title }}{% include link-arrow.html %}</a>
+                </dt>
+                <dd>{{ benefit.text }}</dd>
+              </div>
+            {% endfor %}
+          </dl>
         </div>
       </section>
     {% endif %}
   </main>
   <div class="dark closing">
     <div class="wrap">
-      <h2>{% if page.challenger or page.hybrid %}Bring us a tricky job.{% else %}See your workflow in Fraction.{% endif %}</h2>
       {% if page.hybrid %}
-      <p>Show us the order that takes three spreadsheets and a phone call. We’ll walk through it together in Fraction.</p>
+      <h2>Bring a job to your demo.</h2>
+      <p>Tell us what you make and where work gets held up. We’ll show you how Fraction handles a similar order.</p>
       {% else %}
+      <h2>See your workflow in Fraction.</h2>
       <p>Walk us through a typical order. We’ll show you how to run it in Fraction.</p>
       {% endif %}
-      <div class="actions"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a></div>
+      <div class="actions">
+        <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
+        {% if page.hybrid %}
+          <a data-watch-demo href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">Watch a recording <span aria-hidden="true">▷</span></a>
+        {% else %}
+          <a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a>
+        {% endif %}
+      </div>
     </div>
   </div>
-  {% if page.hybrid %}{% include concept-footer.html %}{% endif %}
+  {% if page.hybrid %}{% include demo-player.html %}{% include concept-footer.html %}{% endif %}
+  {% if page.url == "/" %}{% include brand-consent.html %}{% endif %}
 </body>
 </html>

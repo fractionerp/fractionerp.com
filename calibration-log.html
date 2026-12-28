@@ -1,9 +1,35 @@
 ---
 layout: feature
+last_modified_at: 2026-12-28
+content_after_screens: true
+image: /assets/img/calibration-register.webp
 feature_key: calibration-log
 title: Calibration Management Software for ISO 9001 | Fraction ERP
-description: Manage calibration schedules, certificates, equipment records and compliance
-  evidence in Fraction ERP.
+description: Track gauge calibration dates and certificates, show gauge status at the time of printing and keep evidence ready for ISO 9001 audits.
 keywords: calibration management software, calibration log, equipment calibration,
   ISO 9001, calibration certificates
 ---
+<section class="wrap sales-prices" id="example" aria-labelledby="gauge-heading">
+  <div>
+    <small>Drive flange · DF-1042</small>
+    <h2 id="gauge-heading">Spot an expired calibration on the route card.</h2>
+    <p>The drive flange BOM lists two gauges. When the team printed the route card for S23/1, the vernier was current but the CMM’s calibration had expired.</p>
+    <p>Operators can match each gauge to its serial number and check the warning before measuring the first part.</p>
+    <p><a class="more" href="{{ '/assets/img/product/drive-flange-route-gauges.webp' | relative_url }}">View the printed gauge section{% include link-arrow.html %}</a></p>
+  </div>
+  <div class="price-sample">
+    <strong>Route card · S23/1</strong>
+    <table>
+      <caption>Printed 27 Dec 2026 · 08:35</caption>
+      <thead><tr><th>Gauge</th><th>Calibration ID</th><th>Status at print</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">300 mm vernier</th><td>123</td><td>Current</td></tr>
+        <tr><th scope="row">CMM</th><td>FE-037</td><td class="rejected">Expired</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="wrap calibration-audit" aria-labelledby="audit-heading">
+  <h2 id="audit-heading">Supporting ISO 9001 audits</h2>
+  <p>Keeping gauge records, results and certificates together helps you maintain your ISO 9001 quality system. When an auditor asks about a part, you can show which gauge it requires, when it was last checked and the certificate for that check.</p>
+</section>

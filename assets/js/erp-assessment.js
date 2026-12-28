@@ -68,7 +68,7 @@
     $('as-result-title').textContent=report.title;$('as-result-summary').textContent=report.summary;
     $('as-verdicts').replaceChildren();[['ERP need',report.need],['Fraction fit',report.fit],['Implementation',report.readiness]].forEach(pair=>{const box=node('div',null,'as-verdict');box.append(node('span',pair[0]),node('strong',pair[1]));$('as-verdicts').append(box);});
     const granted=unlocked();
-    $('as-result-label').textContent=granted?'Your full report · By Fraction ERP':'Your initial outcome · By Fraction ERP';
+    $('as-result-label').textContent=granted?'Your full report':'Your assessment';
     $('as-full-report').hidden=!granted;$('as-contact').hidden=granted;
     if(granted){
     $('as-reasons').replaceChildren(...report.reasons.map(s=>node('li',s)));
@@ -91,14 +91,15 @@
     const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if(!reduced && typeof old.animate==='function')await old.animate([{opacity:1,transform:'translateX(0)'},{opacity:0,transform:'translateX('+(-direction*20)+'px)'}],{duration:120,easing:'ease-in'}).finished.catch(()=>{});
     step=target;
+    if(step==='intro')savedStep=null;
     if(step==='result' && !isComplete())step=path().find(q=>!answers[q.id]).id;
     if(!['intro','result'].includes(step) && !path().some(q=>q.id===step))step=path()[0].id;
     $('as-intro').hidden=step!=='intro';$('as-journey').hidden=['intro','result'].includes(step);$('as-result').hidden=step!=='result';$('as-error').textContent='';
     let focus;
     if(step==='result'){renderResult();focus=$('as-result-title');}
-    else if(step==='intro'){focus=$('as-title');focus.tabIndex=-1;}
+    else if(step==='intro'){updateStart();focus=$('as-title');focus.tabIndex=-1;}
     else{renderQuestion(path().find(q=>q.id===step));focus=$('as-question-title');track('assessment_step_view',{step_id:step});}
-    document.title=(step==='intro'?'Should You Buy an ERP?':step==='result'?'Your ERP Assessment':$('as-step-count').textContent+' · '+chapters[path().find(q=>q.id===step).chapter])+' | Fraction ERP';
+    document.title=(step==='intro'?'Do We Need ERP?':step==='result'?'Your ERP Assessment':$('as-step-count').textContent+' · '+chapters[path().find(q=>q.id===step).chapter])+' | Fraction ERP';
     if(push)history.pushState({assessmentStep:step},'',window.location.pathname+(step==='result'&&unlocked()?'#report':''));
     save();window.scrollTo({top:0,behavior:'instant'});focus.focus({preventScroll:true});
     const incoming=step==='intro'?$('as-intro'):step==='result'?$('as-result'):$('as-scene');
@@ -111,10 +112,23 @@
     const form=$('assessment-report-form');form.reset();form.querySelector('button[type=submit]').disabled=false;form.querySelector('.fraction-form-status').textContent='';
   }
   try{const stored=JSON.parse(sessionStorage.getItem(key));if(stored){answers=model.sanitise(stored.answers||{},data);savedStep=stored.step;finishedSignature=typeof stored.finishedSignature==='string'?stored.finishedSignature:'';acceptedSignature=typeof stored.acceptedSignature==='string'?stored.acceptedSignature:'';}}catch(e){/* Invalid or inaccessible session data is ignored. */}
-  $('as-start').hidden=false;
-  if(Object.keys(answers).length){$('as-resume').hidden=false;}
-  $('as-start').addEventListener('click',()=>{reset();track('assessment_start');navigate('activity');});
-  $('as-resume').addEventListener('click',()=>navigate(savedStep && savedStep!=='intro'?savedStep:path().find(q=>!answers[q.id])?.id||'result'));
+  function updateStart(){
+    const hasAnswers = Object.keys(answers).length > 0;
+    $('as-resume').hidden = !hasAnswers;
+    $('as-resume').textContent = isComplete() ? 'View your result →' : 'Continue assessment →';
+    $('as-start').hidden = false;
+    $('as-start').className = hasAnswers ? 'as-text-button' : 'as-button';
+    $('as-start').textContent = hasAnswers ? 'Start again' : 'Start assessment →';
+  }
+  updateStart();
+  $('as-start').addEventListener('click',()=>{
+    if(Object.keys(answers).length && !window.confirm('Start again and clear your saved answers?'))return;
+    reset();savedStep=null;track('assessment_start');navigate('activity');
+  });
+  $('as-resume').addEventListener('click',()=>{
+    const remaining = path().find(q=>!answers[q.id]);
+    navigate(!remaining ? 'result' : path().some(q=>q.id===savedStep) ? savedStep : remaining.id);
+  });
   $('as-next').addEventListener('click',()=>{
     if(busy)return;
     const q=path().find(q=>q.id===step);

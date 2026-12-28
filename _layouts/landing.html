@@ -53,28 +53,25 @@
   <link rel="icon" type="image/png" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Jost:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-
   <style>
+    @font-face{font-family:Albert;src:url("{{ '/assets/concepts/fraction-albert-sans.woff2' | relative_url }}");font-weight:100 900;font-display:swap}
+    @font-face{font-family:Mono;src:url("{{ '/assets/concepts/fraction-dm-mono.woff2' | relative_url }}");font-display:swap}
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --ink: #0f1117;
+      --ink: #0b1220;
       --steel: #1c2333;
       --slate: #2a3347;
       --mid: #4a5568;
-      --muted: #718096;
+      --muted: #b0c1db;
       --rule: #2d3748;
-      --accent: #47b2e4;
-      --accent2: #f0a500;
-      --cream: #f7f4ef;
+      --accent: #a7d6ff;
+      --accent2: #e6a477;
+      --cream: #f7f8fa;
       --white: #ffffff;
-      --mono: 'Poppins', sans-serif;
-      --serif: 'Jost', sans-serif;
-      --sans: 'Open Sans', sans-serif;
+      --mono: Mono, monospace;
+      --serif: Albert, sans-serif;
+      --sans: Albert, sans-serif;
     }
 
     html { scroll-behavior: smooth; }
@@ -97,18 +94,20 @@
       justify-content: space-between;
       padding: 0.75rem 2.5rem;
       min-height: 56px;
-      background: rgba(15,17,23,0.92);
+      background: rgba(11,18,32,0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--rule);
     }
 
+    .lp-nav .logo-link span { width: 22px; overflow: hidden; display: flex; }
     .lp-nav .logo-link {
+      color: white; text-decoration: none; font-size: clamp(1rem, 2vw, 1.5rem); font-weight: 650; letter-spacing: .045em; gap: 7px;
       display: flex;
       align-items: center;
     }
 
     .lp-nav .logo-link img {
-      height: 29px;
+      height: 22px;
       width: auto;
     }
 
@@ -135,7 +134,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      background: var(--accent);
+      background: #235f99;
       color: var(--white);
       padding: 0.5rem 1.25rem;
       border-radius: 2px;
@@ -155,7 +154,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.6rem;
-      background: var(--accent);
+      background: #235f99;
       color: var(--white);
       font-family: var(--sans);
       font-size: 0.95rem;
@@ -249,7 +248,7 @@
     }
 
     .modal-header {
-      background: #e8531a;
+      background: var(--accent2); color: var(--ink);
       padding: 1.5rem;
       display: flex;
       justify-content: space-between;
@@ -312,7 +311,7 @@
 
     .form-group input:focus,
     .form-group select:focus {
-      border-color: #e8531a;
+      border-color: var(--accent2);
     }
 
     .form-group select option { background: var(--steel); }
@@ -323,11 +322,11 @@
       width: 100%;
       margin-top: 0.5rem;
       justify-content: center;
-      background: #e8531a;
+      background: var(--accent2); color: var(--ink);
     }
 
     .modal-submit:hover {
-      background: #d4481a;
+      background: #efbb97;
     }
 
     .modal-fine {
@@ -337,6 +336,11 @@
       margin-top: 0.75rem;
       line-height: 1.5;
     }
+
+    .lp-nav .nav-cta, .btn-primary, .btn-secondary { border-radius: 40px; }
+    .lp-nav .nav-cta, .hero .btn-primary { background: white; color: var(--ink); }
+    .lp-nav .nav-cta:hover, .hero .btn-primary:hover { background: var(--accent); }
+    .lp-nav .logo-link img { flex: none; }
 
     /* FOOTER */
     .lp-footer {
@@ -381,7 +385,7 @@
   <!-- Nav -->
   <nav class="lp-nav">
     <a href="{{ '/' | relative_url }}" class="logo-link" aria-label="Fraction ERP Home">
-      <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="Fraction ERP" width="150" height="40">
+      <span><img src="{{ '/assets/img/logo.png' | relative_url }}" alt=""></span>FRACTION
     </a>
     <div class="lp-nav-links">
       {% if page.nav_links %}

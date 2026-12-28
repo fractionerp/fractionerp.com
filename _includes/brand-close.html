@@ -1,0 +1,10 @@
+<div class="dark closing">
+  <div class="wrap">
+    <h2>{{ include.title | default: 'Bring us a job.' }}</h2>
+    <p>{{ include.text | default: 'Show us how you work today. We’ll walk through the same job in Fraction.' }}</p>
+    <div class="actions">
+      <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
+      {% unless page.url == '/pricing/' %}<a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a>{% endunless %}
+    </div>
+  </div>
+</div>

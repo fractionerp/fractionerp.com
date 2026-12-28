@@ -10,7 +10,7 @@
       </div>
       <div>
         <h3>Choosing an ERP</h3>
-        <a href="{{ '/erp-assessment/' | relative_url }}">Do we need ERP?</a>
+        <a {% if page.url == '/' %}data-assessment-cta="home_resources"{% endif %} href="{{ '/erp-assessment/' | relative_url }}">Do we need ERP?</a>
         <a href="{{ '/compare-erp/' | relative_url }}">Compare ERP systems</a>
         <a href="{{ '/blog/' | relative_url }}">Manufacturing ERP blog</a>
       </div>

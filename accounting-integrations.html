@@ -1,8 +1,54 @@
 ---
-layout: feature
+layout: brand
 feature_key: accounting-integrations
 title: Accounting ERP Integrations | Xero, Sage & QuickBooks
 description: Connect Fraction ERP to Xero, Sage, QuickBooks and Lightyear so manufacturing invoice, purchase and accounts payable data can move without duplicate entry.
 keywords: accounting ERP integration, Xero ERP integration, Sage ERP integration, QuickBooks ERP integration, Lightyear integration, accounts payable integration, manufacturing accounting integration
 image: /assets/img/integrate-xero.png
 ---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Accounting integrations</h1>
+    <p>Keep the accounts software you know. Send invoices, credit notes and goods receipts straight from Fraction.</p>
+  </div></div>
+  <div class="wrap accounts-switch" role="group" aria-label="Choose your accounting software">
+    {% for service in site.data.accounting %}
+      <a href="#{{ service.id }}"><img src="{{ '/assets/img/integrate-' | append: service.logo | append: '.png' | relative_url }}" alt="{{ service.name }}"></a>
+    {% endfor %}
+  </div>
+  {% for service in site.data.accounting %}
+    <section class="wrap sales-prices accounts-panel" id="{{ service.id }}" aria-labelledby="{{ service.id }}-title">
+      <div>
+        <small>Fraction + {{ service.name }}</small>
+        <h2 id="{{ service.id }}-title">{{ service.heading }}</h2>
+        <p>{{ service.intro }}</p>
+        <p>{{ service.detail }}</p>
+      </div>
+      <div class="price-sample">
+        <table>
+          <thead><tr><th>Fraction</th><th aria-label="Direction"></th><th>{{ service.name }}</th></tr></thead>
+          <tbody>
+            {% for row in service.rows %}
+              <tr><th scope="row">{{ row[0] }}</th>
+                <td>{% if row[2] == 'back' %}<span aria-label="From {{ service.name }}" role="img">←</span>{% else %}<span aria-label="To {{ service.name }}" role="img">→</span>{% endif %}</td>
+                <td>{{ row[1] }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  {% endfor %}
+  <section class="wrap capabilities" id="lightyear">
+    <article><h2>Lightyear for accounts payable</h2>
+      <p>Once inspection and traceability checks are complete, Fraction can email a goods received note to Lightyear. Receive part of an order today and leave the balance open.</p></article>
+    <article><h2>Getting connected</h2>
+      <p>Accounting integrations are included on every Fraction plan. An administrator connects your accounts software under Admin → Integrations.</p></article>
+  </section>
+  <div class="wrap related">
+    {% for link in site.data.feature_pages.accounting-integrations.related %}
+      <a class="more" href="{{ link.url | relative_url }}">{{ link.title }}{% include link-arrow.html %}</a>
+    {% endfor %}
+  </div>
+</main>
+<script defer src="{{ '/assets/concepts/accounts.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+{% include brand-close.html title="Bring an invoice to the demo." text="We’ll show you how it gets from dispatch to your accounts software." %}

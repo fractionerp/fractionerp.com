@@ -2,46 +2,74 @@
 sales_order_processing:
   - title: CRM
     url: /crm/
+    search: enquiries customers follow up
     icon: fa-solid fa-users
     description: Track customer relationships, sales actions and follow-ups alongside your ERP data.
   - title: Contracts
     url: /sales-order-management-software/
+    search: quotations enquiries contracts MOQ lot pricing
     icon: fa-regular fa-file
     description: Manage enquiries, quotes and sales orders from the same customer record.
-  - title: Parts and Inventory
-    url: /parts-and-inventory/
-    icon: fa-solid fa-gears
-    description: Manage parts, stock levels and traceability with FIFO stock rotation and batch expiry dates.
+  - title: Customer price lists
+    url: /customer-price-lists/
 
 production:
-  - title: Bill of Materials
+  - title: Material requirements planning
+    url: /mrp-software/
+    search: MRP materials demand forecasting
+  - title: Bill of materials
     url: /bill-of-materials-software/
+    search: BOM BOMs costing
     icon: fa fa-1x fa-list
     description: Define part structure, operations and instructions for production and estimate production costs.
   - title: Works Orders
     url: /works-orders/
+    search: work order route cards
     icon: fa fa-1x fa-file-lines
     description: Create, release and track production orders from demand through completion.
-  - title: Production Scheduling
+  - title: Production planning and scheduling
     url: /production-scheduling-software/
     icon: fa fa-1x fa-calendar-alt
     description: Automatic or manual scheduling with drag and drop scheduling tools.
   - title: Shop Floor Data Capture
     url: /shopfloor-data-capture-software/
+    search: SFDC shopfloor time tracking
     icon: fa fa-regular fa-clock
     description: Real time data collection from production to track all processes and orders.
-  - title: MRP & Purchasing
+
+materials:
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: Parts and Inventory
+    url: /parts-and-inventory/
+    search: stock bins picking
+    icon: fa-solid fa-gears
+    description: Manage parts, stock levels and traceability with FIFO stock rotation and batch expiry dates.
+  - title: Cycle counts
+    url: /parts-and-inventory/#cycle-counts
+    search: perpetual inventory stock takes stocktakes priority counting inventory health
+  - title: Purchase orders
     url: /purchasing/
-    icon: fa fa-1x fa-cart-shopping
-    description: Use MRP demand to create purchase requirements, approvals and supplier orders.
+  - title: Supplier RFQs
+    url: /supplier-rfqs/
+  - title: Consumable management
+    url: /consumable-management/
+    search: VEND replenishment
+  - title: Bar stock and offcuts
+    url: /bar-stock-management-software/
+    search: linear stock tube lengths saw kerf cutting remnants scrap
 
 quality_management:
+  - title: Quality and inspection
+    url: /quality/
   - title: Standard Operating Procedures
     url: /sop-software/
+    search: SOP SOPs work instructions procedures
     icon: fa fa-1x fa-list-ol
     description: Digital SOPs with step-by-step content, revision control, training assignments and ISO 9001-ready audit trail.
   - title: Non-Conformance Reports
     url: /non-conformance-reports/
+    search: NCR NCRs nonconformance corrective actions
     icon: fa fa-1x fa-triangle-exclamation
     description: Track and manage non-conformances with root cause analysis, corrective actions and 5 Why methodology.
   - title: Calibration Log
@@ -54,10 +82,12 @@ quality_management:
     description: Create BOM inspection routines for text, sizes, photos, dropdowns and tolerance-based production checks.
   - title: Customer Returns
     url: /customer-returns/
+    search: RMA return authorisation rework replacement NCR
     icon: fa fa-1x fa-rotate-left
-    description: Authorise returned products, link them to customer orders and track reason, rectification and replacement shipment.
+    description: Track returns from the original sales order through rework or replacement to dispatch.
   - title: Traceability
     url: /traceability/
+    search: serial numbers batches lots FIFO
     icon: fa fa-1x fa-barcode
     description: Serial and batch traceability with FIFO stock management and batch expiry dates.
 
@@ -68,10 +98,12 @@ health_safety:
     description: Create and maintain workplace risk assessments with hazards, controls and review information.
   - title: Visitor Registration
     url: /visitor-kiosk/
+    search: kiosk reception badge sign in visitors declarations
     icon: fa fa-1x fa-id-badge
     description: Let visitors sign in, complete declarations, print badges and notify their host without an ERP user account.
   - title: COSHH Register
-    url: /health-safety-software/#coshh-register
+    url: /coshh-register/
+    search: substances chemical safety data sheets SDS
     icon: fa fa-1x fa-flask
     description: Organise COSHH substance records alongside operational ERP data. Available on the Pro plan.
 
@@ -86,56 +118,78 @@ business:
     description: Use Excel templates to import customers, suppliers, parts, BOMs and current sales and purchase orders.
   - title: Shipping
     url: /shipping/
+    search: dispatch despatch delivery notes box labels
     icon: fa fa-1x fa-truck
     description: Create shipments, send customer notifications and raise invoices from despatch data.
   - title: Invoicing
     url: /invoicing/
+    search: proforma commercial invoices packing lists HS codes export documents Xero nominal codes chart of accounts
     icon: fa fa-solid fa-money-check-dollar
     description: Raise invoices from shipment data and push them to your accounting software.
   - title: Task Management
     url: /erp-task-management/
+    search: reminders follow-up overdue actions production meetings
     icon: fa fa-1x fa-square-check
     description: Assign production, quality and admin actions with owners and due dates.
   - title: User Management
     url: /user-management/
+    search: permissions roles access rights MFA passkeys SFDC spending limits company documents staff handbook
     icon: fa fa-1x fa-gauge
-    description: Set user roles, module permissions and approval access by team.
+    description: Choose who can open each page, edit records and approve purchases.
   - title: ERP Integrations
     url: /integrations/
     icon: fa fa-1x fa-gauge
     description: Connect Fraction ERP with accounting, reporting and manufacturing systems.
 
 people:
-  - title: Training Log
+  - title: Leave management
+    url: /leave-management/
+    search: holidays holiday requests annual leave time off team cover absence calendar Bradford Factor SSP
+  - title: Training records
     url: /training-log/
+    search: training log skills matrix competence employee history records approved operators operations
     icon: fa fa-1x fa-clipboard-user
-    description: Log operator training, approval and completion records in one controlled place.
+    description: Record completed training, individual outcomes and supporting evidence.
   - title: Time & Attendance
     url: /time-and-attendance/
+    search: clocking clock in overtime rules rates absence Bradford factor GPS geofencing kiosk payroll SSP
     icon: fa fa-1x fa-business-time
     description: Connect clocking, leave, sickness and staff availability directly to production scheduling.
 
 company_performance:
   - title: Sales Analytics
     url: /manufacturing-sales-analytics/
+    search: sales board customers revenue orders quoted value
     icon: fa-solid fa-chart-line
     description: Explore manufacturing sales measures, customer trends and order intake analysis. Available on the Pro plan.
   - title: Intelligence Centre
     url: /ai-in-erp/
+    search: gross margin decision queue job costs profitability
     icon: fa fa-1x fa-magnifying-glass-chart
     description: Turn live ERP data into a ranked, rules-based decision queue with evidence linked to every finding.
-  - title: Dashboard
+  - title: Dashboards
     url: /erp-dashboard/
     icon: fa fa-1x fa-gauge
     description: See business exceptions including late deliveries and shipments. Monitor processes in real time.
+  - title: Production Board
+    url: /erp-dashboard/#production-board
+  - title: Inventory Board
+    url: /erp-dashboard/#inventory-board
+  - title: Sales Board
+    url: /erp-dashboard/#sales-board
+  - title: Whiteboard
+    url: /erp-dashboard/#whiteboard
+    search: white board
   - title: Key Performance Indicators
     url: /erp-key-performance-indicators/
+    search: KPI KPIs revenue order intake quote conversion on time delivery productivity overtime utilisation efficiency
     icon: fa fa-1x fa-gauge
     description: Monitor trends and performance of sales, orders and on time deliveries.
   - title: Reports
     url: /reports/
+    search: outstanding items inventory valuation work order costs supplier spend Excel PDF exports favourites
     icon: fa fa-1x fa-file-excel
-    description: Review ERP data in reports and export it to Excel when needed.
+    description: Check job costs, outstanding deliveries, supplier spend and inventory values.
 
 workflow_stages:
   - number: "01"
@@ -151,7 +205,7 @@ workflow_stages:
         url: /crm/
       - title: Quotes & Sales Orders
         url: /sales-order-management-software/
-      - title: Dashboard
+      - title: Dashboards
         url: /erp-dashboard/
   - number: "02"
     title: Engineer & Plan
@@ -162,7 +216,7 @@ workflow_stages:
       - MRP & Purchasing
       - Production Scheduling
     links:
-      - title: Bill of Materials
+      - title: Bill of materials
         url: /bill-of-materials-software/
       - title: MRP & Purchasing
         url: /purchasing/
@@ -238,7 +292,7 @@ workflow_stages:
         url: /manufacturing-sales-analytics/
       - title: Intelligence Centre
         url: /ai-in-erp/
-      - title: Dashboard
+      - title: Dashboards
         url: /erp-dashboard/
       - title: KPIs
         url: /erp-key-performance-indicators/
@@ -258,5 +312,5 @@ common_features:
   - Access anywhere with any web-browser
   - Multi-currency
   - Unlimited online support
-  - Integration with Xero, Quickbooks, Sage, Intouch and Siemens Opcenter
+  - Integration with Xero, QuickBooks, Sage and Intouch
   - Excel template imports for customers, suppliers, parts, BOMs and current sales and purchase orders

@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#37517e">
+<meta name="theme-color" content="#0b1220">
 
 {% assign meta_title = page.meta_title | default: page.title | default: site.title %}
 <title>{{ meta_title }}</title>
@@ -39,6 +39,7 @@
 <link rel="icon" type="image/png" href="{{ '/assets/img/icon.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
 
+{% unless include.brand %}
 <!-- Preload hero image on homepage -->
 {% if page.layout == 'home' %}
 <link rel="preload" as="image" href="{{ '/assets/img/erp-dashboard-hero.webp' | relative_url }}" fetchpriority="high">
@@ -116,6 +117,7 @@ img{max-width:100%;height:auto}
 
 <link rel="stylesheet" href="{{ "/assets/css/ai-assistant.css" | relative_url }}?v={{ css_version }}">
 
+{% endunless %}
 <!-- Structured Data -->
 <script type="application/ld+json">
 {

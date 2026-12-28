@@ -24,7 +24,6 @@ The recent changes are summarised in this video:
 
 
 
-[](https://vimeo.com/913462227)
 
 
 The other changes in this release include:

@@ -1,322 +1,44 @@
 ---
-layout: page
-last_modified_at: 2026-10-29
-title: "Fraction ERP vs MRPeasy | Manufacturing ERP Comparison"
-description: "Compare Fraction ERP and MRPeasy side by side. See key differences in usability, implementation, support, and manufacturing workflows."
-keywords: MRPeasy alternative, Fraction ERP vs MRPeasy, MRPeasy comparison, manufacturing ERP comparison, MRP software alternative
+layout: erp-comparison
+permalink: /mrpeasy-alternative/
+title: Fraction ERP vs MRPeasy | Manufacturing ERP Comparison
+description: Compare Fraction ERP and MRPeasy for batch and serial traceability, operator access and production scheduling. Test both with the same supplier batch.
+last_modified_at: 2026-12-26
 image: /assets/img/V3-production-tracking.webp
+supplier: MRPeasy
+intro: Start with the records your customers ask for. Tracking a batch of material and tracing a single finished unit can put you on different plans.
+focus: Which plan covers the job?
+checks:
+  - topic: Batch and serial records
+    fraction: Advanced includes both batch and serial traceability. Follow a number from purchase through production to dispatch.
+    label: Trace a batch
+    url: /traceability/#example
+    other: Starter lists lot traceability. Professional adds serial numbers and quality control.
+  - topic: Scheduling
+    fraction: Core includes automatic scheduling and manual changes by drag and drop.
+    label: Build a schedule
+    url: /production-scheduling-software/#schedule
+    other: Starter includes production planning, reporting and drag-and-drop rescheduling.
+  - topic: Shop floor reporting
+    fraction: Operators can scan a route card and log work by phone. SFDC accounts are included on every plan.
+    label: Watch the workflow
+    url: /shopfloor-data-capture-software/
+    other: MRPeasy lists Internet-Kiosk reporting on Starter. Confirm which logins your team needs for reporting and supervision.
+sources:
+  - [MRPeasy plans and features, 'https://www.mrpeasy.com/pricing/']
+question: Where did the rest of that batch go?
+example: A supplier queries one batch of steel. You used it on two jobs, shipped one and still have material in stores. Start with the supplier’s batch number.
+steps:
+  - Identify both work orders and the material left in stock.
+  - Find the customer who received the finished parts.
+  - Pick one serial number and trace it back to the purchase.
+try_label: Follow a batch in Fraction
+try_url: /traceability/#example
+faq_question: Which plan should I compare for serial numbers?
+faq_answer: Start with Fraction Advanced and MRPeasy Professional. Ask both suppliers to trace one unit through assembly and dispatch using the records your customer expects.
+story_url: /reports/#inventory-valuation
+story_label: Inventory valuation
+invite: We’ll trace a part from incoming material to the customer who received it.
 ---
-
-<section class="inner-page" style="background: #37517e;">
-  <section id="pricing" class="pricing" style="background: #37517e; padding: 30px 0 40px;">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title" style="padding-bottom: 15px;">
-        <h1 style="color: #fff; font-size: 32px;">Fraction ERP vs MRPeasy</h1>
-        <h3 style="color: rgba(255,255,255,0.95); font-size: 22px; font-weight: 500; margin-bottom: 20px;">Which Manufacturing ERP Is Right for You?</h3>
-        <p style="font-size: 17px; color: rgba(255,255,255,0.8); max-width: 750px; margin: 0 auto 15px;">
-          Both Fraction ERP and MRPeasy are designed for small to mid-sized manufacturers — but they take very different approaches. This guide breaks down the key differences so you can decide which system fits your business best.
-        </p>
-        <div style="background: rgba(71,178,228,0.15); border-radius: 10px; padding: 16px 24px; max-width: 600px; margin: 20px auto 0; border: 1px solid rgba(71,178,228,0.3);">
-          <p style="font-size: 15px; color: rgba(255,255,255,0.9); margin: 0;">Switching from MRPeasy? Prepare your data with our self-service <a href="{{ '/data-import/' | relative_url }}" style="color: #fff; text-decoration: underline;">Excel template imports</a>.</p>
-        </div>
-        <div style="margin-top: 20px;">
-          <a href="{{ '/book-a-demo/' | relative_url }}" style="display: inline-block; padding: 12px 36px; background: #47b2e4; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 16px; transition: background 0.3s; text-decoration: none; margin: 5px;"
-             onmouseover="this.style.background='#3a9fd1'"
-             onmouseout="this.style.background='#47b2e4'">Book a Demo</a>
-          <a href="#comparison" style="display: inline-block; padding: 12px 36px; background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.5); border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 16px; transition: all 0.3s; text-decoration: none; margin: 5px;"
-             onmouseover="this.style.borderColor='#fff'"
-             onmouseout="this.style.borderColor='rgba(255,255,255,0.5)'">See the Comparison</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</section>
-
-<!-- ======= Quick Summary ======= -->
-<section id="summary" class="skills" style="padding-top: 40px; padding-bottom: 30px;">
-  <div class="container" data-aos="fade-up">
-    <div class="row g-4 justify-content-center">
-      <div class="col-lg-5 col-md-6">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border-left: 4px solid #4caf50; box-shadow: 0 4px 15px rgba(0,0,0,0.06); height: 100%;">
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 18px; margin-bottom: 12px;">Choose Fraction ERP if you:</h3>
-          <p style="font-size: 15px; color: #555; margin: 0;">Want a simple, easy-to-use system with real support and fast onboarding</p>
-        </div>
-      </div>
-      <div class="col-lg-5 col-md-6">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border-left: 4px solid #f0a030; box-shadow: 0 4px 15px rgba(0,0,0,0.06); height: 100%;">
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 18px; margin-bottom: 12px;">Choose MRPeasy if you:</h3>
-          <p style="font-size: 15px; color: #555; margin: 0;">Need advanced scheduling tools and a broader feature set out of the box</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= Feature Comparison ======= -->
-<section id="comparison" class="skills" style="background: #f8f9fa;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>Feature Comparison</h2>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-lg-10">
-        <div class="table-responsive">
-          <table style="width: 100%; border-collapse: collapse; font-size: 16px; table-layout: fixed;">
-            <thead>
-              <tr style="background: #37517e; color: #fff;">
-                <th style="padding: 14px 20px; text-align: left; font-family: 'Jost', sans-serif; font-weight: 600; width: 30%;">Feature</th>
-                <th style="padding: 14px 20px; text-align: center; font-family: 'Jost', sans-serif; font-weight: 600; width: 35%;">Fraction ERP</th>
-                <th style="padding: 14px 20px; text-align: center; font-family: 'Jost', sans-serif; font-weight: 600; width: 35%;">MRPeasy</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style="border-bottom: 1px solid #e8e8e8;">
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">Ease of Use</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Clean, simple interface</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Feature-rich but can be complex</td>
-              </tr>
-              <tr style="background: #fff; border-bottom: 1px solid #e8e8e8;">
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">Implementation</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Self-onboarding + support</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Self-service setup</td>
-              </tr>
-              <tr style="border-bottom: 1px solid #e8e8e8;">
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">Production Planning</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Strong, practical tools</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Advanced Gantt scheduling</td>
-              </tr>
-              <tr style="background: #fff; border-bottom: 1px solid #e8e8e8;">
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">Inventory Management</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Full traceability</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Strong inventory + lot tracking</td>
-              </tr>
-              <tr style="border-bottom: 1px solid #e8e8e8;">
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">CRM & Accounting</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Integrates with external tools</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Built-in modules</td>
-              </tr>
-              <tr style="background: #fff; border-bottom: 1px solid #e8e8e8;">
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">Support</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Direct, responsive support</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Primarily ticket-based</td>
-              </tr>
-              <tr style="border-bottom: 1px solid #e8e8e8;">
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">SOPs &amp; Training Compliance</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Built-in <a href="{{ '/sop-software/' | relative_url }}">SOP module</a> with training sign-off</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">Not available</td>
-              </tr>
-              <tr>
-                <td style="padding: 14px 20px; color: #444; font-weight: 600;">Best For</td>
-                <td style="padding: 14px 20px; color: #37517e; text-align: center; font-weight: 600;">Engineering & MTO manufacturers</td>
-                <td style="padding: 14px 20px; color: #444; text-align: center;">General SMB manufacturing</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= Key Differences ======= -->
-<section id="differences" class="skills">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>Key Differences</h2>
-    </div>
-
-    <div class="row g-4 justify-content-center">
-
-      <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-            <span style="background: #47b2e4; color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 14px; flex-shrink: 0;">1</span>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 18px;">Simplicity vs Feature Density</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 10px;">Fraction ERP is built around usability. Manage quotes, jobs, purchasing, and production without complex menus.</p>
-          <p style="font-size: 15px; color: #555; margin: 0;">MRPeasy offers more features in some areas, but this can come at the cost of usability — especially for teams without dedicated ERP specialists.</p>
-        </div>
-      </div>
-
-      <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-            <span style="background: #47b2e4; color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 14px; flex-shrink: 0;">2</span>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 18px;">Implementation & Onboarding</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 10px;">Fraction ERP gets you live quickly, often without consultants. Onboard your team within days.</p>
-          <p style="font-size: 15px; color: #555; margin: 0;">MRPeasy follows a self-service model. Documentation is strong, but businesses often need more time to configure workflows.</p>
-        </div>
-      </div>
-
-      <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-            <span style="background: #47b2e4; color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 14px; flex-shrink: 0;">3</span>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 18px;">Support Experience</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 10px;">With Fraction ERP, support is part of the product. Direct access to people who understand manufacturing.</p>
-          <p style="font-size: 15px; color: #555; margin: 0;">MRPeasy relies more on structured support channels, which can feel less hands-on for businesses needing guidance.</p>
-        </div>
-      </div>
-
-      <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="400">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; box-shadow: 0 8px 30px rgba(0,0,0,0.08); height: 100%;">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-            <span style="background: #47b2e4; color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 14px; flex-shrink: 0;">4</span>
-            <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; margin: 0; font-size: 18px;">Flexibility for Real-World Manufacturing</h3>
-          </div>
-          <p style="font-size: 15px; color: #555; margin-bottom: 10px;">Fraction ERP is well suited to make-to-order, job-based, and engineering-led businesses.</p>
-          <p style="font-size: 15px; color: #555; margin: 0;">MRPeasy is more standardised, which works well for repeatable production but can feel rigid for complex workflows.</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ======= Mid-Page CTA ======= -->
-<section class="skills" style="background: #37517e; padding: 30px 0;">
-  <div class="container text-center">
-    <p style="font-size: 18px; color: #fff; margin-bottom: 15px; font-family: 'Jost', sans-serif;">See how Fraction ERP works in practice</p>
-    <a href="{{ '/book-a-demo/' | relative_url }}" style="display: inline-block; padding: 12px 36px; background: #47b2e4; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 16px; text-decoration: none;"
-       onmouseover="this.style.background='#3a9fd1'"
-       onmouseout="this.style.background='#47b2e4'">Book a Demo</a>
-  </div>
-</section>
-
-<!-- ======= When to Choose Each ======= -->
-<section id="when-to-choose" class="skills" style="background: #f8f9fa;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>When to Choose Each System</h2>
-    </div>
-    <div class="row g-4 justify-content-center">
-
-      <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <div style="background: #37517e; border-radius: 12px; padding: 28px; height: 100%;">
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #fff; font-size: 20px; margin-bottom: 15px;">Choose Fraction ERP if you:</h3>
-          <ul style="font-size: 15px; color: rgba(255,255,255,0.85); list-style: none; padding: 0;">
-            <li style="padding: 5px 0;"><i class="bi bi-check-circle-fill" style="color: #47b2e4; margin-right: 10px;"></i> Want to go live quickly</li>
-            <li style="padding: 5px 0;"><i class="bi bi-check-circle-fill" style="color: #47b2e4; margin-right: 10px;"></i> Value simplicity and clarity</li>
-            <li style="padding: 5px 0;"><i class="bi bi-check-circle-fill" style="color: #47b2e4; margin-right: 10px;"></i> Need hands-on support</li>
-            <li style="padding: 5px 0;"><i class="bi bi-check-circle-fill" style="color: #47b2e4; margin-right: 10px;"></i> Run a job-based or engineering-led operation</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <div style="background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #c0c8d4; height: 100%;">
-          <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 20px; margin-bottom: 15px;">Choose MRPeasy if you:</h3>
-          <ul style="font-size: 15px; color: #555; list-style: none; padding: 0;">
-            <li style="padding: 5px 0;"><i class="bi bi-arrow-right-circle" style="color: #f0a030; margin-right: 10px;"></i> Need advanced production scheduling tools</li>
-            <li style="padding: 5px 0;"><i class="bi bi-arrow-right-circle" style="color: #f0a030; margin-right: 10px;"></i> Prefer an all-in-one system with built-in CRM/accounting</li>
-            <li style="padding: 5px 0;"><i class="bi bi-arrow-right-circle" style="color: #f0a030; margin-right: 10px;"></i> Have time to configure and manage internally</li>
-          </ul>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ======= Why Look for Alternatives ======= -->
-<section id="why-alternatives" class="skills">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>Why Companies Look for MRPeasy Alternatives</h2>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-lg-8">
-        <p style="font-size: 17px; color: #555; margin-bottom: 15px;">Many manufacturers start with MRPeasy, but later look for alternatives when:</p>
-        <ul style="font-size: 17px; color: #555; list-style: none; padding: 0; margin-bottom: 25px;">
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> The system becomes harder to manage as operations grow</li>
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> Teams struggle with usability or training</li>
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> More flexible workflows are needed</li>
-          <li style="padding: 5px 0;"><i class="bi bi-x-circle" style="color: #e84d8a; margin-right: 10px;"></i> They want more direct support</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= A Simpler Alternative ======= -->
-<section id="simpler" class="skills" style="background: #f8f9fa;">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>A Simpler Alternative to MRPeasy</h2>
-      <p style="font-size: 17px; color: #555; max-width: 700px; margin: 0 auto;">Fraction ERP focuses on what manufacturers actually need day to day — without unnecessary complexity.</p>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-lg-8">
-        <div class="row g-4">
-          <div class="col-md-4">
-            <div style="display: flex; align-items: center; gap: 12px; padding: 12px 0;">
-              <i class="bi bi-eye" style="font-size: 24px; color: #47b2e4; flex-shrink: 0;"></i>
-              <span style="font-size: 16px; color: #444;">End-to-end visibility</span>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div style="display: flex; align-items: center; gap: 12px; padding: 12px 0;">
-              <i class="bi bi-broadcast" style="font-size: 24px; color: #4caf50; flex-shrink: 0;"></i>
-              <span style="font-size: 16px; color: #444;">Real-time tracking</span>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div style="display: flex; align-items: center; gap: 12px; padding: 12px 0;">
-              <i class="bi bi-people" style="font-size: 24px; color: #e84d8a; flex-shrink: 0;"></i>
-              <span style="font-size: 16px; color: #444;">Your team actually uses it</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= Related ======= -->
-{% include data-import-summary.html %}
-
-<section class="feature-related-section"><div class="container"><div class="feature-related"><h2>Keep comparing manufacturing ERP systems</h2><div class="feature-related-links"><a href="{{ '/compare-erp/' | relative_url }}">All Comparisons</a><a href="{{ '/emax-alternative/' | relative_url }}">Fraction vs E-Max</a><a href="{{ '/statii-alternative/' | relative_url }}">Fraction vs Statii</a><a href="{{ '/fitfactory-alternative/' | relative_url }}">Fraction vs Fitfactory</a></div></div></div></section>
-
-<!-- ======= Case Study Callout ======= -->
-<section style="padding: 50px 0; background: #f8f9fa; border-top: 1px solid #e0e0e0;">
-  <div class="container" data-aos="fade-up">
-    <div class="row align-items-center">
-      <div class="col-lg-2 col-md-3 text-center mb-3 mb-md-0">
-        <img src="{{ '/assets/img/oiltech-logo.png' | relative_url }}" alt="Oiltech Bearings" style="max-width: 120px; width: 100%; height: auto;" loading="lazy">
-      </div>
-      <div class="col-lg-7 col-md-6">
-        <p style="font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #47b2e4; font-weight: 600; margin-bottom: 6px;">Fraction in daily manufacturing use</p>
-        <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 20px; margin-bottom: 8px;">How Fraction is used at Oiltech Bearings</h3>
-        <p style="font-size: 14px; color: #555; margin: 0;">See how the affiliated precision engineering business runs lean with connected workflows and zero duplicate admin.</p>
-      </div>
-      <div class="col-lg-3 col-md-3 text-md-end text-center mt-3 mt-md-0">
-        <a href="{{ '/case-studies/oiltech/' | relative_url }}" style="display: inline-block; padding: 10px 24px; background: #37517e; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none;">Read Case Study &rarr;</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-{% include lead-magnet-inline-cta.html
-  text="Not sure if the problem is your current system? Check our free '5 Signs Your ERP Is Failing You' checklist."
-  url="/erp-failing-signs-checklist/"
-%}
-
-<!-- ======= CTA ======= -->
-<section id="cta" class="cta" style="background: linear-gradient(rgba(40, 58, 90, 0.85), rgba(40, 58, 90, 0.85)), url('{{ '/assets/img/V3-production-tracking.webp' | relative_url }}') center/cover no-repeat;">
-  <div class="container" data-aos="zoom-in">
-    <div class="row">
-      <div class="col-lg-8 text-center text-lg-start">
-        <h3>Get Started</h3>
-        <p>If you're evaluating MRPeasy and want a simpler, more practical alternative, it's worth seeing how Fraction ERP compares in your own workflow.</p>
-      </div>
-      <div class="col-lg-4 cta-btn-container text-center d-flex flex-column align-items-center justify-content-center gap-2">
-        <a class="cta-btn align-middle" href="{{ '/book-a-demo/' | relative_url }}">Book a Demo</a>
-        <a href="{{ '/contact/' | relative_url }}" style="color: rgba(255,255,255,0.85); font-size: 14px; text-decoration: underline;">Start a Trial</a>
-        <a href="{{ '/lp/erp-strategy-call/' | relative_url }}" style="color: rgba(255,255,255,0.7); font-size: 13px; text-decoration: none; margin-top: 4px;">Need help deciding? <span style="text-decoration: underline;">Book a free strategy call</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-<style>.inner-page { padding-bottom: 0 !important; margin-bottom: 0 !important; }</style>
+<p>For five standard users and ten operators who only log jobs, Fraction Advanced costs £{{ site.data.pricing.plans[1].price | times: 5 }} a month excluding VAT. That includes batch and serial traceability.</p>
+<p>Use the <a href="https://www.mrpeasy.com/pricing/">MRPeasy calculator</a> for the same roles. Its pricing changes after ten users. Match the billing period and currency before comparing totals.</p>

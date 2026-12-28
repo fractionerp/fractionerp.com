@@ -1,0 +1,36 @@
+<section class="wrap mrp-example" aria-labelledby="mrp-heading">
+  <div class="auto-intro">
+    <h2 id="mrp-heading">{{ story.example }}</h2>
+    <p>Production starts on Monday. Each drive flange needs one steel blank and one parallel key.</p>
+  </div>
+  <div class="board">
+    <div class="auto-head">
+      <strong>Drive flange · 24 units</strong>
+      <small>WO-1042 · Start Monday</small>
+    </div>
+    <table aria-label="Materials for works order 1042">
+      <thead><tr><th>Part</th><th>Demand</th><th>Available</th><th>On order</th><th>Shortfall</th></tr></thead>
+      <tbody>
+        {% for part in page.materials %}
+          <tr data-stock="{{ part.stock }}" data-incoming="{{ part.incoming | default: 0 }}">
+            <th scope="row">{{ part.name }}</th>
+            <td data-label="Demand">24</td>
+            <td data-label="Available">—</td>
+            <td data-label="On order">—</td>
+            <td data-label="Shortfall">—</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <div class="mrp-result">
+      <div>
+        <div role="status" aria-atomic="true">
+          <strong>Works order ready</strong>
+          <p>Check what’s available for this job.</p>
+        </div>
+        <a hidden href="{{ '/purchasing-inventory-software/' | relative_url }}#example">Follow the delivery{% include link-arrow.html %}</a>
+      </div>
+      <button type="button" class="pill">Check stock</button>
+    </div>
+  </div>
+</section>

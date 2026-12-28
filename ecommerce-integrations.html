@@ -1,8 +1,53 @@
 ---
-layout: feature
+layout: brand
 feature_key: ecommerce-integrations
-title: Ecommerce ERP Integration for Manufacturers | Fraction ERP
-description: Connect ecommerce orders to Fraction ERP for manufacturers selling spare parts, replacement parts and custom parts online, including Bluepark webstores.
+title: Bluepark Ecommerce Integration | Fraction ERP
+description: Turn Bluepark orders into Fraction sales orders with customer details, delivery addresses, part numbers, quantities and prices.
 keywords: ecommerce ERP integration, e-commerce ERP integration, Bluepark integration, ERP webstore integration, manufacturing ecommerce integration
 image: /assets/img/integration.png
 ---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Bluepark ecommerce integration</h1>
+    <p>Bluepark hosts your online store. Fraction turns each order you import into a sales order, ready for your team to process.</p>
+  </div></div>
+  <section class="wrap sales-prices accounts-panel" id="example" aria-labelledby="bluepark-example">
+    <div>
+      <small>Online order · Replacement parts</small>
+      <h2 id="bluepark-example">From checkout to sales order.</h2>
+      <p>A customer orders six replacement rollers for delivery to their workshop. When Fraction syncs with Bluepark, it matches the product code to your part number and brings across the quantity, price and delivery address.</p>
+      <p>Open the sales order, check availability and allocate stock. Nobody has to type the order in again.</p>
+    </div>
+    <div class="price-sample">
+      <table>
+        <caption>Example · Sales order SO-1042</caption>
+        <thead><tr><th>Bluepark</th><th aria-label="Direction"></th><th>Fraction</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Customer</th><td>→</td><td>Westfield Engineering</td></tr>
+          <tr><th scope="row">Deliver to</th><td>→</td><td>Unit 4, Mill Lane, Leeds</td></tr>
+          <tr><th scope="row">Product SKU</th><td>→</td><td>RLR-40</td></tr>
+          <tr><th scope="row">Quantity</th><td>→</td><td>6</td></tr>
+          <tr><th scope="row">Unit price</th><td>→</td><td>£18.50</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <div class="wrap capabilities connector-details" id="details">
+    <article>
+      <h2>Choose which orders to import</h2>
+      <p>Filter orders by status and set a start date. If your store lists a product that isn’t in Fraction yet, you can choose to create the missing part during import.</p>
+      <a class="more" href="{{ '/sales-order-management-software/' | relative_url }}">Explore sales orders{% include link-arrow.html %}</a>
+    </article>
+    <article>
+      <h2>Getting connected</h2>
+      <p>You’ll need a Bluepark account with API access. Once we enable the connector, enter your store URL, username and API key in Fraction and check the connection.</p>
+      <a class="more" href="https://www.bluepark.co.uk/">Visit Bluepark{% include link-arrow.html %}</a>
+    </article>
+  </div>
+  <div class="wrap related">
+    <a class="more" href="{{ '/integrations/' | relative_url }}">All integrations{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/parts-and-inventory/' | relative_url }}">Parts and inventory{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/shipping/' | relative_url }}">Dispatch{% include link-arrow.html %}</a>
+  </div>
+</main>
+{% include brand-close.html title="What do you sell online?" text="We’ll show you how to take a Bluepark order through picking, dispatch and invoicing." %}

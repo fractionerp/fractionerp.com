@@ -1,9 +1,48 @@
 ---
 layout: feature
 feature_key: sop-software
+content_after_screens: true
+image: /assets/img/product/sop-sfdc-dark.webp
+example_action: Try a revision
+last_modified_at: 2026-12-28
 title: Manufacturing SOP Software | Fraction ERP
-description: Build digital SOPs, manage revisions, assign training and prove ISO 9001
-  compliance inside Fraction ERP.
+description: Create digital work instructions, control revisions and choose when operators need retraining. Keep sign-off records for ISO 9001 audits.
 keywords: SOP software, standard operating procedure software, ISO 9001 SOP system,
   digital SOPs, manufacturing SOP software, work instructions software
 ---
+<section class="wrap sales-prices" id="example" aria-labelledby="revision-heading">
+  <div>
+    <small>Revision control</small>
+    <h2 id="revision-heading">Does everyone need to sign off again?</h2>
+    <p>Suppose dispatch now needs to photograph each packed carton before sealing it. Select “Require retraining” when you approve the change and Fraction flags the new step for everyone trained on the previous revision.</p>
+    <p>Just fixing a typo? Leave retraining off. The change still appears in the revision history.</p>
+  </div>
+  <div class="price-sample sop-release">
+    <strong>DES-01 · Packing machined components</strong>
+    <p>Example · Revision 0 to 1</p>
+    <label><input type="checkbox" checked> Require retraining</label>
+    <table>
+      <thead><tr><th>Operator</th><th>Last sign-off</th><th>After release</th></tr></thead>
+      <tbody>
+        {% for operator in (1..2) %}
+          <tr><th scope="row">{% if operator == 1 %}Carol{% else %}Ben{% endif %}</th><td>Rev 0</td><td data-result>Retraining required</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p role="status">Both operators need to read and sign off revision 1.</p>
+  </div>
+</section>
+<script type="module">
+  const example = document.querySelector('.sop-release');
+  const choice = example.querySelector('input');
+  function previewRelease() {
+    for (const cell of example.querySelectorAll('[data-result]')) {
+      cell.textContent = choice.checked ? 'Retraining required' : 'Trained';
+    }
+    example.querySelector('[role=status]').textContent = choice.checked
+      ? 'Both operators need to read and sign off revision 1.'
+      : 'Revision 1 is recorded. No new sign-off is required.';
+  }
+  choice.addEventListener('change', previewRelease);
+  previewRelease();
+</script>

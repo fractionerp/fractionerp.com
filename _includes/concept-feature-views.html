@@ -1,16 +1,46 @@
-    <section class="wrap views" aria-label="{{ page.title }} in Fraction">
-      <div class="stages" role="group" aria-label="Choose a product view">
-        {% for view in page.views %}
-        <button type="button" aria-pressed="{{ forloop.first }}" aria-controls="view-{{ forloop.index }}">{{ view.label }}</button>
-        {% endfor %}
-      </div>
-      {% for view in page.views %}
-      {% assign screenshot = '/assets/img/' | append: view.image | append: '.webp' | relative_url %}
-      <div class="screen" id="view-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
-        <a href="{{ screenshot }}" aria-label="Open full-size {{ view.label | downcase }} screenshot">
-          <img src="{{ screenshot }}" alt="{{ view.alt }}">
-        </a>
-        <p>{{ view.caption }}</p>
-      </div>
+{% assign views = include.views | default: page.views %}
+<section class="wrap views" id="{{ include.gallery | default: 'screenshots' }}" aria-label="{{ include.gallery | default: 'Product' | capitalize }} screenshots">
+  {% if views.size > 1 %}
+    <div class="stages" role="group" aria-label="Choose a product view">
+      {% for view in views %}
+        <button type="button" aria-pressed="{{ forloop.first }}" aria-controls="{{ include.gallery | default: 'view' }}-{{ forloop.index }}">{{ view.label | default: view.title }}</button>
       {% endfor %}
-    </section>
+    </div>
+  {% endif %}
+  {% for view in views %}
+    {% if view.image contains '/' %}
+      {% assign screenshot = view.image | relative_url %}
+    {% else %}
+      {% assign screenshot = '/assets/img/' | append: view.image | append: '.webp' | relative_url %}
+    {% endif %}
+    <div class="screen" id="{{ include.gallery | default: 'view' }}-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
+      {% if view.dark_image %}
+        {% assign light_screenshot = screenshot %}
+        {% assign screenshot = view.dark_image | relative_url %}
+        <div class="screen-modes" hidden>
+          <div role="group" aria-label="Screenshot appearance">
+            <button type="button" aria-pressed="false" aria-label="Light mode" title="Light mode" data-src="{{ light_screenshot }}">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+            </button>
+            <button type="button" aria-pressed="true" aria-label="Dark mode" title="Dark mode" data-src="{{ screenshot }}">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+            </button>
+          </div>
+        </div>
+      {% endif %}
+      <a href="{{ screenshot }}" aria-label="Open full-size {{ view.label | default: view.title | downcase | escape }} screenshot">
+        {% assign screen_alt = view.alt | default: view.title %}
+        {% include screenshot.html src=screenshot alt=screen_alt height=view.preview_height eager=forloop.first switchable=view.dark_image %}
+      </a>
+      {% if view.notification_image %}
+        <a class="assignment-email" href="{{ view.notification_image | relative_url }}" aria-label="Open full-size task notification email">
+          <img src="{{ view.notification_image | relative_url }}" loading="lazy" alt="Email assigning task 9 for NCR43, with a 31 December 2026 due date and a View task link">
+        </a>
+      {% endif %}
+      {% if view.caption or view.text %}<p>{{ view.caption | default: view.text }}</p>{% endif %}
+      {% if view.video_url %}
+        {% include phone-preview.html video=view %}
+      {% endif %}
+    </div>
+  {% endfor %}
+</section>

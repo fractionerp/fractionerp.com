@@ -6,12 +6,12 @@
         <h3>Sales</h3>
         <a href="{{ '/crm/' | relative_url }}">Enquiries &amp; CRM</a>
         <a href="{{ '/sales-order-management-software/' | relative_url }}">Quotes &amp; sales orders</a>
-        <a href="{{ '/concepts/three/bills-of-materials/' | relative_url }}">Bills of materials</a>
+        <a href="{{ '/bill-of-materials-software/' | relative_url }}">Bill of materials</a>
       </div>
       <div>
         <h3>Planning</h3>
         <a href="{{ '/mrp-software/' | relative_url }}">Material planning (MRP)</a>
-        <a href="{{ '/concepts/three/production-scheduling/' | relative_url }}">Production scheduling</a>
+        <a href="{{ '/production-scheduling-software/' | relative_url }}">Production scheduling</a>
         <a href="{{ '/purchasing-inventory-software/' | relative_url }}">Stock &amp; purchasing</a>
       </div>
       <div>
@@ -22,14 +22,14 @@
       </div>
       <div>
         <h3>Delivery</h3>
-        <a href="{{ '/traceability/' | relative_url }}">Batch traceability</a>
+        <a href="{{ '/traceability/' | relative_url }}">Traceability</a>
         <a href="{{ '/shipping/' | relative_url }}">Dispatch</a>
         <a href="{{ '/invoicing/' | relative_url }}">Invoicing</a>
       </div>
     </div>
     <div class="nav-shortcuts">
-      <a href="{% if page.concept_home %}{{ page.concept_home | relative_url }}{% endif %}#order">Follow a job ↓</a>
-      <a href="{{ '/features/' | relative_url }}">All features →</a>
+      <a href="{{ page.concept_home | default: '/' | relative_url }}#order">Follow a job ↓</a>
+      <a href="{{ '/features/' | relative_url }}">Search all features →</a>
     </div>
   </div>
 </details>

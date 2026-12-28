@@ -1,3 +1,4 @@
+(() => {
 const menu = document.querySelector('#menu');
 const links = document.querySelector('#links');
 const dropdowns = links.querySelectorAll('.nav-dropdown');
@@ -77,16 +78,72 @@ move?.addEventListener('click', async () => {
   }
 });
 
-const stages = document.querySelectorAll('.stages button');
-for (const stage of stages) {
-  stage.addEventListener('click', () => {
-    for (const button of stages) {
-      button.setAttribute('aria-pressed', String(button === stage));
-      document.getElementById(button.getAttribute('aria-controls')).hidden = button !== stage;
-    }
+// Keep direct links as a fallback and load the external player only on request.
+function videoSource(link) {
+  if (link.dataset.embed) return link.dataset.embed;
+  const url = new URL(link.href);
+  if (url.hostname === 'vimeo.com' && /^\/\d+$/.test(url.pathname)) {
+    return 'https://player.vimeo.com/video' + url.pathname + '?autoplay=1&dnt=1';
+  }
+  let id;
+  if (url.hostname === 'youtu.be') id = url.pathname.slice(1);
+  if (['www.youtube.com', 'youtube.com'].includes(url.hostname)) {
+    id = url.pathname === '/watch' ? url.searchParams.get('v') : url.pathname.split('/embed/')[1];
+  }
+  if (id && /^[\w-]{11}$/.test(id)) return 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+}
+let closeVideo;
+for (const link of document.querySelectorAll('.phone-preview, .blog-content a[href]')) {
+  const src = videoSource(link);
+  if (!src) continue;
+  link.setAttribute('aria-expanded', 'false');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const expanded = link.getAttribute('aria-expanded') === 'true';
+    if (closeVideo) closeVideo(false);
+    if (expanded) return;
+    const player = document.createElement('div');
+    player.className = 'inline-video';
+    const frame = document.createElement('iframe');
+    frame.title = link.textContent.trim() || 'Video';
+    frame.allow = 'autoplay; fullscreen; picture-in-picture';
+    frame.allowFullscreen = true;
+    frame.src = src;
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Close video ×';
+    player.append(frame, close);
+    const phone = link.classList.contains('phone-preview');
+    const anchor = phone ? link : link.closest('p, li') || link;
+    if (anchor.matches('li')) anchor.append(player);
+    else anchor.after(player);
+    if (phone) link.hidden = true;
+    link.setAttribute('aria-expanded', 'true');
+    closeVideo = (restoreFocus = true) => {
+      player.remove();
+      link.hidden = false;
+      link.setAttribute('aria-expanded', 'false');
+      if (restoreFocus) link.focus();
+      closeVideo = null;
+    };
+    close.addEventListener('click', () => closeVideo());
+    player.scrollIntoView({block: 'nearest'});
+    close.focus({preventScroll: true});
   });
 }
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && closeVideo) closeVideo();
+});
 
+const stages = document.querySelectorAll('.stages button');
+function showStage(stage) {
+  if (closeVideo) closeVideo(false);
+  for (const button of stage.closest('.stages').querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(button === stage));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = button !== stage;
+  }
+}
 const advance = document.querySelector('#advance');
 const jobSteps = [...document.querySelectorAll('#order .progress button')];
 if (jobSteps.length) {
@@ -96,14 +153,17 @@ if (jobSteps.length) {
     document.querySelector('#order [aria-current]').removeAttribute('aria-current');
     step.parentElement.setAttribute('aria-current', 'step');
     detail.querySelector('[role=status]').textContent = step.dataset.example;
-    detail.querySelector('a').textContent = 'Explore ' + step.textContent + ' ↓';
+    detail.querySelector('a').href = step.dataset.url;
+    detail.querySelector('a').textContent = step.dataset.link + ' ↗';
     advance.textContent = step.dataset.action + ' →';
   }
   const currentStep = () => jobSteps.findIndex(step => step.parentElement.hasAttribute('aria-current'));
   jobSteps.forEach((step, index) => step.addEventListener('click', () => selectStep(index)));
   advance.addEventListener('click', () => selectStep((currentStep() + 1) % jobSteps.length));
-  detail.querySelector('a').addEventListener('click', () => stages[currentStep()].click());
-} else if (advance) {
+} else {
+  stages.forEach(stage => stage.addEventListener('click', () => showStage(stage)));
+}
+if (advance && !jobSteps.length) {
   const steps = [
     ['The customer has a quote for 24 drive flanges.', 'Plan job'],
     ['The CNC lathe is booked for 10:00.', 'Start machining'],
@@ -121,30 +181,6 @@ if (jobSteps.length) {
   });
 }
 
-const questions = document.querySelectorAll('.questions button');
-const stackedQuestions = window.matchMedia('(max-width: 820px)');
-if (questions.length) {
-  stackedQuestions.addEventListener('change', () => {
-    if (!stackedQuestions.matches && !document.querySelector('.questions [aria-expanded=true]')) {
-      questions[0].click();
-    }
-  });
-}
-for (const question of questions) {
-  question.addEventListener('click', () => {
-    const stacked = stackedQuestions.matches;
-    const collapse = stacked && question.getAttribute('aria-expanded') === 'true';
-    for (const button of questions) {
-      const open = button === question && !collapse;
-      button.setAttribute('aria-expanded', String(open));
-      document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
-    }
-    if (stacked && question.getBoundingClientRect().top < 0) {
-      question.scrollIntoView({block: 'start'});
-    }
-  });
-}
-
 const preferences = document.querySelector('#preferences');
 if (preferences) {
   document.querySelector('#cookie-settings').addEventListener('click', () => {
@@ -158,6 +194,23 @@ if (preferences) {
     const choice = preferences.returnValue;
     if (choice === 'accepted' || choice === 'rejected') {
       document.cookie = 'cookie_consent=' + choice + '; Max-Age=31536000; Path=/; SameSite=Lax';
+      if (document.getElementById('cookie-consent')) window.location.reload();
     }
   });
+}
+})();
+
+for (const modes of document.querySelectorAll('.screen-modes')) {
+  const link = modes.parentElement.querySelector('a');
+  const image = link.querySelector('img');
+  const options = modes.querySelectorAll('button');
+  for (const option of options) {
+    option.addEventListener('click', () => {
+      for (const button of options) {
+        button.setAttribute('aria-pressed', String(button === option));
+      }
+      link.href = image.src = option.dataset.src;
+    });
+  }
+  modes.hidden = false;
 }

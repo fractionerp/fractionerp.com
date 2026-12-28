@@ -1,77 +1,31 @@
 ---
-layout: page
+layout: brand
 title: Contact Fraction ERP | Manufacturing Software Enquiries
 description: "Contact Fraction ERP for sales enquiries, support, or to book a demo. Manufacturing ERP built for UK SMEs — talk to our team or call us directly."
 keywords: "contact fraction erp, manufacturing erp uk, erp support, book erp demo"
 image: /assets/img/V3-production-tracking.webp
+form: true
 ---
-
-<section id="services" class="services contact-hero">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h1>Contact Fraction ERP</h1>
-    </div>
-
-    <div class="container text-center">
-      <div class="info">
-        <div class="address">
-          <p><i class="bi bi-geo-alt"></i>
-            Unit 3 Browns Park, Newcastle, NE13 7GD, United Kingdom</p>
-        </div>
-
-        <div class="email">
-          <p><i class="bi bi-envelope"></i>
-            <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        </div>
-
-        <div class="phone">
-          <p><i class="bi bi-phone"></i>
-            <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="skills-bg">
-  <div class="container" data-aos="fade-up">
-    <div class="section-title">
-      <h2>Book an Online Demo</h2>
-    </div>
-
-    <div class="container col-10 col-md-6 col-lg-4 mb-4">
-      {% include forms/hubspot-content.html
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>Talk to Fraction.</h1>
+    <p>Speak to the team in Newcastle about your manufacturing process.</p>
+  </div></div>
+<section class="wrap enquiry"><div><h2>Get in touch</h2><p>Email us, call us or request a walkthrough.</p>
+<p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></p>
+<p><a href="{{ '/pricing/' | relative_url }}">See pricing and training ↗</a></p></div>
+<div class="form-panel">{% include forms/hubspot-content.html
         form_type="demo"
         target="contact-demo-form"
         form_id="072de23b-0398-4bb2-85b6-c88115fe276b"
         lead_source_detail="Contact page demo"
         redirect_url="/success/"
-      %}
-
-      <div class="text-center mt-4">
-        <a href="{{ '/lp/erp-strategy-call/' | relative_url }}" style="color: #37517e; font-size: 14px; text-decoration: none;">Not ready for a demo? <span style="text-decoration: underline;">Book a free 30-minute call</span> to explore whether Fraction fits your business</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======= Free Resource ======= -->
-<section style="padding: 50px 0; background: #f8f9fa; border-top: 1px solid #e0e0e0;">
-  <div class="container" data-aos="fade-up">
-    <div class="row justify-content-center">
-      <div class="col-lg-6 text-center">
-        <p style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Free Resource</p>
-        <h3 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 22px; margin-bottom: 10px;">Avoid ERP Pitfalls Before They Cost You</h3>
-        <p style="font-size: 15px; color: #555; margin-bottom: 24px;">Download our free ERP Implementation Guide — practical strategies to save time, cut costs, and ensure a successful rollout.</p>
-        <div class="container col-md-8">
-          {% include forms/hubspot-content.html
+      %}</div></section>
+<details class="wrap walkthrough"><summary>Download the ERP implementation guide</summary>
+{% include forms/hubspot-content.html
             target="contact-implementation-guide-form"
             form_id="4a432a7b-16c2-4734-8a20-3c2b4af74246"
             lead_source_detail="Downloaded: ERP Implementation Guide - Contact page"
             redirect_url="/lead-magnet-success/"
-          %}
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+          %}</details>
+</main>

@@ -1,0 +1,19 @@
+<section class="wrap measure-index" id="details" aria-labelledby="measure-heading">
+  <h2 id="measure-heading">{{ include.story.index_title }}</h2>
+  <p>{{ include.story.index_intro }}</p>
+  {% for group in include.story.measures %}
+    <section id="{{ group.id }}">
+      <h3>{{ group.title }}</h3>
+      <div class="measure-grid">
+        {% for item in group.items %}
+          <article{% if item.id %} id="{{ item.id }}"{% endif %}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[item.icon] }}"/></svg>
+            <h4>{{ item.title }}</h4>
+            <p>{{ item.text }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+  <p>Availability varies by plan. <a class="more" href="{{ '/pricing/' | relative_url }}#pricing">Compare plans{% include link-arrow.html %}</a></p>
+</section>

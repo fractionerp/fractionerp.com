@@ -1,0 +1,2023 @@
+crm:
+  heading: Manufacturing CRM
+  intro: When a customer calls, see what you promised, who spoke to them and who’s following up.
+  feature_list_title: Manufacturing CRM features
+  feature_list:
+  - title: Customers and contacts
+    id: customers
+    items:
+    - Contacts and delivery sites for each account
+    - Match customer part numbers to your own
+  - title: Conversation history
+    id: activity
+    items:
+    - Calls, meetings and emails by date and contact
+    - text: Review supplier conversations, files and follow-up tasks
+      url: /purchasing/#suppliers
+  - title: Enquiries and follow-ups
+    id: follow-ups
+    items:
+    - text: Create a follow-up task from the customer record
+      url: /erp-task-management/
+    - text: Follow a quote through to a sales order
+      url: /sales-order-management-software/
+  - title: Commercial details
+    id: sales
+    items:
+    - text: Set agreed prices for individual customers
+      url: /customer-price-lists/
+    - text: Compare sales by customer and account manager
+      url: /manufacturing-sales-analytics/
+  cta: What happens after the first call?
+  invite: Follow a customer enquiry from a drawing in your inbox to a confirmed order.
+contracts:
+  heading: Quotes and sales orders
+  intro: Turn a quote into a sales order without retyping the job. Keep the agreed price, drawings and customer reference together.
+  screens:
+  - title: Quotes
+    image: /assets/img/product/quotes.webp
+    preview_height: 580
+    alt: Four open quotes showing customer references, values and dates
+    caption: Four open quotes show how much work is still in the pipeline.
+  - title: Orders
+    image: /assets/img/product/sales-orders.webp
+    preview_height: 617
+    alt: Sales orders with quote numbers, order values and production status
+    caption: Quote Q14 became order S23. Production is under way.
+  - label: Quote conversion
+    image: /assets/img/product/kpi-quote-conversion.webp
+    preview_height: 1010
+    alt: Quote conversion by month with the January rate highlighted at 37.5%
+    caption: See what proportion of quotes turn into orders for each customer.
+  feature_list_title: Quote and sales order features
+  feature_list:
+  - title: Enquiries and follow-ups
+    id: enquiries
+    items:
+    - Drawings and customer correspondence on each enquiry
+    - text: Set follow-up tasks for outstanding quotes
+      url: /erp-task-management/
+  - title: Quotes and revisions
+    id: quotations
+    items:
+    - Quote revisions with expiry dates and lead times
+    - Create and email PDF quotations
+  - title: Pricing and currencies
+    id: pricing-rules
+    items:
+    - text: Use selling prices from the bill of materials
+      url: /bill-of-materials-software/#costing
+    - text: Manage customer price lists in bulk
+      url: /customer-price-lists/
+    - Quantity breaks, lot prices and multiple currencies
+  - title: Sales orders and payments
+    id: sales-orders
+    items:
+    - Repeat orders and duplicate reference checks
+    - text: Raise a proforma invoice for payment up front
+      url: /invoicing/#proforma
+  - title: Stock allocation
+    id: stock-allocation
+    items:
+    - Stock reservations across locations
+    - Reserve specific serial numbers
+  - title: Sales performance
+    id: sales-performance
+    items:
+    - text: Measure quote conversion and order intake
+      url: /manufacturing-sales-analytics/
+    - Filter sales by customer, sector or account manager
+  related:
+  - title: Bill of materials
+    url: /bill-of-materials-software/
+  - title: Material requirements planning (MRP)
+    url: /mrp-software/
+  - title: Works orders
+    url: /works-orders/
+  cta: How do you handle a new order?
+  invite: Tell us what you make. We’ll show you how a similar job goes from enquiry to production in Fraction.
+parts-and-inventory:
+  heading: Parts and inventory
+  intro: You have 100 blanks in stock, but two jobs have reserved 65. See the 35 you can promise and where to pick them.
+  feature_list_title: Stock control
+  feature_list:
+  - title: Part records
+    id: parts
+    items:
+    - Drawings, revisions and supplier part numbers
+    - text: Customer prices and quantity breaks
+      url: /customer-price-lists/
+  - title: Locations and picking
+    id: picking
+    items:
+    - Reservations across warehouses and bins
+    - Picking progress for sales and works orders
+  - title: Stock transfers and counts
+    id: movements
+    items:
+    - Stock transfers between bins and locations
+    - text: Mobile stocktakes and daily cycle counts
+      url: /parts-and-inventory/#cycle-counts
+  - title: Consumables
+    id: replenishment
+    items:
+    - text: Issue tools and supplies with VEND
+      url: /consumable-management/#vend
+    - Request replacements by scanning a QR code
+  - title: Inventory valuation
+    id: valuation
+    items:
+    - Value bought-in parts at purchase price and finished goods at planned cost or selling price
+    - text: Export valuations by part or category
+      url: /reports/#inventory-valuation
+  - title: Planning and traceability
+    id: traceability
+    items:
+    - text: Material requirements and purchase planning
+      url: /mrp-software/#forecast
+    - text: Batch expiry dates and FIFO allocation
+      url: /traceability/#fifo-stock-management
+    - text: Bar lengths and reusable offcuts
+      url: /bar-stock-management-software/
+  cta: Can you cover the next order?
+  invite: See how Fraction checks stock against the jobs already booked.
+
+works-orders:
+  heading: Works orders
+  intro: Three customers need the same flange. Run one batch on the shop floor and keep each order’s quantity and delivery date in view.
+  screens:
+  - title: Works orders
+    image: /assets/img/product/works-orders.webp
+    preview_height: 1179
+    alt: Works order list showing quantities completed, parts allocation and target ship dates
+    caption: Urgent job S23/1 has all its materials and is scheduled to ship on time.
+  - label: Job details
+    image: /assets/img/product/drive-flange-works-order.webp
+    alt: Urgent works order S23/1 for 24 drive flanges showing material allocations, operators and scheduled times
+    caption: The job shows who’s running each operation on the 24 flanges.
+  - label: Routing
+    image: V3-Works-Order-edit-route
+    alt: Editing the routing for an individual works order
+    caption: A route change on this job leaves the standard bill of materials intact.
+  feature_list_title: Works order features
+  feature_list:
+  - title: Planning and priorities
+    id: planning
+    items:
+    - text: Plan stock replenishment from the MRP forecast
+      url: /mrp-software/#forecast
+    - text: Create child works orders for subassemblies in a multi-level BOM
+      url: /bill-of-materials-software/
+    - Urgent priorities carry through to subassemblies
+  - title: Job shop changes
+    id: routing
+    items:
+    - Change the route for one job without changing the BOM
+    - Adjust quantities or raise a parallel works order for extra parts
+    - text: Schedule operations across work centres
+      url: /production-scheduling-software/
+  - title: Route cards and drawings
+    id: route-cards
+    items:
+    - QR access to drawings, tooling and gauge details
+    - text: See previous non-conformances for the part on the route card
+      url: /non-conformance-reports/#route-card
+    - Show calibration due dates and gauge status at the time of printing
+  - title: Tracking and costs
+    id: tracking
+    items:
+    - text: Track job costs using shop floor data capture (SFDC)
+      url: /shopfloor-data-capture-software/
+    - Compare scheduled finish, planned dispatch and customer due dates
+    - Email customers a delivery schedule based on planned finish dates
+  - title: Scrap and quality
+    id: scrap
+    items:
+    - Allow for the expected scrap rate when planning a moulding run
+    - Create a linked replacement works order as you record scrap
+    - text: Raise a non-conformance report (NCR) directly from a works order
+      url: /non-conformance-reports/
+  - title: Materials and completion
+    id: completion
+    items:
+    - Change material allocations by location, batch or serial number
+    - Record partial completions as parts come off the machine
+    - Deduct materials automatically as parts are completed
+  cta: What changes once a job is on the shop floor?
+  invite: Tell us about a recent job. We’ll show you how to handle the same changes in Fraction.
+shop-floor-data-capture:
+  heading: Shop floor data capture
+  intro: Operators record time and progress at the machine. The office sees it live.
+  screens:
+  - label: Work centres
+    image: /assets/img/product/sfdc-workcentres.webp
+    alt: Five active work centres with Injection Moulding Machine 1 over its planned time
+    caption: One of five active work centres has overrun.
+  - label: Progress
+    image: V3-production-tracking
+    alt: Production tracking screen showing progress across works orders
+    caption: See how far each job has progressed against plan.
+  feature_list_title: Shop floor data capture features
+  feature_list:
+  - title: Finding the next job
+    id: jobs
+    items:
+    - See today’s assigned operations on mobile, with ready jobs first
+    - Filter by work centre, operator or operation on desktop
+  - title: At the machine
+    id: operations
+    items:
+    - Completed quantities and operator notes by job
+    - Change the machine for one session without changing the planned route
+  - title: Time recording
+    id: time-recording
+    items:
+    - Track setup time separately from cycle time when needed
+    - Separate records for non-productive time
+    - text: Time & Attendance blocks clock-out until operators stop all attended work
+      url: /time-and-attendance/
+  - title: Instructions and inspection
+    id: inspection
+    items:
+    - text: Read standard operating procedures on a phone or tablet
+      url: /sop-software/
+    - text: Record inspection results against the operation
+      url: /inspection-data/
+    - text: Request a change to the bill of materials for the BOM manager to review
+      url: /bill-of-materials-software/
+  - title: Live resource status
+    id: tracking
+    items:
+    - Live machine and operator status with overrun alerts
+    - text: Update the production schedule when work starts early
+      url: /production-scheduling-software/
+  - title: Reporting and job costs
+    id: reporting
+    items:
+    - Compare planned and actual operation times
+    - text: Track works order costs using recorded time
+      url: /works-orders/#tracking
+  cta: What’s happening on the shop floor?
+  invite: Follow a job from the operator’s screen to the production office in a live demo.
+purchasing:
+  heading: Purchasing
+  intro: See which jobs need materials, which orders need approval and which suppliers owe you a delivery.
+  feature_list_title: Purchasing features
+  feature_list:
+  - title: Supplier CRM
+    id: suppliers
+    items:
+    - Supplier approval status, terms and contacts
+    - Review the supplier’s non-conformance history
+  - title: Where demand comes from
+    id: demand
+    items:
+    - Buy traded items directly from Sales Order Demand without a works order
+    - text: Consolidate material requirements across manufacturing jobs in MRP
+      url: /mrp-software/#purchasing
+    - text: Review on-demand replenishment requests from the shop floor
+      url: /consumable-management/#replenishment
+  - title: Suppliers and prices
+    id: quotes
+    items:
+    - text: Request quotes by supplier category
+      url: /supplier-rfqs/
+    - Compare quoted prices and delivery dates
+  - title: Purchase orders
+    id: purchase-orders
+    items:
+    - Combine demand for the same part or keep order lines separate
+    - Warnings for minimum quantities and pack sizes
+  - title: Approvals and issue
+    id: approvals
+    items:
+    - Set purchase approval permissions and spending limits
+    - Email the approved purchase order and copy colleagues
+  - title: Goods received
+    id: receiving
+    items:
+    - text: Review goods received notes (GRNs) by purchase order and part
+      url: /purchasing/#goods-received-notes
+    - text: Book goods into a location or bin
+      url: /parts-and-inventory/#movements
+    - Batch and serial records for each delivery
+  related:
+  - title: Supplier RFQs
+    url: /supplier-rfqs/
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: Material planning
+    url: /mrp-software/
+  cta: What’s holding up production?
+  invite: Follow a shortage through supplier quotes, purchase approval and delivery.
+sop-software:
+  heading: Standard operating procedures
+  intro: Give operators the current instructions at the machine. When you release a revision, decide whether the team needs to sign off again.
+  screens:
+  - label: Shop floor
+    image: /assets/img/product/sop-sfdc-light.webp
+    dark_image: /assets/img/product/sop-sfdc-dark.webp
+    alt: Approved DES-01 packing instructions open on job S14/1 in SFDC, with a photo of the divided carton
+    caption: The approved packing photo appears alongside the job at the machine.
+  - label: Training
+    image: /assets/img/product/sop-training.webp
+    preview_height: 950
+    alt: Two people trained on revision 0 of DES-01 and three still to sign off
+    caption: Three people still need to sign off the packing procedure.
+  - label: Revision history
+    image: /assets/img/product/sop-history.webp
+    preview_height: 950
+    alt: Revision history showing the first approval of DES-01 on 19 November 2026
+    caption: The approval history identifies the revision in force on a given date.
+  feature_list_title: SOP features
+  feature_list:
+  - title: Writing procedures
+    id: instructions
+    items:
+    - Break a procedure into steps
+    - Attach photos and documents to individual steps
+    - Organise procedures by department and category
+  - title: Revision history
+    id: revisions
+    items:
+    - Record what changed between releases
+    - See who approved each revision and when
+    - Open an earlier version for comparison
+  - title: Training and sign-off
+    id: training
+    items:
+    - Assign procedures to employees
+    - Require retraining when a change affects how the job is done
+    - See who still needs to sign off and which revision they last read
+  - title: At the machine
+    id: shop-floor
+    items:
+    - text: Open the SOP from an operation in mobile shop floor data capture
+      url: /shopfloor-data-capture-software/
+    - View photos and documents without leaving the procedure
+    - Return to the same operation when you’re done
+  related:
+  - title: Quality and inspection
+    url: /quality/
+  - title: Training records
+    url: /training-log/
+  - title: Inspection data
+    url: /inspection-data/
+  cta: How do you issue a revised procedure?
+  invite: We’ll show you what the operator sees and how to check who’s signed off.
+health-safety-software:
+  heading: Health and safety
+  intro: Keep workplace risk assessments, substance records and employee sign-offs together.
+  feature_list_title: Health and safety features
+  feature_list:
+  - title: Workplace risk assessments
+    id: risk-assessments
+    items:
+    - text: Compare initial and residual risk scores
+      url: /risk-assessment-software/
+    - Record hazards, controls and review dates
+    - Check who has read the latest revision
+  - title: COSHH register
+    id: coshh-register
+    items:
+    - text: Manage substance assessments and safety data sheets
+      url: /coshh-register/
+    - Record who uses each substance and how
+    - Track reviews and approvals
+risk-assessment-software:
+  screens:
+  - title: Assessment register
+    image: /assets/img/product/ra005-register-light.webp
+    dark_image: /assets/img/product/ra005-register-dark.webp
+    preview_height: 618
+    alt: Risk assessment register showing draft and approved assessments, review dates and sign-off counts
+    caption: Filter by status or review date. RA005 is still a draft, with a score of 8 and a review due on 28 June 2027.
+  - title: Hazards and controls
+    image: /assets/img/product/ra005-hazards.webp
+    preview_height: 1195
+    alt: RA005 draft showing initial and residual scores for a rotating chuck, workpiece ejection and metalworking fluid mist
+    caption: Compare existing and proposed controls for each hazard. The draft assumes the team has verified the proposed controls when calculating residual scores.
+  - title: Training and sign-off
+    image: /assets/img/product/ra005-training.webp
+    preview_height: 775
+    alt: Training tab for RA005 with four people assigned and all four sign-offs outstanding
+    caption: See who still needs to sign, which revision each person signed and whether anyone needs retraining.
+  heading: Risk assessments
+  intro: See how each control changes the risk. Keep the assessment, review date and team sign-offs together in Fraction.
+  feature_list_title: Risk assessment features
+  feature_list:
+  - title: Hazards and controls
+    id: hazards
+    items:
+    - Record who could be harmed and how
+    - List existing controls and further actions for each hazard
+    - Compare initial and residual risk scores
+  - title: Review and approval
+    id: review
+    items:
+    - Assign an owner and set the next review date
+    - Keep approved versions locked until approval is revoked
+  - title: Shop floor sign-off
+    id: sign-off
+    items:
+    - text: Open assigned assessments from the Production Board
+      url: /erp-dashboard/#production-board
+    - Read supporting files and sign off on a phone
+  - title: Training records
+    id: training
+    items:
+    - See who has signed and who still needs to
+    - Require a fresh sign-off when a revision needs retraining
+    - Print a controlled PDF of the assessment
+  related:
+  - title: COSHH register
+    url: /coshh-register/
+  - title: Standard operating procedures
+    url: /sop-software/
+  - title: Health and safety
+    url: /health-safety-software/
+  cta: How do you share a revised assessment?
+  invite: See what your team reads on the shop floor and how you can follow up outstanding sign-offs.
+coshh-register:
+  screens:
+  - title: Register
+    image: /assets/img/product/coshh-register.webp
+    preview_height: 870
+    alt: COSHH register with 11 records and one approved assessment due for review
+    caption: See which assessments need review and who owns them.
+  - title: Assessment
+    image: /assets/img/product/coshh-millflow.webp
+    preview_height: 1100
+    alt: Approved Millflow MX 40 assessment showing exposure routes, controls, two safety data sheets and approval history
+    caption: Check the current safety data sheet alongside the controls and approval history.
+  heading: COSHH register
+  intro: Keep each substance’s safety data sheet alongside the assessment of how your team uses it, who’s exposed and when it needs reviewing.
+  feature_list_title: COSHH register features
+  feature_list:
+  - title: Substances and tasks
+    id: substances
+    items:
+    - Record the substance, supplier and manufacturer
+    - Describe the task and who could be exposed
+    - Identify the routes of exposure for that specific use
+  - title: Control measures
+    id: controls
+    items:
+    - Record existing controls and protective equipment
+    - Document storage and disposal arrangements
+    - Keep emergency information with the assessment
+  - title: Safety data sheets
+    id: documents
+    items:
+    - Attach the current safety data sheet (SDS) with its issue date
+    - Mark the SDS as not applicable where appropriate
+    - Keep supporting files with the substance record
+  - title: Approval and review
+    id: review
+    items:
+    - Assign an owner and set a review date
+    - Check for missing details before approval
+    - Record who approved the assessment and why
+    - Archive records for substances you no longer use
+  related:
+  - title: Risk assessments
+    url: /risk-assessment-software/
+  - title: Standard operating procedures
+    url: /sop-software/
+  - title: Health and safety
+    url: /health-safety-software/
+  cta: Where do you keep your safety data sheets?
+  invite: See how to find the current sheet, the assessment and the approval record for one substance.
+visitor-kiosk:
+  heading: Visitor registration
+  intro: Visitors sign in at reception. Fraction emails their host and keeps a live list of who’s on site.
+  feature_list_title: Visitor registration features
+  feature_list:
+  - title: Reception kiosk
+    id: visitor-kiosk-overview
+    items:
+    - Use a tablet or computer with your company branding
+    - Give visitors a dedicated sign-in screen without an ERP login
+    - Protect kiosk access with a PIN and reset sessions remotely
+  - title: Site declarations
+    id: declarations
+    items:
+    - Write your own visitor declaration
+    - Require visitors to accept it before completing sign-in
+    - Record their name, company, vehicle registration and host
+  - title: Badges and notifications
+    id: badges
+    items:
+    - Email the selected Fraction user when their visitor arrives
+    - Print a badge with the visitor’s name, host and arrival time
+    - Reprint a badge from reception on a compatible ID card printer
+  - title: On-site list and history
+    id: history
+    items:
+    - text: Check the live visitor list on the dashboard or a phone
+      url: /erp-dashboard/
+    - Let visitors sign out or have reception do it for them
+    - Look up arrival and departure times after the visit
+  video: https://player.vimeo.com/video/1209286421
+  cta: Who’s at reception?
+  invite: See the kiosk from a visitor’s point of view, then check what their host sees in Fraction.
+non-conformance-reports:
+  heading: Non-conformance reports
+  intro: Every NCR stays with the part. The next time you make it, the route card shows the operator what went wrong last time.
+  screens:
+  - label: NCR register
+    image: ncr-register
+    alt: Register of non-conformance reports
+    caption: See who’s investigating each open report.
+  - label: Corrective actions
+    image: /assets/img/product/ncr-actions.webp
+    preview_height: 530
+    alt: NCR43 showing an open training task with its owner and target date
+    caption: NCR43 shows who owns the outstanding training action.
+  - label: NCR analytics
+    image: ncr-analytics
+    alt: Non-conformance analytics showing grouped results for a selected period
+    caption: Compare recurring defects by frequency and cost.
+  feature_list_title: Non-conformance reporting features
+  feature_list:
+  - title: Recording a problem
+    id: reporting
+    items:
+    - text: Raise an NCR against a works order
+      url: /quality/#example
+    - Record the defect and the immediate action taken
+    - Track supplier issues and customer returns
+  - title: Root cause and corrective action
+    id: investigation
+    items:
+    - Work through the 5 Whys and classify the root cause
+    - Assign corrective actions with owners and target dates
+    - Raise a linked rework order when a part can be recovered
+  - title: NCR analytics
+    id: analytics
+    items:
+    - Group issues by operation, problem type or department
+    - Review frequency, severity, avoidability and total cost
+  - title: Reports and route cards
+    id: records
+    items:
+    - Record scrap, rework, replacement and transport costs
+    - text: Show previous NCRs on route cards for the same part
+      url: /works-orders/#route-cards
+  cta: Which problems keep coming back?
+  invite: Bring a recurring defect. We’ll show you how to trace it, compare costs and flag it for the next run.
+calibration-log:
+  heading: Calibration management
+  intro: Check which gauges are due for calibration. Link gauges to parts so operators know which equipment to use.
+  screens:
+  - label: Calibration register
+    image: calibration-register
+    alt: Calibration register showing equipment IDs, serial numbers, due dates and status
+    caption: See which instruments are due for calibration.
+  - label: BOM gauges
+    image: /assets/img/product/drive-flange-gauges.webp
+    preview_height: 520
+    alt: DF-1042 bill of materials showing current calibration for the 300 mm vernier and expired calibration for CMM FE-037
+    caption: The vernier is in date, but the CMM assigned to the same flange is overdue.
+  - label: Equipment record
+    image: calibration-record
+    alt: Equipment details and calibration history for a measuring instrument
+    caption: Each instrument has its own record of results and due dates.
+  feature_list_title: Calibration features
+  feature_list:
+  - title: Equipment register
+    id: register
+    items:
+    - Give each gauge, tool or jig a calibration ID
+    - Keep scrapped equipment in the register for reference
+  - title: Calibration history
+    id: history
+    items:
+    - Results, certificates and next due dates
+    - Correct an entry while keeping its files and original author
+  - title: Gauges on the bill of materials
+    id: gauges
+    items:
+    - text: Assign gauges to the parts that need them
+      url: /bill-of-materials-software/#instructions
+    - See changes to the gauge list on existing linked works orders
+  - title: Shop floor checks
+    id: route-cards
+    items:
+    - text: Print gauge IDs and serial numbers on route cards
+      url: /works-orders/#route-cards
+    - Flag expired calibrations on the printed route card
+  related:
+  - title: Quality and inspection
+    url: /quality/
+  - title: Inspection data
+    url: /inspection-data/
+  - title: Non-conformance reports
+    url: /non-conformance-reports/
+  cta: Which gauges does your next job need?
+  invite: We’ll show you how to link a gauge to a part and find its calibration history from the register.
+inspection-data:
+  heading: Inspection data
+  intro: Set the checks for each operation. Operators record measurements, observations and photos at the machine. Fraction brings them together in one works order report.
+  feature_list_title: Inspection data features
+  feature_list:
+  - title: Inspection routines
+    id: routines
+    items:
+    - text: Attach a routine to a BOM operation
+      url: /bill-of-materials-software/#instructions
+    - Choose checks per part, per batch or at a sampling interval
+  - title: Measurements and evidence
+    id: results
+    items:
+    - Set dimensional tolerances and threshold values
+    - text: Record results in SFDC on desktop or mobile
+      url: /shopfloor-data-capture-software/#inspection
+    - Save a partial inspection and return to finish it
+  - title: Failed checks
+    id: rejection
+    items:
+    - Identify measurements outside tolerance
+    - text: Record scrap and raise a replacement works order
+      url: /works-orders/#scrap
+    - text: Raise an NCR against the job for investigation
+      url: /non-conformance-reports/
+  - title: Works order reports
+    id: reports
+    items:
+    - Review results and photos by operation
+    - Print the inspection report from the works order
+  cta: What do you check before a part leaves the shop?
+  invite: Bring a drawing and we’ll show you how to build the inspection routine in Fraction.
+traceability:
+  heading: Batch and serial traceability
+  intro: If a supplier flags a batch, see which jobs used it and which customers received the finished parts.
+  feature_list_title: What you can track
+  feature_list:
+  - title: Batches and lots
+    id: batches
+    items:
+    - Supplier batch or cast numbers at goods receipt
+    - Stock remaining and quantities used in production
+  - title: Serial numbers
+    id: serials
+    items:
+    - Individual units from the route card to dispatch
+    - Manual or sequential numbering
+  - title: FIFO stock management
+    id: fifo-stock-management
+    items:
+    - Oldest receipts first for production and dispatch
+    - Suggested quantities for review
+  - title: Batch expiry dates
+    id: batch-expiry-dates
+    items:
+    - Receipt and expiry dates shown together
+    - Check expiry before picking. FIFO can include expired stock.
+  cta: Which customers received parts from this batch?
+  invite: We’ll follow a supplier batch through production to the customers who received the finished parts.
+shipping:
+  heading: Dispatch
+  intro: Split an order across deliveries. Each shipment has its own paperwork, and the balance stays open.
+  screens:
+  - title: Shipments
+    image: /assets/img/product/shipments.webp
+    preview_height: 571
+    alt: Six deliveries against one sales order with invoice and certificate of conformity links
+    caption: All six deliveries link back to one sales order.
+  - label: Delivery note
+    image: /assets/img/product/dispatch-delivery-note.webp
+    alt: Delivery note excerpt for DN202608366 showing 24 drive flanges, the customer’s order reference WO-1042 and DHL tracking details
+    caption: The delivery note links the parts shipped to the customer’s order.
+  - label: Certificate
+    image: /assets/img/product/dispatch-certificate.webp
+    alt: Certificate of conformance excerpt for 24 DF-1042 drive flanges supplied to Alderwick Drives
+    caption: The same delivery number identifies the certificate of conformance.
+  feature_list_title: Dispatch features
+  feature_list:
+  - title: Preparing a shipment
+    id: shipments
+    items:
+    - Ordered, dispatched and outstanding quantities by line
+    - Ship repeated part numbers as separate order lines
+  - title: Picking and traceability
+    id: picking
+    items:
+    - Pick across bins by batch or serial number
+    - text: Use FIFO to suggest the oldest receipts first
+      url: /traceability/#fifo-stock-management
+  - title: Packing and paperwork
+    id: documents
+    items:
+    - Print delivery notes and numbered box labels with tracking details
+    - Create certificates of conformance from shipped lines
+    - Packing photos from the mobile app
+  - title: Customer notifications
+    id: notifications
+    items:
+    - Courier and tracking references
+    - Customer emails with quantities and delivery notes
+  - title: After dispatch
+    id: after-dispatch
+    items:
+    - text: Raise draft invoices automatically from shipments
+      url: /invoicing/#shipments
+    - text: See dashboard KPIs update live as goods leave
+      url: /erp-dashboard/
+  - title: Split deliveries and returns
+    id: split-deliveries
+    items:
+    - Keep outstanding quantities open for the next delivery
+    - text: Record returns against the original shipment
+      url: /customer-returns/
+  cta: Does every order leave in one box?
+  invite: See how Fraction handles split deliveries, their paperwork and the remaining balance.
+customer-returns:
+  heading: Customer returns
+  intro: Trace a return to the original sale. Rework or replace the parts without invoicing twice, or credit the customer.
+  feature_list_title: Customer returns features
+  feature_list:
+  - title: Return records
+    id: authorisation
+    items:
+    - text: Link the RMA to the original sales order
+      url: /sales-order-management-software/
+    - Record the reason for return and attach photos or files
+    - text: Link a non-conformance report (NCR) to investigate the cause
+      url: /non-conformance-reports/
+  - title: Rework or replacement
+    id: rectification
+    items:
+    - Rework the customer’s parts and send them back without changing stock levels
+    - text: Create a replacement work order from the part’s bill of materials
+      url: /works-orders/
+  - title: Dispatch and credit
+    id: return-dispatch
+    items:
+    - Dispatch a partial shipment and keep the balance open
+    - Issue a credit for some or all of the returned parts
+  video: https://player.vimeo.com/video/1198516987
+  cta: How do you handle customer returns?
+  invite: We’ll follow a returned part from the original sales order to the replacement shipment.
+training-log:
+  heading: Training records
+  intro: Log a training session once. Fraction updates each employee’s history with what they covered, who trained them and how they got on.
+  screens:
+  - label: Training history
+    image: /assets/img/product/training-history.webp
+    preview_height: 870
+    alt: Alice Turner’s training history showing trainers, procedures and individual competence outcomes
+    caption: Alice’s training record shows where she needs more practice.
+  - label: Employee timeline
+    image: /assets/img/product/training-timeline.webp
+    preview_height: 990
+    alt: Alice’s development reviews and practice plans with training references and follow-up dates
+    caption: Her review links that training to a follow-up date.
+  - label: Approved operators
+    image: /assets/img/product/training-operators.webp
+    preview_height: 1012
+    alt: Operations list showing approved operators for each job and the Skills Matrix export button
+    caption: Supervisors can see who’s approved to cover each operation.
+  feature_list_title: Training log features
+  feature_list:
+  - title: Training sessions
+    id: sessions
+    items:
+    - Trainer, date and attendees for each session
+    - text: Link the session to an SOP revision or an operation
+      url: /sop-software/
+  - title: Individual outcomes
+    id: outcomes
+    items:
+    - Record competence separately for each attendee
+    - Distinguish practical experience from further training
+  - title: Training history and evidence
+    id: evidence
+    items:
+    - text: Review NCRs assigned to the employee
+      url: /non-conformance-reports/
+    - Attach photos, certificates and other supporting files
+    - Export a PDF training record for an audit
+  - title: Skills Matrix
+    id: skills-matrix
+    items:
+    - Check which operators can cover each operation
+    - Export the matrix to Excel and import changes in bulk
+    - Manage operator approvals separately from training outcomes
+  related:
+  - title: Standard operating procedures
+    url: /sop-software/
+  - title: Risk assessments
+    url: /risk-assessment-software/
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  cta: How do you keep track of training?
+  invite: We’ll follow a session from the shop floor to an employee’s training history.
+invoicing:
+  heading: Invoicing
+  intro: Take a deposit, invoice a part delivery or bill separately for design work. See what’s paid and what’s outstanding.
+  feature_list_title: Invoicing features
+  feature_list:
+  - title: Proforma invoices
+    id: proforma
+    items:
+    - text: Raise a proforma directly from the sales order
+      url: /sales-order-management-software/#sales-orders
+    - Deposits by line or percentage of the order
+  - title: Shipment invoices
+    id: shipments
+    items:
+    - text: Invoice the quantities on a delivery note
+      url: /shipping/
+    - Automatically create a draft invoice on dispatch if enabled
+  - title: Commercial invoices and packing lists
+    id: commercial-invoices
+    items:
+    - HS codes and countries of origin for each line
+    - Print or email the commercial invoice and packing list
+  - title: Sending invoices
+    id: sending
+    items:
+    - Email multiple invoices in one go
+    - Review failed or skipped emails before retrying
+  - title: Accounting integrations
+    id: accounts
+    items:
+    - text: Connect to Xero, QuickBooks or Sage
+      url: /accounting-integrations/
+    - Automatic Xero posting as drafts or approved invoices
+    - See fully paid Xero invoices marked as Paid in Fraction’s invoice list
+  - title: Credit notes and reporting
+    id: credits
+    items:
+    - Raise credit notes against individual invoice lines
+    - Export invoice lines to Excel or PDF
+  cta: How do you bill for a part delivery?
+  invite: Follow an order from deposit to delivery note and see what reaches accounts.
+erp-task-management:
+  heading: Task management
+  intro: Give each action an owner and a due date. The Fraction mobile app puts everyone’s task list in their pocket.
+  feature_list_title: Task management features
+  feature_list:
+  - title: Assign the action
+    id: assign
+    items:
+    - text: Turn a Whiteboard issue into a task
+      url: /erp-dashboard/#whiteboard
+    - text: Set a reminder to follow up a quote
+      url: /sales-order-management-software/
+    - Reassign a task when a colleague takes over
+  - title: Check what’s due
+    id: review
+    items:
+    - Filter by category or show overdue tasks
+    - Check assigned tasks on your phone
+  - title: Record the outcome
+    id: completion
+    items:
+    - Add notes and attach supporting files
+    - See who completed the task and when
+  video: https://player.vimeo.com/video/1195276055
+  cta: What’s on the agenda at your next production meeting?
+  invite: We’ll show you how to assign a task and check the outcome in Fraction.
+user-management:
+  heading: User management
+  intro: Choose which pages each person can open and what they can change. Every plan includes unlimited shop floor data capture (SFDC) users at no extra cost.
+  feature_list_title: User management features
+  feature_list:
+  - title: Accounts and access
+    id: accounts
+    items:
+    - Give standard users access to a whole menu or individual pages
+    - text: Set up SFDC accounts for operators to log work at the machine
+      url: /shopfloor-data-capture-software/
+    - Review inactive accounts and last sign-in dates
+  - title: Roles and approvals
+    id: roles
+    items:
+    - Assign more than one role to the same person
+    - text: Choose who can record training and upload evidence
+      url: /training-log/
+    - text: Set purchase order approval limits for each buyer
+      url: /purchasing/#approvals
+    - text: Choose who can correct batch numbers and review the change history
+      url: /traceability/
+  - title: Sign-in and security
+    id: security
+    items:
+    - text: Multi-factor authentication (MFA) is available on every plan
+      url: /security-and-hosting/
+    - Sign in with an authenticator app or a passkey
+    - Check recent activity on your account from desktop or mobile
+  related:
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  - title: Security and hosting
+    url: /security-and-hosting/
+  - title: Pricing
+    url: /pricing/
+  cta: Who needs access to what?
+  invite: We’ll show you how to set up accounts for your office and shop floor teams.
+integrations:
+  heading: ERP integrations
+  intro: Connect production to accounts, online orders and the tools you already use.
+accounting-integrations:
+  heading: Accounting integrations
+  intro: Keep your accounting software. Send invoices across from Fraction without typing them twice.
+manufacturing-integrations:
+  heading: Manufacturing integrations
+  intro: Connect the tools you use to design, plan and make parts.
+ecommerce-integrations:
+  heading: Ecommerce integrations
+  intro: Explore how online orders can feed into stock and production.
+api-integrations:
+  heading: API integrations
+  intro: Connect Fraction to the systems your team has built.
+dashboard:
+  heading: Dashboards
+  intro: Start the day with late jobs, stock shortages and outstanding orders. Open a dashboard tile to see the records behind it.
+  feature_list_title: A board for each team
+  feature_list:
+  - title: Production Board
+    id: production-board
+    items:
+    - text: Start a job in shop floor data capture
+      url: /shopfloor-data-capture-software/
+    - See who’s working on the shop floor
+    - Check which SOPs still need sign-off
+  - title: Inventory Board
+    id: inventory-board
+    items:
+    - Review inventory health and overdue counts
+    - text: See which parts to count today and why
+      url: /parts-and-inventory/#cycle-counts
+    - Scan a bin label to find counts at that location
+  - title: Sales Board
+    id: sales-board
+    items:
+    - text: Compare quotes, orders and invoiced sales
+      url: /manufacturing-sales-analytics/
+    - Compare periods by customer, sector or account manager
+    - Filter by country or region
+  - title: Whiteboard
+    id: whiteboard
+    items:
+    - Post a photo and a short note from the shop floor
+    - Group issues by person or section
+    - text: Turn an issue into a task for follow-up
+      url: /erp-task-management/
+  cta: What’s on the agenda this morning?
+  invite: See how to follow a dashboard alert back to the order, part or job that needs attention.
+erp-key-performance-indicators:
+  heading: Manufacturing KPIs
+  intro: Track orders won, delivery performance and quality costs as the month unfolds.
+  screens:
+  - title: Quote conversion
+    image: /assets/img/product/kpi-quote-conversion.webp
+    preview_height: 1010
+    alt: Monthly quote conversion chart with 32.3% for the month and 42.7% for the year to date
+    caption: Quote conversion is 32.3% this month against 42.7% for the year to date.
+  - title: On-time delivery
+    image: /assets/img/product/kpi-on-time-delivery.webp
+    preview_height: 1010
+    alt: Monthly on-time delivery rate dipping below 70% in August and recovering to 96% in October
+    caption: On-time delivery recovered from below 70% in August to 96% in October.
+  - title: Quality
+    image: /assets/img/product/kpi-quality.webp
+    preview_height: 1010
+    alt: Monthly costs from non-conformance reports, with a year-to-date quality cost ratio of 1.55%
+    caption: The year-to-date quality cost ratio is 1.55%.
+  - title: Production efficiency
+    image: /assets/img/product/kpi-production-efficiency.webp
+    preview_height: 1000
+    alt: Weekly production efficiency averaging 89% across all operations, with a peak in late June
+    caption: Production efficiency averages 89% across all operations.
+  index_title: What can you measure?
+  index_intro: Pin up to six KPIs and reports to your dashboard. Each manager can keep their own favourites.
+  measures:
+  - title: Sales and delivery
+    id: sales
+    items:
+    - icon: invoice
+      title: Invoiced sales
+      text: See revenue by invoice date. Filter by customer to check who accounted for a strong month.
+    - icon: intake
+      title: Order intake
+      text: See the value of orders received, including work you’ve yet to ship or invoice.
+    - icon: quote
+      title: Quoted value
+      text: Check how much work you quoted for each customer over the period.
+    - icon: conversion
+      title: Quote conversion
+      text: See what percentage of the value you quoted turned into orders.
+    - icon: delivery
+      title: On-time delivery
+      text: Check the share of shipment lines dispatched on time against the agreed dates.
+    - icon: supplier
+      title: Supplier delivery
+      text: Check whether suppliers delivered on time and in full. Each order line counts once the last items arrive.
+  - title: Costs and quality
+    id: costs
+    items:
+    - icon: quality
+      title: Cost of quality
+      text: Track the costs recorded on non-conformance reports and see which customers’ jobs account for them.
+    - icon: ratio
+      title: Productivity
+      text: Compare invoiced sales with wage costs from Time &amp; Attendance over the same period.
+    - icon: overtime
+      title: Overtime
+      text: Compare overtime with standard hours and see what the extra shifts cost at your configured rates.
+  - title: Shop floor performance · Pro and Moulding
+    id: production
+    items:
+    - icon: machine
+      title: Work centre utilisation
+      text: Compare scheduled or logged production time with the hours each work centre has available.
+    - icon: target
+      title: Work centre effectiveness
+      text: Check whether a busy machine also finishes operations close to the planned time.
+    - icon: trend
+      title: Production efficiency
+      text: Compare planned and logged times by operation to find jobs that repeatedly run over.
+    - icon: person
+      title: Operator utilisation
+      text: See how much of each operator’s available time they logged on production.
+    - icon: pace
+      title: Operator efficiency
+      text: Compare the planned run time with the time an operator logged on completed work.
+    - icon: approval
+      title: Operator effectiveness
+      text: Combine utilisation with timing accuracy to see who stays busy and finishes close to plan.
+  related:
+  - title: Sales analytics
+    url: /manufacturing-sales-analytics/
+  - title: Reports
+    url: /reports/
+  - title: Intelligence Centre
+    url: /ai-in-erp/
+  cta: What do you check first each morning?
+  invite: We’ll show you how to bring those figures together on your dashboard.
+reports:
+  heading: Reports
+  intro: See where a job went over budget, which customers bought the most and how your team spent its time.
+  index_title: Find the report you need
+  index_intro: Save up to six reports and KPIs as dashboard favourites. Your shortcuts follow you across devices.
+  measures:
+  - title: Sales and dispatch
+    id: sales
+    items:
+    - icon: customers
+      title: Sales by customer
+      text: Compare sales across your customers and see which accounts bring in the most revenue.
+    - icon: person
+      title: Customer sales report
+      text: Pick one customer. Rank parts by quantity or value, then open a part to check prices and order references.
+    - icon: box
+      title: Product sales
+      text: See which products sold over the period and narrow the results to a single customer.
+    - icon: delivery
+      title: Outstanding items
+      text: Check what’s left to ship by date, split by manufactured and bought-in parts. Export to PDF or Excel.
+  - title: Purchasing and materials
+    id: purchasing
+    items:
+    - icon: spend
+      title: Spend by supplier
+      text: Compare purchase order values across suppliers before your next price review.
+    - icon: quote
+      title: Product spend
+      text: Check how much you spent on individual products over the period.
+    - icon: stock
+      id: inventory-valuation
+      title: Inventory valuation
+      text: Export stock by part or category, including reserved items. Use purchase prices for bought-in parts and planned work order costs or selling prices for manufactured parts. Unpriced items count as zero.
+    - icon: tax
+      title: Plastic Packaging Tax
+      text: Review packaging data for Plastic Packaging Tax reporting in the Moulding Edition.
+  - title: Production and quality
+    id: production
+    items:
+    - icon: list
+      title: Works orders
+      text: Find a completed or archived job when a customer asks for a repeat order.
+    - icon: ratio
+      title: Work order profitability
+      text: Compare planned and actual labour and material costs to see where a job lost margin.
+    - icon: machine
+      title: Operations
+      text: Review individual operations across work orders to find recurring delays.
+    - icon: alert
+      title: NCR analytics
+      text: Group non-conformances by root cause or process to see where problems recur.
+  - title: Shop floor data capture (SFDC)
+    id: shop-floor
+    items:
+    - icon: clock
+      title: SFDC logs
+      text: Check individual shop floor time entries by operator or work centre.
+    - icon: bars
+      title: SFDC analytics
+      text: Compare shop floor activity across the team over a selected period.
+    - icon: pace
+      title: SFDC productivity
+      text: Review employee utilisation and see which operations took longer than planned.
+  video: https://player.vimeo.com/video/1192856621
+  cta: Which report do you put together by hand?
+  invite: Tell us what you need to see and we’ll show you where to find it in Fraction.
+mrp:
+  heading: Material requirements planning (MRP)
+  intro: Find out which jobs can start on time, even when some of the material is still on order.
+  example: Can we start on Monday?
+  action: Try MRP
+  cta: What holds up your jobs?
+  invite: Tell us how you manage materials. We’ll show you how to spot a shortage before work starts.
+  screens:
+  - title: Demand
+    image: /assets/img/product/demand.webp
+    preview_height: 766
+    alt: Material requirements for a drive flange with 24 keys and 24 steel blanks allocated
+    caption: The urgent job has all 24 blanks and keys allocated. The highlighted rows show shortages on other jobs.
+  - title: Forecast
+    image: /assets/img/product/forecast.webp
+    alt: Expanded inventory forecast for drive flange DF-1042 showing the linked works order and sales order
+    caption: The customer needs 24 flanges. There are none on the shelf, but all 24 are in production.
+  - title: Purchasing
+    image: /assets/img/product/po28-details.webp
+    alt: Approved purchase order for 24 steel blanks from AH Allen Steel
+    caption: Buyers can order the shortfall directly from MRP.
+  feature_list_title: MRP features
+  feature_list:
+  - title: Make to order
+    id: demand
+    items:
+    - text: Combine lines for the same part into a group works order
+      url: /works-orders/
+    - See which components each works order needs and when
+  - title: Stock forecasting
+    id: forecast
+    items:
+    - Spot deliveries that arrive too late to cover demand
+    - Replenishment orders for bought-in and manufactured parts
+  - title: Stock allocation
+    id: allocation
+    items:
+    - Reservations by location, bin and batch
+    - Automatically allocate eligible stock when goods arrive
+  - title: Purchasing and supplier quotes
+    id: purchasing
+    items:
+    - Raise a purchase order (PO) or request for quotation (RFQ) from MRP
+    - text: Invite suppliers by category, such as steel or fasteners
+      url: /supplier-rfqs/#suppliers
+    - See what’s on order, received, part allocated or fully allocated
+  related:
+  - title: Bill of materials
+    url: /bill-of-materials-software/
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: MRP vs ERP
+    url: /mrp-vs-erp/
+  - title: What is MRP?
+    url: /what-is-mrp/
+  - title: Planning and scheduling
+    url: /production-scheduling-software/
+stock:
+  heading: Stock and purchasing
+  intro: See what’s on the shelf, what’s reserved and what’s still on order. Buy the shortfall and book each delivery into stock as it arrives.
+  screens:
+  - title: Stock alerts
+    image: /assets/img/product/stock-alert.webp
+    preview_height: 440
+    alt: Filtered stock alert showing minus five units of free stock for Serial-Component-2
+    caption: A shortage of five components stands out in the parts list.
+  - title: Purchase orders
+    image: /assets/img/product/purchase-orders.webp
+    alt: Purchase order list with supplier names, values, approvals and late orders
+    caption: Check what’s already on order before buying more.
+  - title: Kitting
+    image: /assets/img/product/kitting.webp
+    alt: Sales and works orders with allocation and picking progress by due date
+    caption: See which orders have stock reserved and which are ready to pick.
+  examples:
+  - title: Six blanks on order
+    from: Ordered
+    to: 6 due
+    text: Monday’s job needs six blanks. They’re on order but not yet in stock.
+  - title: Four arrive today
+    from: 4 received
+    to: 2 due
+    text: Stores has four blanks. Purchasing can see the supplier still owes two.
+  - title: The balance arrives
+    from: 6 received
+    to: 0 due
+    text: All six blanks are in stores and available for the job.
+  feature_list_title: From purchase order to inventory
+  feature_list:
+  - title: Check the shortfall
+    id: requirements
+    items:
+    - Stock on hand and quantities reserved by job
+    - text: Compare incoming orders with material demand by date
+      url: /mrp-software/#forecast
+  - title: Place the order
+    id: orders
+    items:
+    - text: Buy traded items from sales orders or combine production demand in MRP
+      url: /purchasing/#demand
+    - text: Ask several suppliers to quote for the same parts
+      url: /supplier-rfqs/
+    - text: Review prices and approvals before emailing the purchase order
+      url: /purchasing/
+  - title: Receive a delivery
+    id: receipts
+    items:
+    - Deliveries by order line, location and bin
+    - text: Record supplier batches and serial numbers at receipt
+      url: /traceability/
+  - title: Make stock available
+    id: allocation
+    items:
+    - Allocate eligible goods to outstanding demand on receipt
+    - text: Pick for sales orders and works orders from one page
+      url: /parts-and-inventory/#picking
+  - title: Shop floor consumables
+    id: consumables
+    items:
+    - text: Issue consumables with VEND, a digital vending machine
+      url: /consumable-management/
+    - Scan a QR code to request a top-up
+  - title: Stock control
+    id: stock-control
+    items:
+    - text: Prioritise cycle counts on the Inventory Board
+      url: /parts-and-inventory/#cycle-counts
+    - Transfer stock between locations
+    - text: Check inventory value by part and category
+      url: /parts-and-inventory/#valuation
+  related:
+  - title: Inventory management
+    url: /parts-and-inventory/
+  - title: Purchasing
+    url: /purchasing/
+  - title: Bar stock and offcuts
+    url: /bar-stock-management-software/
+  cta: What’s still on order?
+  invite: See how a part delivery changes the stock balance and what production can use.
+quality:
+  heading: Quality and inspection
+  intro: Put the checks on the job. Operators record results at the machine, and the quality team can follow a failed check through to corrective action.
+  screens:
+  - title: Report a problem
+    image: Quality raise via WO
+    caption: Operators can report a problem against the job.
+  - label: Corrective actions
+    image: /assets/img/product/ncr-actions.webp
+    preview_height: 530
+    alt: NCR43 showing an open training task with its owner and target date
+    caption: A corrective action stays with the report until the team can check the outcome.
+  - title: Quality costs
+    image: /assets/img/product/kpi-quality.webp
+    preview_height: 1010
+    alt: Monthly costs from non-conformance reports, with a year-to-date quality cost ratio of 1.55%
+    caption: Monthly totals show what non-conformances cost the business.
+  feature_list_title: Quality management features
+  feature_list:
+  - title: Standard operating procedures (SOPs)
+    id: sops
+    items:
+    - text: Create step-by-step procedures with photos and documents
+      url: /sop-software/
+    - Open the SOP from the operation in mobile SFDC
+  - title: SOP training and sign-off
+    id: sop-training
+    items:
+    - Assign procedures by person or team
+    - Outstanding sign-offs by revision
+  - title: Inspection routines
+    id: inspections
+    items:
+    - text: Define reusable checks for BOM operations
+      url: /inspection-data/
+    - Produce an inspection report for the works order
+  - title: Gauges and calibration
+    id: calibration
+    items:
+    - text: Maintain gauge records and calibration dates
+      url: /calibration-log/
+    - Calibration status on route cards
+  - title: Non-conformance and corrective action
+    id: ncr
+    items:
+    - text: Link an NCR to the affected job, material or supplier
+      url: /non-conformance-reports/
+    - Corrective actions with owners and due dates
+  - title: Customer and supplier records
+    id: records
+    items:
+    - text: Trace material batches to affected shipments
+      url: /traceability/
+    - text: Issue certificates of conformance for shipped quantities
+      url: /shipping/#documents
+    - text: Link a customer return to its original shipment
+      url: /customer-returns/
+  video: https://player.vimeo.com/video/519885794?h=4c606db551&badge=0&autopause=0&player_id=0&app_id=58479
+  related:
+  - title: Inspection data
+    url: /inspection-data/
+  - title: Calibration
+    url: /calibration-log/
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  cta: What would you need to show an auditor?
+  invite: Pick a part. We’ll follow its inspection records, gauges and corrective actions together.
+sales-analytics:
+  heading: Sales analytics
+  intro: See who’s placing orders, who’s gone quiet and how much of your revenue depends on a handful of customers. Included with Pro.
+  screens:
+  - title: Sales Board
+    image: /assets/img/product/sales-board-light.webp
+    dark_image: /assets/img/product/sales-board-dark.webp
+    alt: Sales Board showing revenue, order intake, average order value and quoted value
+    caption: Compare orders received with revenue for the same period. Filter by customer, region or account manager.
+  - title: Sales by customer
+    image: sales-report
+    caption: Check individual customer totals in the Sales by Customer report.
+  feature_list_title: Inside the Sales Board
+  feature_list:
+  - title: Sales trends
+    id: sales-review-periods
+    items:
+    - Compare with the previous period or the same period last year
+    - Track revenue alongside order intake and quoted value
+    - Check whether a change came from order size or order count
+  - title: Customer mix
+    id: customer-analysis
+    items:
+    - Check each customer’s share of revenue
+    - Separate new customers from returning buyers
+    - Filter by sector, country, region or account manager
+  - title: Follow-up
+    id: sales-follow-up
+    items:
+    - text: Check the quotes still waiting for a decision
+      url: /sales-order-management-software/
+    - text: Record a call against the customer
+      url: /crm/
+    - text: Give the next action an owner and due date
+      url: /erp-task-management/
+  - title: Production planning
+    id: sales-to-production
+    items:
+    - text: Check outstanding items against promised dates
+      url: /reports/#sales
+    - text: Review capacity before agreeing a delivery date
+      url: /production-scheduling-software/
+  related:
+  - title: Dashboards
+    url: /erp-dashboard/#sales-board
+  - title: Reports
+    url: /reports/
+  cta: Where’s your next order coming from?
+  invite: We’ll compare two months of sales and find the customers worth following up.
+intelligence-centre:
+  heading: Intelligence Centre
+  intro: See which jobs lost money, which operations ran over and where material costs rose. Fraction puts the most important findings first. Included with Pro.
+  screens:
+  - title: Intelligence Centre
+    image: /assets/img/intelligence-centre.png
+    caption: The Decision Queue ranks findings by severity and impact. Open a finding to check the records behind it.
+  feature_list_title: What the Intelligence Centre checks
+  feature_list:
+  - title: Margin and cost
+    id: what-it-finds
+    items:
+    - Review gross margin by period and category
+    - text: Compare labour and material costs against the work order plan
+      url: /works-orders/
+    - Spot changes in purchase prices before quoting repeat work
+  - title: Shop floor time
+    id: operations
+    items:
+    - Find operations that repeatedly take longer than planned
+    - text: Open the time entries behind a finding
+      url: /shopfloor-data-capture-software/
+    - Check for gaps in the data before changing a standard time
+  - title: Review history
+    id: review-history
+    items:
+    - Mark a finding as reviewed to clear it from the team’s queue
+    - See who reviewed it and when
+    - Reopen a finding if you need to investigate further
+  - title: Updated figures
+    id: refresh
+    items:
+    - Open the page to calculate results from current records
+    - Refresh the selected period without losing your filters
+    - Keep historical totals intact when marking a finding as reviewed
+  related:
+  - title: Manufacturing KPIs
+    url: /erp-key-performance-indicators/
+  - title: Reports
+    url: /reports/
+  cta: Which jobs would you quote differently?
+  invite: We’ll trace a cost overrun back to the work order and the time logged on the shop floor.
+mobile:
+  heading: Mobile ERP
+  intro: Check stock in stores, start a job at the machine or open the latest work instructions on your phone. The office sees the same records.
+  feature_list_title: What you can do on your phone
+  feature_list:
+  - title: On the shop floor
+    id: production
+    items:
+    - text: Scan a route card to open the job
+      url: /works-orders/#route-cards
+    - text: Log time, quantities and notes against an operation
+      url: /shopfloor-data-capture-software/
+    - Check which machines are running or over time
+  - title: In stores and dispatch
+    id: stores
+    items:
+    - text: Scan a bin label to count stock
+      url: /parts-and-inventory/#cycle-counts
+    - text: Request more consumables by QR code
+      url: /consumable-management/
+    - text: Photograph the parts and packaging before dispatch
+      url: /shipping/
+  - title: Tasks and documents
+    id: documents
+    items:
+    - text: Check the tasks assigned to you
+      url: /erp-task-management/
+    - text: Read company documents from your profile
+      url: /user-management/#company-documents
+    - text: Open the approved procedure for an operation
+      url: /sop-software/
+  - title: Time and attendance
+    id: attendance
+    items:
+    - text: Clock in and out within the agreed site radius
+      url: /time-and-attendance/
+    - text: Check leave allowance and request time off
+      url: /leave-management/
+    - Requires the Time & Attendance add-on
+  related:
+  - title: User permissions
+    url: /user-management/
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  cta: What would you like to do from the shop floor?
+  invite: We’ll show you how a job looks on a phone and what the office sees as it progresses.
+engineering:
+  name: Precision engineering
+  heading: ERP for precision engineering
+  icon: target
+  intro: Quote repeat parts, plan machine and operator time together and keep inspection results with the job.
+  part: 24 drive flanges
+  question: Can we still make it for last year’s price?
+  problem: The drawing is unchanged, but steel costs more. With the new blank price, each flange costs £24 to make.
+  decision: That includes £2.50 per flange for one hour of setup shared across the batch.
+  caption: Cost per flange · 24 off
+  rows:
+  - [Material, £12.50]
+  - [Setup per part, £2.50]
+  - [Turning and drilling, £9.00]
+  - [Unit cost, £24.00]
+  screens:
+  - title: Costing
+    image: /assets/img/product/drive-flange-costing.webp
+    alt: Drive flange BOM with setup, machining and material costs by batch size
+    caption: Double the batch from 24 to 48 and the setup cost per flange falls from £2.50 to £1.25.
+  - title: Works order
+    image: /assets/img/product/drive-flange-works-order.webp
+    alt: Scheduled turning, boring, drilling and broaching operations for 24 drive flanges
+    caption: Follow the job from the first turning operation to the final keyway.
+  - title: Progress
+    image: V3-production-tracking
+  details: From drawing to inspection
+  links:
+  - icon: quote
+    title: Bill of materials
+    url: /bill-of-materials-software/
+    text: Price a single part and compare quantity breaks as setup is shared across the batch.
+  - icon: stock
+    title: Bar stock
+    url: /bar-stock-management-software/
+    text: Find the shortest offcut that covers the finished length and the saw cut.
+  - icon: machine
+    title: Scheduling
+    url: /production-scheduling-software/
+    text: Check capacity for turning, milling and inspection before promising a date.
+  - icon: quality
+    title: Inspection records
+    url: /inspection-data/
+    text: Set bore tolerances and record the actual measurement at the machine.
+  - icon: list
+    title: Traceability
+    url: /traceability/
+    text: Trace a finished part back to its work order and material batch.
+  - icon: ratio
+    title: Job costs
+    url: /reports/#production
+    text: Compare the labour and materials you allowed for with what the job took.
+  stories: [/case-studies/trinity-precision-engineering/, /case-studies/oiltech/]
+  cta: Bring a repeat job.
+  invite: We’ll show you how to review the last run before quoting the next one.
+fabrication:
+  name: Fabrication
+  heading: ERP for fabricators
+  icon: machine
+  intro: Check sheet stock, plan cutting and folding in sequence and see which jobs are ready for dispatch.
+  part: 60 folded guards
+  question: The laser’s free. What about the press brake?
+  problem: Cutting takes an hour. Folding takes two. The laser can start at 9 am, but the brake is booked until 2 pm.
+  decision: Start cutting at 1 pm and the guards are still ready by 4 pm. The laser is free for a rush job all morning.
+  caption: Revised schedule · Tuesday
+  rows:
+  - [Laser cutting, '13:00 – 14:00']
+  - [Press brake, '14:00 – 16:00']
+  - [Ready for inspection, '16:00']
+  screens:
+  - title: Materials
+    image: V3-MRP-screen
+  - title: Schedule
+    image: V3-Scheduling
+  - title: Shop floor
+    image: V3-SFDC
+  details: From sheet stock to finished guards
+  links:
+  - icon: stock
+    title: Material planning
+    url: /mrp-software/
+    text: Check how much sheet is free after allowing for other jobs.
+  - icon: spend
+    title: Purchasing
+    url: /purchasing/
+    text: Combine demand for the same grade and thickness before placing an order.
+  - icon: clock
+    title: Production scheduling
+    url: /production-scheduling-software/
+    text: Check the effect on folding and welding when the cutting plan changes.
+  - icon: list
+    title: Works orders
+    url: /works-orders/
+    text: Keep drawings, operation notes and route cards together for each job.
+  - icon: pace
+    title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+    text: See how many parts are cut and how many still need folding.
+  - icon: delivery
+    title: Dispatch
+    url: /shipping/
+    text: Photograph the finished batch and packing before it leaves the workshop.
+  stories: [/case-studies/cambridge-rapid/]
+  cta: Where does work queue up in your shop?
+  invite: We’ll follow a job through the machines you use and check where it has to wait.
+moulding:
+  name: Injection moulding
+  heading: ERP for injection moulding
+  icon: box
+  intro: Plan a run around the mould, the machine and the resin. Track cycles, cavities and usable output with the Moulding Edition.
+  part: 4,800 caps
+  question: How long will the tool be on the press?
+  problem: Four caps every 30 seconds puts the press on this job for ten hours at full output.
+  decision: Setup and expected scrap add to the time you need to reserve.
+  caption: Run time before setup and scrap
+  rows:
+  - [Active cavities, 4]
+  - [Cycle time, 30 seconds]
+  - [Output per hour, 480 caps]
+  - [Run time, 10 hours]
+  screens:
+  - title: Materials
+    image: V3-MRP-screen
+  - title: Capacity
+    image: V3-Workcentre-Capacity
+  - title: Costing
+    image: V3-BOM-job-costing
+  details: Inside the Moulding Edition
+  links:
+  - icon: machine
+    title: Moulds and tooling
+    url: /bill-of-materials-software/
+    text: Plan repeat runs with multi-cavity tools and family moulds.
+  - icon: stock
+    title: Material demand
+    url: /mrp-software/
+    text: Use the material content of each part to calculate demand for the run.
+  - icon: ratio
+    title: Scrap allowance
+    url: /works-orders/
+    text: Allow for expected losses when setting the work order quantity.
+  - icon: pace
+    title: Production tracking
+    url: /shopfloor-data-capture-software/
+    text: Check actual output against the number of good parts ordered.
+  - icon: trend
+    title: Intouch Monitoring
+    url: /manufacturing-integrations/
+    text: Connect the production plan with activity on the moulding machines.
+  - icon: delivery
+    title: Packing and labels
+    url: /shipping/
+    text: Prepare box labels and delivery paperwork for the finished parts.
+  cta: Bring a tool and a cycle time.
+  invite: We’ll plan a run from material demand through to packed parts.
+electronics:
+  name: Electronics assembly
+  heading: ERP for electronics assembly
+  icon: list
+  intro: Check component availability, give the team the right build instructions and trace each finished unit by serial number.
+  part: 50 control boxes
+  question: Can we build all 50 units?
+  problem: Each box needs two connectors. With 80 free in stock, you can build 40 boxes today.
+  decision: The delivery date for the last ten boxes depends on when the next 20 connectors arrive.
+  caption: Connector demand
+  rows:
+  - [Required, 100]
+  - [Free stock, 80]
+  - [Shortfall, 20]
+  - [Ready to build, 40 units]
+  screens:
+  - title: Components
+    image: V3-BOM-main-screen
+  - title: Shortages
+    image: V3-MRP-screen
+  - title: Assembly
+    image: V3-Works-Order-detail
+  details: From component list to serial number
+  links:
+  - icon: list
+    title: Bill of materials
+    url: /bill-of-materials-software/
+    text: Break the box down into subassemblies, connectors and fixings.
+  - icon: stock
+    title: Material planning
+    url: /mrp-software/
+    text: Check component demand against free stock and incoming orders.
+  - icon: box
+    title: Works orders
+    url: /works-orders/
+    text: Create child work orders for subassemblies ahead of the final build.
+  - icon: approval
+    title: Assembly instructions
+    url: /sop-software/
+    text: Open the approved procedure at the bench and record sign-off.
+  - icon: quality
+    title: Test results
+    url: /inspection-data/
+    text: Record a measurement or a pass or fail result for each check.
+  - icon: target
+    title: Traceability
+    url: /traceability/
+    text: Follow a component batch through production to the units you shipped.
+  cta: Bring a bill of materials.
+  invite: We’ll check what’s available and plan the next build together.
+bar-stock:
+  heading: Bar stock management
+  screens:
+  - title: Bar inventory
+    image: /assets/img/product/bar-inventory.webp
+    preview_height: 650
+    alt: Inventory for steel-bar-100 with one bar in Warehouse A and two in bin B01 in Warehouse B
+    caption: Two bars in bin B01 share a batch number. Each has its own reference so you can track its remaining length separately.
+  - title: BOM cut length
+    image: /assets/img/product/bar-bom.webp
+    alt: Adding 100 mm diameter steel bar to the MF-2010 bill of materials with a cut length of 345
+    caption: Set the finished cut length on the bill of materials. Override the default kerf if the saw cuts a different width.
+  - title: MRP allocation
+    image: /assets/img/product/bar-allocation.webp
+    alt: MRP allocation showing two pieces selected from the bar in Warehouse A and one from a bar in Warehouse B
+    caption: Allocate three whole pieces across two bars. Fraction checks that each cut fits with room for the saw kerf.
+  intro: You have enough steel in total. Is any one bar long enough for the cut? Fraction checks each length and uses suitable offcuts first.
+  feature_list_title: Bar and linear stock features
+  feature_list:
+  - title: Purchasing and goods in
+    id: receipts
+    items:
+    - Price per bar or per unit of length
+    - Record the actual length of each piece received
+    - text: Trace each bar to its purchase order, heat or batch
+      url: /traceability/
+  - title: Cutting and allocation
+    id: cutting
+    items:
+    - text: Set the finished cut length on the bill of materials
+      url: /bill-of-materials-software/
+    - Set a default saw kerf and override it for individual jobs
+    - Allocate whole cuts, starting with the shortest suitable offcut
+  - title: Offcuts and scrap
+    id: offcuts
+    items:
+    - Set a minimum length for offcuts to keep
+    - Review shorter pieces marked Scrap Pending before writing them off
+  - title: Stock counts
+    id: counts
+    items:
+    - Find each piece by bar reference, location and remaining length
+    - text: Measure individual pieces during a stock count
+      url: /parts-and-inventory/#cycle-counts
+  cta: What’s on your rack?
+  invite: Bring a typical cut length. We’ll show you which pieces Fraction would use and what would be left.
+  related:
+  - title: Inventory
+    url: /parts-and-inventory/
+  - title: Traceability
+    url: /traceability/
+  - title: Bill of materials
+    url: /bill-of-materials-software/
+attendance:
+  heading: Time & Attendance
+  intro: Approve leave and the production schedule updates automatically. Track hours, review overtime and prepare payroll in the same place.
+  feature_list_title: Time and attendance features
+  feature_list:
+  - title: Clocking in and out
+    id: clocking
+    items:
+    - Shared tablet sign-in with a PIN and optional photo
+    - Limit mobile clocking to a set radius around each site
+  - title: Shop floor data capture
+    id: shop-floor
+    items:
+    - text: Track time on jobs separately from attendance
+      url: /shopfloor-data-capture-software/
+    - Allow unattended machine runs to continue after the operator leaves
+  - title: Leave and absence
+    id: leave
+    items:
+    - text: Check the shared leave calendar and request time off from a phone
+      url: /leave-management/
+    - Set absence limits by team or job function and flag overlapping requests
+  - title: Shift exceptions
+    id: exceptions
+    items:
+    - Late starts, early finishes and missed clockings
+    - Correct a shift and see who changed it and when
+  - title: Overtime rules and rates
+    id: overtime
+    items:
+    - Daily and weekly thresholds with rates by day
+    - Approve extra hours manually or automatically
+    - Account for unpaid breaks and time worked to make up a late start
+  - title: Payroll exports
+    id: payroll
+    items:
+    - Review standard hours, overtime and estimated wage costs
+    - Identify unresolved clockings before exporting payroll
+    - Flag qualifying unpaid days for UK Statutory Sick Pay (SSP) reporting
+  cta: How do you check hours before payday?
+  invite: We’ll walk through a shift, an overtime request and the payroll export.
+  related:
+  - title: Production scheduling
+    url: /production-scheduling-software/
+  - title: Shop floor data capture
+    url: /shopfloor-data-capture-software/
+  - title: User permissions
+    url: /user-management/
+
+supplier-rfqs:
+  heading: Supplier requests for quotation
+  screens:
+  - title: From MRP
+    image: /assets/img/product/rfq-mrp.webp
+    alt: Create RFQ with duplicate parts consolidated and all seven fastener suppliers selected
+    caption: Five demand lines become one request for prices.
+  - title: By category
+    image: /assets/img/product/rfq-category.webp
+    alt: Supplier category menu with bronze selected and all eligible suppliers included
+    caption: The bronze category identifies suppliers for the same material.
+  - title: RFQ list
+    image: /assets/img/product/rfq-list.webp
+    alt: RFQ list showing three suppliers under RFQ9/1, RFQ9/2 and RFQ9/3
+    caption: Three suppliers have separate requests under RFQ9.
+  intro: Compare supplier prices and delivery dates before committing to a purchase order.
+  feature_list_title: Supplier RFQ features
+  feature_list:
+  - title: Parts and quantities
+    id: demand
+    items:
+    - text: Raise RFQs from MRP or Sales Order Demand
+      url: /mrp-software/#purchasing
+    - Combine demand for the same part or keep order lines separate
+  - title: Supplier selection
+    id: suppliers
+    items:
+    - Supplier groups by material or category
+    - Invite another supplier to an existing group
+  - title: Responses
+    id: responses
+    items:
+    - Keep competing responses under a shared RFQ number
+    - Record prices and due dates by line
+  - title: Purchase approval
+    id: conversion
+    items:
+    - The winning quote becomes a draft order and competing requests close
+    - text: Review spending limits and approve the order
+      url: /purchasing/#approvals
+  video: https://player.vimeo.com/video/1110700280
+  cta: How many suppliers would you ask?
+  invite: See how to request prices for a real set of parts and turn one reply into an order.
+customer-price-lists:
+  heading: Customer price lists
+  screens:
+  - title: Quantity breaks
+    image: /assets/img/product/price-list-bracket.webp
+    preview_height: 1050
+    alt: BRACKET-500 price list editor with four selected customers and four quantity breaks in GBP
+    caption: Four customers share the same quantity breaks for BRACKET-500.
+  - title: Multi-currency
+    image: /assets/img/product/price-list-bracket-eur.webp
+    preview_height: 1120
+    alt: BRACKET-500 price breaks with agreed sterling prices, the dated exchange rate and suggested and agreed euro prices
+    caption: Agreed euro prices appear alongside the exchange-rate calculation.
+  - title: Customer PDF
+    image: /assets/img/product/price-list-bracket-pdf.webp
+    alt: BRACKET-500 distributor price list showing validity dates and agreed prices of £34, £32, £33 and £21
+    caption: The customer receives a dated price list showing each quantity break.
+  intro: Agree prices by customer, currency and quantity. Prepare the next price change without altering the quotes you’ve already sent.
+  feature_list_title: Price list features
+  feature_list:
+  - title: Customers and quantities
+    id: agreements
+    items:
+    - Set a standard price list or select specific customers
+    - Set minimum quantities for each price break
+    - Create a customer PDF without internal BOM references
+  - title: Dates and revisions
+    id: dates
+    items:
+    - Copy an agreement and choose a future start date
+    - See a warning when a selected price has expired
+  - title: Currencies
+    id: currencies
+    items:
+    - Hold agreed prices in several currencies on one list
+    - Change the base price without overwriting agreed foreign prices
+  - title: Excel updates
+    id: bulk
+    items:
+    - Export all active lists in one workbook
+    - Check the workbook for errors before saving any updates
+  related:
+  - title: Quotes and sales orders
+    url: /sales-order-management-software/
+  - title: BOM costing
+    url: /bill-of-materials-software/#costing
+  video: https://player.vimeo.com/video/1197457310
+  cta: How many prices change each year?
+  invite: See how to update a customer agreement and check the price on a new quote.
+bom:
+  feature_list_title: Bill of materials features
+  feature_list:
+  - title: Parts and subassemblies
+    id: structure
+    items:
+    - Build multi-level BOMs from parts and subassemblies
+    - Copy a template and change the parts for a new job
+    - text: Generate material demand for production
+      url: /mrp-software/#demand
+  - title: Costing and selling prices
+    id: bom-pricing
+    items:
+    - Spread setup costs across the batch
+    - Apply a target margin and confirm your selling price
+    - text: Compare BOM prices with customer quantity breaks
+      url: /customer-price-lists/
+  - title: Tooling and jigs
+    id: tooling
+    items:
+    - Link tools, fixtures and moulds to operations
+    - text: Factor tool cavities into run time on the Moulding plan
+      url: /erp-for-injection-moulding/#details
+  - title: Shop floor instructions
+    id: instructions
+    items:
+    - text: Define inspection routines and required gauges
+      url: /quality/#inspections
+    - Review changes requested by operators
+production-scheduling:
+  feature_list_title: Planning and scheduling features
+  feature_list:
+  - title: Machine and operator availability
+    id: resources
+    items:
+    - Compare machine and operator capacity by day or week
+    - Match machines with approved operators
+    - Reserve operator time for setup on unattended runs
+  - title: Operation sequences
+    id: operation-dependencies
+    items:
+    - Check dependencies between child and parent works orders
+    - Preview a split operation before applying the changes
+  - title: Protecting the plan
+    id: changes
+    items:
+    - Pin operations that must stay in place
+    - Protect bookings before a chosen date with Refine
+    - Review the proposal before saving changes
+  - title: Delivery dates
+    id: delivery
+    items:
+    - Identify orders due to finish late
+    - text: Email customers a delivery schedule from works orders
+      url: /works-orders/#tracking
+
+consumables:
+  heading: Consumable management
+  screens:
+  - title: Issue stock
+    image: /assets/img/product/consumables-vend.webp
+    alt: VEND screen with one black plug selected from bin 3e3e
+    caption: Issuing a plug from bin 3e3e updates the stock balance.
+  - title: Request stock
+    image: /assets/img/product/consumables-request.webp
+    alt: Search for oil showing three packs of ABS-50 oil absorbent pads selected for bin C-11 in Store B
+    caption: The team needs three packs of absorbent pads for bin C-11.
+  - title: Duplicate check
+    image: /assets/img/product/consumables-duplicate.webp
+    alt: Warning showing a previous request for three packs of ABS-50 and a new request for one
+    caption: A warning shows the previous request before anyone orders another pack.
+  intro: Keep track of drills, gloves and cutting inserts as they leave stores. When supplies run low, request more from the shop floor.
+  feature_list_title: Consumable management features
+  feature_list:
+  - title: VEND
+    id: vend
+    items:
+    - Choose which part categories are available in VEND
+    - Record the stock movement as soon as the issue is confirmed
+  - title: On-demand replenishment
+    id: stock-requests
+    items:
+    - QR requests for low stock
+    - Review a recent request on mobile before sending another
+  - title: Purchasing
+    id: purchasing
+    items:
+    - text: Request a price from a supplier
+      url: /supplier-rfqs/
+    - text: Raise a purchase order for selected requests
+      url: /purchasing/#purchase-orders
+  - title: Goods received note (GRN)
+    id: stores
+    items:
+    - Quantities received by order and bin
+    - text: Scan bin labels during a stocktake
+      url: /parts-and-inventory/#movements
+  related:
+  - title: Parts and inventory
+    url: /parts-and-inventory/
+  - title: Stock and purchasing
+    url: /purchasing-inventory-software/
+  - title: Mobile ERP
+    url: /mobile-erp/
+  cta: What do you keep running out of?
+  invite: Pick a consumable you use every day. We’ll show you how to issue it, request more and follow the order through to delivery.
+
+leave-management:
+  heading: Leave management
+  screens:
+  - title: Team calendar
+    image: /assets/img/product/leave-calendar.webp
+    alt: Four-week team calendar showing full days, half days and a national holiday
+    caption: Full and half days appear together on the team calendar.
+  - title: Conflict groups
+    image: /assets/img/product/leave-conflict-groups.webp
+    alt: Conflict group settings with Maximum People Off set to one
+    caption: The mill team gets a warning if more than one person asks for the same day off.
+  - title: Balances
+    image: /assets/img/product/leave-balances.webp
+    alt: Leave summary showing each allowance alongside days used, booked and remaining
+    caption: Each employee’s balance accounts for leave taken and future bookings.
+  intro: See who’s away before you book time off. When a manager approves leave, Fraction updates the production schedule automatically.
+  feature_list_title: Leave management features
+  feature_list:
+  - title: On your phone
+    id: self-service
+    items:
+    - Check your allowance, days used and remaining balance
+    - Request a morning, afternoon or full days
+  - title: Team cover
+    id: cover
+    items:
+    - Absence limits by team or job function
+    - Review clashes before approving or declining a request
+  - title: Allowances and leave types
+    id: allowances
+    items:
+    - Set individual allowances and working days
+    - Create leave types and choose which are paid or use up allowance
+  - title: Absence reporting
+    id: absence
+    items:
+    - Choose which leave types count towards the Bradford Factor
+    - text: See automatic scores over a rolling 12 months
+      url: /time-and-attendance/#bradford
+    - Flag qualifying unpaid days for UK Statutory Sick Pay (SSP) reporting
+  related:
+  - title: Time & Attendance
+    url: /time-and-attendance/
+  - title: Production scheduling
+    url: /production-scheduling-software/
+  cta: Who needs to be on shift?
+  invite: Tell us how you cover key roles. We’ll show you how to set up leave rules for your team.

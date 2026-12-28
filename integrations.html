@@ -1,6 +1,7 @@
 ---
-layout: feature
+layout: brand
 feature_key: integrations
+last_modified_at: 2026-12-28
 title: Manufacturing ERP Integrations | Fraction ERP
 description: Connect Fraction ERP to accounting, ecommerce, shop-floor, reporting and automation tools without duplicating data between systems.
 keywords: ERP integrations, manufacturing ERP integrations, ecommerce ERP integration,
@@ -9,3 +10,48 @@ keywords: ERP integrations, manufacturing ERP integrations, ecommerce ERP integr
   Power BI, Zapier
 image: /assets/img/cloud-integration.png
 ---
+<main id="main">
+  <div class="dark"><div class="wrap intro">
+    <h1>What connects to Fraction?</h1>
+    <p>Bring online orders into production, track output on the shop floor and send invoices to accounts.</p>
+  </div></div>
+  <div class="wrap integration-directory">
+    <section id="accounting" aria-labelledby="accounts-heading">
+      <h2 id="accounts-heading">Accounting</h2>
+      <p>Oiltech Bearings sends invoices straight from Fraction to Xero. <a class="more" href="{{ '/case-studies/oiltech/' | relative_url }}">Read the Oiltech story ↗</a></p>
+      <div class="connector-list">
+        {% for service in site.data.accounting %}
+          <a href="{{ '/accounting-integrations/' | relative_url }}#{{ service.id }}">
+            <img src="{{ '/assets/img/integrate-' | append: service.logo | append: '.png' | relative_url }}" alt="">
+            <span>{{ service.name }}{% include link-arrow.html %}</span>
+          </a>
+        {% endfor %}
+        <a href="{{ '/accounting-integrations/' | relative_url }}#lightyear">
+          <strong>Lightyear</strong><span>Accounts payable{% include link-arrow.html %}</span>
+        </a>
+      </div>
+    </section>
+    <div class="connector-pair">
+      <section id="manufacturing">
+        <h2>Manufacturing</h2>
+        <p>Send works orders to Intouch and bring back production totals, scrap and scheduled finish dates.</p>
+        <a class="more" href="{{ '/manufacturing-integrations/' | relative_url }}">Intouch Monitoring{% include link-arrow.html %}</a>
+      </section>
+      <section id="ecommerce">
+        <h2>Ecommerce</h2>
+        <p>Bring Bluepark orders into Fraction with customer details, products and delivery addresses.</p>
+        <a class="more" href="{{ '/ecommerce-integrations/' | relative_url }}">Bluepark{% include link-arrow.html %}</a>
+      </section>
+    </div>
+    <section id="api" class="connector-api">
+      <div>
+        <small>REST API · V2</small>
+        <h2>Connect another system</h2>
+        <p>Use the API to build a Power BI report or check for overdue jobs each morning with Zapier.</p>
+      </div>
+      <a class="pill" href="{{ '/api-integrations/' | relative_url }}">Explore the API →</a>
+    </section>
+    <p id="request-integration">Use another system? <a class="more" href="{{ '/contact/' | relative_url }}">Request an integration{% include link-arrow.html %}</a></p>
+  </div>
+</main>
+{% include brand-close.html title="What would you like to connect?" text="Tell us which systems you use and where your team enters the same information twice." %}

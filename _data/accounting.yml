@@ -1,0 +1,31 @@
+- id: xero
+  name: Xero
+  logo: xero
+  heading: Send the invoice. See when it’s paid.
+  intro: With auto-sync on, marking an invoice as Sent in Fraction sends it to Xero. Choose whether it arrives as a draft or an approved invoice.
+  rows:
+    - [Sent invoice, Sales invoice]
+    - [Credit note, Credit note]
+    - [Goods received note, Supplier bill]
+    - [Invoice marked Paid, Payment in full, back]
+  detail: Link part categories to Xero’s chart of accounts once. Fraction then applies the sales nominal code to each invoice line automatically.
+- id: sage
+  name: Sage
+  logo: sage
+  heading: From delivery note to sales invoice.
+  intro: Dispatch ten parts from an order for 24. Raise the invoice for those ten in Fraction and send it to Sage Business Cloud Accounting.
+  rows:
+    - [Sales invoice, Sales invoice]
+    - [Credit note, Credit note]
+    - [Goods received note, Purchase invoice]
+  detail: Sage Accounting Start supports sales invoices. To send goods received notes, use a Sage plan that supports purchase invoices.
+- id: quickbooks
+  name: QuickBooks
+  logo: qb
+  heading: Keep sales and purchases in step.
+  intro: Send sales invoices and goods received notes to QuickBooks Online. Switch on automatic transfers for either or both.
+  rows:
+    - [Sales invoice, Sales invoice]
+    - [Credit note, Credit note]
+    - [Goods received note, Supplier bill]
+  detail: If your accounts team checks each supplier bill before transfer, keep goods received notes manual and automate just the sales invoices.

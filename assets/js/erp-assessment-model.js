@@ -35,15 +35,15 @@
     return clean;
   }
   const recommendations = {
-    low: ['We don’t see a strong case for buying an ERP yet.', 'The complexity and disruption you described do not currently make a clear case for a new ERP. Keep your current tools consistent and reassess when the work becomes harder to coordinate.'],
-    investigate: ['An ERP could help. Investigate the case first.', 'There are useful areas to explore, but we would establish the causes and business impact before recommending an ERP investment.'],
-    strong: ['We think an ERP is worth serious consideration.', 'Your production dependencies, recurring disruption and information gaps make a practical case for investigating connected manufacturing control.'],
-    prepare: ['There is a case for ERP. Build the foundations first.', 'An integrated system could help with the complexity you described. Clear ownership and dependable records will make the next step more achievable.'],
-    keep: ['There is no clear reason to replace your current system.', 'Your connected system appears to be meeting your needs. Keep reviewing performance and make targeted improvements before considering a replacement.'],
-    improve: ['Review your current ERP before replacing it.', 'Your answers point towards setup, data or adoption issues. Find out what your current system can do with those addressed before starting a replacement project.'],
-    constraint: ['Tackle the main operating constraint first.', 'The causes you selected centre on capacity or supplier and customer changes. An ERP may improve visibility, but it will not create machine capacity or make a supplier more reliable by itself.'],
-    uncertain: ['We need a little more detail to give a clear recommendation.', 'Some important answers are unknown or point in different directions. Clarifying these will give you a firmer basis for a systems decision.'],
-    outside: ['Your business needs a different kind of assessment.', 'This assessment is designed around manufacturing. We can’t responsibly infer your need for ERP from questions about production when you mainly provide services or distribute products.']
+    low: ['You probably don’t need ERP yet.', 'Your current tools seem to be doing the job. Revisit the question if you start losing track of orders or spending more time chasing updates.'],
+    investigate: ['Find out what the problem costs you.', 'Pick one job that went off plan. Add up the time spent chasing information, re-entering details and rearranging work. That gives you a starting point for deciding whether ERP is worth it.'],
+    strong: ['ERP is worth exploring.', 'When one job changes, several others can be affected. Take a recent rush order to a demo and ask the supplier to show what happens to materials, capacity and delivery dates.'],
+    prepare: ['ERP could help. Start with one job.', 'Choose someone to lead the change. Ask them to check the parts, stock figures and operation times for a familiar job before moving more records across.'],
+    keep: ['Keep your current system for now.', 'It appears to be meeting your needs. Before you spend time switching, identify a specific job your team can’t handle well today.'],
+    improve: ['Give your current ERP another look.', 'Pick a task your team still does outside the system. Check whether a change to the setup, cleaner records or a little training would solve it.'],
+    constraint: ['Check what’s holding up production.', 'Look at the last few delays. If you already knew a machine was fully booked or a supplier was late, what would have helped you deliver sooner?'],
+    uncertain: ['A few answers need a closer look.', 'Follow one order from quote to dispatch with the people who handled it. Check where it waited and why, then revisit the questions you were unsure about.'],
+    outside: ['This assessment is for manufacturers.', 'The questions focus on making parts and planning production. For a service or distribution business, start with the work your team handles most often and ask a supplier to demonstrate it.']
   };
   const priorities = {
     scheduling: ['Production planning and visibility', 'Map how an urgent order changes the plan, then check capacity and operation times before comparing scheduling tools.', '/production-scheduling-software/'],

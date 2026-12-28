@@ -1,0 +1,59 @@
+---
+layout: brand
+---
+<main id="main">
+  {% capture heading %}Fraction ERP vs {{ page.supplier }}{% endcapture %}
+  {% include feature-intro.html heading=heading intro=page.intro target="comparison" action="Compare the systems" %}
+  <section class="wrap buyer-table" id="comparison" aria-labelledby="differences">
+    <h2 id="differences">{{ page.focus }}</h2>
+    <table>
+      <thead><tr><th scope="col">What to check</th><th scope="col">Fraction ERP</th><th scope="col">{{ page.supplier }}</th></tr></thead>
+      <tbody>
+        {% for row in page.checks %}
+          <tr>
+            <th scope="row">{{ row.topic }}</th>
+            <td><small>Fraction ERP</small>{{ row.fraction }} <a class="more" href="{{ row.url | relative_url }}">{{ row.label }}{% include link-arrow.html %}</a></td>
+            <td><small>{{ page.supplier }}</small>{{ row.other }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p id="sources">Supplier information checked {{ page.last_modified_at | date: '%-d %B %Y' }} ·
+      {% for source in page.sources %}<a href="{{ source[1] }}">{{ source[0] }}{% include link-arrow.html %}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+    </p>
+  </section>
+  <section class="wrap sales-prices" id="demo-checklist" aria-labelledby="questions">
+    <div id="shortlist">
+      <small>Try this in both demos</small>
+      <h2 id="questions">{{ page.question }}</h2>
+      <p>{{ page.example }}</p>
+      <p><a class="more" href="{{ page.try_url | relative_url }}">{{ page.try_label }}{% include link-arrow.html %}</a></p>
+    </div>
+    <div class="price-sample">
+      <strong>What to watch for</strong>
+      <ol>{% for step in page.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+    </div>
+  </section>
+  <section class="wrap buyer-cost" id="pricing-comparison" aria-labelledby="pricing">
+    <h2 id="pricing">What would your team pay?</h2>
+    {{ content }}
+    <p><a class="more" href="{{ '/pricing/' | relative_url }}">See Fraction plans{% include link-arrow.html %}</a></p>
+  </section>
+  <section class="wrap reading" id="faq" aria-labelledby="when-to-choose">
+    <h2 id="when-to-choose">Before you switch</h2>
+    <details><summary>{{ page.faq_question }}</summary><p>{{ page.faq_answer }}</p></details>
+    <details id="switching"><summary>What can we bring across from {{ page.supplier }}?</summary>
+      <p>Check what you can export from your current system. Fraction’s Excel templates cover customers, suppliers, parts, bills of materials and open sales and purchase orders. Try a familiar job before moving the rest.</p>
+      <p><a href="{{ '/data-import/' | relative_url }}">Check the import options{% include link-arrow.html %}</a></p>
+    </details>
+    <details><summary>Do we need to move every job at once?</summary>
+      <p>You can finish current jobs in {{ page.supplier }} and start new orders in Fraction. If you prefer a single changeover date, test an import and reconcile open orders first.</p>
+      <p><a href="{{ '/erp-implementation-guide/' | relative_url }}">Plan the changeover{% include link-arrow.html %}</a></p>
+    </details>
+  </section>
+  <div class="wrap related">
+    <a class="more" href="{{ page.story_url | relative_url }}">{{ page.story_label }}{% include link-arrow.html %}</a>
+    <a class="more" href="{{ '/compare-erp/' | relative_url }}">Compare other systems{% include link-arrow.html %}</a>
+  </div>
+</main>
+{% include brand-close.html title="Bring the same job to our demo." text=page.invite %}

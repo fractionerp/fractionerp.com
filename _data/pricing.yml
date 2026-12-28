@@ -1,5 +1,6 @@
 plans:
   - name: Core
+    summary: Quote, plan and track jobs through to dispatch.
     tagline: Run your business with a complete ERP system
     description: Everything you need to manage inventory, orders, and production in one place.
     price: 40
@@ -23,10 +24,11 @@ plans:
       - Accounts Integrations
       - Dashboard
       - Reports
-      - Automatic Production Scheduling
-      - Drag and Drop Production Scheduling
+      - Auto-scheduling
+      - Drag-and-drop scheduling
 
   - name: Advanced
+    summary: Manage forecasts, subcontract work and traceability.
     tagline: Take control of planning, operations and quality
     description: Add production planning, scheduling, and real-time operational visibility.
     price: 55
@@ -41,21 +43,21 @@ plans:
       - Group Workcentres
       - Master Production Schedule
       - Cert. of Conformance
-      - Key Performance Indicators (KPIs)
+      - Key Performance Indicators
       - Multi-currency
       - Commercial Invoices
       - BOM Tooling and Jigs
       - Task Management
       - Subcontract Management
       - NCR Analytics
-      - Production KPIs
       - Calibration Log
       - Serial Traceability
       - Batch Traceability
-      - RFQ's for purchasing
+      - Supplier RFQs
       - Whiteboard
 
   - name: Pro
+    summary: Connect quality, training and sales with production.
     tagline: Drive performance and efficiency at scale with advanced tools
     description: Advanced tools to optimise performance, improve accuracy, and scale operations.
     price: 80
@@ -75,71 +77,91 @@ plans:
       - Visitor Registration
       - Intelligence Centre
       - Sales Analytics
+      - Production KPIs
       - Risk Assessments
       - COSHH Register
       - Bar Stock Management
+      - Consumables
 
   - name: Moulding Edition
+    summary: Plan moulds, track cavities and monitor each run.
     tagline: Built for plastic injection moulding manufacturers
     description: A specialised solution designed specifically for the needs of injection moulding operations.
     price: custom
     inherits_label: "All pro features plus:"
     features:
       - Mould & tool management
-      - BOMs defined by material content
-      - Demand calculated with scrap rates
-      - Industry-specific packaging & labelling
+      - Material-based BOMs
+      - Demand incl. scrap
+      - Packaging & labelling
       - Cavity and cycle tracking
       - Production run visibility
-      - InTouch monitoring integration
+      - InTouch integration
     industry: true
 
 feature_links:
   AI Assistant: /ai-assistant/
   Sales Order Management: /sales-order-management-software/
+  Proforma Invoicing: /invoicing/#proforma
+  Price List Management: /customer-price-lists/
   Bill of Materials: /bill-of-materials-software/
-  Parts: /parts-and-inventory/
   Works Orders: /works-orders/
-  MRP Demand: /purchasing/
-  Purchasing: /purchasing-inventory-software/
+  MRP Demand: /mrp-software/
+  Purchasing: /purchasing/
+  Supplier RFQs: /supplier-rfqs/
   Non Conformance Reports: /non-conformance-reports/
+  NCR Analytics: /non-conformance-reports/#analytics
   Shopfloor Data Capture: /shopfloor-data-capture-software/
-  Shipping: /shipping/
-  Invoicing: /invoicing/
   Accounts Integrations: /accounting-integrations/
-  Dashboard: /erp-dashboard/
-  Reports: /reports/
-  Automatic Production Scheduling: /production-scheduling-software/
-  Drag and Drop Production Scheduling: /production-scheduling-software/
-  MRP Demand + Forecast: /purchasing/
-  Key Performance Indicators (KPIs): /erp-key-performance-indicators/
+  Auto-scheduling: /production-scheduling-software/#schedule
+  MRP Demand + Forecast: /mrp-software/#forecast
+  Key Performance Indicators: /erp-key-performance-indicators/
+  Production KPIs: /erp-key-performance-indicators/#production
   Task Management: /erp-task-management/
-  NCR Analytics: /non-conformance-reports/
-  Production KPIs: /erp-key-performance-indicators/
   Calibration Log: /calibration-log/
   Serial Traceability: /traceability/
-  Batch Traceability: /traceability/
   SOPs: /sop-software/
-  Customer Returns: /customer-returns/
   Inspection Reports: /inspection-data/
   API Integration: /api-integrations/
   E-commerce Integration: /ecommerce-integrations/
   CRM: /crm/
   Training Log: /training-log/
-  Visitor Registration: /visitor-kiosk/
   Intelligence Centre: /ai-in-erp/
   Sales Analytics: /manufacturing-sales-analytics/
   Risk Assessments: /risk-assessment-software/
-  COSHH Register: /health-safety-software/#coshh-register
+  COSHH Register: /coshh-register/
   Bar Stock Management: /bar-stock-management-software/
-  Mould & tool management: /erp-for-injection-moulding/
-  InTouch monitoring integration: /manufacturing-integrations/
+  Consumables: /consumable-management/
+  Mould & tool management: /erp-for-injection-moulding/#details
+  InTouch integration: /manufacturing-integrations/
 
 subscription_includes:
-  - Multi-factor authentication (MFA)
-  - Unlimited, free SFDC users
-  - Unlimited standard support, plus initial online training for each module
-  - Automatic software updates with new features
-  - Automatic daily backup
-  - Access anywhere with any web-browser
-  - Unlimited file storage and records
+  - title: Shop floor access
+    icon: factory
+    text: Add unlimited shop floor data capture users at no extra cost.
+  - title: Support and training
+    icon: support
+    text: Get unlimited standard support and initial online training for each module.
+  - title: AI assistant
+    icon: assistant
+  - title: Access and updates
+    icon: updates
+    text: Use Fraction in any web browser. Software updates and new features arrive automatically.
+
+faqs:
+  - question: Do we need a paid account for everyone?
+    answer: No. If five people manage orders, purchasing and scheduling, and ten operators only use shop floor data capture, you pay for five standard users.
+  - question: Can I set up Fraction before inviting the team?
+    answer: Yes. Start with your own account, try a familiar job, configure Fraction and import your data. When you’re ready to go live, invite colleagues as they need access. The minimum charge is for two standard users.
+  - question: What happens to our bill if we add or remove users?
+    answer: You can add or remove users at any time. If you pay monthly, we calculate the charge or credit for each standard user based on the days left in your billing month. The two-user minimum still applies.
+  - question: Do we need Time & Attendance to track time on jobs?
+    answer: No. Operators can log time against jobs with free shop floor data capture. Add Time & Attendance if you also want to track shifts, leave and overtime.
+  - question: Can we start with Core and upgrade later?
+    answer: Yes. Core already includes production scheduling. If a customer later asks you to trace parts by batch or serial number, you can upgrade to Advanced. Initial online training for the new modules is included.
+  - question: Do we need to pay someone to move our data?
+    answer: You can import customers, suppliers, parts, bills of materials and open orders yourself using our Excel templates. If you’d like us to help with the migration, we’ll agree the cost with you first.
+    link: /data-import/
+    label: See what you can import
+  - question: Will our bill go up if we take on more orders?
+    answer: No. Every plan includes unlimited transactions, records and file storage. Doubling your order volume won’t change your subscription price.

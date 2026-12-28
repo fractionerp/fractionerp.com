@@ -1,12 +1,10 @@
-# Public pricing calculator snapshot, checked without submitting its quote form.
-# calculateCosts adds LICENSE_FEE to both user subtotals; update all rates together.
+# Published UK line items. The advertised total can differ, so show the arithmetic separately.
 pricing:
-  checked_on: "2026-10-24"
+  checked_on: "2026-12-26"
   source_url: https://www.statii.co.uk/pricing
-  system_licence_pence: 11000
-  main_user_pence: 5750
-  shop_floor_user_pence: 850
-
+  system_licence_pence: 11500
+  main_user_pence: 6000
+  shop_floor_user_pence: 900
 team_examples:
   - main_users: 2
     shop_floor_users: 0

@@ -44,7 +44,7 @@ main:
 footer_product_features:
   - title: All features
     url: /features/
-  - title: Bills of materials
+  - title: Bill of materials
     url: /bill-of-materials-software/
   - title: Bar stock and offcuts
     url: /bar-stock-management-software/

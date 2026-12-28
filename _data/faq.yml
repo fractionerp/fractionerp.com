@@ -10,8 +10,8 @@
 - question: We already have an ERP system — why would we switch?
   answer: If your current system is unreliable, hard to use, or your team works around it rather than with it, the problem usually isn't your team — it's the system. Switching is more common, and less painful, than most people expect.
 
-- question: Is implementation going to take months, like a big ERP rollout?
-  answer: No. Fraction ERP is designed to avoid the long, expensive implementations associated with traditional enterprise systems. Most customers are up and running in weeks, not months.
+- question: How long does it take to get started with Fraction?
+  answer: A small team can start processing new orders in about a week and add features as needed. For a larger migration with a single go-live date, allow around a month. Timing depends on your data and how much you want to move at once.
 
 - question: Can we import our existing data?
   answer: Yes. Fraction ERP's self-service data import tool uses Excel templates to import customers, suppliers, parts, bills of materials, your current sales order book and current purchase orders.

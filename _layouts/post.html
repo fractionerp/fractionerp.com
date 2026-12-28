@@ -1,194 +1,48 @@
 ---
-layout: default
+layout: brand
 ---
 <main id="main">
-  <!-- ======= Breadcrumbs ======= -->
-  <section class="breadcrumbs">
-    <div class="container">
-      <ol>
-        <li><a href="{{ '/' | relative_url }}">Home</a></li>
-        <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
-        <li>{{ page.title | truncate: 50 }}</li>
-      </ol>
+  <article id="blog-post">
+    <div class="dark">
+      <div class="wrap intro post-heading">
+        <a href="{{ '/blog/' | relative_url }}">Blog</a> · {{ page.category | replace: '-', ' ' | capitalize | replace: 'Erp', 'ERP' }}
+        <h1>{{ page.title | escape }}</h1>
+        <p>{% if page.author %}{{ page.author | escape }} · {% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+      </div>
     </div>
-  </section>
-
-  <!-- ======= Blog Post Section ======= -->
-  <section id="blog-post" class="blog-post-section">
-    <div class="container" data-aos="fade-up">
-      <div class="row">
-        <div class="col-lg-8 offset-lg-2">
-          <article class="blog-article">
-            <header class="blog-header mb-4">
-              {% if page.category %}
-              <span class="badge mb-3" style="background: #47b2e4; font-size: 12px; font-weight: 500; padding: 5px 14px; border-radius: 50px;">{{ page.category | capitalize }}</span>
-              {% endif %}
-              <h1 class="blog-title">{{ page.title }}</h1>
-              <div class="blog-meta text-muted">
-                <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
-                {% if page.author %}
-                  <span class="mx-2">|</span>
-                  <span>By {{ page.author }}</span>
-                {% endif %}
-              </div>
-            </header>
-
-            <div class="blog-content">
-              {{ content }}
-            </div>
-
-            <!-- Next step after educational content; retain product CTA for updates/tours. -->
-            {% assign assessment_excluded_categories = "product-updates,tour" | split: "," %}
-            {% unless assessment_excluded_categories contains page.category %}
-            {% include assessment-cta.html compact=true placement="blog_article" %}
-            <p class="text-center"><a href="{{ '/book-a-demo/' | relative_url }}">Already considering Fraction? Book a demo.</a></p>
-            {% else %}
-            <div style="background: #37517e; border-radius: 12px; padding: 28px; margin: 30px 0; text-align: center;">
-              <p style="font-size: 17px; color: #fff; margin-bottom: 15px; font-family: 'Jost', sans-serif; font-weight: 500;">See how Fraction ERP works for your business</p>
-              <a href="{{ '/book-a-demo/' | relative_url }}" style="display: inline-block; padding: 10px 28px; background: #47b2e4; color: #fff; border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none; margin: 0 5px;">Book a Demo</a>
-              <a href="{{ '/mrp-software/' | relative_url }}" style="display: inline-block; padding: 10px 28px; background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.5); border-radius: 50px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 14px; text-decoration: none; margin: 0 5px;">Explore ERP Software</a>
-              <div style="margin-top: 12px;">
-                <a href="{{ '/lp/erp-strategy-call/' | relative_url }}" style="color: rgba(255,255,255,0.75); font-size: 13px; text-decoration: none;">Not sure where to start? <span style="text-decoration: underline;">Book a free ERP strategy call</span></a>
-              </div>
-            </div>
-            {% endunless %}
-            <!-- Prev/Next Navigation -->
-            <footer class="blog-footer mt-4 pt-4 border-top">
-              <div class="row">
-                <div class="col-md-6">
-                  {% if page.previous.url %}
-                    <a href="{{ page.previous.url | relative_url }}" class="blog-nav-link">
-                      <i class="bi bi-arrow-left"></i> {{ page.previous.title | truncate: 50 }}
-                    </a>
-                  {% endif %}
-                </div>
-                <div class="col-md-6 text-md-end">
-                  {% if page.next.url %}
-                    <a href="{{ page.next.url | relative_url }}" class="blog-nav-link">
-                      {{ page.next.title | truncate: 50 }} <i class="bi bi-arrow-right"></i>
-                    </a>
-                  {% endif %}
-                </div>
-              </div>
-            </footer>
-          </article>
-
-          <!-- Three-column footer boxes -->
-          <div style="margin-top: 40px;">
-            <div class="row g-4">
-
-              <!-- Box 1: Compare -->
-              {% unless page.category == 'product-updates' or page.category == 'tour' %}
-              <div class="col-md-4">
-                <div style="background: #fff; border: 1px solid #c0c8d4; border-radius: 12px; padding: 24px; height: 100%; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
-                  <h4 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 16px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 2px solid #47b2e4;">Compare ERP Systems</h4>
-                  <ul style="list-style: none; padding: 0; margin: 0;">
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f0f0f0;">
-                      <a href="{{ '/mrpeasy-alternative/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #47b2e4; flex-shrink: 0;"></i> Fraction vs MRPeasy
-                      </a>
-                    </li>
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f0f0f0;">
-                      <a href="{{ '/emax-alternative/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #47b2e4; flex-shrink: 0;"></i> Fraction vs EMAX
-                      </a>
-                    </li>
-                    <li style="padding: 8px 0;">
-                      <a href="{{ '/compare-erp/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #47b2e4; flex-shrink: 0;"></i> Compare All Systems
-                      </a>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-              {% endunless %}
-
-              <!-- Box 2: Explore -->
-              <div class="col-md-4">
-                <div style="background: #fff; border: 1px solid #c0c8d4; border-radius: 12px; padding: 24px; height: 100%; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
-                  <h4 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 16px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 2px solid #4caf50;">Explore Fraction ERP</h4>
-                  <ul style="list-style: none; padding: 0; margin: 0;">
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f0f0f0;">
-                      <a href="{{ '/mrp-software/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #4caf50; flex-shrink: 0;"></i> Manufacturing ERP
-                      </a>
-                    </li>
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f0f0f0;">
-                      <a href="{{ '/production-scheduling-software/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #4caf50; flex-shrink: 0;"></i> Production Scheduling
-                      </a>
-                    </li>
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f0f0f0;">
-                      <a href="{{ '/shopfloor-data-capture-software/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #4caf50; flex-shrink: 0;"></i> Shop Floor Data Capture
-                      </a>
-                    </li>
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f0f0f0;">
-                      <a href="{{ '/blog/erp-system-meaning/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #4caf50; flex-shrink: 0;"></i> What is ERP?
-                      </a>
-                    </li>
-                    <li style="padding: 8px 0;">
-                      <a href="{{ '/case-studies/oiltech/' | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                        <i class="bi bi-arrow-right" style="color: #4caf50; flex-shrink: 0;"></i> Fraction in Daily Use at Oiltech
-                      </a>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <!-- Box 3: Related Articles -->
-              {% assign excluded_cats = "product-updates,tour" | split: "," %}
-              {% unless excluded_cats contains page.category %}
-              <div class="col-md-4">
-                <div style="background: #fff; border: 1px solid #c0c8d4; border-radius: 12px; padding: 24px; height: 100%; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
-                  <h4 style="font-family: 'Jost', sans-serif; font-weight: 600; color: #37517e; font-size: 16px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 2px solid #e84d8a;">Related Articles</h4>
-                  <ul style="list-style: none; padding: 0; margin: 0;">
-                    {% if page.related_posts_list %}
-                      {% for rel_url in page.related_posts_list limit: 5 %}
-                        {% assign found_post = site.posts | where: "url", rel_url | first %}
-                        {% unless found_post %}
-                          {% assign found_post = site.pages | where: "url", rel_url | first %}
-                        {% endunless %}
-                        {% if found_post %}
-                        <li style="padding: 8px 0;{% unless forloop.last %} border-bottom: 1px solid #f0f0f0;{% endunless %}">
-                          <a href="{{ found_post.url | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                            <i class="bi bi-arrow-right" style="color: #e84d8a; flex-shrink: 0;"></i> {{ found_post.title | truncate: 45 }}
-                          </a>
-                        </li>
-                        {% endif %}
-                      {% endfor %}
-                    {% else %}
-                      {% assign related_all = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}
-                      {% assign total_related = related_all.size %}
-                      {% assign offset = 0 %}
-                      {% if total_related > 5 %}
-                        {% assign offset = page.date | date: "%s" | modulo: total_related %}
-                      {% endif %}
-                      {% assign related = related_all | slice: offset, 5 %}
-                      {% if related.size < 5 and total_related >= 5 %}
-                        {% assign wrap_needed = 5 | minus: related.size %}
-                        {% assign related_wrap = related_all | slice: 0, wrap_needed %}
-                        {% assign related = related | concat: related_wrap %}
-                      {% endif %}
-                      {% for post in related %}
-                      <li style="padding: 8px 0;{% unless forloop.last %} border-bottom: 1px solid #f0f0f0;{% endunless %}">
-                        <a href="{{ post.url | relative_url }}" style="text-decoration: none; color: #37517e; font-size: 14px; display: flex; align-items: center; gap: 8px;">
-                          <i class="bi bi-arrow-right" style="color: #e84d8a; flex-shrink: 0;"></i> {{ post.title | truncate: 45 }}
-                        </a>
-                      </li>
-                      {% endfor %}
-                    {% endif %}
-                  </ul>
-                </div>
-              </div>
-              {% endunless %}
-
-            </div>
-          </div>
-
+    <div class="wrap reading blog-content">{{ content }}</div>
+  </article>
+  {% capture related_links %}
+    {% if page.related_posts_list %}
+      {% for path in page.related_posts_list limit: 3 %}
+        {% assign story = site.posts | where: 'url', path | first %}
+        {% unless story %}{% assign story = site.pages | where: 'url', path | first %}{% endunless %}
+        {% if story %}<a href="{{ story.url | relative_url }}">{{ story.title | escape }}{% include link-arrow.html %}</a>{% endif %}
+      {% endfor %}
+    {% else %}
+      {% assign stories = site.posts | where: 'category', page.category | where_exp: 'p', 'p.url != page.url' %}
+      {% for story in stories limit: 3 %}
+        <a href="{{ story.url | relative_url }}">{{ story.title | escape }}{% include link-arrow.html %}</a>
+      {% endfor %}
+    {% endif %}
+  {% endcapture %}
+  <aside class="wrap reading post-links">
+    <h2>Further reading</h2>
+    {{ related_links }}
+    <a href="{{ '/blog/' | relative_url }}">All articles{% include link-arrow.html %}</a>
+  </aside>
+  {% if page.category == 'product-updates' or page.category == 'tour' %}
+    {% include brand-close.html %}
+  {% else %}
+    <div class="dark closing">
+      <div class="wrap">
+        <h2>Do we need ERP?</h2>
+        <p>Find out where ERP could help and what you could improve first.</p>
+        <div class="actions">
+          <a class="pill" href="{{ '/erp-assessment/' | relative_url }}" data-assessment-cta="blog_article">Take the ERP assessment</a>
+          <a href="{{ '/book-a-demo/' | relative_url }}">Book a demo{% include link-arrow.html %}</a>
         </div>
       </div>
     </div>
-  </section>
+  {% endif %}
 </main>

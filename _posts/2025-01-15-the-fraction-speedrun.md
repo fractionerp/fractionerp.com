@@ -66,7 +66,7 @@ We've spent a lot of time and effort to streamline and simplify how Fraction ERP
 
 
 
-<div class="video-embed"><iframe src="https://player.vimeo.com/video/519886396?title=0&byline=0&portrait=0&badge=0&au<HR>topause=0&player_id=0&app_id=58479" frameborder="0" allowfullscreen></iframe></div>
+<div class="video-embed"><iframe src="https://player.vimeo.com/video/519886396?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allowfullscreen></iframe></div>
 
 
 

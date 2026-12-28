@@ -1,0 +1,28 @@
+---
+layout: feature
+feature_key: consumables
+title: Consumable Management for Manufacturers | Fraction ERP
+description: Issue workshop consumables with VEND, scan QR codes to request more stock and review requests before raising supplier RFQs or purchase orders.
+last_modified_at: 2026-12-28
+image: /assets/img/consumables-replenishment.jpg
+content_after_screens: true
+buyer_views:
+  - title: Replenishment requests
+    image: /assets/img/product/replenishment-requests.webp
+    preview_height: 600
+    alt: Three open requests including three packs of ABS-50 oil absorbent pads, with a closed request for gloves listed separately
+    caption: Purchasing can see all three packs requested for bin C-11 and which requests are still open.
+video_label: Request more stock by phone
+video_duration: "0:11"
+video_url: https://player.mediadelivery.net/play/853500/9a4bcd09-2b9a-4c74-8cd3-b9739ad56e5c
+video_embed: https://player.mediadelivery.net/embed/853500/9a4bcd09-2b9a-4c74-8cd3-b9739ad56e5c?autoplay=true
+---
+<h2 class="wrap" id="buyer-review">What purchasing sees</h2>
+{% include concept-feature-views.html views=page.buyer_views gallery="replenishment" %}
+<section class="wrap consumable-demo" aria-labelledby="drills">
+  <div>
+    <h2 id="drills">Has anyone ordered more?</h2>
+    <p>Scan the shelf label to request stock. If a colleague has already asked for more in the last seven days, you’ll see the date and quantity.</p>
+  </div>
+  {% include phone-preview.html video=page standalone=true %}
+</section>

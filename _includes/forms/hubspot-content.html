@@ -29,6 +29,16 @@
     <input type="text" id="{{ form_target }}-website" name="website" tabindex="-1" autocomplete="off">
   </div>
 
+  {% if include.session_choice %}
+  <fieldset class="fraction-form-field fraction-form-fieldset demo-choice">
+    <legend>What would you prefer? <span aria-hidden="true">*</span></legend>
+    <div class="fraction-form-options">
+      <label><input type="radio" name="session_choice" value="Live demo" required checked> Live demo (45 min)</label>
+      <label><input type="radio" name="session_choice" value="Short discovery call" required> Short discovery call</label>
+    </div>
+  </fieldset>
+  {% endif %}
+
   {% unless form_type == "newsletter" %}
   <div class="fraction-form-grid">
     <div class="fraction-form-field">
@@ -69,6 +79,10 @@
   {% endif %}
 
   {% if is_tier_two %}
+  {% if include.session_choice %}
+  <details class="demo-extra">
+    <summary>Help us plan your session <span>(optional)</span></summary>
+  {% endif %}
   <div class="fraction-form-grid">
     <div class="fraction-form-field">
       <label for="{{ form_target }}-phone">Telephone <span class="fraction-form-optional fraction-phone-requirement">(optional)</span></label>
@@ -101,9 +115,10 @@
   </fieldset>
 
   <div class="fraction-form-field">
-    <label for="{{ form_target }}-message">What would you like to see or discuss? <span class="fraction-form-optional">(optional)</span></label>
+    <label for="{{ form_target }}-message">{{ include.message_label | default: 'What would you like to see or discuss?' | escape }} <span class="fraction-form-optional">(optional)</span></label>
     <textarea id="{{ form_target }}-message" name="message" rows="3"></textarea>
   </div>
+  {% if include.session_choice %}</details>{% endif %}
   {% endif %}
 
   {% if include.lead_source_detail %}
@@ -113,6 +128,8 @@
   <p class="fraction-form-privacy">
     {% if form_type == "newsletter" %}
       We’ll use your email to send Fraction ERP product updates. You can unsubscribe at any time.
+    {% elsif form_type == "demo" %}
+      We’ll use your details to arrange your {% if include.session_choice %}call or {% endif %}demo.
     {% elsif is_tier_two %}
       We’ll use your details to respond to your enquiry and contact you about Fraction ERP.
     {% else %}
