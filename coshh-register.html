@@ -9,20 +9,21 @@ last_modified_at: 2026-12-28
 ---
 <section class="wrap sales-prices safety-example" id="example" aria-labelledby="sheet-question">
   <div>
-    <small>Example · Parts washing</small>
+    <small>Example · CNC milling in Cell 2</small>
     <h2 id="sheet-question">The supplier sent a new safety data sheet. Now what?</h2>
-    <p>The cleaning fluid is the same, but the supplier has revised its safety data sheet. The team needs to review what’s changed and whether it affects how they wash parts.</p>
+    <p>The supplier has updated the safety data sheet for Millflow MX 40. The team checks the new version alongside the revised extraction log for Cell 2.</p>
     <p>Fraction protects the approved record. Revoke approval before replacing the sheet, then have an authorised reviewer check the assessment and record the reason for approval.</p>
+    <p><a class="more" href="{{ '/assets/files/COSHH0002-Rev-1.pdf' | relative_url }}" download>Sample COSHH assessment (PDF) ↓</a></p>
   </div>
   <div class="price-sample coshh-preview">
-    <strong>Cleaning fluid · Parts washer</strong>
+    <strong>COSHH0002 · Millflow MX 40</strong>
     <dl>
       <div><dt>Assessment</dt><dd data-state>Approved</dd></div>
-      <div><dt>SDS issue date</dt><dd data-sheet>12 Feb 2026</dd></div>
-      <div><dt>Owner</dt><dd>Alex Morgan</dd></div>
+      <div><dt>SDS issue date</dt><dd data-sheet>10 Feb 2026</dd></div>
+      <div><dt>Owner</dt><dd>Paula Foster</dd></div>
     </dl>
     <div class="shift-result">
-      <p role="status">New sheet received · 8 Sep 2026</p>
+      <p role="status">New sheet issued · 7 Dec 2026</p>
       <button class="pill" hidden>Revoke approval</button>
     </div>
   </div>
@@ -31,10 +32,10 @@ last_modified_at: 2026-12-28
   const record = document.querySelector('.coshh-preview');
   const action = record.querySelector('button');
   const stages = [
-    ['Approved', '12 Feb 2026', 'New sheet received · 8 Sep 2026', 'Revoke approval'],
-    ['Draft', '12 Feb 2026', 'The record is open for revision.', 'Attach new sheet'],
-    ['Draft', '8 Sep 2026', 'The new sheet is attached. The assessment still needs review.', 'Show reviewer’s decision'],
-    ['Approved', '8 Sep 2026', 'The reviewer checked the revised sheet against the task and recorded the basis for approval.', 'Reset example']
+    ['Approved', '10 Feb 2026', 'New sheet issued · 7 Dec 2026', 'Revoke approval'],
+    ['Draft', '10 Feb 2026', 'The record is open for revision.', 'Attach new sheet'],
+    ['Draft', '7 Dec 2026', 'The new sheet is attached. The assessment still needs review.', 'Show reviewer’s decision'],
+    ['Approved', '7 Dec 2026', 'Revision 1 approved on 15 Dec 2026 after review of the new sheet and extraction log.', 'Reset example']
   ];
   let step = 0;
   action.hidden = false;
