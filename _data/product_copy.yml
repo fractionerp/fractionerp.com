@@ -625,6 +625,17 @@ risk-assessment-software:
   cta: How do you share a revised assessment?
   invite: See what your team reads on the shop floor and how you can follow up outstanding sign-offs.
 coshh-register:
+  screens:
+  - title: Register
+    image: /assets/img/product/coshh-register.webp
+    preview_height: 870
+    alt: COSHH register with 11 records and one approved assessment due for review
+    caption: See which assessments need review and who owns them.
+  - title: Assessment
+    image: /assets/img/product/coshh-millflow.webp
+    preview_height: 1100
+    alt: Approved Millflow MX 40 assessment showing exposure routes, controls, two safety data sheets and approval history
+    caption: Check the current safety data sheet alongside the controls and approval history.
   heading: COSHH register
   intro: Keep each substance’s safety data sheet alongside the assessment of how your team uses it, who’s exposed and when it needs reviewing.
   feature_list_title: COSHH register features
