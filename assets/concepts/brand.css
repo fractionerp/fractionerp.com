@@ -58,7 +58,7 @@
 .featured-plan .team-total{color:#f3b589}
 .currency-btn{font:500 15px Albert,sans-serif;border:1px solid var(--line);border-radius:24px;padding:10px 14px}
 .currency-btn.active{background:var(--ink);color:white}
-.plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px;align-items:stretch}
+.plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-block:28px 24px;align-items:stretch}
 .plan-grid article{--plan-inset:24px;display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;padding:0 var(--plan-inset) 24px;border:1px solid var(--line);border-radius:14px;background:white}
 .plan-heading{margin:0 calc(-1 * var(--plan-inset));padding:24px var(--plan-inset) 22px;border-radius:13px 13px 0 0;display:flex;flex-direction:column}
 .hybrid .plan-grid h2{font-size:1.45rem;font-weight:500}

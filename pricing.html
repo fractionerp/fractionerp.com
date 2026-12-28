@@ -25,7 +25,6 @@ image: /assets/img/V3-production-tracking.webp
       </div>
     </div>
     <p id="estimate-error" role="alert" hidden>Enter a whole number of standard users, at least 2.</p>
-    <p id="estimate-note">Excludes optional extras. UK prices exclude VAT. Converted prices are estimates.</p>
     <div class="plan-grid">
       {% for plan in site.data.pricing.plans %}
       <article{% if plan.popular %} class="featured-plan"{% endif %}>
@@ -61,6 +60,7 @@ image: /assets/img/V3-production-tracking.webp
       </article>
       {% endfor %}
     </div>
+    <p id="estimate-note">Excludes optional extras. UK prices exclude VAT. Converted prices are estimates.</p>
     <section class="attendance-addon" id="attendance" aria-labelledby="attendance-title">
       <div>
         <small>Optional with any plan</small>
