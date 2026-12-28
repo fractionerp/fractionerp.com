@@ -1,6 +1,7 @@
 ---
 layout: brand
 feature_key: integrations
+last_modified_at: 2026-12-28
 title: Manufacturing ERP Integrations | Fraction ERP
 description: Connect Fraction ERP to accounting, ecommerce, shop-floor, reporting and automation tools without duplicating data between systems.
 keywords: ERP integrations, manufacturing ERP integrations, ecommerce ERP integration,
@@ -11,13 +12,13 @@ image: /assets/img/cloud-integration.png
 ---
 <main id="main">
   <div class="dark"><div class="wrap intro">
-    <h1>Integrations</h1>
-    <p>Connect Fraction to your accounts, shop floor and online store. Enter the details once and use them wherever the work happens.</p>
+    <h1>What connects to Fraction?</h1>
+    <p>Bring online orders into production, track output on the shop floor and send invoices to accounts.</p>
   </div></div>
   <div class="wrap integration-directory">
     <section id="accounting" aria-labelledby="accounts-heading">
       <h2 id="accounts-heading">Accounting</h2>
-      <p>Choose your software to see which records move between systems.</p>
+      <p>Oiltech Bearings sends invoices straight from Fraction to Xero. <a class="more" href="{{ '/case-studies/oiltech/' | relative_url }}">Read the Oiltech story ↗</a></p>
       <div class="connector-list">
         {% for service in site.data.accounting %}
           <a href="{{ '/accounting-integrations/' | relative_url }}#{{ service.id }}">
@@ -38,15 +39,15 @@ image: /assets/img/cloud-integration.png
       </section>
       <section id="ecommerce">
         <h2>Ecommerce</h2>
-        <p>Turn Bluepark orders into sales orders in Fraction, complete with customer details, products and delivery addresses.</p>
+        <p>Bring Bluepark orders into Fraction with customer details, products and delivery addresses.</p>
         <a class="more" href="{{ '/ecommerce-integrations/' | relative_url }}">Bluepark{% include link-arrow.html %}</a>
       </section>
     </div>
     <section id="api" class="connector-api">
       <div>
         <small>REST API · V2</small>
-        <h2>Build your own connection.</h2>
-        <p>Summarise overdue jobs with AI, build a Power BI report or automate a daily check with Zapier.</p>
+        <h2>Connect another system</h2>
+        <p>Use the API to build a Power BI report or check for overdue jobs each morning with Zapier.</p>
       </div>
       <a class="pill" href="{{ '/api-integrations/' | relative_url }}">Explore the API →</a>
     </section>

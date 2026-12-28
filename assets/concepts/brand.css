@@ -407,7 +407,7 @@ a .link-arrow{display:inline-block;width:.75em;height:.75em;vertical-align:basel
 .demo-watch{display:flex;align-items:center;gap:14px;padding:14px 18px;background:#e8eff8;border-radius:12px;width:100%}
 .demo-watch small{display:block;color:#465369;font:400 .875rem Albert,sans-serif;margin-top:4px}
 .demo-watch:hover circle{fill:var(--blue)}
-.about-people img[src$="patrick-chester.jpg"],.demo-person img{object-position:center top}
+.demo-person img{object-position:center top}
 .demo-person img{width:64px;height:72px;object-fit:cover}
 .demo-person{gap:16px;margin-bottom:12px}
 .demo-booking .demo-person h2{font-size:1.25rem}

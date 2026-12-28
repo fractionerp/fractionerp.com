@@ -4,63 +4,42 @@ permalink: /ai-assistant/
 redirect_from:
   - /ai/
 title: AI Assistant for Manufacturing ERP | Fraction ERP
-description: Ask questions about sales orders, compare figures in attached files and review proposed ERP changes. Every Fraction ERP plan includes 100 free messages a month per customer.
+description: Ask Fraction AI about orders, check figures in a file or propose changes across bills of materials. Review each change before it takes effect.
 last_modified_at: 2026-12-28
 ---
 <main id="main">
-  {% include feature-intro.html heading="AI assistant for manufacturing" intro="Ask questions about your orders or attach a document and ask the assistant to find the figures you need. You decide whether to approve any proposed changes in Fraction." target="example" action="See a sample question" %}
+  {% include feature-intro.html heading="Fraction AI" intro="Ask about your orders, check a file or find records that need updating. You review each proposed change before it takes effect." target="example" action="See a worked example" %}
   <section class="wrap sales-prices" id="example" aria-labelledby="ai-question">
     <div>
-      <small>Example question · Attached PDF · RA005</small>
-      <h2 id="ai-question">“Which hazard has the highest residual score, and what changed?”</h2>
-      <p>Attach the draft assessment for CNC turning. Ask for the hazard number and both scores so you can check the answer against the original.</p>
-      <p><a class="more" href="{{ '/assets/files/RA005-Rev-0.pdf' | relative_url }}">Open RA005 (PDF) ↗</a></p>
+      <small>Example · Bills of materials</small>
+      <h2 id="ai-question">“Find every ‘5 axis machining’ operation and add a note to log setup time.”</h2>
+      <p>Fraction AI finds matching operations across your <a href="{{ '/bill-of-materials-software/' | relative_url }}">bills of materials</a>. Open each proposal to check the wording and decide which changes to approve.</p>
     </div>
     <div class="price-sample">
-      <strong>Illustrative answer · Hazard 3</strong>
+      <strong>Proposed note</strong>
+      <p>Log setup time before starting the production run.</p>
       <table>
-        <caption>Metalworking fluid mist</caption>
-        <thead><tr><th scope="col">Measure</th><th scope="col">Initial</th><th scope="col">Residual</th></tr></thead>
+        <caption>Example matches · No changes saved</caption>
+        <thead><tr><th scope="col">BOM</th><th scope="col">Operation</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Severity</th><td>4</td><td>4</td></tr>
-          <tr><th scope="row">Likelihood</th><td>3</td><td>2</td></tr>
-          <tr><th scope="row">Score</th><td>12</td><td>8</td></tr>
+          {% assign examples = 'B0339,B0334,B0329' | split: ',' %}
+          {% for ref in examples %}
+            <tr><th scope="row">{{ ref }}</th><td>5 axis machining</td></tr>
+          {% endfor %}
         </tbody>
       </table>
-      <p>The likelihood changed. Severity stayed the same. The draft assumes the proposed controls have been verified.</p>
-      <a class="more" href="{{ '/risk-assessment-software/' | relative_url }}#example">Compare risk scores ↗</a>
     </div>
   </section>
-  <section class="wrap capabilities" aria-label="Using the AI assistant">
-    <article><h2>Ask about sales orders</h2><p>Try “Which customers placed our most recent sales orders? Include the order references.” Use the references to check the records before following up.</p></article>
-    <article><h2>Check an attachment</h2><p>Upload a PDF or spreadsheet and ask a specific question. Ask for the row or page that supports the answer so you can check it yourself.</p></article>
-    <article><h2>Review proposed changes</h2><p>Your ERP permissions still apply. Changes require human approval. Check the records and values in each proposal before you approve it.</p></article>
+  <section class="wrap capabilities" aria-label="Using Fraction AI">
+    <article><h2>Check an order</h2><p>“Which customers placed our most recent sales orders? Include the order references.”</p></article>
+    <article><h2>Check a document</h2><p>“Which hazard in <a href="{{ '/assets/files/RA005-Rev-0.pdf' | relative_url }}">this assessment (PDF)</a> has the highest residual score? Show both scores.”</p></article>
+    <article><h2>Messages included</h2><p>Every plan includes {{ site.data.ai_assistant.monthly_free_messages }} free messages a month, shared across your company.</p></article>
   </section>
-<div class="wrap reading">
-<h2>Who can see chats and files?</h2>
-<p>Colleagues with AI access can see your chats and attachments. Fraction sends relevant messages, files and permitted ERP data to the AI provider through OpenRouter. Only share material suitable for that audience.</p>
-<p>AI can make mistakes. Check answers, calculations and files against the original records before acting on them.</p>
-<h2>What’s included?</h2>
-<p>Every plan includes {{ site.data.ai_assistant.monthly_free_messages }} free messages a month per customer, shared across your team.</p>
-<p>Looking for the rules that flag operational issues? <a href="{{ '/ai-in-erp/' | relative_url }}">Explore the Intelligence Centre ↗</a></p>
-{% assign answers = site.data.ai_assistant.faqs %}
-
-{% for item in answers %}<details><summary>{{ item.question }}</summary><p>{{ item.answer }}</p></details>{% endfor %}
-</div>
+  <section class="wrap reading">
+    <h2>Who can see chats and files?</h2>
+    <p>Colleagues with AI access can see your chats and attachments. Fraction sends relevant messages, files and permitted ERP data to the AI provider through OpenRouter.</p>
+    <p>Your ERP permissions still apply. AI can make mistakes, so check answers and proposed changes against the original records.</p>
+    <a class="more" href="{{ '/ai-in-erp/' | relative_url }}">Intelligence Centre alerts ↗</a>
+  </section>
 </main>
-{% include brand-close.html %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {% for faq in site.data.ai_assistant.faqs %}
-    {
-      "@type": "Question",
-      "name": {{ faq.question | jsonify }},
-      "acceptedAnswer": { "@type": "Answer", "text": {{ faq.answer | jsonify }} }
-    }{% unless forloop.last %},{% endunless %}
-    {% endfor %}
-  ]
-}
-</script>
+{% include brand-close.html title="What would you ask Fraction AI?" text="Bring a routine task to your demo and see how the assistant handles it." %}

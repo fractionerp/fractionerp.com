@@ -4,12 +4,12 @@ title: Manufacturing ERP Customer Stories | Fraction ERP
 description: See how Cambridge Rapid, Trinity Precision Engineering and Oiltech Bearings use Fraction for production scheduling, purchasing and repeat work.
 image: /assets/img/cambridge-rapid-factory.webp
 permalink: /case-studies/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>Who uses Fraction?</h1>
-    <p>Meet the teams planning sheet metal production, buying material for CNC jobs and making bearings to order.</p>
+    <p>See how three manufacturers deal with changing delivery dates, supplier quotes and repeat orders.</p>
   </div></div>
   <div class="wrap story-grid">
     {% assign stories = site.pages | where: 'layout', 'customer-story' | sort: 'position' %}
@@ -19,16 +19,16 @@ last_modified_at: 2026-12-26
         <small>{{ story.sector }}</small>
         <h2>{{ story.company }}</h2>
         <p>{{ story.summary }}</p>
-        <span class="more">Read the story{% include link-arrow.html %}</span>
+        <span class="more">{{ story.story_link }}{% include link-arrow.html %}</span>
       </a>
     {% endfor %}
   </div>
   <section id="customer-quotes" class="wrap reading">
     <h2>What customers say</h2>
-    {% for customer in site.data.testimonials %}
-      {% if customer.name == "Dave Crossman" or customer.name == "Sarah Borman" %}
-        <blockquote>“{{ customer.quote | escape }}”<cite>{{ customer.name }}, {{ customer.title }}</cite></blockquote>
-      {% endif %}
+    {% assign excerpts = 'black_hills,atelier_support' | split: ',' %}
+    {% for key in excerpts %}
+      {% assign customer = site.data.customer_quotes[key] %}
+      <blockquote>“{{ customer.text | escape }}”<cite>{{ customer.name }}, {{ customer.role }}</cite></blockquote>
     {% endfor %}
   </section>
   <div class="wrap related"><a class="more" href="{{ '/industries/' | relative_url }}">Find your industry{% include link-arrow.html %}</a></div>

@@ -11,6 +11,8 @@ test('main buyer routes have canonical URLs and one heading', () => {
   for (const route of ['', 'features/', 'pricing/', 'book-a-demo/', 'sales-order-management-software/',
     'production-scheduling-software/', 'bill-of-materials-software/', 'case-studies/', 'blog/',
     'erp-for-electronics/', 'security-and-hosting/', 'erp-manufacturing-workflow/',
+    'about/', 'integrations/', 'ai-assistant/', 'case-studies/', 'accounting-integrations/',
+    'api-integrations/', 'manufacturing-integrations/', 'ecommerce-integrations/',
     'reports/', 'erp-key-performance-indicators/', 'manufacturing-sales-analytics/', 'ai-in-erp/', 'mobile-erp/']) {
     const html = read(route + 'index.html');
     assert.ok(html.includes('rel="canonical" href="' + new URL(route, base) + '"'), route);
@@ -39,6 +41,9 @@ test('each product gallery has matching images and controls', () => {
 
 test('demo and guide forms keep submission and redirect targets', () => {
   for (const [slug, id, redirect] of [
+    ['erp-failing-signs-checklist', '35b77591-64ce-417f-9ce9-2c0e5af30419', 'lead-magnet-success/'],
+    ['spreadsheet-readiness-checklist', 'f80f4546-168f-478a-83e3-d8515921d53a', 'lead-magnet-success/'],
+    ['lp/erp-strategy-call', 'efc11f49-51aa-4312-bbef-4945ae45aeae', 'strategy-call-success/'],
     ['book-a-demo', '072de23b-0398-4bb2-85b6-c88115fe276b', 'success/'],
     ['erp-manufacturing-workflow', '62895e64-92ee-49af-9cf0-8a491fc47e1f', 'lead-magnet-success/'],
     ['erp-implementation-guide', '4a432a7b-16c2-4734-8a20-3c2b4af74246', 'lead-magnet-success/']
@@ -110,5 +115,26 @@ test('customer and industry directories link to the full stories and worked exam
       assert.ok(html.includes(marker), href);
       assert.equal(html.match(/<h1\b/g)?.length, 1, href);
     }
+  }
+});
+
+test('sitemap entries and local redirects lead directly to canonical pages', () => {
+  const redirects = JSON.parse(read('redirects.json'));
+  const listed = new Set();
+  for (const [, url] of read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)) {
+    assert.ok(url.startsWith(base.href), url);
+    assert.ok(!listed.has(url), url);
+    listed.add(url);
+    const route = decodeURIComponent(url.slice(base.href.length));
+    if (route && !route.endsWith('/')) continue;
+    const html = read(route + 'index.html');
+    assert.ok(html.includes('rel="canonical" href="' + url + '"'), url);
+    assert.match(html, /name="description" content="[^"]+"/, url);
+  }
+  for (const [from, to] of Object.entries(redirects)) {
+    if (!to.startsWith(base.href)) continue;
+    const route = new URL(to).pathname.slice(base.pathname.length);
+    assert.ok(!redirects['/' + route], from + ' → ' + to);
+    assert.ok(fs.existsSync(path.join(root, route, 'index.html')), from + ' → ' + to);
   }
 });
