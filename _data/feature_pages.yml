@@ -1409,15 +1409,36 @@ reports:
     image: /assets/img/product/reports.webp
     alt: Report library with favourites for outstanding items, shop floor logs and NCR analytics
     caption: Star up to six reports and KPIs to open them from your dashboard.
-  - image: "/assets/img/sfdc-report.webp"
-    title: SFDC report
-    text: Review captured shop floor data.
-  - image: "/assets/img/works-order-stats.webp"
-    title: Works order stats
-    text: Analyse production performance.
-  - image: "/assets/img/sales-report.webp"
-    title: Sales report
-    text: Review sales and contract data.
+  - label: SFDC logs
+    image: /assets/img/product/report-sfdc-logs.webp
+    preview_height: 1071
+    alt: Shop floor logs showing planned time, recorded duration, variance and operator for each operation
+    caption: Check which operations took longer than planned. Inspection on S285/10 took 56 minutes against a plan of 47.
+  - label: Booked hours
+    image: /assets/img/product/report-booked-hours.webp
+    preview_height: 784
+    alt: SFDC Analytics bar chart with Final Assembly and Quality Inspection recording the most hours
+    caption: Compare hours booked across workcentres, then switch to employees or operations to see where the time went.
+  - label: Work order costs
+    image: /assets/img/product/report-work-order-costs.webp
+    preview_height: 670
+    alt: Work Order Profitability report with parts, labour and total cost variances for completed orders
+    caption: Check whether parts or labour account for a cost difference. On work order S1/3, the entire variance comes from labour.
+  - label: Costs by customer
+    image: /assets/img/product/report-customer-costs.webp
+    preview_height: 735
+    alt: Cost variances grouped by customer with a count of work orders for each account
+    caption: Review cost differences across a customer’s jobs. For Apex Pumps, labour accounts for 320 of the 460 total variance across 20 work orders.
+  - label: Sales by customer
+    image: /assets/img/product/report-customer-sales.webp
+    preview_height: 1060
+    alt: Customer sales ranked by value in GBP, led by Westhaven Instruments and Oakwell Motion Systems
+    caption: Choose a date range to see which customers account for the most sales. Compare totals in GBP even when customers buy in different currencies.
+  - label: Product sales
+    image: /assets/img/product/report-product-sales.webp
+    preview_height: 944
+    alt: Product sales by part number with quantities and total values for manufacturing services and parts
+    caption: Compare quantity sold with sales value. Tool refurbishment brought in more than CNC turning despite selling fewer units.
   related:
   - title: Sales Analytics
     url: "/manufacturing-sales-analytics/"
