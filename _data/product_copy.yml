@@ -2383,6 +2383,28 @@ consumables:
 
 leave-management:
   heading: Leave management
+  screens:
+  - title: Team calendar
+    image: /assets/img/product/leave-calendar.webp
+    alt: Four-week team calendar showing full days, half days and a national holiday
+    caption: Check who’s away on each shift. A block on the left marks a morning off and one on the right marks an afternoon.
+  - title: Conflict groups
+    image: /assets/img/product/leave-conflict-groups.webp
+    alt: Conflict group settings with Maximum People Off set to one
+    caption: The Mill team allows one person off at a time. Fraction flags overlapping requests so the manager can check cover before deciding.
+  - title: Balances
+    image: /assets/img/product/leave-balances.webp
+    alt: Leave summary showing each allowance alongside days used, booked and remaining
+    caption: See how bookings affect the balance. With 10 days used and another 1.5 booked, a 31-day allowance leaves 19.5 days.
+  - title: Entitlement
+    image: /assets/img/product/leave-entitlement.webp
+    alt: Default allowance of 23 days with the England and Wales holiday profile selected
+    caption: Set the annual allowance and choose a national holiday profile. Fraction adds holidays that fall on each employee’s working days.
+  - title: Leave types
+    image: /assets/img/product/leave-types.webp
+    preview_height: 942
+    alt: Annual Leave set to paid by default with Deduct allowance selected
+    caption: Choose which absences are paid, which reduce annual leave and which count towards the Bradford Factor.
   intro: See who’s away before you book time off. When a manager approves leave, Fraction updates the production schedule automatically.
   feature_list_title: Leave management features
   feature_list:
