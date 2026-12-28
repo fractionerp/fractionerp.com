@@ -567,11 +567,22 @@ health-safety-software:
     - Track reviews and approvals
 risk-assessment-software:
   screens:
-  - title: Risk assessments
-    image: /assets/img/product/risk-assessments.webp
-    preview_height: 580
-    alt: Risk assessment register with scores, review dates and training sign-offs
-    caption: See how many people have signed off each assessment and when the next review is due.
+  - title: Assessment register
+    image: /assets/img/product/ra005-register-light.webp
+    dark_image: /assets/img/product/ra005-register-dark.webp
+    preview_height: 618
+    alt: Risk assessment register showing draft and approved assessments, review dates and sign-off counts
+    caption: Filter by status or review date. RA005 is still a draft, with a score of 8 and a review due on 28 June 2027.
+  - title: Hazards and controls
+    image: /assets/img/product/ra005-hazards.webp
+    preview_height: 1195
+    alt: RA005 draft showing initial and residual scores for a rotating chuck, workpiece ejection and metalworking fluid mist
+    caption: Compare existing and proposed controls for each hazard. The draft assumes the team has verified the proposed controls when calculating residual scores.
+  - title: Training and sign-off
+    image: /assets/img/product/ra005-training.webp
+    preview_height: 775
+    alt: Training tab for RA005 with four people assigned and all four sign-offs outstanding
+    caption: See who still needs to sign, which revision each person signed and whether anyone needs retraining.
   heading: Risk assessments
   intro: See how each control changes the risk. Keep the assessment, review date and team sign-offs together in Fraction.
   feature_list_title: Risk assessment features

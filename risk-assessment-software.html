@@ -1,6 +1,6 @@
 ---
 layout: feature
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 content_before_screens: true
 example_action: Compare risk scores
 feature_key: risk-assessment-software
@@ -10,15 +10,16 @@ keywords: risk assessment software, workplace risk assessment software, manufact
 ---
 <section class="wrap sales-prices safety-example" id="example" aria-labelledby="risk-question">
   <div>
-    <small>Example · Goods in</small>
-    <h2 id="risk-question">What changes when the walkways move?</h2>
-    <p>People walking to stores cross a forklift route. The team changes the layout to separate the two routes, then reassesses the likelihood of a collision.</p>
-    <p>In this example, the potential severity stays at 4. The assessor lowers the likelihood from 4 to 2. Fraction calculates the new score.</p>
-    <p>The highest residual score across all hazards sets the rating for the whole assessment.</p>
+    <small>Draft example · RA005 · CNC turning of drive flanges</small>
+    <h2 id="risk-question">Why does the assessment score 8?</h2>
+    <p>Of the five hazards in this draft, metalworking fluid mist has the highest residual score. That sets the overall rating for RA005.</p>
+    <p>The assessor keeps severity at 4 and changes likelihood from 3 to 2, assuming the proposed controls have been verified. The score falls from 12 to 8. Both scores are in the medium band.</p>
+    <p><a class="more" href="{{ '/assets/files/RA005-Rev-0.pdf' | relative_url }}" download>Download RA005 (PDF) ↓</a></p>
+    <p><a class="more" href="{{ '/ai-assistant/' | relative_url }}#example">Ask AI about this PDF ↗</a></p>
   </div>
   <div class="price-sample risk-preview">
     <div class="risk-switch" role="group" aria-label="Compare risk scores">
-      <button aria-pressed="true" data-likelihood="4">Initial risk</button>
+      <button aria-pressed="true" data-likelihood="3">Initial risk</button>
       <button aria-pressed="false" data-likelihood="2">Residual risk</button>
     </div>
     <table aria-label="Risk scores by severity and likelihood">
@@ -28,13 +29,13 @@ keywords: risk assessment software, workplace risk assessment software, manufact
           <tr><th scope="row">{{ severity }}</th>
           {% for likelihood in (1..5) %}
             {% assign score = severity | times: likelihood %}
-            <td class="{% if score >= 15 %}high{% elsif score >= 8 %}medium{% else %}low{% endif %}"{% if severity == 4 and likelihood == 4 %} aria-current="true"{% endif %}>{{ score }}</td>
+            <td class="{% if score >= 15 %}high{% elsif score >= 8 %}medium{% else %}low{% endif %}"{% if severity == 4 and likelihood == 3 %} aria-current="true"{% endif %}>{{ score }}</td>
           {% endfor %}</tr>
         {% endfor %}
       </tbody>
     </table>
     <small>Likelihood →</small>
-    <p role="status">Initial risk · 4 × 4 = 16 · High</p>
+    <p role="status">Initial risk · 4 × 3 = 12 · Medium</p>
   </div>
 </section>
 <details class="wrap walkthrough" id="feature-demo">

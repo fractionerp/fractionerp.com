@@ -1,18 +1,47 @@
 ---
 layout: brand
 permalink: /ai-assistant/
-title: "AI Assistant for Manufacturing ERP | Free on Every Plan | Fraction ERP"
-description: "Meet the AI assistant inside Fraction ERP. Included on every plan with 100 free messages per month per customer. See it in a demo."
-last_modified_at: 2026-11-14
+redirect_from:
+  - /ai/
+title: AI Assistant for Manufacturing ERP | Fraction ERP
+description: Ask questions about sales orders, compare figures in attached files and review proposed ERP changes. Every Fraction ERP plan includes 100 free messages a month per customer.
+last_modified_at: 2026-12-28
 ---
 <main id="main">
-  <div class="dark"><div class="wrap intro">
-    <h1>Fraction AI assistant</h1>
-    <p>Ask for help inside Fraction. Every plan includes {{ site.data.ai_assistant.monthly_free_messages }} free messages a month per customer.</p>
-  </div></div>
+  {% include feature-intro.html heading="AI assistant for manufacturing" intro="Ask questions about your orders or attach a document and ask the assistant to find the figures you need. You decide whether to approve any proposed changes in Fraction." target="example" action="See a sample question" %}
+  <section class="wrap sales-prices" id="example" aria-labelledby="ai-question">
+    <div>
+      <small>Example question · Attached PDF · RA005</small>
+      <h2 id="ai-question">“Which hazard has the highest residual score, and what changed?”</h2>
+      <p>Attach the draft assessment for CNC turning. Ask for the hazard number and both scores so you can check the answer against the original.</p>
+      <p><a class="more" href="{{ '/assets/files/RA005-Rev-0.pdf' | relative_url }}">Open RA005 (PDF) ↗</a></p>
+    </div>
+    <div class="price-sample">
+      <strong>Illustrative answer · Hazard 3</strong>
+      <table>
+        <caption>Metalworking fluid mist</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Initial</th><th scope="col">Residual</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Severity</th><td>4</td><td>4</td></tr>
+          <tr><th scope="row">Likelihood</th><td>3</td><td>2</td></tr>
+          <tr><th scope="row">Score</th><td>12</td><td>8</td></tr>
+        </tbody>
+      </table>
+      <p>The likelihood changed. Severity stayed the same. The draft assumes the proposed controls have been verified.</p>
+      <a class="more" href="{{ '/risk-assessment-software/' | relative_url }}#example">Compare risk scores ↗</a>
+    </div>
+  </section>
+  <section class="wrap capabilities" aria-label="Using the AI assistant">
+    <article><h2>Ask about sales orders</h2><p>Try “Which customers placed our most recent sales orders? Include the order references.” Use the references to check the records before following up.</p></article>
+    <article><h2>Check an attachment</h2><p>Upload a PDF or spreadsheet and ask a specific question. Ask for the row or page that supports the answer so you can check it yourself.</p></article>
+    <article><h2>Review proposed changes</h2><p>Your ERP permissions still apply. Changes require human approval. Check the records and values in each proposal before you approve it.</p></article>
+  </section>
 <div class="wrap reading">
+<h2>Who can see chats and files?</h2>
+<p>Colleagues with AI access can see your chats and attachments. Fraction sends relevant messages, files and permitted ERP data to the AI provider through OpenRouter. Only share material suitable for that audience.</p>
+<p>AI can make mistakes. Check answers, calculations and files against the original records before acting on them.</p>
 <h2>What’s included?</h2>
-<p>The allowance is shared across your team. It applies to Core, Advanced, Pro and Moulding Edition.</p>
+<p>Every plan includes {{ site.data.ai_assistant.monthly_free_messages }} free messages a month per customer, shared across your team.</p>
 <p>Looking for the rules that flag operational issues? <a href="{{ '/ai-in-erp/' | relative_url }}">Explore the Intelligence Centre ↗</a></p>
 {% assign answers = site.data.ai_assistant.faqs %}
 
