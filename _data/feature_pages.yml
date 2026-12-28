@@ -795,16 +795,31 @@ traceability:
   - title: Customer shipment records
     text: Know which serials and batches were shipped to each customer.
   screenshots:
-  - title: Traceability
-    image: /assets/img/product/traceability.webp
-    alt: Batch and serial numbers with source references, quantities and expiry dates
-    caption: Look up a batch or serial number to see what’s available, allocated or already shipped.
-  - image: "/assets/img/V3-Works-Order-detail.webp"
-    title: Production links
-    text: Connect traceability to works orders.
-  - image: "/assets/img/V3-Shipments.webp"
-    title: Shipment records
-    text: Link batches and serials to customers.
+  - title: Batch search
+    image: /assets/img/product/trace-lookup.webp
+    preview_height: 475
+    alt: Parts Traceability search for 286 showing two shipped batches of KB-420-BK with no stock remaining
+    caption: Search for order S286 to find the two batches that supplied all 600 actuator housings.
+  - title: Batch history
+    image: /assets/img/product/trace-history.webp
+    alt: Transaction log for S286/10-2 showing 250 housings made from resin batch PL-2611-B12 and shipments of 50 and 200 to Kestrelbrook Controls
+    caption: Open batch S286/10-2 to see which resin went into the moulding run and how the 250 housings reached Kestrelbrook Controls in two shipments.
+  - title: Goods receipt
+    image: /assets/img/product/trace-receipt.webp
+    alt: Inspection details for black PA66 resin batch PL-2611-B12 on goods received note 000022
+    caption: Trace the resin back to Plastiserve’s delivery on 10 December and check the inspection details against the purchase order.
+  - title: FIFO allocation
+    image: /assets/img/product/trace-fifo.webp
+    alt: MRP allocation for ST000017 showing receipt dates, expiry dates and bin A03 for two resin batches
+    caption: For a new job, FIFO suggests 25 from the older resin batch and 15 from the next. Check expiry dates before confirming.
+  - title: Dispatch
+    image: /assets/img/product/trace-shipment.webp
+    alt: Shipment DN202608370 with 350 housings from S286/10-1 and 50 from S286/10-2 in Warehouse B
+    caption: Choose how many housings to ship from each batch. Here, two batches supply a single delivery of 400.
+  - title: Delivery note
+    image: /assets/img/product/trace-note.webp
+    alt: Delivery note excerpt for Kestrelbrook Controls listing both batch numbers and quantities against customer order KBC-2612-418
+    caption: Kestrelbrook can use delivery note DN202608370 to identify the 50 housings from batch S286/10-2 in this delivery.
   related:
   - title: Parts and Inventory
     url: "/parts-and-inventory/"
