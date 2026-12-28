@@ -1,48 +1,17 @@
-- question: Can we deliver by Friday?
-  example: Yes. Inspection finishes on Thursday, in time for overnight delivery.
-  screen: V3-Scheduling
-  alt: Production schedule showing work booked against machines
-  link: Explore scheduling
-  url: /production-scheduling-software/
-
 - question: Have we got enough material?
-  example: We need 24 blanks. There are 18 in stock and six due tomorrow.
-  screen: V3-MRP-screen
-  alt: Material requirements planning in Fraction
+  answer: 6 blanks short
+  example: The order needs 24 blanks. We have 18 in stock and the other six arrive tomorrow.
   link: Explore material planning
   url: /mrp-software/
 
-- question: What’s holding up this order?
-  example: Turning is complete. The parts are waiting for milling.
-  screen: V3-production-tracking
-  alt: Works order tracking with production progress
-  link: Explore works orders
-  url: /works-orders/
-
-- question: Which machines are available?
-  example: The first lathe is full. The second has two hours free.
-  screen: V3-Workcentre-Capacity
-  alt: Capacity by work centre in Fraction
-  link: Explore capacity planning
-  url: /production-scheduling-software/
-
-- question: Did we actually make money on that job?
-  example: Yes, but two extra hours of setup cut the margin from 18% to 12%.
-  screen: V3-BOM-job-costing
-  alt: Job costing in Fraction
+- question: Did we hit our target margin?
+  answer: 12% margin
+  example: We quoted 18%. Setup took two hours longer than planned.
   link: Explore job costing
   url: /erp-for-engineering/
 
 - question: Where did that batch go?
-  example: Kestrelbrook Controls received all 250 housings in two shipments.
-  screen: product/trace-history
-  alt: Batch history showing shipments of 50 and 200 housings to Kestrelbrook Controls
+  answer: 2 shipments
+  example: Kestrelbrook Controls received 50 housings in the first delivery and 200 in the second.
   link: Explore batch traceability
   url: /traceability/
-
-- question: What’s due out today?
-  example: Three orders are due. Two are packed and one is waiting for inspection.
-  screen: V3-Shipments
-  alt: Shipment records in Fraction
-  link: Explore dispatch
-  url: /shipping/

@@ -138,3 +138,17 @@ test('sitemap entries and local redirects lead directly to canonical pages', () 
     assert.ok(fs.existsSync(path.join(root, route, 'index.html')), from + ' → ' + to);
   }
 });
+
+test('homepage job steps lead to product pages and plan features stay visible', () => {
+  const home = read('index.html');
+  const steps = [...home.matchAll(/data-url="([^"]+)" data-link="/g)];
+  assert.equal(steps.length, 7);
+  for (const [, url] of steps) {
+    assert.ok(url.startsWith(base.pathname));
+    assert.match(read(url.slice(base.pathname.length) + 'index.html'), /<h1\b/);
+  }
+  assert.doesNotMatch(home, /class="workflow-stages"|full-size screenshot/);
+  const plans = read('pricing/index.html').split('class="plan-grid"')[1].split('</section>')[0];
+  assert.equal(plans.match(/class="plan-features"/g)?.length, 4);
+  assert.doesNotMatch(plans, /<details\b/);
+});

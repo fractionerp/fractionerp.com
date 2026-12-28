@@ -150,15 +150,14 @@ if (jobSteps.length) {
   const detail = document.querySelector('#job-detail');
   function selectStep(index) {
     const step = jobSteps[index];
-    showStage(stages[index]);
     document.querySelector('#order [aria-current]').removeAttribute('aria-current');
     step.parentElement.setAttribute('aria-current', 'step');
     detail.querySelector('[role=status]').textContent = step.dataset.example;
-    detail.querySelector('a').textContent = 'Explore ' + step.textContent + ' ↓';
+    detail.querySelector('a').href = step.dataset.url;
+    detail.querySelector('a').textContent = step.dataset.link + ' ↗';
     advance.textContent = step.dataset.action + ' →';
   }
   const currentStep = () => jobSteps.findIndex(step => step.parentElement.hasAttribute('aria-current'));
-  stages.forEach((stage, index) => stage.addEventListener('click', () => selectStep(index)));
   jobSteps.forEach((step, index) => step.addEventListener('click', () => selectStep(index)));
   advance.addEventListener('click', () => selectStep((currentStep() + 1) % jobSteps.length));
 } else {
@@ -179,30 +178,6 @@ if (advance && !jobSteps.length) {
     milestones[next].setAttribute('aria-current', 'step');
     advance.closest('.board').querySelector('[role=status]').textContent = steps[next][0];
     advance.textContent = steps[next][1] + ' →';
-  });
-}
-
-const questions = document.querySelectorAll('.questions button');
-const stackedQuestions = window.matchMedia('(max-width: 820px)');
-if (questions.length) {
-  stackedQuestions.addEventListener('change', () => {
-    if (!stackedQuestions.matches && !document.querySelector('.questions [aria-expanded=true]')) {
-      questions[0].click();
-    }
-  });
-}
-for (const question of questions) {
-  question.addEventListener('click', () => {
-    const stacked = stackedQuestions.matches;
-    const collapse = stacked && question.getAttribute('aria-expanded') === 'true';
-    for (const button of questions) {
-      const open = button === question && !collapse;
-      button.setAttribute('aria-expanded', String(open));
-      document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
-    }
-    if (stacked && question.getBoundingClientRect().top < 0) {
-      question.scrollIntoView({block: 'start'});
-    }
   });
 }
 

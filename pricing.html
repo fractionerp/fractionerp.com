@@ -43,8 +43,7 @@ image: /assets/img/V3-production-tracking.webp
             <output class="team-total" for="standard-users" aria-label="{{ plan.name }} monthly estimate">£{{ plan.price | times: 2 }} a month for 2 users</output>
           {% endif %}
         </div>
-        <details class="plan-features">
-          <summary>{{ plan.name }} features</summary>
+        <div class="plan-features">
           <p>{{ plan.inherits_label }}</p>
           <ul>
             {% for item in plan.features %}
@@ -58,7 +57,7 @@ image: /assets/img/V3-production-tracking.webp
               </li>
             {% endfor %}
           </ul>
-        </details>
+        </div>
       </article>
       {% endfor %}
     </div>

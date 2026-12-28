@@ -56,8 +56,6 @@
 .rates #estimate-note{font-size:.875rem;text-align:center;margin:14px auto 28px}
 .team-total{overflow-wrap:anywhere;font-size:.9375rem;font-weight:500;line-height:1.45;margin-top:8px;color:var(--blue)}
 .featured-plan .team-total{color:#f3b589}
-.plan-features summary{font-size:.9375rem}
-.plan-features[open] summary{margin-bottom:16px}
 .currency-btn{font:500 15px Albert,sans-serif;border:1px solid var(--line);border-radius:24px;padding:10px 14px}
 .currency-btn.active{background:var(--ink);color:white}
 .plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px;align-items:stretch}

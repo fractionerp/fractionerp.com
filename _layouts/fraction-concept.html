@@ -38,6 +38,7 @@
           {% for stage in site.data.concept_workflow %}
           <li {% if forloop.first %}aria-current="step"{% endif %}>
             <button type="button" data-example="{{ stage.example | escape }}" data-action="{{ stage.action | escape }}"
+                    data-url="{{ stage.url | relative_url }}" data-link="{{ stage.link | escape }}"
                     aria-controls="job-detail" aria-label="{{ forloop.index }}. {{ stage.label }}">{{ stage.label }}</button>
           </li>
           {% endfor %}
@@ -50,7 +51,7 @@
           {% assign first_stage = site.data.concept_workflow.first %}
           <div id="job-detail">
             <span role="status">{{ first_stage.example }}</span>
-            <a href="#product">Explore {{ first_stage.label }} ↓</a>
+            <a href="{{ first_stage.url | relative_url }}">{{ first_stage.link }} ↗</a>
           </div>
           <button id="advance" class="pill">{{ first_stage.action }} →</button>
           {% else %}
@@ -60,19 +61,17 @@
         </div>
       </section>
     {% endif %}
+    {% if page.hybrid %}
+    <div id="product" class="wrap">
+      <a class="workflow-resource" href="{{ '/erp-manufacturing-workflow/' | relative_url }}">Get the one-page workflow{% include link-arrow.html %}</a>
+    </div>
+    {% else %}
     <section id="product" class="wrap">
       <div class="lead">
         {% if page.challenger %}<small>02 / Inside Fraction</small><h2>That was one job.<br>Here’s the rest of the factory.</h2>
         {% else %}<h2>From quote to dispatch</h2>{% endif %}
-        {% if page.hybrid %}
-        <p>See the same job from sales, production and accounts.</p>
-        {% else %}
         <p>From quoting to dispatch, explore the screens your team uses at each step.</p>
-        {% endif %}
       </div>
-      {% if page.hybrid %}
-        {% include concept-workflow.html %}
-      {% else %}
         {% assign stages = 'Quote|Quote-V3|Build a quote from the parts and operations the job needs.|sales-order-management-software|sales orders,Plan|V3-Scheduling|Check machine capacity and move work between available slots.|production-scheduling-software|scheduling,Make|V3-Works-Order-detail|Open the works order to check parts and operations on the shop floor.|works-orders|works orders,Dispatch|V3-Shipments|Check which orders are ready to ship and create a delivery note.|shipping|shipping' | split: ',' %}
         <div class="stages" role="group" aria-label="Job stages">
           {% for stage in stages %}{% assign fields = stage | split: '|' %}
@@ -87,8 +86,8 @@
           <div class="bar"><p>{{ fields[2] }}</p><a class="more" href="{{ '/' | append: fields[3] | append: '/' | relative_url }}">Explore {{ fields[4] }} ↗</a></div>
         </div>
         {% endfor %}
-      {% endif %}
     </section>
+    {% endif %}
     {% if page.hybrid %}
       <div class="scenario">
         {% include concept-schedule.html %}
