@@ -139,19 +139,25 @@ parts-and-inventory:
     text: Keep drawings, certificates and supporting documents available where your
       team needs them.
   screenshots:
-  - image: "/assets/img/V3-parts-register.webp"
-    title: Parts register
-    text: Manage all parts from one screen.
-  - image: "/assets/img/V3-stock-alert.webp"
-    title: Stock alerts
-    text: See parts that need attention.
+  - title: Parts register
+    image: /assets/img/product/parts-register.webp
+    preview_height: 850
+    alt: Parts register with Stock Alert selected and current and free stock shown for purchased parts
+    caption: Filter parts by type, category, material or location to see which items need attention.
+  - title: Stock alerts
+    image: /assets/img/product/stock-alert.webp
+    preview_height: 440
+    alt: Filtered stock alert showing minus five units of free stock for Serial-Component-2
+    caption: Narrow the alert list by category to find shortages before raising a purchase order.
   - title: Kitting
     image: /assets/img/product/kitting.webp
     alt: Sales and works orders with allocation and picking progress by due date
     caption: Check which parts are reserved and which still need picking for each order.
-  - image: "/assets/img/V3-manage-stock.webp"
-    title: Stock management
-    text: Adjust and review inventory records.
+  - title: Inventory
+    image: /assets/img/product/part-inventory.webp
+    preview_height: 525
+    alt: Inventory for M8X20.SKT showing 40 units in bin A02, 5 in B02 and 54 with no location set
+    caption: Check available stock by warehouse and bin before transferring parts or ordering more.
   related:
   - title: MRP & Purchasing
     url: "/purchasing/"

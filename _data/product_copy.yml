@@ -1520,8 +1520,10 @@ stock:
   intro: See what’s on the shelf, what’s reserved and what’s still on order. Buy the shortfall and book each delivery into stock as it arrives.
   screens:
   - title: Stock alerts
-    image: V3-stock-alert
-    caption: Check low stock against upcoming demand before placing another order.
+    image: /assets/img/product/stock-alert.webp
+    preview_height: 440
+    alt: Filtered stock alert showing minus five units of free stock for Serial-Component-2
+    caption: Narrow the alert list by category to find shortages before raising a purchase order.
   - title: Purchase orders
     image: /assets/img/product/purchase-orders.webp
     alt: Purchase order list with supplier names, values, approvals and late orders
@@ -1531,8 +1533,10 @@ stock:
     alt: Sales and works orders with allocation and picking progress by due date
     caption: Check which parts are reserved and which still need picking for each order.
   - title: Inventory
-    image: V3-manage-stock
-    caption: Check the stock balance and where the parts are held.
+    image: /assets/img/product/part-inventory.webp
+    preview_height: 525
+    alt: Inventory for M8X20.SKT showing 40 units in bin A02, 5 in B02 and 54 with no location set
+    caption: Check available stock by warehouse and bin before transferring parts or ordering more.
   examples:
   - title: Six blanks on order
     from: Ordered
