@@ -244,6 +244,20 @@ strong{font-weight:500}
   .nav-actions{gap:9px}
 }
 
+.home-industries{padding-top:var(--section-gap,64px);text-align:center}
+.home-industries>div{display:grid;grid-template-columns:repeat(4,1fr);margin-top:30px;border-block:1px solid var(--line)}
+.home-industries a{display:flex;align-items:center;justify-content:center;gap:12px;padding:24px 6px}
+.home-industries a:hover{background:white}
+.home-industries a>svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.home-industries .link-arrow{width:.75em;height:.75em;color:var(--blue)}
+@media(max-width:1050px){
+  .home-industries>div{grid-template-columns:1fr 1fr}
+  .home-industries a{justify-content:flex-start;padding:16px 8px}
+}
+@media(max-width:560px){
+  .home-industries>div{grid-template-columns:1fr}
+  .home-industries a+a{border-top:1px solid var(--line)}
+}
 .customer-links{display:flex;flex-wrap:wrap;column-gap:28px;border-top:1px solid var(--line);margin-top:36px}
 #customers .product-note{font-size:15px;max-width:none}
 .product-note a{font-size:inherit;text-decoration:underline;text-underline-offset:3px}

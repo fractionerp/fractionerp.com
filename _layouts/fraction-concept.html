@@ -93,6 +93,20 @@
         {% include concept-schedule.html %}
       </div>
       {% include concept-questions.html %}
+    <section class="wrap home-industries" aria-labelledby="industries-title">
+      <h2 id="industries-title">What do you manufacture?</h2>
+      <div>
+        {% assign sectors = 'engineering,fabrication,moulding,electronics' | split: ',' %}
+        {% for key in sectors %}
+          {% assign industry = site.data.product_copy[key] %}
+          {% assign destination = site.pages | where: 'feature_key', key | first %}
+          <a href="{{ destination.url | relative_url }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[industry.icon] }}"/></svg>
+            <span>{{ industry.name }}{% include link-arrow.html %}</span>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
     <section id="customers" class="customer-proof wrap">
       <div class="split">
         <div class="factory-crop"><img src="{{ '/assets/img/cambridge-rapid-factory.webp' | relative_url }}" alt="Cambridge Rapid’s sheet metal manufacturing facility" loading="lazy"></div>
@@ -100,7 +114,6 @@
       </div>
       <div class="customer-links">
         <a class="more" href="{{ '/case-studies/' | relative_url }}">All customer stories ↗</a>
-        <a class="more" href="{{ '/industries/' | relative_url }}">Explore by industry ↗</a>
       </div>
       <p class="product-note">One of Fraction’s owners also runs <a href="{{ '/case-studies/oiltech/' | relative_url }}">Oiltech Bearings</a>, where the team puts the software to work every day.</p>
     </section>
