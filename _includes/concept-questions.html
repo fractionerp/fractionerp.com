@@ -11,9 +11,8 @@
            role="region" {% unless forloop.first %}hidden{% endunless %}>
         <small>Example</small>
         <h3>{{ item.example }}</h3>
-        <p>{{ item.detail }}</p>
         <a href="{{ image }}" aria-label="View full-size screenshot of {{ item.alt | downcase }}">
-          <img loading="lazy" src="{{ image }}" alt="{{ item.alt }}">
+          {% include screenshot.html src=image alt=item.alt %}
         </a>
         <a class="more" href="{{ item.url | relative_url }}">{{ item.link }} ↗</a>
       </div>

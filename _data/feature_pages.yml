@@ -139,25 +139,20 @@ parts-and-inventory:
     text: Keep drawings, certificates and supporting documents available where your
       team needs them.
   screenshots:
-  - title: Parts register
-    image: /assets/img/product/parts-register.webp
-    preview_height: 850
-    alt: Parts register with Stock Alert selected and current and free stock shown for purchased parts
-    caption: Filter parts by type, category, material or location to see which items need attention.
+  - title: Stock by bin
+    image: /assets/img/product/part-inventory.webp
+    preview_height: 525
+    alt: Inventory for M8X20.SKT showing 40 units in bin A02, 5 in B02 and 54 with no location set
+    caption: Of 99 screws in stock, 40 are in bin A02 and five are in B02. The other 54 have no location assigned.
   - title: Stock alerts
     image: /assets/img/product/stock-alert.webp
     preview_height: 440
     alt: Filtered stock alert showing minus five units of free stock for Serial-Component-2
-    caption: Narrow the alert list by category to find shortages before raising a purchase order.
+    caption: Stock alerts flag a shortfall of five components.
   - title: Kitting
     image: /assets/img/product/kitting.webp
     alt: Sales and works orders with allocation and picking progress by due date
-    caption: Check which parts are reserved and which still need picking for each order.
-  - title: Inventory
-    image: /assets/img/product/part-inventory.webp
-    preview_height: 525
-    alt: Inventory for M8X20.SKT showing 40 units in bin A02, 5 in B02 and 54 with no location set
-    caption: Check available stock by warehouse and bin before transferring parts or ordering more.
+    caption: See which parts still need to be picked for each order.
   related:
   - title: MRP & Purchasing
     url: "/purchasing/"
@@ -799,27 +794,15 @@ traceability:
     image: /assets/img/product/trace-lookup.webp
     preview_height: 475
     alt: Parts Traceability search for 286 showing two shipped batches of KB-420-BK with no stock remaining
-    caption: Search for order S286 to find the two batches that supplied all 600 actuator housings.
+    caption: Two batches supplied all 600 housings on order S286.
   - title: Batch history
     image: /assets/img/product/trace-history.webp
     alt: Transaction log for S286/10-2 showing 250 housings made from resin batch PL-2611-B12 and shipments of 50 and 200 to Kestrelbrook Controls
-    caption: Open batch S286/10-2 to see which resin went into the moulding run and how the 250 housings reached Kestrelbrook Controls in two shipments.
-  - title: Goods receipt
-    image: /assets/img/product/trace-receipt.webp
-    alt: Inspection details for black PA66 resin batch PL-2611-B12 on goods received note 000022
-    caption: Trace the resin back to Plastiserve’s delivery on 10 December and check the inspection details against the purchase order.
-  - title: FIFO allocation
-    image: /assets/img/product/trace-fifo.webp
-    alt: MRP allocation for ST000017 showing receipt dates, expiry dates and bin A03 for two resin batches
-    caption: For a new job, FIFO suggests 25 from the older resin batch and 15 from the next. Check expiry dates before confirming.
-  - title: Dispatch
-    image: /assets/img/product/trace-shipment.webp
-    alt: Shipment DN202608370 with 350 housings from S286/10-1 and 50 from S286/10-2 in Warehouse B
-    caption: Choose how many housings to ship from each batch. Here, two batches supply a single delivery of 400.
+    caption: Resin batch PL-2611-B12 went into 250 housings for Kestrelbrook Controls.
   - title: Delivery note
     image: /assets/img/product/trace-note.webp
     alt: Delivery note excerpt for Kestrelbrook Controls listing both batch numbers and quantities against customer order KBC-2612-418
-    caption: Kestrelbrook can use delivery note DN202608370 to identify the 50 housings from batch S286/10-2 in this delivery.
+    caption: The delivery note confirms that 50 of the 400 housings came from batch S286/10-2.
   related:
   - title: Parts and Inventory
     url: "/parts-and-inventory/"

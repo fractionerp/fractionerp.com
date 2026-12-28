@@ -1,0 +1,8 @@
+{% assign preview = include.src | remove_first: site.baseurl | replace_first: '/assets/img/', '/assets/img/mobile/' %}
+{% unless screenshot_paths %}{% assign screenshot_paths = site.static_files | map: 'path' %}{% endunless %}
+<picture>
+  {% unless include.switchable %}
+    {% if screenshot_paths contains preview %}<source media="(max-width: 600px)" srcset="{{ preview | relative_url }}">{% endif %}
+  {% endunless %}
+  <img src="{{ include.src }}" alt="{{ include.alt | escape }}"{% if include.height %} class="screen-preview" style="aspect-ratio:2000 / {{ include.height }}"{% endif %}{% unless include.eager %} loading="lazy"{% endunless %}>
+</picture>

@@ -169,75 +169,50 @@ contracts:
   invite: Tell us what you make. We’ll show you how a similar job goes from enquiry to production in Fraction.
 parts-and-inventory:
   heading: Parts and inventory
-  intro: You have 100 in stock. How many can you promise? Check reservations, locations and incoming orders before committing to a date.
-  examples:
-  - title: Check free stock
-    from: 100 on hand
-    to: 35 free
-    text: Two jobs have already reserved 65 blanks. You can offer 35 without taking material from either job.
-  - title: Pick from two bins
-    from: 18 + 6
-    to: 24 picked
-    text: Pick 18 flanges from bin A3 and six from B2. Compare the picked quantities with the reservation before dispatch.
-  - title: Take the last two drills
-    from: 2 issued
-    to: 0 left
-    text: Issue both drills with VEND. Scan the QR code to request another box. The buyer sees the request on the dashboard.
-  feature_list_title: Inventory management features
+  intro: You have 100 blanks in stock, but two jobs have reserved 65. See the 35 you can promise and where to pick them.
+  feature_list_title: Stock control
   feature_list:
   - title: Part records
     id: parts
     items:
-    - Keep drawings and files with the part revision
-    - Set minimum order quantities and pack sizes
-    - Record customer and supplier part numbers
-    - text: Manage sales prices and quantity breaks
+    - Drawings, revisions and supplier part numbers
+    - text: Customer prices and quantity breaks
       url: /customer-price-lists/
   - title: Locations and picking
     id: picking
     items:
-    - Assign location and bin codes and print QR labels
-    - See picking lists for sales orders and works orders on one page
-    - Split reservations and picks across bins
-    - Check reserved quantities against picked quantities
+    - Reservations across warehouses and bins
+    - Picking progress for sales and works orders
   - title: Stock transfers and counts
     id: movements
     items:
-    - Move stock between locations and bins
-    - Transfer unallocated stock between compatible part numbers
-    - Scan a part, bin or location QR code during a mobile stocktake
-    - text: Prioritise daily cycle counts and set a maximum interval by category
+    - Stock transfers between bins and locations
+    - text: Mobile stocktakes and daily cycle counts
       url: /parts-and-inventory/#cycle-counts
-    - Print a count sheet
-  - title: VEND and on-demand replenishment
+  - title: Consumables
     id: replenishment
     items:
-    - text: Use VEND as a digital vending machine for consumables
+    - text: Issue tools and supplies with VEND
       url: /consumable-management/#vend
-    - Deduct the quantity from stock as soon as it’s issued
-    - Scan a QR code to request more stock from the shop floor
-    - text: Review requests on the dashboard before placing an order
-      url: /purchasing/#demand
+    - Request replacements by scanning a QR code
   - title: Inventory valuation
     id: valuation
     items:
-    - Include reserved stock still on the shelf
-    - Value bought-in parts at their configured purchase price
-    - Use planned works order costs or selling prices for manufactured parts
-    - text: Export inventory valuation reports by part or category to Excel
+    - Value bought-in parts at purchase price and finished goods at planned cost or selling price
+    - text: Export valuations by part or category
       url: /reports/#inventory-valuation
   - title: Planning and traceability
     id: traceability
     items:
-    - Review stock alerts and orders already due
-    - text: Plan purchases or stock works orders in MRP
+    - text: Material requirements and purchase planning
       url: /mrp-software/#forecast
-    - text: Check batch expiry dates and allocate oldest receipts first
+    - text: Batch expiry dates and FIFO allocation
       url: /traceability/#fifo-stock-management
-    - text: Track lengths and reusable offcuts
+    - text: Bar lengths and reusable offcuts
       url: /bar-stock-management-software/
-  cta: Where’s the rest of that batch?
-  invite: Follow a part from the goods-in bin to a reservation, a pick and a shipment.
+  cta: Can you cover the next order?
+  invite: See how Fraction checks stock against the jobs already booked.
+
 works-orders:
   heading: Works orders
   intro: Make to order or replenish stock. Give the shop floor the drawings, materials and instructions for each job, then follow progress operation by operation.
@@ -865,35 +840,29 @@ inspection-data:
   invite: Bring a drawing and we’ll show you how to build the inspection routine in Fraction.
 traceability:
   heading: Batch and serial traceability
-  intro: One traceability master record links every batch and serial number to its purchase, works and sales orders. See where each item came from and where it went.
-  feature_list_title: Traceability features
+  intro: If a supplier flags a batch, see which jobs used it and which customers received the finished parts.
+  feature_list_title: What you can track
   feature_list:
-  - title: Batch and lot records
+  - title: Batches and lots
     id: batches
     items:
-    - Record the supplier’s batch or cast number at goods receipt
-    - Check the location and quantity held for each batch
-    - Record which batches production consumes
-    - Generate batch numbers automatically
+    - Supplier batch or cast numbers at goods receipt
+    - Stock remaining and quantities used in production
   - title: Serial numbers
     id: serials
     items:
-    - Issue serial numbers manually or in sequence
-    - Reserve serial numbers before production is complete
-    - Print issued numbers on the route card
-    - Select the serial numbers leaving on each shipment
+    - Individual units from the route card to dispatch
+    - Manual or sequential numbering
   - title: FIFO stock management
     id: fifo-stock-management
     items:
-    - Allocate the earliest receipts first across batches
-    - Review suggested quantities before saving
-    - Use FIFO for MRP, works order completion and dispatch
+    - Oldest receipts first for production and dispatch
+    - Suggested quantities for review
   - title: Batch expiry dates
     id: batch-expiry-dates
     items:
-    - Set an expiry date for each batch at receipt
-    - Compare received and expiry dates when allocating stock
-    - Review expiry before picking. FIFO can include expired stock.
+    - Receipt and expiry dates shown together
+    - Check expiry before picking. FIFO can include expired stock.
   cta: Which customers received parts from this batch?
   invite: We’ll follow a supplier batch through production to the customers who received the finished parts.
 shipping:
