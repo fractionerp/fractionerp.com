@@ -63,9 +63,9 @@
     <section id="product" class="wrap">
       <div class="lead">
         {% if page.challenger %}<small>02 / Inside Fraction</small><h2>That was one job.<br>Here’s the rest of the factory.</h2>
-        {% else %}<h2>Simple by default.<br>Powerful when needed.</h2>{% endif %}
+        {% else %}<h2>From quote to dispatch</h2>{% endif %}
         {% if page.hybrid %}
-        <p>Choose a stage to see what your team sees in Fraction.</p>
+        <p>See the same job from sales, production and accounts.</p>
         {% else %}
         <p>From quoting to dispatch, explore the screens your team uses at each step.</p>
         {% endif %}
@@ -121,7 +121,7 @@
       <section id="setup" class="home-setup" aria-labelledby="setup-title">
         <div class="wrap setup-overview">
           <div class="cost">
-            <h2 id="setup-title">Straightforward from day one.</h2>
+            <h2 id="setup-title">What does it cost?</h2>
             <small>{{ core.name }} plan</small>
             <p><strong><span class="plan-currency">{{ core.currency }}</span><span class="plan-price" data-base-price="{{ core.price }}">{{ core.price }}</span></strong> per user per month</p>
             <p>Minimum two standard users. UK prices exclude VAT.</p>
@@ -145,8 +145,8 @@
   <div class="dark closing">
     <div class="wrap">
       {% if page.hybrid %}
-      <h2>Less admin. Fewer mistakes.</h2>
-      <p>See how your team can take a job from quote to invoice without retyping the same details at every step.</p>
+      <h2>Bring a job to your demo.</h2>
+      <p>Tell us what you make and where work gets held up. We’ll show you how Fraction handles a similar order.</p>
       {% else %}
       <h2>See your workflow in Fraction.</h2>
       <p>Walk us through a typical order. We’ll show you how to run it in Fraction.</p>
@@ -154,7 +154,7 @@
       <div class="actions">
         <a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a>
         {% if page.hybrid %}
-          <a data-watch-demo href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">Watch the demo <span aria-hidden="true">▷</span></a>
+          <a data-watch-demo href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">Watch a recording <span aria-hidden="true">▷</span></a>
         {% else %}
           <a href="{{ '/pricing/' | relative_url }}">See pricing ↗</a>
         {% endif %}

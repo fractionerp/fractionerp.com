@@ -3,6 +3,30 @@
   const picker = document.querySelector('.currency-picker');
   const choices = [...document.querySelectorAll('.currency-picker [data-currency], .currency-btn[data-currency]')];
 
+  const users = document.getElementById('standard-users');
+  const totals = document.querySelectorAll('.team-total');
+
+  function updateEstimates() {
+    if (!users) return;
+    const count = users.valueAsNumber;
+    const valid = users.validity.valid && Number.isSafeInteger(count);
+    users.setAttribute('aria-invalid', String(!valid));
+    document.getElementById('estimate-error').hidden = valid;
+    for (const total of totals) {
+      const plan = total.closest('article');
+      const symbol = plan.querySelector('.plan-currency').textContent;
+      const unit = Number(plan.querySelector('.plan-price').textContent);
+      total.textContent = valid
+        ? symbol + (count * unit).toLocaleString('en-GB') + ' a month for ' + count.toLocaleString('en-GB') + ' users'
+        : '';
+    }
+  }
+
+  if (users) {
+    users.closest('label').hidden = false;
+    users.addEventListener('input', updateEstimates);
+  }
+
   function display(code) {
     const selected = choices.find(button => button.dataset.currency === code) || choices[0];
     const { currency, rate, symbol } = selected.dataset;
@@ -20,6 +44,7 @@
     for (const label of document.querySelectorAll('.plan-currency')) {
       label.textContent = symbol;
     }
+    updateEstimates();
   }
 
   function restore() {

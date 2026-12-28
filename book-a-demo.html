@@ -1,6 +1,6 @@
 ---
 layout: brand
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 title: "Book a Demo | Fraction ERP"
 description: "Start with a short discovery call about your requirements or book a live Fraction ERP demo with Patrick Chester."
 keywords: "ERP demo, manufacturing ERP demo, book a demo, Fraction ERP demo, MRP software demo"
@@ -19,33 +19,33 @@ form: true
 <main id="main">
   <div class="wrap enquiry demo-booking">
     <section class="demo-host">
-      <h1>See Fraction in action.</h1>
-      <p>Follow a job from quote to invoice. Watch now or talk it through with me.</p>
+      <h1>See how your jobs fit Fraction.</h1>
+      <p>Bring a typical order to a 45-minute live demo, or start with a short call to see if Fraction fits your team.</p>
       <div class="demo-options">
-        <a class="pill demo-jump" href="#demo-request">Request a call or demo ↓</a>
+        <a class="pill demo-jump" href="#demo-request">Choose a session ↓</a>
         <a class="demo-watch" data-watch-demo href="{{ '/erp-demo-video/' | relative_url }}" aria-haspopup="dialog">
           <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="var(--ink)"/><path fill="white" d="M15 11.5 25 18 15 24.5Z"/></svg>
           <span>Watch the recorded demo<small>No sign-up needed</small></span>
         </a>
       </div>
       <div class="demo-person">
-        <img src="{{ '/assets/img/team/patrick-chester.jpg' | relative_url }}" width="96" height="120" alt="Patrick Chester">
+        <img src="{{ '/assets/img/team/patrick-quote.webp' | relative_url }}" width="96" height="120" alt="Patrick Chester">
         <div>
           <small>Who you’ll speak to</small>
           <h2>Patrick Chester</h2>
           <p>Founder, Fraction ERP</p>
         </div>
       </div>
-      <p>I use Fraction every day to run Oiltech Bearings. Tell me what you make and I’ll use examples that fit your factory.</p>
+      <p>I use Fraction every day at Oiltech Bearings. Tell me what you make and I’ll show you a similar job.</p>
       <div class="demo-contact">
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
-        <a href="{{ '/pricing/' | relative_url }}">See pricing and training{% include link-arrow.html %}</a>
+        <a href="{{ '/pricing/' | relative_url }}">Compare plans and pricing{% include link-arrow.html %}</a>
       </div>
     </section>
     <section class="form-panel" aria-labelledby="demo-request">
       <h2 id="demo-request">Request a call or demo</h2>
-      <p>We’ll be in touch to agree a time.</p>
+      <p>We’ll contact you to agree a time after you send your request.</p>
       {% include forms/hubspot-content.html
         form_type="demo"
         session_choice=true

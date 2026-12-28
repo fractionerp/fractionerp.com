@@ -1,6 +1,6 @@
 ---
 layout: brand
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 title: "Manufacturing ERP Pricing | Fraction ERP"
 description: "Compare Fraction ERP plans for manufacturers. Every plan includes an AI assistant with 100 free messages per month per customer."
 keywords: "ERP pricing, manufacturing ERP cost, MRP software pricing, cloud ERP pricing, ERP for small business"
@@ -11,14 +11,21 @@ image: /assets/img/V3-production-tracking.webp
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>What will Fraction cost?</h1>
-    <p>Pay per standard user. Shop floor data capture users are free.</p>
+    <p>Pay for standard users, with a minimum of two. Shop floor data capture users are free.</p>
   </div></div>
   <section class="wrap rates" id="pricing" aria-label="Monthly subscription plans">
-    <div class="price-controls" role="group" aria-label="Display currency">
+    <div class="pricing-tools">
+      <label class="team-size" hidden>Standard users
+        <input id="standard-users" type="number" inputmode="numeric" min="2" step="1" value="2" required aria-describedby="estimate-note estimate-error">
+      </label>
+      <div class="price-controls" role="group" aria-label="Display currency">
         {% for currency in site.data.currencies %}
         <button type="button" class="currency-btn" data-currency="{{ currency.code }}" data-rate="{{ currency.rate }}" data-symbol="{{ currency.symbol }}">{{ currency.code }}</button>
         {% endfor %}
+      </div>
     </div>
+    <p id="estimate-error" role="alert" hidden>Enter a whole number of standard users, at least 2.</p>
+    <p id="estimate-note">Excludes optional extras. UK prices exclude VAT. Converted prices are estimates.</p>
     <div class="plan-grid">
       {% for plan in site.data.pricing.plans %}
       <article{% if plan.popular %} class="featured-plan"{% endif %}>
@@ -33,9 +40,11 @@ image: /assets/img/V3-production-tracking.webp
             <a class="more" href="{{ '/contact/' | relative_url }}">Request a price{% include link-arrow.html %}</a>
           {% else %}
             <p class="unit-price"><strong><span class="plan-currency">£</span><span class="plan-price" data-base-price="{{ plan.price }}">{{ plan.price }}</span></strong> per user per month</p>
+            <output class="team-total" for="standard-users" aria-label="{{ plan.name }} monthly estimate">£{{ plan.price | times: 2 }} a month for 2 users</output>
           {% endif %}
         </div>
-        <div class="plan-features">
+        <details class="plan-features">
+          <summary>{{ plan.name }} features</summary>
           <p>{{ plan.inherits_label }}</p>
           <ul>
             {% for item in plan.features %}
@@ -49,7 +58,7 @@ image: /assets/img/V3-production-tracking.webp
               </li>
             {% endfor %}
           </ul>
-        </div>
+        </details>
       </article>
       {% endfor %}
     </div>
@@ -66,7 +75,6 @@ image: /assets/img/V3-production-tracking.webp
       </div>
     </section>
     <div class="price-next"><a class="pill" href="{{ '/book-a-demo/' | relative_url }}">Book a demo</a><a href="{{ '/erp-assessment/' | relative_url }}" data-assessment-cta="pricing">Do we need ERP?{% include link-arrow.html %}</a></div>
-    <p>Minimum two standard users. UK prices exclude VAT. Converted prices are estimates.</p>
     <p><a href="{{ '/features/' | relative_url }}">Explore all features{% include link-arrow.html %}</a></p>
   </section>
   <section id="subscription" class="plan-inclusions" aria-labelledby="inclusions-title">

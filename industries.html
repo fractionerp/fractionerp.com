@@ -3,12 +3,12 @@ layout: brand
 title: ERP for Manufacturing Industries | Fraction ERP
 description: See how Fraction handles repeat machining jobs, fabrication schedules, injection moulding runs and electronics assembly.
 image: /assets/img/V3-production-tracking.webp
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 <main id="main">
   <div class="dark"><div class="wrap intro">
     <h1>What do you make?</h1>
-    <p>Follow a job through Fraction, from a repeat order for machined parts to a production run of 4,800 caps.</p>
+    <p>Choose your industry to see a job, the decisions behind it and the figures your team would use.</p>
   </div></div>
   <div class="wrap industry-grid">
     {% assign keys = 'engineering,fabrication,moulding,electronics' | split: ',' %}
@@ -18,7 +18,7 @@ last_modified_at: 2026-12-26
       <a href="{{ destination.url | relative_url }}">
         <svg class="industry-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ site.data.measure_icons[job.icon] }}"/></svg>
         <h2>{{ job.name }}{% include link-arrow.html %}</h2>
-        <p>{{ job.intro }}</p>
+        <p>{{ job.part }}</p>
         <span class="more">{{ job.question }}</span>
       </a>
     {% endfor %}

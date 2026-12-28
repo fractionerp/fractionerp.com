@@ -48,7 +48,16 @@
   .directory{grid-template-columns:1fr}
   .views .stages{display:grid;grid-template-columns:repeat(3,1fr)}
 }
-.price-controls{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-bottom:28px}
+.pricing-tools,.price-controls,.team-size:not([hidden]){display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap}
+.pricing-tools{gap:16px 32px}
+.team-size{font-weight:500}
+.team-size input{width:5.5em;margin-left:6px;padding:9px 10px;border:1px solid #8797aa;border-radius:8px;font:inherit;color:var(--ink)}
+.rates #estimate-error{text-align:center;color:#a52b17}
+.rates #estimate-note{font-size:.875rem;text-align:center;margin:14px auto 28px}
+.team-total{overflow-wrap:anywhere;font-size:.9375rem;font-weight:500;line-height:1.45;margin-top:8px;color:var(--blue)}
+.featured-plan .team-total{color:#f3b589}
+.plan-features summary{font-size:.9375rem}
+.plan-features[open] summary{margin-bottom:16px}
 .currency-btn{font:500 15px Albert,sans-serif;border:1px solid var(--line);border-radius:24px;padding:10px 14px}
 .currency-btn.active{background:var(--ink);color:white}
 .plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px;align-items:stretch}

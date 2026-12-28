@@ -3,13 +3,14 @@ layout: brand
 ---
 {% assign job = site.data.product_copy[page.feature_key] %}
 <main id="main">
-  {% include feature-intro.html heading=job.heading intro=job.intro target="example" action="Follow the job" %}
+  {% include feature-intro.html heading=job.heading intro=job.intro target="example" action="See the example" %}
   <section class="wrap sales-prices" id="example" aria-labelledby="job-title">
     <div id="setup">
       <small>Example · {{ job.part }}</small>
       <h2 id="job-title">{{ job.question }}</h2>
       <p>{{ job.problem }}</p>
       <p>{{ job.decision }}</p>
+      <a class="more" href="{{ '/pricing/' | relative_url }}#pricing">Compare plans and pricing{% include link-arrow.html %}</a>
     </div>
     <div class="price-sample">
       <strong>{{ job.part }}</strong>

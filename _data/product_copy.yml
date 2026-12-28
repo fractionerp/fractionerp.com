@@ -1475,8 +1475,8 @@ engineering:
   intro: Quote repeat parts, plan machine and operator time together and keep inspection results with the job.
   part: 24 drive flanges
   question: Can we still make it for last year’s price?
-  problem: The drawing hasn’t changed. The steel price has. Copy the previous bill of materials, update the blank cost and check the run time against the last job.
-  decision: One hour of setup costs £60 whether you make one flange or 24. Spread it across the batch before you set the new price.
+  problem: The drawing is unchanged, but steel costs more. With the new blank price, each flange costs £24 to make.
+  decision: That includes £2.50 per flange for one hour of setup shared across the batch.
   caption: Cost per flange · 24 off
   rows:
   - [Material, £12.50]
@@ -1531,7 +1531,7 @@ fabrication:
   part: 60 folded guards
   question: The laser’s free. What about the press brake?
   problem: Cutting takes an hour. Folding takes two. The laser can start at 9 am, but the brake is booked until 2 pm.
-  decision: Starting at 1 pm still gets the guards folded by 4 pm. That leaves the morning free for a rush job and saves four hours of waiting between operations.
+  decision: Start cutting at 1 pm and the guards are still ready by 4 pm. The laser is free for a rush job all morning.
   caption: Revised schedule · Tuesday
   rows:
   - [Laser cutting, '13:00 – 14:00']
@@ -1580,8 +1580,8 @@ moulding:
   intro: Plan a run around the mould, the machine and the resin. Track cycles, cavities and usable output with the Moulding Edition.
   part: 4,800 caps
   question: How long will the tool be on the press?
-  problem: A four-cavity tool makes four caps every 30 seconds. At full output, that’s 1,200 cycles and ten hours of running time.
-  decision: That’s the starting point. Allow for setup and expected scrap before you book the press and order the resin.
+  problem: Four caps every 30 seconds puts the press on this job for ten hours at full output.
+  decision: Setup and expected scrap add to the time you need to reserve.
   caption: Run time before setup and scrap
   rows:
   - [Active cavities, 4]
@@ -1631,7 +1631,7 @@ electronics:
   part: 50 control boxes
   question: Can we build all 50 units?
   problem: Each box needs two connectors. With 80 free in stock, you can build 40 boxes today.
-  decision: Check when the remaining 20 connectors are due before committing to a delivery date for the last ten boxes.
+  decision: The delivery date for the last ten boxes depends on when the next 20 connectors arrive.
   caption: Connector demand
   rows:
   - [Required, 100]
