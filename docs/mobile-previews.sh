@@ -4,7 +4,7 @@ set -euo pipefail
 tmp=$(mktemp -d)
 trap 'find "$tmp" -type f -delete; rmdir "$tmp"' EXIT
 # Find screenshot originals referenced in the built pages.
-grep -rh -A3 --include='*.html' '<picture>' _site | grep '<img src=' | \
+find _site -name '*.html' -exec sed -n '/<picture>/,/<\/picture>/p' {} + | grep '<img src=' | \
   grep -oE 'assets/img/(product/|V3-|Quote-V3)[^"]*\.webp' | sort -u > "$tmp/images"
 while read -r file; do
   preview=assets/img/mobile/${file#assets/img/}

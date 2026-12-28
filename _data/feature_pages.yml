@@ -27,30 +27,17 @@ crm:
   - title: Activity history
     image: /assets/img/product/crm-alderwick-activity.webp
     alt: Alderwick Drives timeline of calls, meetings, emails and notes about drive flange order WO-1042
-    caption: Follow the enquiry through to an order for 24 drive flanges. Harry asked for the order reference on every carton and Tom confirmed delivery to bay 4.
-  - title: Contacts
-    image: /assets/img/product/crm-alderwick-contacts.webp
-    preview_height: 540
-    alt: Four Alderwick Drives contacts covering purchasing, quality, goods in and production planning
-    caption: Find the right person for each question. Priya approved the inspection report format and Rachel confirmed the production schedule.
+    caption: Alderwick’s order for 24 flanges includes the buyer’s request for a reference on every carton.
   - title: Delivery addresses
     image: /assets/img/product/crm-alderwick-addresses.webp
     preview_height: 585
     alt: Delivery addresses and shipping instructions for Alderwick Drives in Burton, Derby and Nottingham
-    caption: Check delivery instructions for each site. Derby accepts deliveries at bay 4 between 07:30 and 15:00, while Nottingham uses the side entrance for small parcels.
-  - title: Account terms
-    image: /assets/img/product/crm-account-terms.webp
-    alt: Customer register columns showing country, tax rate, payment terms, currency, bank account, GBP credit limit and account ID
-    caption: Check payment terms, currency and credit limits across customer accounts before quoting.
-  - title: Log event
-    image: /assets/img/product/crm-alderwick-event.webp
-    alt: Log Event form for a call on the Alderwick Drives activity timeline, with fields for the date, contact and notes
-    caption: Record what you agreed on a call and link the notes to the person you spoke to.
+    caption: The Derby site accepts deliveries at bay 4 between 07:30 and 15:00.
   - title: Add task
     image: /assets/img/product/crm-alderwick-task.webp
     preview_height: 530
     alt: New Task form with Alderwick Drives as the reference, Chris as the assignee and 7 January 2027 as the due date
-    caption: Ask Chris to find out why orders dropped last quarter. Set a deadline and keep the task linked to Alderwick Drives.
+    caption: Chris owns the follow-up on Alderwick’s drop in orders.
   related:
   - title: Sales Orders
     url: "/sales-order-management-software/"
@@ -363,29 +350,21 @@ purchasing:
     image: /assets/img/product/demand.webp
     preview_height: 766
     alt: Material requirements for a drive flange with 24 keys and 24 steel blanks allocated
-    caption: The urgent job has all 24 blanks and keys allocated. The highlighted rows show shortages on other jobs.
+    caption: All 24 blanks and keys are reserved for the urgent job. Other jobs still need materials.
   - title: Purchase orders
     image: /assets/img/product/purchase-orders.webp
     alt: Purchase order list with supplier names, values, approvals and late orders
-    caption: See which orders need approval and which suppliers to chase.
+    caption: Outstanding approvals and late orders show buyers where to follow up.
   - title: Order details
     image: /assets/img/product/po28-details.webp
     preview_height: 805
     alt: Approved purchase order PO000028 for 24 EN8 steel blanks due on 6 January 2027
-    caption: Check the quantity, price and delivery date. AH Allen Steel is supplying 24 EN8 blanks at £12 each.
+    caption: AH Allen Steel is supplying 24 EN8 blanks at £12 each.
   - title: Approval log
     image: /assets/img/product/po28-approval.webp
     preview_height: 565
     alt: Activity log showing Admin created the order and approved revision 0 on 27 December 2026
-    caption: See who created the order, who approved it and when.
-  - title: Printed order
-    image: /assets/img/product/po28-print.webp
-    alt: Purchase order PO000028 showing the dimensions of the steel blanks and the £288 subtotal before VAT
-    caption: The supplier’s copy shows the delivery address, material specification and total of £345.60 including VAT.
-  - title: Supplier email
-    image: /assets/img/product/po28-email.webp
-    alt: Supplier email with PO000028 attached and the purchase terms selected
-    caption: Review the message and choose whether to include your terms and conditions with the purchase order PDF.
+    caption: The log records who approved each revision and when.
   related:
   - title: Parts and Inventory
     url: "/parts-and-inventory/"
@@ -598,21 +577,16 @@ visitor-kiosk:
     image: /assets/img/product/visitor-registration.webp
     preview_height: 465
     alt: Visitor registration form with host selection and a declaration covering site rules and confidentiality
-    caption: Record the visitor’s details, select their host and confirm the site declaration.
+    caption: Visitors confirm the site rules at reception.
   - title: Badge
     image: /assets/img/product/visitor-badge.webp
     alt: Visitor badge for Aisha Patel from Westmere Industrial Supplies, visiting Patrick Chester at 05:16
-    caption: Print a badge with the visitor’s company, host, arrival time and vehicle registration.
-  - title: On site
-    image: /assets/img/product/visitor-current.webp
-    preview_height: 475
-    alt: Five current visitors listed with their companies, hosts, arrival times and sign-out buttons
-    caption: Reception can reprint a label or sign a visitor out from the current list.
+    caption: Aisha’s badge identifies her company and host.
   - title: Dashboard
     image: /assets/img/product/visitor-dashboard.webp
     preview_height: 637
     alt: Visitors On Site panel showing the same five visitors and their hosts on the Fraction dashboard
-    caption: See who’s on site and who they’re visiting without leaving the dashboard.
+    caption: Five visitors are on site. The dashboard shows who’s hosting each one.
   related:
   - title: Health and Safety Software
     url: /health-safety-software/
@@ -738,15 +712,10 @@ inspection-data:
     text: Create a final inspection report for each work order, combining all captured
       inspection data and photos into one production quality record.
   screenshots:
-  - image: "/assets/img/V3-BOM-main-screen.webp"
-    title: BOM inspection routines
-    text: Apply and adjust inspection requirements on the BOM.
-  - image: "/assets/img/V3-SFDC.webp"
-    title: SFDC inspection capture
-    text: Operators record inspection data during production.
-  - image: "/assets/img/V3-production-tracking.webp"
-    title: Production quality record
-    text: Keep captured checks connected to the work order.
+  - title: Inspection results
+    image: /assets/img/product/flange-inspection.webp
+    alt: Shop floor inspection showing a bore of 34.08 mm outside the 33.95 to 34.05 mm tolerance
+    caption: The operator can see which measurement failed while the job is still at the machine.
   related:
   - title: Bill of materials
     url: "/bill-of-materials-software/"
@@ -881,35 +850,21 @@ customer-returns:
     text: Link customer returns to NCRs, corrective actions and traceability records
       when the return points to a wider quality issue.
   screenshots:
-  - title: Open returns
-    image: /assets/img/product/rma17-list.webp
-    preview_height: 786
-    alt: Open returns list showing RMA000017 for Kestrelbrook Controls against sales order S283
-    caption: Find an open return by its RMA number, sales order or customer reference.
   - title: Return details
     image: /assets/img/product/rma17-details.webp
     preview_height: 1166
     alt: RMA000017 with six parts from S283 and a note asking for the drawing revision and a mating panel
-    caption: Six brackets don’t sit flush against the mating panel. Record the mismatch and ask the customer to confirm the drawing revision.
-  - title: Authorisation
-    image: /assets/img/product/rma17-authorisation.webp
-    alt: Return authorisation showing the return address, RMA number, quantity and reason for return
-    caption: Print or email the authorisation so the customer knows where to send the brackets and which reference to include.
-  - title: Plan rework
-    image: /assets/img/product/rma17-confirm.webp
-    preview_height: 930
-    alt: Confirmation prompt for a rework order covering six brackets due on 30 December 2026
-    caption: Choose rework for the six brackets and confirm the due date. For replacements, start from the part’s bill of materials.
+    caption: Six brackets from order S283 don’t sit flush against the mating panel.
   - title: Works order
     image: /assets/img/product/rma17-order.webp
     preview_height: 840
     alt: Return works order RMA000017 awaiting planning with controls to add parts and operations
-    caption: Add the operations needed to correct the fit. Use View Return to check the customer’s original notes.
+    caption: The team can plan the rework against the original return number.
   - title: Credit note
     image: /assets/img/product/rma17-credit.webp
     preview_height: 1084
     alt: Credit note form for RMA000017 showing six units at £29.96 each and a restock quantity of zero
-    caption: If you agree a credit instead, review the amount and choose how many items to restock. Here the proposed credit is £179.76 before VAT.
+    caption: The credit note shows six returned brackets at £29.96 each.
   related:
   - title: Shipping
     url: "/shipping/"
@@ -950,24 +905,15 @@ invoicing:
     image: /assets/img/product/inv281-register.webp
     preview_height: 782
     alt: Invoice register showing INV281 marked as sent for Alderwick Drives, with links to delivery note DN202608366 and sales order S23
-    caption: Trace invoice INV281 back to the delivery note and sales order without searching for either reference.
+    caption: Invoice INV281 links back to the delivery note and sales order.
   - title: Sales invoice
     image: /assets/img/product/inv281-invoice.webp
     alt: Invoice excerpt for 24 drive flanges at £48 each, with £230.40 VAT and a total of £1,382.40
-    caption: Check the delivered quantity against the invoice. The 24 flanges come to £1,152 before VAT.
-  - title: Customer email
-    image: /assets/img/product/inv281-email.webp
-    alt: Invoice email with customer reference WO-1042 in the subject and INV281 attached as a PDF
-    caption: Review the message and send the invoice PDF to the customer’s accounts team.
-  - title: Export details
-    image: /assets/img/product/inv281-export.webp
-    preview_height: 612
-    alt: Commercial invoice settings showing the HS code, country of origin, quantity and unit price for the drive flanges
-    caption: Choose the lines to include, check the HS codes and countries of origin, then enter the delivery terms.
+    caption: The 24 delivered flanges come to £1,152 before VAT.
   - title: Xero
     image: /assets/img/product/invoices-xero.webp
     alt: Invoices and credits register with green Xero ticks beside INV278 through INV272
-    caption: Green ticks show which invoices have been sent to Xero. With auto-sync and “Send as approved” enabled, marking an invoice as Sent in Fraction creates an approved invoice in Xero. When Xero confirms full payment, Fraction marks the invoice as Paid.
+    caption: Green ticks identify invoices sent to Xero. Full payments sync back to Fraction.
   related:
   - title: Shipping
     url: "/shipping/"
@@ -1001,22 +947,18 @@ erp-task-management:
   - label: Task list
     image: /assets/img/product/tasks-list.webp
     alt: Open and overdue tasks for Alderwick Drives and corrective actions linked to NCRs, with assignees and due dates
-    caption: See who owns each action and when it’s due. Filter by category or select Overdue to see what needs chasing.
+    caption: Overdue actions appear alongside the person responsible.
   - label: Task details
     image: /assets/img/product/task-ncr42.webp
     preview_height: 800
     alt: Open task 8 linked to NCR42 to check the offset and record the first-off diameter after each insert change
-    caption: Open task 8 to check what needs measuring. Add a comment or attach a photo before marking the corrective action complete.
+    caption: Task 8 links the first-off diameter check to NCR42.
   - label: Assign a task
     image: /assets/img/product/ncr-task.webp
     preview_height: 550
     alt: New task linked to NCR43 with an assignee and a due date for refresher training
     notification_image: /assets/img/product/task-assignment-email.webp
-    caption: Assign refresher training from NCR43. With notifications enabled, the assignee gets an email with the NCR reference, due date and a link to open the task.
-  - image: /assets/img/product/tasks-dashboard.webp
-    alt: Tasks dashboard showing eight tasks in total, four assigned to me and one of mine overdue
-    title: Dashboard
-    text: See how many tasks are assigned to you and how many are overdue.
+    caption: The owner can receive the task and due date by email.
   related:
   - title: Dashboards
     url: "/erp-dashboard/"
@@ -1055,19 +997,15 @@ user-management:
   - label: User roles
     image: /assets/img/product/user-roles.webp
     alt: Role switches with SFDC Editor enabled and Administrators disabled
-    caption: Give a shift supervisor the SFDC Editor role so they can correct production time entries without administrator access.
+    caption: A supervisor can correct shop floor time without administrator rights.
   - label: Page access
     image: /assets/img/product/user-page-access.webp
     alt: Page selections grouped by menu, with Reports ticked under Business and three of seven Home pages selected
-    caption: Choose which pages the supervisor can open. Select Reports under Business, or tick a menu heading to select every page in that menu.
-  - label: User list
-    image: /assets/img/product/users-role-overview.webp
-    alt: Roles and last login columns from the user list with administrator accounts highlighted
-    caption: Review each account’s roles and last login. Highlighted badges show which accounts have administrator access.
+    caption: The supervisor has access to Reports under Business.
   - label: User capacity
     image: /assets/img/product/user-capacity.webp
     alt: Default User Capacity showing daily start and finish times and weekly hours for five users
-    caption: Set each person’s usual working hours. Finishing at 1 pm instead of 3 pm on Fridays brings Adam’s weekly capacity down from 35 hours to 33.
+    caption: Each person’s working hours feed into capacity planning.
   related:
   - title: Shop Floor Data Capture
     url: "/shopfloor-data-capture-software/"
@@ -1419,37 +1357,22 @@ reports:
   - title: Reports
     image: /assets/img/product/reports.webp
     alt: Report library with favourites for outstanding items, shop floor logs and NCR analytics
-    caption: Star up to six reports and KPIs to open them from your dashboard.
+    caption: Your six favourite reports and KPIs are always close at hand.
   - label: SFDC logs
     image: /assets/img/product/report-sfdc-logs.webp
     preview_height: 1071
     alt: Shop floor logs showing planned time, recorded duration, variance and operator for each operation
-    caption: Check which operations took longer than planned. Inspection on S285/10 took 56 minutes against a plan of 47.
-  - label: Booked hours
-    image: /assets/img/product/report-booked-hours.webp
-    preview_height: 784
-    alt: SFDC Analytics bar chart with Final Assembly and Quality Inspection recording the most hours
-    caption: Compare hours booked across workcentres, then switch to employees or operations to see where the time went.
+    caption: Compare recorded time with the estimate for each operation.
   - label: Work order costs
     image: /assets/img/product/report-work-order-costs.webp
     preview_height: 670
     alt: Work Order Profitability report with parts, labour and total cost variances for completed orders
-    caption: Check whether parts or labour account for a cost difference. On work order S1/3, the entire variance comes from labour.
-  - label: Costs by customer
-    image: /assets/img/product/report-customer-costs.webp
-    preview_height: 735
-    alt: Cost variances grouped by customer with a count of work orders for each account
-    caption: Review cost differences across a customer’s jobs. For Apex Pumps, labour accounts for 320 of the 460 total variance across 20 work orders.
+    caption: See how much of a cost overrun came from labour and how much came from parts.
   - label: Sales by customer
     image: /assets/img/product/report-customer-sales.webp
     preview_height: 1060
     alt: Customer sales ranked by value in GBP, led by Westhaven Instruments and Oakwell Motion Systems
-    caption: Choose a date range to see which customers account for the most sales. Compare totals in GBP even when customers buy in different currencies.
-  - label: Product sales
-    image: /assets/img/product/report-product-sales.webp
-    preview_height: 944
-    alt: Product sales by part number with quantities and total values for manufacturing services and parts
-    caption: Compare quantity sold with sales value. Tool refurbishment brought in more than CNC turning despite selling fewer units.
+    caption: Sales by customer shows which accounts generated the most revenue.
   related:
   - title: Sales Analytics
     url: "/manufacturing-sales-analytics/"

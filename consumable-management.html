@@ -3,7 +3,7 @@ layout: feature
 feature_key: consumables
 title: Consumable Management for Manufacturers | Fraction ERP
 description: Issue workshop consumables with VEND, scan QR codes to request more stock and review requests before raising supplier RFQs or purchase orders.
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 image: /assets/img/consumables-replenishment.jpg
 content_after_screens: true
 buyer_views:
@@ -11,7 +11,7 @@ buyer_views:
     image: /assets/img/product/replenishment-requests.webp
     preview_height: 600
     alt: Three open requests including three packs of ABS-50 oil absorbent pads, with a closed request for gloves listed separately
-    caption: The three packs of ABS-50 requested by phone are first on the list. Select open requests to ask suppliers for a quote or raise a purchase order.
+    caption: Purchasing can see all three packs requested for bin C-11 and which requests are still open.
 video_label: Request more stock by phone
 video_duration: "0:11"
 video_url: https://player.mediadelivery.net/play/853500/9a4bcd09-2b9a-4c74-8cd3-b9739ad56e5c
@@ -21,18 +21,8 @@ video_embed: https://player.mediadelivery.net/embed/853500/9a4bcd09-2b9a-4c74-8c
 {% include concept-feature-views.html views=page.buyer_views gallery="replenishment" %}
 <section class="wrap consumable-demo" aria-labelledby="drills">
   <div>
-    <h2 id="drills">Who took the last two drills?</h2>
-    <ol>
-      <li><strong>Issue the drills with VEND</strong>
-        <p>Think of it as a digital vending machine. Select the drill, enter two and confirm. Fraction deducts both from stock.</p>
-      </li>
-      <li><strong>Scan the QR code on the shelf</strong>
-        <p>Request another box from your phone. If someone’s asked for more in the last seven days, you’ll see when and how many.</p>
-      </li>
-      <li><strong>Review the request in purchasing</strong>
-        <p>The buyer sees the request on the dashboard, checks the quantity and supplier, then asks for a quote or raises a purchase order.</p>
-      </li>
-    </ol>
+    <h2 id="drills">Has anyone ordered more?</h2>
+    <p>Scan the shelf label to request stock. If a colleague has already asked for more in the last seven days, you’ll see the date and quantity.</p>
   </div>
   {% include phone-preview.html video=page standalone=true %}
 </section>

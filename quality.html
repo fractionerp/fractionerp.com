@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 layout: feature
 title: Manufacturing Quality Management Software | Fraction ERP
 description: Manage standard operating procedures (SOPs), inspections, calibration, non-conformance reports and corrective actions in Fraction ERP.
@@ -41,15 +41,13 @@ content_after_screens: true
       <article>
         <small>Production</small>
         <h3>Scrap the flange and replace it</h3>
-        <p>Confirm one scrapped part on <b>WO-1042</b>. Fraction deducts only materials marked “Include in scrap” from stock.</p>
-        <p>Fraction creates <b>WO-1042-S1</b> for one replacement. The new job adds material demand in MRP and needs a slot on the schedule.</p>
+        <p>The team can raise a replacement job against <b>WO-1042</b> when they scrap the flange. MRP shows the extra material needed.</p>
         <a class="more" href="{{ '/works-orders/' | relative_url }}#scrap">Scrap works orders{% include link-arrow.html %}</a>
       </article>
       <article>
         <small>Quality · Optional</small>
         <h3>Raise a non-conformance report</h3>
-        <p>Open an NCR against <b>WO-1042</b> to investigate why the bore was oversize.</p>
-        <p>If the team finds a worn insert, assign someone to review the tool change interval and check the next batch.</p>
+        <p>If a worn insert caused the oversize bore, the quality team can assign a review of the tool change interval and track it against <b>WO-1042</b>.</p>
         <a class="more" href="{{ '/non-conformance-reports/' | relative_url }}">Non-conformance reports{% include link-arrow.html %}</a>
       </article>
     </div>

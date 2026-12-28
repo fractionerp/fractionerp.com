@@ -22,19 +22,6 @@ layout: brand
 {% endif %}
 <main id="main">
   {% include feature-intro.html heading=heading intro=intro target=target action=action %}
-  {% if story.workflow %}
-    <ol class="wrap feature-flow" aria-label="{{ story.workflow_label | default: 'From enquiry to sales order' | escape }}">
-      {% for stage in story.workflow %}
-        <li>
-          <strong>{{ stage.title }}</strong>
-          <span>{{ stage.text }}</span>
-        </li>
-      {% endfor %}
-    </ol>
-    {% if story.workflow_summary %}
-      <p class="wrap feature-flow-summary">{{ story.workflow_summary }}</p>
-    {% endif %}
-  {% endif %}
   {% if page.content_before_screens %}{{ content }}{% endif %}
   {% if screens %}{% include concept-feature-views.html views=screens %}{% endif %}
   {% if page.content_after_screens %}{{ content }}{% endif %}
