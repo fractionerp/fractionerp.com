@@ -1,5 +1,6 @@
 (() => {
   const key = 'fractionerp_currency';
+  const defaultCurrency = document.currentScript?.dataset.defaultCurrency;
   const picker = document.querySelector('.currency-picker');
   const choices = [...document.querySelectorAll('.currency-picker [data-currency], .currency-btn[data-currency]')];
 
@@ -48,6 +49,10 @@
   }
 
   function restore() {
+    if (defaultCurrency) {
+      display(defaultCurrency);
+      return;
+    }
     let code;
     try { code = localStorage.getItem(key); } catch { /* Storage may be disabled. */ }
     display(code);
@@ -78,7 +83,7 @@
     if (event.persisted) restore();
   });
   window.addEventListener('storage', event => {
-    if (event.key === key) restore();
+    if (!defaultCurrency && event.key === key) restore();
   });
   restore();
 })();

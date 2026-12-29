@@ -20,7 +20,7 @@
             {% endfor %}
           </div>
         </details>
-        <script defer src="{{ '/assets/js/display-currency.js' | relative_url }}"></script>
+        <script defer src="{{ '/assets/js/display-currency.js' | relative_url }}"{% if page.url == "/" %} data-default-currency="GBP"{% endif %}></script>
       </div>
       <div>
         <h3>Product</h3>
