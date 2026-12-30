@@ -3,7 +3,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const root = path.resolve(__dirname, '../_site');
+const root = process.env.JEKYLL_TEST_SITE || path.resolve(__dirname, '../_site');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const base = new URL(read('index.html').match(/rel="canonical" href="([^"]+)"/)[1]);
 
@@ -40,17 +40,29 @@ test('each product gallery has matching images and controls', () => {
 });
 
 test('demo and guide forms keep submission and redirect targets', () => {
-  for (const [slug, id, redirect] of [
-    ['erp-failing-signs-checklist', '35b77591-64ce-417f-9ce9-2c0e5af30419', 'lead-magnet-success/'],
-    ['spreadsheet-readiness-checklist', 'f80f4546-168f-478a-83e3-d8515921d53a', 'lead-magnet-success/'],
+  const tenx = base.hostname === 'tenx.fraction.app';
+  for (const [slug, id, redirect, pdf] of [
+    ['erp-failing-signs-checklist', '35b77591-64ce-417f-9ce9-2c0e5af30419', 'lead-magnet-success/', 'erp-warning-signs.pdf'],
+    ['spreadsheet-readiness-checklist', 'f80f4546-168f-478a-83e3-d8515921d53a', 'lead-magnet-success/', 'spreadsheet-readiness.pdf'],
     ['lp/erp-strategy-call', 'efc11f49-51aa-4312-bbef-4945ae45aeae', 'strategy-call-success/'],
     ['book-a-demo', '072de23b-0398-4bb2-85b6-c88115fe276b', 'success/'],
-    ['erp-manufacturing-workflow', '62895e64-92ee-49af-9cf0-8a491fc47e1f', 'lead-magnet-success/'],
-    ['erp-implementation-guide', '4a432a7b-16c2-4734-8a20-3c2b4af74246', 'lead-magnet-success/']
+    ['erp-manufacturing-workflow', '62895e64-92ee-49af-9cf0-8a491fc47e1f', 'lead-magnet-success/', 'manufacturing-workflow.pdf'],
+    ['erp-implementation-guide', '4a432a7b-16c2-4734-8a20-3c2b4af74246', 'lead-magnet-success/', 'erp-implementation-guide.pdf']
   ]) {
     const html = read(slug + '/index.html');
-    assert.ok(html.includes('data-form-id="' + id + '"'));
-    assert.ok(html.includes('data-redirect-url="' + new URL(redirect, base) + '"'));
+    const form = Array.from(html.matchAll(/<form\b[^>]*>/g), match => match[0])
+      .find(tag => tag.includes('data-form-id="' + id + '"'));
+    assert.ok(form, slug);
+    if (tenx) {
+      assert.match(form, /data-cmo-url="\/aicmo\/api\/website\/forms"/, slug);
+      assert.doesNotMatch(form, /data-hubspot-api-form/, slug);
+    } else {
+      assert.match(form, /data-hubspot-api-form/, slug);
+      assert.doesNotMatch(form, /data-cmo-url/, slug);
+    }
+    const target = tenx && pdf ? new URL('assets/files/' + pdf, base).pathname : new URL(redirect, base).href;
+    assert.ok(form.includes('data-redirect-url="' + target + '"'), slug);
+    if (tenx && pdf) assert.ok(fs.existsSync(path.join(root, 'assets/files', pdf)), pdf);
     assert.match(html, /hubspot-forms.min.js/);
   }
 });

@@ -69,23 +69,16 @@ This site has **two** Jekyll config files:
 ### Manual Build (Recommended)
 ```bash
 # Build with dev config for local testing
-docker exec websites_jekyll bash -c "cd /srv/fractionerp.com && jekyll build --config _config.yml,_config_dev.yml"
+docker exec websites bash -c "cd /srv/fractionerp.com && jekyll build --config _config.yml,_config_dev.yml"
 
 # Check for build errors
-docker logs websites_jekyll --tail 20
-```
-
-### Automatic Build (via container restart)
-```bash
-# This rebuilds all websites (slower)
-cd /home/dev/tenx/apps/websites
-docker compose restart jekyll
+docker logs websites --tail 20
 ```
 
 ### Verify Build
 After building, check that:
 1. Build completed without errors
-2. Files exist in `_sites/fractionerp.com/`
+2. Files exist in `_site/`
 3. Site loads at https://tenx.fraction.app/fractionerp.com/
 
 ```bash
@@ -143,12 +136,12 @@ _config_dev.yml            # Development config (TenX)
 ### Build errors
 ```bash
 # Check Jekyll logs
-docker logs websites_jekyll --tail 50
+docker logs websites --tail 50
 ```
 
 ### Changes not appearing
 1. Verify you rebuilt the site
-2. Check `_sites/fractionerp.com/` has updated files
+2. Check `_site/` has updated files
 3. Hard refresh browser (Ctrl+Shift+R)
 
 ## Forms
