@@ -62,3 +62,36 @@ test('failed submissions never count and blocked storage does not prevent submis
   assert.deepEqual(result.events, ['strategy_call']);
   assert.equal(new URL(result.url).searchParams.get('gclid'), 'abc');
 });
+
+test('CMO retries use one ID, require acceptance and never fall back to HubSpot', async () => {
+  const calls = [];
+  let submit, accepted = 0;
+  const form = {
+    dataset: {formId: '4a432a7b-16c2-4734-8a20-3c2b4af74246', cmoUrl: '/aicmo/api/website/forms'},
+    querySelector: name => name.includes('website') ? {value: ''} : null,
+    querySelectorAll: () => [], hasAttribute: key => key === 'data-cmo-url',
+    dispatchEvent() { accepted++; }, reset() {}, addEventListener(name, fn) { submit = fn; }
+  };
+  const window = { location: new URL('https://tenx.fraction.app/fractionerp.com/contact/'),
+    crypto: require('node:crypto'), sessionStorage: undefined };
+  const document = {cookie:'cookie_consent=accepted; ad_measurement=accepted', readyState:'complete',
+    getElementById: () => null, querySelectorAll: () => [form]};
+  const context = vm.createContext({window, document, URL, URLSearchParams, CustomEvent: class {},
+    FormData: class extends Map { constructor() {super([['email','a@example.org'], ['website','']]);} },
+    fetch: async (url, options) => {
+      calls.push({url, data:JSON.parse(options.body)});
+      return {ok: calls.length > 1, json:async () => ({accepted:true})};
+    }});
+  scripts.forEach(script => vm.runInContext(script, context));
+  for (let i=0;i<2;i++) {
+    submit({preventDefault() {}});
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(accepted,i);
+  }
+  assert.equal(calls.length,2);
+  assert.ok(calls.every(call => call.url === form.dataset.cmoUrl));
+  assert.equal(calls[0].data.id,calls[1].data.id);
+  assert.equal(calls[0].data.marketing,false);
+  assert.equal(calls[0].data.form,'implementation_guide');
+  assert.deepEqual(calls[0].data.fields,{email:'a@example.org'});
+});

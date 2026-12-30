@@ -1,0 +1,6 @@
+{% if site.cmo_forms_url and site.cmo_forms_url != "" %}
+  <label class="fraction-form-privacy" style="display:flex;align-items:flex-start;gap:.6rem">
+    <input style="width:auto;flex:none;margin-top:.25rem" type="checkbox" name="marketing" value="yes" {% if include.newsletter %}required{% endif %}>
+    <span>Email me Fraction ERP updates and share my contact details with HubSpot for this purpose. I can unsubscribe at any time.</span>
+  </label>
+{% endif %}

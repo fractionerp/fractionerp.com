@@ -125,7 +125,45 @@
     setSubmitting(form, false);
   }
 
+  async function submitToCMO(form) {
+    var definition = LEAD_EVENTS_BY_FORM_ID[form.dataset.formId];
+    var data = new FormData(form);
+    var permission = form.querySelector("input[name='marketing']");
+    var marketing = !!(permission && permission.checked);
+    data.delete("marketing");
+    data.delete("website");
+    var fields = Object.fromEntries(data);
+    var page = definition && window.fractionCampaignUrl ? window.fractionCampaignUrl() :
+      window.location.origin + window.location.pathname;
+    var payload = {
+      form: definition ? definition.method : "customer_survey",
+      fields: fields,
+      page: page,
+      marketing: marketing,
+      notice: marketing ? permission.nextElementSibling.textContent.trim() : "",
+      analytics: getCookie("cookie_consent") === "accepted",
+      ads: getCookie("ad_measurement") === "accepted"
+    };
+    // Retry an ambiguous network failure with the same submission ID.
+    var signature = JSON.stringify(payload);
+    if (form.lastPayload !== signature) {
+      form.submissionId = window.crypto.randomUUID();
+      form.lastPayload = signature;
+    }
+    payload.id = form.submissionId;
+    var response = await fetch(form.dataset.cmoUrl, {
+      method: "POST", credentials: "same-origin", redirect: "error",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    if (response.status === 401) throw new Error("CMO_LOGIN_REQUIRED");
+    if (!response.ok || (await response.json()).accepted !== true) throw new Error("Submission failed");
+    delete form.lastPayload;
+    delete form.submissionId;
+  }
+
   async function submitForm(form) {
+    if (form.hasAttribute("data-cmo-url")) return submitToCMO(form);
     var portalId = form.dataset.portalId;
     var formId = form.dataset.formId;
     var endpoint = "https://api.hsforms.com/submissions/v3/integration/submit/" + encodeURIComponent(portalId) + "/" + encodeURIComponent(formId);
@@ -179,15 +217,15 @@
           trackLead(form, function () { completeSubmission(form); });
         })
         .catch(function (error) {
-          console.error("HubSpot form submission failed", error);
-          setStatus(form, "Sorry, we could not submit the form. Please check your details and try again.", "error");
+          console.error("Website form submission failed", error);
+          setStatus(form, error.message === "CMO_LOGIN_REQUIRED" ? "Sign in to the CMO app in another tab, then submit again." : "Sorry, we could not submit the form. Please check your details and try again.", "error");
           setSubmitting(form, false);
         });
     });
   }
 
   function initialiseForms() {
-    document.querySelectorAll("[data-hubspot-api-form]").forEach(initialiseForm);
+    document.querySelectorAll("[data-hubspot-api-form], [data-cmo-url]").forEach(initialiseForm);
   }
 
   if (document.readyState === "loading") {

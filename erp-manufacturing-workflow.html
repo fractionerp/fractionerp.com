@@ -44,7 +44,7 @@ form: true
     </div>
     <div class="form-panel" id="workflow-request">
       <h2 id="guide-title">Get the one-page workflow</h2>
-      <p>We’ll email you the PDF. Print it out and mark where your team waits for updates or enters the same details twice.</p>
+      <p>{% if site.cmo_forms_url %}Download the PDF immediately.{% else %}We’ll email you the PDF.{% endif %} Print it out and mark where your team waits for updates or enters the same details twice.</p>
       {% include forms/hubspot-content.html
          target="manufacturing-workflow-form"
          form_id="62895e64-92ee-49af-9cf0-8a491fc47e1f"

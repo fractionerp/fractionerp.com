@@ -1,6 +1,8 @@
 {% assign form_type = include.form_type | default: "lead-magnet" %}
 {% assign form_target = include.target | default: "hubspot-api-form" %}
 {% assign form_redirect_url = include.redirect_url | absolute_url %}
+{% assign download = site.data.form_downloads[include.form_id] %}
+{% if site.cmo_forms_url and download %}{% assign form_redirect_url = download | relative_url %}{% endif %}
 {% assign is_tier_two = false %}
 {% if form_type == "demo" or form_type == "strategy" %}{% assign is_tier_two = true %}{% endif %}
 {% if include.submit_text %}
@@ -18,10 +20,9 @@
 <form
   id="{{ form_target | escape }}"
   class="fraction-hubspot-form fraction-hubspot-form--{{ form_type | escape }}"
-  data-hubspot-api-form
-  data-portal-id="9456893"
+  {% if site.cmo_forms_url %}method="post" data-cmo-url="{{ site.cmo_forms_url | escape }}"{% else %}data-hubspot-api-form data-portal-id="9456893"{% endif %}
   data-form-id="{{ include.form_id | escape }}"
-  data-redirect-url="{% if include.redirect_url %}{{ form_redirect_url | escape }}{% endif %}"
+  data-redirect-url="{% if include.redirect_url or site.cmo_forms_url and download %}{{ form_redirect_url | escape }}{% endif %}"
   data-success-message="{{ include.success_message | default: 'Thanks — your details have been received.' | escape }}"
 >
   <div class="fraction-form-honeypot" aria-hidden="true">
@@ -125,6 +126,11 @@
   <input type="hidden" name="lead_source_detail" value="{{ include.lead_source_detail | escape }}">
   {% endif %}
 
+  {% if form_type == "newsletter" %}
+    {% include forms/marketing-permission.html newsletter=true %}
+  {% else %}
+    {% include forms/marketing-permission.html %}
+  {% endif %}
   <p class="fraction-form-privacy">
     {% if form_type == "newsletter" %}
       We’ll use your email to send Fraction ERP product updates. You can unsubscribe at any time.
@@ -133,10 +139,10 @@
     {% elsif is_tier_two %}
       We’ll use your details to respond to your enquiry and contact you about Fraction ERP.
     {% else %}
-      We’ll use your details to send the requested resource and contact you about relevant Fraction ERP services. You can unsubscribe at any time.
+      {% if site.cmo_forms_url %}Your PDF will open immediately. Product updates are optional.{% else %}We’ll use your details to send the requested resource and contact you about relevant Fraction ERP services. You can unsubscribe at any time.{% endif %}
     {% endif %}
     See our <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>.
   </p>
   <div class="fraction-form-status" role="status" aria-live="polite"></div>
-  <button type="submit" class="fraction-form-submit">{{ submit_text }}</button>
+  <button type="submit" class="fraction-form-submit">{% if site.cmo_forms_url and download %}Download PDF{% else %}{{ submit_text }}{% endif %}</button>
 </form>

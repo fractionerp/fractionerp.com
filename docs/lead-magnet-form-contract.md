@@ -78,3 +78,11 @@ With analytics consent, the latest tagged visit in the tab supplies UTM paramete
 Successful submissions with analytics consent send one GA4 event per form type. The previous shared `generate_lead` key event no longer receives these submissions. Mark `demo_request` and `strategy_call` as key events in GA4. Link Google Ads, enable auto-tagging and import those two events as separate conversion actions. Check each action with a consented test enquiry before using it for bidding. Avoid duplicate direct Ads tags for the same actions.
 
 Keep `newsletter_signup`, `implementation_guide`, `manufacturing_workflow`, `spreadsheet_readiness_checklist`, `erp_warning_signs` and `erp_assessment` separate from sales enquiries.
+
+## TenX development override
+
+The development config sets cmo_forms_url to the authenticated AI CMO route. Sign into AI CMO in the same browser first. Every development form uses this route exclusively, including the anonymous survey. No submission falls back to HubSpot. Production retains the HubSpot contract above.
+
+A successful development response opens the local PDF mapped in _data/form_downloads.yml, unlocks the assessment or continues the enquiry confirmation flow. The manufacturing workflow and two checklist PDFs are new drafts for review. The implementation guide is the existing site PDF. Check all four before production rollout.
+
+The checkbox text must match NOTICE in the CMO application. It is required for newsletter sign-ups and optional for other contact forms. Cookie choices govern attribution only. Real HubSpot exports are disabled in development. See the CMO project's docs/website-forms.md for queue and inbox details.
