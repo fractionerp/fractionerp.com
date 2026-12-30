@@ -72,7 +72,8 @@ test('CMO retries use one ID, require acceptance and never fall back to HubSpot'
     querySelectorAll: () => [], hasAttribute: key => key === 'data-cmo-url',
     dispatchEvent() { accepted++; }, reset() {}, addEventListener(name, fn) { submit = fn; }
   };
-  const window = { location: new URL('https://tenx.fraction.app/fractionerp.com/contact/'),
+  let download;
+  const window = { location: {href: 'https://tenx.fraction.app/fractionerp.com/contact/', assign(url) {download = url;}},
     crypto: require('node:crypto'), sessionStorage: undefined };
   const document = {cookie:'cookie_consent=accepted; ad_measurement=accepted', readyState:'complete',
     getElementById: () => null, querySelectorAll: () => [form]};
@@ -80,7 +81,7 @@ test('CMO retries use one ID, require acceptance and never fall back to HubSpot'
     FormData: class extends Map { constructor() {super([['email','a@example.org'], ['website','']]);} },
     fetch: async (url, options) => {
       calls.push({url, data:JSON.parse(options.body)});
-      return {ok: calls.length > 1, json:async () => ({accepted:true})};
+      return {ok: calls.length > 1, json:async () => ({accepted:true, pdf_version:"bb690127-c871-48d0-b3ac-aa3bd74d6d5f"})};
     }});
   scripts.forEach(script => vm.runInContext(script, context));
   for (let i=0;i<2;i++) {
@@ -88,6 +89,7 @@ test('CMO retries use one ID, require acceptance and never fall back to HubSpot'
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(accepted,i);
   }
+  assert.equal(download,"https://tenx.fraction.app/aicmo/api/lead-magnets/pdf/bb690127-c871-48d0-b3ac-aa3bd74d6d5f");
   assert.equal(calls.length,2);
   assert.ok(calls.every(call => call.url === form.dataset.cmoUrl));
   assert.equal(calls[0].data.id,calls[1].data.id);

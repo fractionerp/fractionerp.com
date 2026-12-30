@@ -112,6 +112,22 @@
   }
 
   function completeSubmission(form) {
+    if (form.resourceUrl) {
+      var url = form.resourceUrl;
+      delete form.resourceUrl;
+      form.reset();
+      setSubmitting(form, false);
+      setStatus(form, "Your PDF is ready. We’ll also email you a copy. ", "success");
+      var status = form.querySelector(".fraction-form-status");
+      if (status) {
+        var link = document.createElement("a");
+        link.href = url;
+        link.textContent = "Download again";
+        status.appendChild(link);
+      }
+      window.location.assign(url);
+      return;
+    }
     var redirectUrl = form.dataset.redirectUrl;
     if (redirectUrl) {
       window.location.assign(redirectUrl);
@@ -157,7 +173,12 @@
       body: JSON.stringify(payload)
     });
     if (response.status === 401) throw new Error("CMO_LOGIN_REQUIRED");
-    if (!response.ok || (await response.json()).accepted !== true) throw new Error("Submission failed");
+    var result = response.ok && await response.json();
+    if (!result || result.accepted !== true) throw new Error("Submission failed");
+    if (result.pdf_version && /^[a-f0-9-]{36}$/.test(result.pdf_version)) {
+      var endpoint = new URL(form.dataset.cmoUrl, window.location.href);
+      form.resourceUrl = new URL("../lead-magnets/pdf/" + result.pdf_version, endpoint).href;
+    }
     delete form.lastPayload;
     delete form.submissionId;
   }
