@@ -19,10 +19,44 @@
     return match ? match[2] : null;
   }
 
+  // Keep the latest tagged visit in this tab, without carrying arbitrary URL data into the CRM.
+  function campaignUrl() {
+    var url = new URL(window.location.href);
+    var analytics = getCookie(COOKIE_NAME) === 'accepted';
+    var ads = analytics && getCookie('ad_measurement') === 'accepted';
+    var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_id', 'utm_term', 'utm_content'];
+    var clicks = ['gclid', 'gbraid', 'wbraid', 'msclkid', 'fbclid'];
+    var tags = new URLSearchParams();
+    var tagged = false;
+    keys.concat(clicks).forEach(function (key) {
+      var value = url.searchParams.get(key);
+      if (!value) return;
+      tagged = true;
+      if (analytics && (ads || keys.includes(key))) tags.set(key, value.slice(0, 256));
+    });
+    try {
+      if (!analytics) window.sessionStorage.removeItem('fraction_campaign');
+      else {
+        if (!tagged) tags = new URLSearchParams(window.sessionStorage.getItem('fraction_campaign') || '');
+        if (!ads) clicks.forEach(function (key) { tags.delete(key); });
+        window.sessionStorage.setItem('fraction_campaign', tags.toString());
+      }
+    } catch (error) { /* Storage may be disabled. Current-page tags still work. */ }
+    url.search = tags.toString();
+    url.hash = '';
+    return url.href;
+  }
+
+  window.fractionCampaignUrl = campaignUrl;
+
   function grantAnalyticsConsent() {
+    campaignUrl();
+    var adConsent = getCookie('ad_measurement') === 'accepted' ? 'granted' : 'denied';
     if (typeof window.gtag !== 'function') return;
     window.gtag('consent', 'update', {
-      'analytics_storage': 'granted'
+      'analytics_storage': 'granted',
+      'ad_storage': adConsent,
+      'ad_user_data': adConsent
     });
   }
 
@@ -55,6 +89,7 @@
       return;
     }
 
+    campaignUrl();
     // If already rejected, GA stays in cookieless/denied mode (Consent Mode default)
     if (consent === 'rejected') {
       return;
@@ -66,17 +101,22 @@
     var acceptBtn = document.getElementById('cookie-accept');
     var rejectBtn = document.getElementById('cookie-reject');
 
-    if (acceptBtn) {
-      acceptBtn.addEventListener('click', function () {
-        setCookie(COOKIE_NAME, 'accepted', COOKIE_DAYS);
-        grantAnalyticsConsent();
-        hideBanner();
-      });
+    function accept(ads) {
+      setCookie(COOKIE_NAME, 'accepted', COOKIE_DAYS);
+      setCookie('ad_measurement', ads ? 'accepted' : 'rejected', COOKIE_DAYS);
+      grantAnalyticsConsent();
+      hideBanner();
     }
+
+    var analyticsBtn = document.getElementById('cookie-analytics');
+    if (acceptBtn) acceptBtn.addEventListener('click', function () { accept(true); });
+    if (analyticsBtn) analyticsBtn.addEventListener('click', function () { accept(false); });
 
     if (rejectBtn) {
       rejectBtn.addEventListener('click', function () {
         setCookie(COOKIE_NAME, 'rejected', COOKIE_DAYS);
+        setCookie('ad_measurement', 'rejected', COOKIE_DAYS);
+        campaignUrl();
         hideBanner();
       });
     }

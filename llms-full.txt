@@ -24,7 +24,7 @@ Fraction ERP Mobile extends connected ERP workflows to iOS and Android devices. 
 
 The product is designed for manufacturing companies that have outgrown spreadsheets but do not want the overhead of an enterprise ERP project. Its positioning is serious manufacturing capability without unnecessary complexity: simple to understand, learn, implement, and operate, while retaining the depth required for real production work.
 
-Fraction ERP is continuously refined through customer feedback and daily use at Oiltech Bearings. Patrick Chester, Fraction’s founder, also runs Oiltech, keeping product decisions connected to current manufacturing work.
+Fraction ERP is continuously refined through customer feedback and daily use at Oiltech Bearings. Patrick Chester, Fraction’s co-founder, also runs Oiltech, keeping product decisions connected to current manufacturing work.
 
 ## About Fraction ERP
 
@@ -152,7 +152,7 @@ Primary page: https://fractionerp.com/pricing/
 ## Differentiators
 
 - Manufacturing without unnecessary complexity: serious operational control through clear, practical workflows.
-- Current manufacturing experience: Fraction's founder Patrick Chester also runs Oiltech Bearings, which uses Fraction every day.
+- Current manufacturing experience: Fraction's co-founder Patrick Chester also runs Oiltech Bearings, which uses Fraction every day.
 - Continuous improvement: daily manufacturing use and customer feedback feed directly into product decisions.
 - Connected operation: sales, MRP, purchasing, scheduling, production, inventory, quality, shipping, and invoicing share one system.
 - Shop floor friendly: unlimited shop floor data capture users are included with subscriptions.

@@ -186,14 +186,15 @@ if (preferences) {
   document.querySelector('#cookie-settings').addEventListener('click', () => {
     const choice = document.cookie.match(/(?:^|; )cookie_consent=(accepted|rejected)/)?.[1];
     document.querySelector('#cookie-choice').textContent = choice === 'accepted'
-      ? 'Analytics are currently allowed.' : 'Analytics are currently off.';
+      ? (document.cookie.includes('ad_measurement=accepted') ? 'Analytics and ad measurement are on.' : 'Only analytics are on.') : 'Analytics are currently off.';
     preferences.returnValue = '';
     preferences.showModal();
   });
   preferences.addEventListener('close', () => {
     const choice = preferences.returnValue;
-    if (choice === 'accepted' || choice === 'rejected') {
-      document.cookie = 'cookie_consent=' + choice + '; Max-Age=31536000; Path=/; SameSite=Lax';
+    if (['all', 'accepted', 'rejected'].includes(choice)) {
+      document.cookie = 'ad_measurement=' + (choice === 'all' ? 'accepted' : 'rejected') + '; Max-Age=31536000; Path=/; SameSite=Lax';
+      document.cookie = 'cookie_consent=' + (choice === 'all' ? 'accepted' : choice) + '; Max-Age=31536000; Path=/; SameSite=Lax';
       if (document.getElementById('cookie-consent')) window.location.reload();
     }
   });

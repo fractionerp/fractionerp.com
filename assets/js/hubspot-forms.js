@@ -14,7 +14,7 @@
 
   function trackLead(form, complete) {
     var definition = LEAD_EVENTS_BY_FORM_ID[form.dataset.formId];
-    if (!definition || typeof window.gtag !== "function") {
+    if (!definition || getCookie("cookie_consent") !== "accepted" || typeof window.gtag !== "function") {
       complete();
       return;
     }
@@ -39,7 +39,7 @@
       event_callback: completeOnce
     };
 
-    window.gtag("event", "generate_lead", eventParameters);
+    window.gtag("event", definition.method, eventParameters);
   }
 
   function getCookie(name) {
@@ -130,10 +130,10 @@
     var formId = form.dataset.formId;
     var endpoint = "https://api.hsforms.com/submissions/v3/integration/submit/" + encodeURIComponent(portalId) + "/" + encodeURIComponent(formId);
     var context = {
-      pageUri: window.location.href,
+      pageUri: !form.hasAttribute("data-hubspot-omit-tracking-cookie") && window.fractionCampaignUrl ? window.fractionCampaignUrl() : window.location.origin + window.location.pathname,
       pageName: document.title
     };
-    if (!form.hasAttribute("data-hubspot-omit-tracking-cookie")) {
+    if (getCookie("cookie_consent") === "accepted" && !form.hasAttribute("data-hubspot-omit-tracking-cookie")) {
       var hutk = getCookie("hubspotutk");
       if (hutk) context.hutk = hutk;
     }

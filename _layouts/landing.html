@@ -370,16 +370,15 @@
 
   {{ page.extra_css }}
 
-  {% if site.google_analytics %}
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', '{{ site.google_analytics }}');
-  </script>
-  {% endif %}
+  <style>
+    #cookie-consent {position:fixed; inset:auto 0 0; z-index:1000; background:white; color:#0b1220; box-shadow:0 -4px 24px #08172833}
+    .cookie-consent-inner,.cookie-consent-actions {display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+    .cookie-consent-inner {width:min(92%,1160px); margin:auto; padding:14px 0; justify-content:space-between}
+    #cookie-consent p,#cookie-consent a {font-size:14px; color:inherit; margin:0}
+    #cookie-consent a {text-decoration:underline}
+    #cookie-consent button {border:1px solid #0b1220; padding:10px 16px; border-radius:22px; cursor:pointer; background:white; color:#0b1220}
+    #cookie-consent #cookie-accept {background:#0b1220; color:white}
+  </style>
 </head>
 <body>
   <!-- Nav -->
@@ -446,5 +445,6 @@
   </script>
   {% endif %}
   <script src="{{ '/assets/js/hubspot-forms.min.js' | relative_url }}" defer></script>
+  {% include brand-consent.html %}
 </body>
 </html>

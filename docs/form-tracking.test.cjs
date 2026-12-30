@@ -1,0 +1,64 @@
+// Run with node --test docs/form-tracking.test.cjs. No network calls.
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const vm = require('node:vm');
+const fs = require('node:fs');
+const scripts = ['cookie-consent', 'hubspot-forms'].map(name =>
+  fs.readFileSync('assets/js/' + name + '.min.js', 'utf8'));
+
+function visit(search, cookies, sessionStorage, ok = true) {
+  const events = [];
+  let submit, payload;
+  const form = {
+    dataset: {formId: '072de23b-0398-4bb2-85b6-c88115fe276b'},
+    querySelector: name => name.includes('website') ? {value: ''} : null,
+    querySelectorAll: () => [], hasAttribute: () => false,
+    dispatchEvent() {}, reset() {}, addEventListener(name, fn) { submit = fn; }
+  };
+  const window = {
+    location: new URL('https://fractionerp.com/book-a-demo/' + search),
+    sessionStorage, setTimeout, clearTimeout,
+    gtag(type, name, params) {
+      if (type === 'event') { events.push(name); params.event_callback(); }
+    }
+  };
+  const document = {cookie: cookies, readyState: 'complete', getElementById: () => null,
+    querySelectorAll: () => [form]};
+  const context = vm.createContext({window, document, URL, URLSearchParams,
+    FormData: class extends Map { constructor() { super(); } }, CustomEvent: class {},
+    fetch: async (_, options) => {
+      payload = JSON.parse(options.body);
+      return {ok, json: async () => ({})};
+    }});
+  scripts.forEach(script => vm.runInContext(script, context));
+  return async id => {
+    if (id) form.dataset.formId = id;
+    submit({preventDefault() {}});
+    await new Promise(resolve => setImmediate(resolve));
+    return {url: payload.context.pageUri, events};
+  };
+}
+
+const analytics = 'cookie_consent=accepted';
+const all = analytics + '; ad_measurement=accepted';
+const tags = '?utm_source=google&gclid=abc&email=private';
+test('a tagged entry carries only permitted fields across pages and honours withdrawal', async () => {
+  const storage = {setItem(k,v) {this[k]=v;}, getItem(k) {return this[k];}, removeItem(k) {delete this[k];}};
+  visit(tags, all, storage);
+  const demo = await visit('', all, storage)();
+  assert.equal(new URL(demo.url).search, '?utm_source=google&gclid=abc');
+  assert.deepEqual(demo.events, ['demo_request']);
+  const newsletter = await visit('', analytics, storage)('63ddf8b0-3b4f-49a7-8ed2-d457c2f07ace');
+  assert.equal(new URL(newsletter.url).search, '?utm_source=google');
+  assert.deepEqual(newsletter.events, ['newsletter_signup']);
+  const denied = await visit(tags, 'cookie_consent=rejected', storage)();
+  assert.equal(new URL(denied.url).search, '');
+  assert.deepEqual(denied.events, []);
+  assert.equal(storage.fraction_campaign, undefined);
+});
+test('failed submissions never count and blocked storage does not prevent submission', async () => {
+  assert.deepEqual((await visit(tags, all, undefined, false)()).events, []);
+  const result = await visit(tags, all)('efc11f49-51aa-4312-bbef-4945ae45aeae');
+  assert.deepEqual(result.events, ['strategy_call']);
+  assert.equal(new URL(result.url).searchParams.get('gclid'), 'abc');
+});

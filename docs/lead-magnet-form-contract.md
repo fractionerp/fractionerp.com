@@ -65,8 +65,16 @@ Request Demo forms redirect to `/success/`. ERP Strategy Call forms redirect to 
 
 The custom assessment at `/erp-assessment/` uses dedicated form `7bc569f0-a87b-487d-aca2-9adf7988bac4` in portal `9456893` (region `na1`). Website-required contact fields: `firstname`, `lastname`, `email`, `company`. Hidden on the website: multiline `message` (the report and labelled answers). These five fields match the public published form definition verified on 2026-09-07. This form does not contain `preferred_contact_method` or `lead_source_detail`: the dedicated form identifies the source and the message includes source and email preference. Do not submit unknown properties to it.
 
-Submission goes through the same Forms API handler; do not install the iframe embed. Acceptance unlocks the printable report on the same page. GA4 uses `generate_lead` with `method: erp_assessment`. See `docs/erp-assessment.md` for details.
+Submission goes through the same Forms API handler; do not install the iframe embed. Acceptance unlocks the printable report on the same page. GA4 uses the `erp_assessment` event. See `docs/erp-assessment.md` for details.
 
 ## Newsletter
 
 The newsletter form uses form ID `63ddf8b0-3b4f-49a7-8ed2-d457c2f07ace` and submits `email` plus the hidden `lead_source_detail` placement value. It is not a lead-magnet gate and does not affect the ungated demo video.
+
+## Attribution and Google Ads
+
+With analytics consent, the latest tagged visit in the tab supplies UTM parameters for the HubSpot submission page URL (`context.pageUri`). With additional ad measurement consent, it also carries gclid, gbraid, wbraid, msclkid and fbclid. This does not populate separate contact properties. The customer survey is excluded. Placement fields stay unchanged for delivery workflows.
+
+Successful submissions with analytics consent send one GA4 event per form type. The previous shared `generate_lead` key event no longer receives these submissions. Mark `demo_request` and `strategy_call` as key events in GA4. Link Google Ads, enable auto-tagging and import those two events as separate conversion actions. Check each action with a consented test enquiry before using it for bidding. Avoid duplicate direct Ads tags for the same actions.
+
+Keep `newsletter_signup`, `implementation_guide`, `manufacturing_workflow`, `spreadsheet_readiness_checklist`, `erp_warning_signs` and `erp_assessment` separate from sales enquiries.

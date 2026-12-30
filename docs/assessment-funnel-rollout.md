@@ -35,7 +35,7 @@ References checked: [Schema.org WebApplication](https://schema.org/WebApplicatio
 
 New consent-aware `assessment_cta_click` events use `cta_placement`: home_hero, home_resources, replace_excel, compare_erp, mrp_vs_erp, what_is_mrp, pricing, simple_erp, blog_article. These are fixed identifiers; no contact details, answer text or arbitrary URLs are sent. Register `cta_placement` as an event-scoped GA4 custom dimension to compare placements. The listener does not interfere with normal link navigation.
 
-Existing assessment start, completion and report events continue. Actual accepted HubSpot submissions still use `generate_lead` with `method: erp_assessment`. CTA clicks are not lead conversions. This rollout does not change HubSpot fields or workflows.
+Existing assessment start, completion and report events continue. Actual accepted HubSpot submissions use the `erp_assessment` event. CTA clicks are not lead conversions. This rollout does not change HubSpot fields or workflows.
 
 ## Validation note
 
