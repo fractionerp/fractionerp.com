@@ -6,18 +6,18 @@ const fs = require('node:fs');
 const scripts = ['cookie-consent', 'hubspot-forms'].map(name =>
   fs.readFileSync('assets/js/' + name + '.min.js', 'utf8'));
 
-function visit(search, cookies, sessionStorage, ok = true) {
+function visit(search, cookies, sessionStorage, ok = true, optIn = false) {
   const events = [];
   let submit, payload;
   const form = {
-    dataset: {formId: '072de23b-0398-4bb2-85b6-c88115fe276b'},
-    querySelector: name => name.includes('website') ? {value: ''} : null,
+    dataset: {cmoUrl: 'https://tenx.fraction.app/fraction-forms/api/website/forms', formId: '072de23b-0398-4bb2-85b6-c88115fe276b'},
+    querySelector: name => name.includes('website') ? {value: ''} : name.includes('marketing') ? {checked: optIn, nextElementSibling: {textContent:'Consent text'}} : null,
     querySelectorAll: () => [], hasAttribute: () => false,
     dispatchEvent() {}, reset() {}, addEventListener(name, fn) { submit = fn; }
   };
   const window = {
     location: new URL('https://fractionerp.com/book-a-demo/' + search),
-    sessionStorage, setTimeout, clearTimeout,
+    crypto: require('node:crypto'), sessionStorage, setTimeout, clearTimeout,
     gtag(type, name, params) {
       if (type === 'event') { events.push(name); params.event_callback(); }
     }
@@ -28,14 +28,14 @@ function visit(search, cookies, sessionStorage, ok = true) {
     FormData: class extends Map { constructor() { super(); } }, CustomEvent: class {},
     fetch: async (_, options) => {
       payload = JSON.parse(options.body);
-      return {ok, json: async () => ({})};
+      return {ok, json: async () => ({accepted: true})};
     }});
   scripts.forEach(script => vm.runInContext(script, context));
   return async id => {
     if (id) form.dataset.formId = id;
     submit({preventDefault() {}});
     await new Promise(resolve => setImmediate(resolve));
-    return {url: payload.context.pageUri, events};
+    return {url: payload.page, events, payload};
   };
 }
 
@@ -67,7 +67,7 @@ test('CMO retries use one ID, require acceptance and never fall back to HubSpot'
   const calls = [];
   let submit, accepted = 0;
   const form = {
-    dataset: {formId: '4a432a7b-16c2-4734-8a20-3c2b4af74246', cmoUrl: '/aicmo/api/website/forms'},
+    dataset: {formId: '4a432a7b-16c2-4734-8a20-3c2b4af74246', cmoUrl: '/markt/api/website/forms'},
     querySelector: name => name.includes('website') ? {value: ''} : null,
     querySelectorAll: () => [], hasAttribute: key => key === 'data-cmo-url',
     dispatchEvent() { accepted++; }, reset() {}, addEventListener(name, fn) { submit = fn; }
@@ -89,11 +89,22 @@ test('CMO retries use one ID, require acceptance and never fall back to HubSpot'
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(accepted,i);
   }
-  assert.equal(download,"https://tenx.fraction.app/aicmo/api/lead-magnets/pdf/bb690127-c871-48d0-b3ac-aa3bd74d6d5f");
+  assert.equal(download,"https://tenx.fraction.app/markt/api/lead-magnets/pdf/bb690127-c871-48d0-b3ac-aa3bd74d6d5f");
   assert.equal(calls.length,2);
   assert.ok(calls.every(call => call.url === form.dataset.cmoUrl));
   assert.equal(calls[0].data.id,calls[1].data.id);
   assert.equal(calls[0].data.marketing,false);
   assert.equal(calls[0].data.form,'implementation_guide');
   assert.deepEqual(calls[0].data.fields,{email:'a@example.org'});
+});
+
+test('marketing permission is independent of analytics and ads', async () => {
+  const {payload} = await visit(tags, all)();
+  assert.equal(payload.marketing, false);
+  assert.equal(payload.notice, '');
+  assert.equal(payload.form, 'demo_request');
+  const consent = (await visit(tags, '', undefined, true, true)()).payload;
+  assert.equal(consent.marketing, true);
+  assert.equal(consent.notice, 'Consent text');
+  assert.equal(consent.analytics, false);
 });

@@ -50,7 +50,7 @@ permalink: /erp-assessment/
     <section id="as-contact" class="as-contact as-report-gate" aria-labelledby="as-contact-title">
       <h2 id="as-contact-title" tabindex="-1">Get your full report</h2>
       <p>See what led to your result and what to do next. Your report opens here, ready to save or print.</p>
-      <form id="assessment-report-form" class="fraction-hubspot-form" {% if site.cmo_forms_url %}method="post" data-cmo-url="{{ site.cmo_forms_url | escape }}"{% else %}data-hubspot-api-form data-portal-id="9456893"{% endif %} data-form-id="7bc569f0-a87b-487d-aca2-9adf7988bac4" data-success-message="Thanks — your full report is now ready to view, save or print.">
+      <form id="assessment-report-form" class="fraction-hubspot-form" method="post" data-cmo-url="{{ site.cmo_forms_url | escape }}" data-form-id="7bc569f0-a87b-487d-aca2-9adf7988bac4" data-success-message="Thanks — your full report is now ready to view, save or print.">
         <div class="fraction-form-honeypot" aria-hidden="true"><label for="as-website">Website</label><input id="as-website" type="text" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="fraction-form-grid">
           <div class="fraction-form-field"><label for="as-first">First name *</label><input id="as-first" type="text" name="firstname" autocomplete="given-name" required maxlength="100"></div>

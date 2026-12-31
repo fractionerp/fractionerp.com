@@ -415,7 +415,7 @@
         <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
       </div>
       <div class="modal-body">
-        <p>{% if site.cmo_forms_url %}Enter your details to download the complete 30-day implementation guide.{% else %}{{ page.modal_description | default: "Enter your details and we'll send the guide straight to your inbox." }}{% endif %}</p>
+        <p>Enter your details to download the complete 30-day implementation guide.</p>
         {% include forms/hubspot-content.html
           target="landing-lead-magnet-form"
           form_id=page.hubspot_form_id
@@ -444,7 +444,7 @@
     });
   </script>
   {% endif %}
-  <script src="{{ '/assets/js/hubspot-forms.min.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/hubspot-forms.min.js' | relative_url }}?v=cmo1" defer></script>
   {% include brand-consent.html %}
 </body>
 </html>

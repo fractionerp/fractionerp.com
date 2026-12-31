@@ -53,16 +53,13 @@ test('demo and guide forms keep submission and redirect targets', () => {
     const form = Array.from(html.matchAll(/<form\b[^>]*>/g), match => match[0])
       .find(tag => tag.includes('data-form-id="' + id + '"'));
     assert.ok(form, slug);
-    if (tenx) {
-      assert.match(form, /data-cmo-url="\/aicmo\/api\/website\/forms"/, slug);
-      assert.doesNotMatch(form, /data-hubspot-api-form/, slug);
-    } else {
-      assert.match(form, /data-hubspot-api-form/, slug);
-      assert.doesNotMatch(form, /data-cmo-url/, slug);
-    }
-    const target = tenx && pdf ? new URL('assets/files/' + pdf, base).pathname : new URL(redirect, base).href;
+    const endpoint = tenx ? '/markt/api/website/forms' : 'https://tenx.fraction.app/fraction-forms/api/website/forms';
+    assert.ok(form.includes('data-cmo-url="' + endpoint + '"'), slug);
+    assert.doesNotMatch(form, /data-hubspot-api-form/, slug);
+    assert.match(html, /name="marketing"/);
+    const target = pdf ? new URL('assets/files/' + pdf, base).pathname : new URL(redirect, base).href;
     assert.ok(form.includes('data-redirect-url="' + target + '"'), slug);
-    if (tenx && pdf) assert.ok(fs.existsSync(path.join(root, 'assets/files', pdf)), pdf);
+    if (pdf) assert.ok(fs.existsSync(path.join(root, 'assets/files', pdf)), pdf);
     assert.match(html, /hubspot-forms.min.js/);
   }
 });
@@ -163,4 +160,32 @@ test('homepage job steps lead to product pages and plan features stay visible', 
   const plans = read('pricing/index.html').split('class="plan-grid"')[1].split('</section>')[0];
   assert.equal(plans.match(/class="plan-features"/g)?.length, 4);
   assert.doesNotMatch(plans, /<details\b/);
+});
+
+test('all form placements use CMO with explicit marketing choice', () => {
+  const methods = new Set();
+  const endpoint = base.hostname === 'tenx.fraction.app' ? '/markt/api/website/forms' :
+    'https://tenx.fraction.app/fraction-forms/api/website/forms';
+  function scan(dir) {
+    for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+      const file = path.join(dir, entry.name);
+      if (entry.isDirectory()) { scan(file); continue; }
+      if (!file.endsWith('.html')) continue;
+      const html = fs.readFileSync(file, 'utf8');
+      for (const [form] of html.matchAll(/<form\b[^>]*data-form-id="[^"]*"[^>]*>[\s\S]*?<\/form>/g)) {
+        const id = form.match(/data-form-id="([^"]+)"/)[1];
+        methods.add(id);
+        assert.ok(form.includes('data-cmo-url="' + endpoint + '"'), file);
+        assert.match(html, /hubspot-forms.min.js/, file);
+        const checkbox = form.match(/<input [^>]*name="marketing"[^>]*>/);
+        if (id.startsWith('8171a28f-')) { assert.equal(checkbox, null); continue; }
+        assert.ok(checkbox, file);
+        assert.doesNotMatch(checkbox[0], /checked/);
+        assert.equal(checkbox[0].includes('required'), id.startsWith('63ddf8b0-'));
+      }
+    }
+  }
+  scan(root);
+  assert.equal(methods.size, 9);
+  assert.doesNotMatch(read('assets/js/hubspot-forms.min.js'), /hsforms\.com/);
 });

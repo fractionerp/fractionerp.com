@@ -71,34 +71,6 @@
     status.className = "fraction-form-status" + (type ? " is-" + type : "");
   }
 
-  function buildFields(form) {
-    var fields = [];
-    var data = new FormData(form);
-    var country = data.get("country");
-
-    if (country && form.classList.contains("fraction-hubspot-form--demo")) {
-      var message = data.get("message");
-      var comments = "Country: " + country;
-      var session = data.get("session_choice");
-      if (session) {
-        comments = "Requested session: " + session + "\n" + comments;
-        data.delete("session_choice");
-      }
-      if (message) comments += "\n\n" + message;
-
-      // The published demo form includes a comments field for the enquiry.
-      data.set("what_would_you_like_to_see__other_comments", comments);
-      data.delete("country");
-    }
-
-    data.forEach(function (value, name) {
-      if (name === "website" || value === "") return;
-      fields.push({ name: name, value: String(value) });
-    });
-
-    return fields;
-  }
-
   function updatePhoneRequirement(form) {
     var phone = form.querySelector("input[name='phone']");
     var preference = form.querySelector("input[name='preferred_contact_method']:checked");
@@ -143,6 +115,9 @@
 
   async function submitToCMO(form) {
     var definition = LEAD_EVENTS_BY_FORM_ID[form.dataset.formId];
+    if (!form.dataset.cmoUrl || (!definition && form.dataset.formId !== "8171a28f-ab97-42cf-8b2f-2afe737c4f7e")) {
+      throw new Error("Missing form configuration");
+    }
     var data = new FormData(form);
     var permission = form.querySelector("input[name='marketing']");
     var marketing = !!(permission && permission.checked);
@@ -183,38 +158,6 @@
     delete form.submissionId;
   }
 
-  async function submitForm(form) {
-    if (form.hasAttribute("data-cmo-url")) return submitToCMO(form);
-    var portalId = form.dataset.portalId;
-    var formId = form.dataset.formId;
-    var endpoint = "https://api.hsforms.com/submissions/v3/integration/submit/" + encodeURIComponent(portalId) + "/" + encodeURIComponent(formId);
-    var context = {
-      pageUri: !form.hasAttribute("data-hubspot-omit-tracking-cookie") && window.fractionCampaignUrl ? window.fractionCampaignUrl() : window.location.origin + window.location.pathname,
-      pageName: document.title
-    };
-    if (getCookie("cookie_consent") === "accepted" && !form.hasAttribute("data-hubspot-omit-tracking-cookie")) {
-      var hutk = getCookie("hubspotutk");
-      if (hutk) context.hutk = hutk;
-    }
-
-    var response = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        submittedAt: String(Date.now()),
-        fields: buildFields(form),
-        context: context
-      })
-    });
-
-    var responseBody = await response.json().catch(function () { return {}; });
-    if (!response.ok) {
-      var error = new Error(responseBody.message || "HubSpot rejected the form submission.");
-      error.response = responseBody;
-      throw error;
-    }
-  }
-
   function initialiseForm(form) {
     var preferences = form.querySelectorAll("input[name='preferred_contact_method']");
     preferences.forEach(function (preference) {
@@ -232,7 +175,7 @@
       }
 
       setSubmitting(form, true);
-      submitForm(form)
+      submitToCMO(form)
         .then(function () {
           form.dispatchEvent(new CustomEvent('fraction:submitted'));
           trackLead(form, function () { completeSubmission(form); });
@@ -246,7 +189,7 @@
   }
 
   function initialiseForms() {
-    document.querySelectorAll("[data-hubspot-api-form], [data-cmo-url]").forEach(initialiseForm);
+    document.querySelectorAll("[data-cmo-url]").forEach(initialiseForm);
   }
 
   if (document.readyState === "loading") {

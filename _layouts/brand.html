@@ -12,9 +12,9 @@
     {% if page.demo_script == 'bom' %}<link rel="stylesheet" href="{{ '/assets/concepts/bom.css' | relative_url }}?v={{ version }}">{% endif %}
     <script defer src="{{ '/assets/concepts/' | append: page.demo_script | append: '.js' | relative_url }}?v={{ version }}"></script>
   {% endif %}
-  {% if page.form or page.form_id or content contains 'data-hubspot-api-form' or content contains 'data-cmo-url' %}
+  {% if page.form or page.form_id or content contains 'data-cmo-url' %}
     <link rel="stylesheet" href="{{ '/assets/css/forms.min.css' | relative_url }}">
-    <script defer src="{{ '/assets/js/hubspot-forms.min.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/hubspot-forms.min.js' | relative_url }}?v=cmo1"></script>
   {% endif %}
 </head>
 <body class="quiet hybrid scheduling">

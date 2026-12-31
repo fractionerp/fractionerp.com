@@ -1,0 +1,14 @@
+services:
+  intake:
+    build: .
+    restart: unless-stopped
+    env_file: ${HOME}/.config/fraction-intake.env
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    ports: ["127.0.0.1:8011:8011"]
+    networks: [markt]
+networks:
+  markt:
+    external: true
+    name: markt_default

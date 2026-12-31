@@ -3,6 +3,7 @@ title: Fraction ERP
 description: "Cloud ERP for precision engineering, fabricators, manufacturers and assembly companies"
 url: "https://fractionerp.com"
 baseurl: ""
+cmo_forms_url: "https://tenx.fraction.app/fraction-forms/api/website/forms"
 
 # Contact info
 phone: "+44 (0)191 3001219"
