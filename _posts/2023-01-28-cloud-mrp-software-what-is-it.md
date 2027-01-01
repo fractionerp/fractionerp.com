@@ -68,5 +68,5 @@ If you want to find out more:
 
 - [**View our features pages and learn more about how Fraction ERP works**](https://fractionerp.com/features/).
 - [**Watch our walkthrough videos here**](https://fractionerp.com/blog/walkthrough-videos/).
-- [**Sign up for an online demo and free two week trial period**](https://fractionerp.com/book-a-demo/).
+- [**Book a demo**]({{ site.baseurl }}/book-a-demo/).
 - [**Download our free ERP Implementation guide**](https://fractionerp.com/erp-implementation-guide/). In the guide we share approaches to help you select an ERP system that suits your business and how to get the most out of it.

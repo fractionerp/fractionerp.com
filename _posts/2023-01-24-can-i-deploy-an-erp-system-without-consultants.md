@@ -127,7 +127,7 @@ We think the answer is yes. If you can operate a device with a web browser and a
 If you want learn more, you can:
 
 
-- [**Get in touch to organise a free demo and trial period**](https://fractionerp.com/book-a-demo/).
+- [**Book a demo**]({{ site.baseurl }}/book-a-demo/).
 - [**Watch the feature overview videos**](https://fractionerp.com/blog/walkthrough-videos/).
 - [**Read about our features**](https://fractionerp.com/features/).
 - [**Review our pricing**](https://fractionerp.com/pricing/).

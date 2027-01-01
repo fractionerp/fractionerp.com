@@ -93,7 +93,7 @@ Speak to the staff at the vendor company, especially their support team. Being a
 Before you can implement the ERP system, it is important that your team is prepared to use the software. This means having a clear understanding of how the software works and how it can be used effectively to improve business processes or create new ones. Training should be provided for all members of staff who will interact with the system.
 
 
-We offer a [**free two week trial**](https://fractionerp.com/book-a-demo/) of our ERP system for this very reason. Thankfully, purchasing ERP systems from short PowerPoint presentations and limited experience with a system is largely in the past. We want our users to have played with Fraction, to understand how it can work in their business.
+Ask each supplier to show how your team would process a typical order, from the initial quote to dispatch.
 
 
 We don't like surprises and we're sure you don't either. Getting your team ready is part of that equation.
@@ -106,7 +106,7 @@ Our full support site is available to help you with your onboarding, including o
 
 ---
 
-[![Free ERP system trial]({{ site.baseurl }}/assets/img/blog/36fc52a32ba2308aeb878588dacf7795/Fourteendayfreetrial.png)](https://fractionerp.com/book-a-demo/)
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to walk through the steps with us.
 
 ---
 
@@ -174,8 +174,3 @@ To get hold of your free ERP implementation guide, fill in the form below:
   lead_source_detail="Downloaded: ERP Implementation Guide - Implementation steps article"
   redirect_url="/lead-magnet-success/"
 %}
-
-
----
-
-To sign up for a free demo, and the two week trial, use the form below.

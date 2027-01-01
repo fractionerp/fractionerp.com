@@ -2,7 +2,7 @@
 layout: post
 title: "The best way to evaluate an ERP system?"
 date: 2025-01-09 06:19:26 +0000
-description: "Nothing comes close to a free trial and testing out a system your way!"
+description: "How to evaluate an ERP system using your own orders, scheduling constraints and team feedback."
 category: general
 author: Giles Johnston
 permalink: /blog/the-best-way-to-evaluate-an-erp-system/
@@ -26,14 +26,14 @@ But, in our opinion, nothing beats [**taking an ERP system for a test drive**](h
 
 
 
-## Online demo and two week trial
+## What to ask for in an online demo
 
 
 
-We designed Fraction ERP so that you can take a [**free two week trial**](https://fractionerp.com/erp-online-demo/) and do exactly this. Put some test orders through the system, let your staff play with the [**graphical scheduler**](https://fractionerp.com/blog/new-drag-and-drop-scheduling/) and delve into the order management tools.
+Bring a recent order to the demo. Ask us to move it in the [**graphical scheduler**](https://fractionerp.com/blog/new-drag-and-drop-scheduling/) and see what happens to other delivery dates.
 
 
-We offer a short online demo to give you a feel for the system and ideally show you some of the features that will help you the most. We've built Fraction ERP so that it is flexible and you can use it in a way that best suits you. But, after the demo is done, nothing beats actually playing with the system.
+Invite the people who plan production and process orders. Each person can check the steps they use every day.
 
 
 
@@ -79,7 +79,7 @@ Knowing exactly what you want makes testing an ERP system so much clearer; you k
 
 
 
-Hopefully this short article has convinced you to look into an [**ERP trial**](https://fractionerp.com/erp-online-demo/) when you need to evaluate ERP systems.
+After each demo, compare how the systems handled the same order.
 
 
 Getting feedback from your team about what is better and what is worse, compared to your existing system / approach, is invaluable. I'm sure you'll take some feedback with a pinch of salt, but feedback from the people that will be using it makes the selection process easier and improves buy in once you come to implementation.
@@ -88,4 +88,4 @@ Getting feedback from your team about what is better and what is worse, compared
 Regarding implementation, we've made Fraction ERP as simple as possible to make implementation quick and painless. To back up this claim, we don't charge for support to deploy the system as our customers deploy it themselves. We have a [**full support site**](https://support.fractionerp.com/) which includes step by step guides on how to use the various parts of the system.
 
 
-If you want to take the next step and [**arrange an online demo**](https://fractionerp.com/erp-online-demo/), fill in the form below and we can give you a quick tour of our cloud ERP system before you start a free two week trial to test out the system.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to walk through one of your jobs with us.

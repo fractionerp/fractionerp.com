@@ -164,7 +164,7 @@ You need to come up with a plan that works for you and your team. Again, if you 
 
 
 
-## Free trial period for Fraction ERP
+## Evaluating Fraction ERP
 
 
 
@@ -174,7 +174,7 @@ We've been through many ERP implementations ourselves, that's how we ended up bu
 **Our software isn't for everyone**. We've aimed it at people that are either new to ERP or want a simpler system than their existing system. We've got some [**cool features**](https://fractionerp.com/features/), including the costing snapshots, free shop floor accounts and visual scheduling boards.
 
 
-We offer a [**free trial**](https://fractionerp.com/book-a-demo/) period so you can properly test out the software. We recommend a demo first, which you can organise at the bottom of this page.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) and ask us to show the parts of your process that take the most time.
 
 
 ---

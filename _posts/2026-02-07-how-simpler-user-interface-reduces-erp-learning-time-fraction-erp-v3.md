@@ -49,4 +49,4 @@ A simpler user interface isn't just a design choice—it's a productivity tool. 
 
 ---
 
-Interested in seeing how Fraction ERP V3 could save your team time? [Get in touch]({{ site.baseurl }}/contact/) for a demo or [book a trial]({{ site.baseurl }}/book-a-demo/) today.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to see how your team would use Fraction ERP V3.

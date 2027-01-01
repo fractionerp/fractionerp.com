@@ -92,7 +92,7 @@ Check out this quick overview video, or get in touch to organise a [**free onlin
 
 
 
-We offer a [**free two week trial**](https://fractionerp.com/erp-online-demo/) of Fraction ERP, to help you properly evaluate our ERP system. This gives your team a chance to put some test orders through our system and see if it can really do what you need an ERP system to do.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to see how Fraction ERP fits a new order around work already booked on your machines.
 
 
 In the meantime, if you are wondering if production scheduling software can make a difference to your manufacturing business, the short answer is yes! If you're evaluating your options, [compare ERP systems](/compare-erp/) to find the right fit for your factory.

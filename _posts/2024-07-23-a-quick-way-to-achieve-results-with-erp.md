@@ -101,14 +101,11 @@ As Fraction ERP is cloud based, this means that you can view the dashboard on a 
 
 
 
-## Free two week trial
+## See how Fraction ERP tracks actions
 
 
 
-To help you find out if Fraction ERP would be a good fit for your business, we offer a [**free two week trial**](https://fractionerp.com/erp-online-demo/).
-
-
-Just fill in the form below and we'll get in touch to give you a [**short online demo**](https://fractionerp.com/erp-online-demo/) and then we can set up your free two week trial. This is a great way for you and your team to put some real parts and orders through Fraction ERP and give it a proper test drive.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to see how your team can assign and track actions.
 
 
 In the meantime, make sure your team are writing down their actions before they leave your meetings!

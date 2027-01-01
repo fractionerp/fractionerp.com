@@ -114,20 +114,20 @@ We don't have an accounts function but we do integrate with cloud options (curre
 
 
 
-## Free trial account
+## Compare ERP and MRP on a real order
 
 
 
 We also know how hard it can be to select an ERP system that is right for you. You can [compare ERP systems](/compare-erp/) to help narrow down your options. And, if you have been wrestling with the differences between ERP and MRP software, then you might be even more confused as to what you need.
 
 
-We offer a [**free two week trial account**](https://fractionerp.com/erp-online-demo/), so you can properly evaluate Fraction ERP. There's nothing better than getting your hands on the software and trying it out. Having your team run a few orders through our system is the perfect way to find out if Fraction ERP will do what you need.
+Choose an order that needs both bought-in parts and in-house machining. Check how the system connects purchasing, stock and production.
 
 
 Also, you can be inputting orders in a matter of minutes. Our [**support pages**](https://support.fractionerp.com/) provide step by step instruction and setup can only take a few minutes.
 
 
-To organise your [**free trial account**](https://fractionerp.com/erp-online-demo/), fill in the form below.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to see those steps in Fraction ERP.
 
 
 

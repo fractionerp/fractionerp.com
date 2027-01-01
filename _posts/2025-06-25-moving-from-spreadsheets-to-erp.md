@@ -166,17 +166,17 @@ Do not miss this step. You want to ensure that you are in a better position now 
 
 
 
-## Free two week trial
+## Bring a spreadsheet to your demo
 
 
 
 The best way to evaluate an ERP system, and see if you can move away from your spreadsheets to it, is to try it out.
 
 
-At Fraction ERP, we offer a [**free two week trial**](https://fractionerp.com/erp-online-demo/) so that you can let your team play with our system and put some test orders through it. There is nothing comparable to a test drive. It works for buying a car and it works for an ERP system.
+Pick an order you currently track in a spreadsheet. Make a note of each place you have to enter the same information twice.
 
 
-If this is of interest to you, we recommend that you [**join us for a quick online demo**](https://fractionerp.com/erp-online-demo/) before getting the keys. Alternatively, you can [**watch the full walkthrough video here**](https://fractionerp.com/simple-erp-demo-video.php).
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to see how that order moves through Fraction ERP, or [watch the walkthrough]({{ site.baseurl }}/simple-erp-demo-video/).
 
 
 If you find yourself with struggling to move away from your spreadsheets to an ERP system, we hope that the above steps give you some ideas to help you make the change.

@@ -19,10 +19,36 @@
     return match ? match[2] : null;
   }
 
+  // Keep the first consented visit separate from the latest campaign tags.
+  function rememberEntry(url, analytics) {
+    var key = 'fraction_entry';
+    window.fractionEntry = '';
+    if (!analytics) {
+      try { window.sessionStorage.removeItem(key); } catch (error) { /* Storage disabled. */ }
+      return;
+    }
+    var referrer = '';
+    try {
+      var source = new URL(document.referrer);
+      if (/^https?:$/.test(source.protocol) && source.origin !== url.origin) {
+        referrer = source.hostname.slice(0, 80);
+      }
+    } catch (error) { /* No usable referrer. */ }
+    var entry = 'Landing: ' + url.pathname.slice(0, 140);
+    if (referrer) entry += ' | Referrer: ' + referrer;
+    try {
+      var saved = window.sessionStorage.getItem(key);
+      if (saved) entry = saved;
+      else window.sessionStorage.setItem(key, entry);
+    } catch (error) { /* Only the current page is available. */ }
+    window.fractionEntry = entry;
+  }
+
   // Keep the latest tagged visit in this tab, without carrying arbitrary URL data into the CRM.
   function campaignUrl() {
     var url = new URL(window.location.href);
     var analytics = getCookie(COOKIE_NAME) === 'accepted';
+    rememberEntry(url, analytics);
     var ads = analytics && getCookie('ad_measurement') === 'accepted';
     var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_id', 'utm_term', 'utm_content'];
     var clicks = ['gclid', 'gbraid', 'wbraid', 'msclkid', 'fbclid'];

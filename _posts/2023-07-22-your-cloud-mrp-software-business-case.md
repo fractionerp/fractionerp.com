@@ -186,7 +186,7 @@ So, benefits - costs = profit / loss.
 That's it. If you want to discuss your business case with us then please [**get in touch via the contact us page**](https://fractionerp.com/contact/).
 
 
-If you think that Fraction ERP might be a good fit then [**click here to organise your demo and free trial**](https://fractionerp.com/book-a-demo/). We offer a two week trial period to help you play and evaluate our software.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to see how Fraction ERP could support your business case.
 
 
 Finally, if you want some ideas on how to go about evaluating MRP / ERP software, download our [**free implementation guide**](https://fractionerp.com/erp-implementation-guide/). You can get your copy here and it will also help you get the most out of the system you choose (even if it isn't us!).

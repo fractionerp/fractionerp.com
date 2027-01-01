@@ -107,11 +107,11 @@ We really have tried to make ERP scheduling as simple as possible.
 
 
 
-## Demo and free trial
+## See the scheduler in action
 
 
 
-To help you find out if moving to Fraction ERP makes sense, [**we offer a free demo and trial**](https://fractionerp.com/contact/). During the demo we'll show you the features that can help your business to grow in a controlled manner.
+[**Book a demo**]({{ site.baseurl }}/book-a-demo/) to see how we schedule work across your machines.
 
 
 If you like what you see during the demo, you can use Fraction ERP free for two weeks. Play with it. Input your data. See how it works and find out if it is a solution that can help you move your business forward.

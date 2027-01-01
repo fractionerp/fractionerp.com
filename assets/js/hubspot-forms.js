@@ -126,6 +126,11 @@
     var fields = Object.fromEntries(data);
     var page = definition && window.fractionCampaignUrl ? window.fractionCampaignUrl() :
       window.location.origin + window.location.pathname;
+    // CMO accepts up to 300 characters in the existing activity source field.
+    if (definition && window.fractionEntry && getCookie("cookie_consent") === "accepted") {
+      fields.lead_source_detail = [fields.lead_source_detail, window.fractionEntry]
+        .filter(Boolean).join(" | ").slice(0, 300);
+    }
     var payload = {
       form: definition ? definition.method : "customer_survey",
       fields: fields,
@@ -147,7 +152,6 @@
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload)
     });
-    if (response.status === 401) throw new Error("CMO_LOGIN_REQUIRED");
     var result = response.ok && await response.json();
     if (!result || result.accepted !== true) throw new Error("Submission failed");
     if (result.pdf_version && /^[a-f0-9-]{36}$/.test(result.pdf_version)) {
@@ -182,7 +186,7 @@
         })
         .catch(function (error) {
           console.error("Website form submission failed", error);
-          setStatus(form, error.message === "CMO_LOGIN_REQUIRED" ? "Sign in to the CMO app in another tab, then submit again." : "Sorry, we could not submit the form. Please check your details and try again.", "error");
+          setStatus(form, "Sorry, something went wrong. Please call us on +44 (0)191 300 1219.", "error");
           setSubmitting(form, false);
         });
     });
